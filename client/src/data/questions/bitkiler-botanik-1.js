@@ -89,9 +89,9 @@ const bitkilerVeBotanik1 = [
   },
   {
     id: 12,
-    question: "Bitkilerin yaralarını iyileştirmek için ürettikleri, antiseptik özellikleri olan reçinemsi maddeye ne ad verilir?",
-    options: ["Tanen", "Klorofil", "Selüloz", "Lignin"],
-    answer: "Tanen",
+    question: "Çam gibi ağaçların yaralandığında salgıladığı yapışkan, koruyucu ve antiseptik maddeye ne ad verilir?",
+    options: ["Reçine","Klorofil","Selüloz","Lignin"],
+    answer: "Reçine",
     difficulty: "hard",
     points: 30
   },
@@ -114,7 +114,7 @@ const bitkilerVeBotanik1 = [
   {
     id: 15,
     question: "Bitkilerin gövdesinin kalınlaşmasını sağlayan, kambiyum tabakasındaki büyüme nedir?",
-    options: ["Sekonder büyüme", "Primer büyüme", "Apikal büyüme", "Yanal büyüme"],
+    options: ["Sekonder büyüme","Primer büyüme","Apikal büyüme","Eşeyli büyüme"],
     answer: "Sekonder büyüme",
     difficulty: "hard",
     points: 30
@@ -200,30 +200,6 @@ const bitkilerVeBotanik1 = [
     points: 10
   },
   {
-    id: 26,
-    question: "Hangi bitki türü su kenarlarında yetişir ve yaprakları yelpaze şeklindedir?",
-    options: ["Saz", "Çam", "Meşe", "Ceviz"],
-    answer: "Saz",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 27,
-    question: "Bitkilerin toprağa tutunmasını sağlayan kök sistemine ne ad verilir?",
-    options: ["Kazık kök", "Saçak kök", "Yumru kök", "Hava kökü"],
-    answer: "Kazık kök",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 28,
-    question: "Meyvesi en çok C vitamini içeren narenciye hangisidir?",
-    options: ["Portakal", "Elma", "Armut", "Muz"],
-    answer: "Portakal",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 29,
     question: "Bitkilerde eşeyli üremeyi sağlayan organ hangisidir?",
     options: ["Çiçek", "Yaprak", "Gövde", "Kök"],
@@ -234,7 +210,7 @@ const bitkilerVeBotanik1 = [
   {
     id: 30,
     question: "Fotosentez sırasında karbondioksiti şekere dönüştüren döngüye ne ad verilir?",
-    options: ["Calvin döngüsü", "Krebs döngüsü", "Glikoliz", "Krep döngüsü"],
+    options: ["Calvin döngüsü","Krebs döngüsü","Glikoliz","Azot döngüsü"],
     answer: "Calvin döngüsü",
     difficulty: "hard",
     points: 30
@@ -256,14 +232,6 @@ const bitkilerVeBotanik1 = [
     points: 20
   },
   {
-    id: 33,
-    question: "Bitkilerde büyüme hormonuna ne ad verilir?",
-    options: ["Oksin", "Adrenalin", "Testosteron", "İnsülin"],
-    answer: "Oksin",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 34,
     question: "Hangi bitki suda yetişir?",
     options: ["Nilüfer", "Kaktüs", "Çam", "Meşe"],
@@ -278,14 +246,6 @@ const bitkilerVeBotanik1 = [
     answer: "Kütikula",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 36,
-    question: "Bitkilerde nişasta nerede depolanır?",
-    options: ["Amiloplast", "Kloroplast", "Ribozom", "Çekirdek"],
-    answer: "Amiloplast",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 37,
@@ -344,28 +304,12 @@ const bitkilerVeBotanik1 = [
     points: 10
   },
   {
-    id: 44,
-    question: "Bitkilerde besinlerin taşındığı doku nedir?",
-    options: ["Floem", "Ksilem", "Kambiyum", "Epidermis"],
-    answer: "Floem",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 45,
     question: "Bitkilerde ışığa yönelmeye ne ad verilir?",
     options: ["Fototropizm", "Geotropizm", "Hidrotropizm", "Kemotropizm"],
     answer: "Fototropizm",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 46,
-    question: "Hangi bitki güneş sever?",
-    options: ["Ayçiçeği", "Eğrelti otu", "Yosun", "Mantarlar"],
-    answer: "Ayçiçeği",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 47,
@@ -416,14 +360,6 @@ const bitkilerVeBotanik1 = [
     points: 20
   },
   {
-    id: 53,
-    question: "Bitkilerde 'açılıp kapanan' ve terlemeyi kontrol eden o küçük yapıların adı nedir?",
-    options: ["Stoma", "Kütikula", "Ksilem", "Floem"],
-    answer: "Stoma",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 54,
     question: "Meyvesi turuncu renkli ve bol C vitamini içeren o meşhur ağaç hangisidir?",
     options: ["Portakal", "Elma", "Armut", "Muz"],
@@ -446,14 +382,6 @@ const bitkilerVeBotanik1 = [
     answer: "Gövdesinde",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 57,
-    question: "Hangi bitki, kendi besinini üretmediği için başka ağacın gövdesinde yaşar?",
-    options: ["Ökse otu", "Sardunya", "Menekşe", "Gül"],
-    answer: "Ökse otu",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 58,
@@ -488,38 +416,6 @@ const bitkilerVeBotanik1 = [
     points: 30
   },
   {
-    id: 62,
-    question: "Bitkilerde su kaybını engelleyen üst tabakaya ne ad verilir?",
-    options: ["Kütikula", "Stoma", "Floem", "Ksilem"],
-    answer: "Kütikula",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 63,
-    question: "Bitki hücre duvarının yapısında bulunan temel polimer nedir?",
-    options: ["Selüloz", "Protein", "Yağ", "Nişasta"],
-    answer: "Selüloz",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 64,
-    question: "Lale soğanı dikmek için en uygun mevsim hangisidir?",
-    options: ["Sonbahar", "İlkbahar", "Yaz", "Kış"],
-    answer: "Sonbahar",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 65,
-    question: "Bitkilerde çiçeklenme dönemini yöneten temel çevresel faktör nedir?",
-    options: ["Gün uzunluğu", "Sıcaklık", "Yağmur", "Toprak"],
-    answer: "Gün uzunluğu",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 66,
     question: "Bitkilerde gövdenin kalınlaşmasını sağlayan dokuya ne ad verilir?",
     options: ["Kambiyum", "Epidermis", "Ksilem", "Floem"],
@@ -528,42 +424,10 @@ const bitkilerVeBotanik1 = [
     points: 30
   },
   {
-    id: 67,
-    question: "Gülün gövdesindeki sivri yapılara ne denir?",
-    options: ["Diken", "Dal", "Yaprak", "Çiçek"],
-    answer: "Diken",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 68,
     question: "Bitkilerde fotosentez yapan bölge neresidir?",
     options: ["Yaprak", "Kök", "Gövde", "Tohum"],
     answer: "Yaprak",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 69,
-    question: "Böcekçil bitkiler neden böcek yerler?",
-    options: ["Azot ihtiyaçları için", "Daha hızlı büyümek için", "Su ihtiyaçları için", "Savunma için"],
-    answer: "Azot ihtiyaçları için",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 70,
-    question: "Dünyanın en küçük kuşu hangi bitkinin özünü sever?",
-    options: ["Sinek kuşu", "Serçe", "Kanarya", "Bülbül"],
-    answer: "Sinek kuşu",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 71,
-    question: "Kaktüs neden dikenlidir?",
-    options: ["Su kaybını önlemek", "Güneşlenmek", "Korkutmak", "Hızlı büyümek"],
-    answer: "Su kaybını önlemek",
     difficulty: "medium",
     points: 20
   },
@@ -576,38 +440,6 @@ const bitkilerVeBotanik1 = [
     points: 30
   },
   {
-    id: 73,
-    question: "Hangi ağaç yapraklarını döker?",
-    options: ["Çınar", "Çam", "Sedir", "Ardıç"],
-    answer: "Çınar",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 74,
-    question: "Bitkilerde suyun kökten taşınması hangi sistemle olur?",
-    options: ["Ksilem", "Floem", "Kambiyum", "Epidermis"],
-    answer: "Ksilem",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 75,
-    question: "Eğrelti otları tohum yerine ne ile çoğalır?",
-    options: ["Spor", "Tohum", "Yumru", "Çiçek"],
-    answer: "Spor",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 76,
-    question: "Hangi ağaç iğne yapraklıdır?",
-    options: ["Çam", "Çınar", "Meşe", "Kavak"],
-    answer: "Çam",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 78,
     question: "Bitkilerin kökleri neyi arar?",
     options: ["Su ve mineral", "Güneş", "Kuşları", "Hava"],
@@ -616,42 +448,10 @@ const bitkilerVeBotanik1 = [
     points: 10
   },
   {
-    id: 79,
-    question: "Bitkilerin terleme organı hangisidir?",
-    options: ["Stoma", "Ksilem", "Kütikula", "Floem"],
-    answer: "Stoma",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 80,
     question: "Bitkiler hangi gazı emer?",
     options: ["Karbondioksit", "Oksijen", "Azot", "Metan"],
     answer: "Karbondioksit",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 81,
-    question: "Bitkilerde suyun topraktan alınmasını sağlayan tüyler nelerdir?",
-    options: ["Kök emici tüyleri", "Kök ucu", "Kök şapkası", "Kök gövdesi"],
-    answer: "Kök emici tüyleri",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 82,
-    question: "Bitki hücrelerinde fotosentez nerede gerçekleşir?",
-    options: ["Kloroplast", "Mitokondri", "Golgi", "Ribozom"],
-    answer: "Kloroplast",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 83,
-    question: "Bitki kökleri suyu nereden alır?",
-    options: ["Toprak", "Güneş", "Rüzgar", "Hava"],
-    answer: "Toprak",
     difficulty: "easy",
     points: 10
   },
@@ -664,14 +464,6 @@ const bitkilerVeBotanik1 = [
     points: 20
   },
   {
-    id: 85,
-    question: "Bitkilerde çiçeklenmeyi teşvik eden hormon hangisidir?",
-    options: ["Florigen", "Oksin", "Giberellin", "Absisik asit"],
-    answer: "Florigen",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 86,
     question: "Hangi bitki kaktüs ailesindendir?",
     options: ["Opuntia", "Papatya", "Lale", "Gül"],
@@ -680,28 +472,12 @@ const bitkilerVeBotanik1 = [
     points: 10
   },
   {
-    id: 87,
-    question: "Bitkilerin topraktaki mineralleri alması için neye ihtiyacı vardır?",
-    options: ["Kök", "Yaprak", "Çiçek", "Gövde"],
-    answer: "Kök",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 88,
     question: "Bitkilerde azotun toprağa geçmesini sağlayan canlılar nelerdir?",
     options: ["Bakteriler", "Solucanlar", "Mantarlar", "Böcekler"],
     answer: "Bakteriler",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 89,
-    question: "Hangi bitki meyve verir?",
-    options: ["Elma", "Çam", "Eğrelti otu", "Yosun"],
-    answer: "Elma",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 90,
@@ -734,14 +510,6 @@ const bitkilerVeBotanik1 = [
     answer: "Vakuol",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 94,
-    question: "Hangi ağaç türü, yapraklarını sonbaharda döken geniş yapraklı bir ağaçtır?",
-    options: ["Çınar", "Sedir", "Ardıç", "Ladin"],
-    answer: "Çınar",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 95,
@@ -824,14 +592,6 @@ const bitkilerVeBotanik1 = [
     points: 20
   },
   {
-    id: 105,
-    question: "Bitkilerde çapraz tozlaşmayı engelleyen olaya ne ad verilir?",
-    options: ["Kendine döllenme", "Rüzgarla tozlaşma", "Böcekle tozlaşma", "Vegetatif üreme"],
-    answer: "Kendine döllenme",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 106,
     question: "Hangi bitki türü turuncu meyveleriyle bilinir?",
     options: ["Kayısı", "Elma", "Armut", "Muz"],
@@ -840,36 +600,12 @@ const bitkilerVeBotanik1 = [
     points: 10
   },
   {
-    id: 107,
-    question: "Bitkilerde büyüme, hangi doku sayesinde gerçekleşir?",
-    options: ["Meristem", "Kambiyum", "Floem", "Ksilem"],
-    answer: "Meristem",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 108,
     question: "Bitkilerde meyvenin etli kısmını oluşturan doku nedir?",
     options: ["Parankima", "Sklerenkima", "Epidermis", "Ksilem"],
     answer: "Parankima",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 109,
-    question: "En popüler çay bitkisi hangisidir?",
-    options: ["Camellia sinensis", "Nane", "Adaçayı", "Kekik"],
-    answer: "Camellia sinensis",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 110,
-    question: "Bitkilerde su kaybını kontrol eden madde nedir?",
-    options: ["Absisik asit", "Oksin", "Giberellin", "Etilen"],
-    answer: "Absisik asit",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 111,
@@ -888,28 +624,12 @@ const bitkilerVeBotanik1 = [
     points: 10
   },
   {
-    id: 113,
-    question: "Bitkilerde oksijen alımını sağlayan yapı hangisidir?",
-    options: ["Stoma", "Lentisel", "Ksilem", "Floem"],
-    answer: "Lentisel",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 114,
     question: "Bitkilerde çiçek sapına ne ad verilir?",
     options: ["Pedisel", "Sepal", "Petal", "Stamen"],
     answer: "Pedisel",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 115,
-    question: "Hangi bitki meyve olarak adlandırılır?",
-    options: ["Kiraz", "Çam", "Sedir", "Ardıç"],
-    answer: "Kiraz",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 116,
@@ -921,19 +641,11 @@ const bitkilerVeBotanik1 = [
   },
   {
     id: 117,
-    question: "Bitkilerde polenlerin dişi organa yapışmasını sağlayan yapıdır?",
+    question: "Çiçekte polenlerin tutunduğu, dişi organın yapışkan uç kısmına ne ad verilir?",
     options: ["Tepecik", "Stilus", "Ovaryum", "Anter"],
     answer: "Tepecik",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 118,
-    question: "Hangi bitki koku amaçlı kullanılır?",
-    options: ["Lavanta", "Marul", "Ispanak", "Nane"],
-    answer: "Lavanta",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 119,
@@ -942,22 +654,6 @@ const bitkilerVeBotanik1 = [
     answer: "Sklerenkima",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 120,
-    question: "Bitkilerde meyve oluşumunu hızlandıran hormon nedir?",
-    options: ["Giberellin", "Oksin", "Etilen", "Absisik asit"],
-    answer: "Giberellin",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 121,
-    question: "Hangi bitki kökü yumru yapmaz?",
-    options: ["Elma", "Patates", "Yer elması", "Pancar"],
-    answer: "Elma",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 122,
@@ -974,14 +670,6 @@ const bitkilerVeBotanik1 = [
     answer: "Korteks",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 124,
-    question: "Hangi bitki güneşten enerji alır?",
-    options: ["Ayçiçeği", "Mantar", "Yosun", "Eğrelti otu"],
-    answer: "Ayçiçeği",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 125,
@@ -1008,14 +696,6 @@ const bitkilerVeBotanik1 = [
     points: 10
   },
   {
-    id: 128,
-    question: "Bitkilerde gövdeyi destekleyen madde nedir?",
-    options: ["Selüloz", "Protein", "Yağ", "Nişasta"],
-    answer: "Selüloz",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 129,
     question: "Bitkilerde hücre bölünmesini sağlayan doku hangisidir?",
     options: ["Meristem", "Epidermis", "Ksilem", "Floem"],
@@ -1032,100 +712,12 @@ const bitkilerVeBotanik1 = [
     points: 10
   },
   {
-    id: 131,
-    question: "Bitkilerde suyun topraktan alınmasını sağlayan tüyler neye benzer?",
-    options: ["Kök emici tüyleri", "Yaprak tüyü", "Gövde tüyü", "Çiçek tüyü"],
-    answer: "Kök emici tüyleri",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 132,
-    question: "Bitkilerde nişasta sentezi nerede gerçekleşir?",
-    options: ["Amiloplast", "Kloroplast", "Ribozom", "Çekirdek"],
-    answer: "Amiloplast",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 133,
-    question: "Hangi bitkinin kökü yumru yapar?",
-    options: ["Patates", "Elma", "Çam", "Sedir"],
-    answer: "Patates",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 134,
-    question: "Bitkilerde yaprak dökümünü etkileyen hormon hangisidir?",
-    options: ["Etilen", "Oksin", "Giberellin", "Sitokinin"],
-    answer: "Etilen",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 135,
-    question: "Bitkilerde iletim dokusunun en dış kısmına ne ad verilir?",
-    options: ["Korteks", "Epidermis", "Endodermis", "Perisikl"],
-    answer: "Korteks",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 136,
-    question: "Hangi bitki ışığa yönelir?",
-    options: ["Ayçiçeği", "Mantar", "Yosun", "Eğrelti otu"],
-    answer: "Ayçiçeği",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 138,
-    question: "Bitkilerde doku kültürünü sağlayan doku hangisidir?",
-    options: ["Meristem", "Epidermis", "Ksilem", "Floem"],
-    answer: "Meristem",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 139,
-    question: "Bitkilerde terleme nerede olur?",
-    options: ["Stoma", "Ksilem", "Kütikula", "Floem"],
-    answer: "Stoma",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 140,
-    question: "Bir bitkinin çiçek açıp tohum vermesi için gereken en temel yaşam döngüsü nedir?",
-    options: ["Çimlenme - Büyüme - Çiçeklenme - Tohum", "Çiçeklenme - Büyüme - Çimlenme", "Tohum - Çiçeklenme - Çimlenme", "Büyüme - Çimlenme"],
-    answer: "Çimlenme - Büyüme - Çiçeklenme - Tohum",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 141,
     question: "Bitkilerin köklerinde yaşayan ve bitkiye azot sağlayan bakterilerin olduğu yapıya ne denir?",
     options: ["Nodül", "Stoma", "Lentisel", "Kambiyum"],
     answer: "Nodül",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 142,
-    question: "Bitkilerde ikincil büyüme hangi doku tabakasıyla gerçekleşir?",
-    options: ["Vasküler Kambiyum", "Epidermis", "Ksilem", "Floem"],
-    answer: "Vasküler Kambiyum",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 143,
-    question: "Güneş enerjisini besine çeviren, bitkilere yeşil rengini veren ana pigment nedir?",
-    options: ["Klorofil", "Karoten", "Ksantofil", "Antosiyanin"],
-    answer: "Klorofil",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 144,
@@ -1153,7 +745,7 @@ const bitkilerVeBotanik1 = [
   },
   {
     id: 147,
-    question: "Bitkilerde yaprağın dala bağlandığı geniş kısma ne ad verilir?",
+    question: "Yaprak ayasını dala bağlayan ince kısma ne ad verilir?",
     options: ["Yaprak sapı", "Ayas", "Stoma", "Damar"],
     answer: "Yaprak sapı",
     difficulty: "medium",
@@ -1174,22 +766,6 @@ const bitkilerVeBotanik1 = [
     answer: "Gülgiller",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 150,
-    question: "Bitkilerde iletim dokusunun 'su' taşıyan kısmına ne ad verilir?",
-    options: ["Ksilem", "Floem", "Kambiyum", "Epidermis"],
-    answer: "Ksilem",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 151,
-    question: "Bitkilerin çevresel streslere karşı verdiği yanıtı düzenleyen hormon nedir?",
-    options: ["Absisik Asit", "Oksin", "Giberellin", "Etilen"],
-    answer: "Absisik Asit",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 152,
@@ -1232,38 +808,6 @@ const bitkilerVeBotanik1 = [
     points: 20
   },
   {
-    id: 157,
-    question: "Bitkilerde kök ucundaki koruyucu bölgeye ne denir?",
-    options: ["Kaliptra", "Apikal meristem", "Kambiyum", "Epidermis"],
-    answer: "Kaliptra",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 158,
-    question: "Hangi bitkinin kökü yumru yapmaz?",
-    options: ["Elma", "Patates", "Yer elması", "Pancar"],
-    answer: "Elma",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 159,
-    question: "Bitkilerde meyve olgunlaşmasını başlatan gaz hormonu nedir?",
-    options: ["Etilen", "Oksin", "Giberellin", "Sitokinin"],
-    answer: "Etilen",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 160,
-    question: "Bitkilerde iletim dokusunun en dış kısmını saran doku nedir?",
-    options: ["Endodermis", "Epidermis", "Korteks", "Perisikl"],
-    answer: "Endodermis",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 161,
     question: "Ayçiçeği hangi tür bitkidir?",
     options: ["Tek yıllık", "Çok yıllık", "Ağaç", "Çalı"],
@@ -1280,204 +824,12 @@ const bitkilerVeBotanik1 = [
     points: 20
   },
   {
-    id: 164,
-    question: "Bitkilerde suyun topraktan emilmesini sağlayan ince uzantılar nedir?",
-    options: ["Kök emici tüyleri", "Kök ucu", "Kök şapkası", "Kök gövdesi"],
-    answer: "Kök emici tüyleri",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 165,
-    question: "Bitkilerde yapısal destek sağlayan madde nedir?",
-    options: ["Lignin", "Selüloz", "Kitin", "Nişasta"],
-    answer: "Lignin",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 166,
-    question: "Çınar ağacının yaprakları nasıldır?",
-    options: ["Geniş", "İğne", "Sert", "Kısa"],
-    answer: "Geniş",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 167,
-    question: "Bitkilerde çiçeklenme dönemini ne yönetir?",
-    options: ["Gün uzunluğu", "Sıcaklık", "Yağmur", "Toprak"],
-    answer: "Gün uzunluğu",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 168,
-    question: "Bitkilerde fotosentez nerede gerçekleşir?",
-    options: ["Kloroplast", "Mitokondri", "Golgi", "Ribozom"],
-    answer: "Kloroplast",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 171,
-    question: "Bitkilerde tohumun çimlenmesini sağlayan hormon nedir?",
-    options: ["Giberellin", "Oksin", "Etilen", "Absisik asit"],
-    answer: "Giberellin",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 172,
-    question: "Hangi bitki suda yaşar?",
-    options: ["Nilüfer", "Çam", "Sedir", "Ardıç"],
-    answer: "Nilüfer",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 173,
-    question: "Bitkilerde iletimi sağlayan ana madde nedir?",
-    options: ["Su", "Protein", "Yağ", "Nişasta"],
-    answer: "Su",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 174,
-    question: "Bitkilerde tozlaşmayı kim sağlar?",
-    options: ["Böcekler", "Rüzgar", "İkisi de", "Hiçbiri"],
-    answer: "İkisi de",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 176,
-    question: "Bitkilerde suyun emilmesini sağlayan tüyler nelerdir?",
-    options: ["Kök emici tüyleri", "Yaprak tüyü", "Gövde tüyü", "Çiçek tüyü"],
-    answer: "Kök emici tüyleri",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 177,
-    question: "Bitkilerde çiçeklenmeyi etkileyen temel faktör nedir?",
-    options: ["Gün uzunluğu", "Sıcaklık", "Yağmur", "Toprak"],
-    answer: "Gün uzunluğu",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 178,
-    question: "Dünyanın en çok bilinen baharatlarından biri olan, bitkinin kurutulmuş çiçek tomurcuklarından elde edilen hangisidir?",
-    options: ["Karanfil", "Nane", "Maydanoz", "Fesleğen"],
-    answer: "Karanfil",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 179,
-    question: "Bitkilerde, azot bağlayan bakterilerin yerleştiği kök yapılarına ne denir?",
-    options: ["Nodül", "Stoma", "Lentisel", "Kambiyum"],
-    answer: "Nodül",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 180,
-    question: "Açık tohumlu bitkilerin üreme organı olan yapı nedir?",
-    options: ["Kozalak", "Çiçek", "Meyve", "Tohum taslağı"],
-    answer: "Kozalak",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 181,
-    question: "Çit yapımında en yaygın kullanılan iğne yapraklı bitki hangisidir?",
-    options: ["Mazı", "Papatya", "Menekşe", "Gül"],
-    answer: "Mazı",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 182,
-    question: "Bitkilerde 'uyku hali' olarak bilinen ve olumsuz şartlardan korunmayı sağlayan dönem nedir?",
-    options: ["Dormansi", "Çimlenme", "Fotosentez", "Büyüme"],
-    answer: "Dormansi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 183,
-    question: "Bitki hücrelerinde protein sentezini yapan yapı nedir?",
-    options: ["Ribozom", "Kloroplast", "Mitokondri", "Golgi"],
-    answer: "Ribozom",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 185,
-    question: "Bitkilerde yaprağın dala bağlandığı geniş bölgeye ne denir?",
-    options: ["Boğum", "Internodyum", "Kambiyum", "Epidermis"],
-    answer: "Boğum",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 186,
     question: "Kendine döllenmeyi engelleyen biyolojik duruma ne ad verilir?",
     options: ["Kendi kendine kısırlık", "Rüzgarla tozlaşma", "Böcekle tozlaşma", "Vejetatif üreme"],
     answer: "Kendi kendine kısırlık",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 187,
-    question: "Turuncu rengiyle bilinen, C vitamini deposu meyve hangisidir?",
-    options: ["Kayısı", "Elma", "Armut", "Muz"],
-    answer: "Kayısı",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 188,
-    question: "Bitkilerde büyümeyi sağlayan doku hangisidir?",
-    options: ["Meristem", "Kambiyum", "Floem", "Ksilem"],
-    answer: "Meristem",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 190,
-    question: "Dünyanın en çok tüketilen çay bitkisi hangisidir?",
-    options: ["Camellia sinensis", "Nane", "Adaçayı", "Kekik"],
-    answer: "Camellia sinensis",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 191,
-    question: "Su kaybını kontrol eden bitki hormonu hangisidir?",
-    options: ["Absisik Asit", "Oksin", "Giberellin", "Etilen"],
-    answer: "Absisik Asit",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 192,
-    question: "Köklerin topraktaki kimyasallara göre yönelmesine ne denir?",
-    options: ["Kemotropizm", "Fototropizm", "Geotropizm", "Hidrotropizm"],
-    answer: "Kemotropizm",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 193,
-    question: "Hangi ağaç kışın bile yeşildir?",
-    options: ["Sedir", "Çınar", "Kavak", "Meşe"],
-    answer: "Sedir",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 194,
@@ -1488,28 +840,12 @@ const bitkilerVeBotanik1 = [
     points: 20
   },
   {
-    id: 195,
-    question: "Çiçeğin sap kısmına verilen isim nedir?",
-    options: ["Pedisel", "Sepal", "Petal", "Stamen"],
-    answer: "Pedisel",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 196,
     question: "Ağaçların gövdesini kaplayan koruyucu tabaka nedir?",
     options: ["Kabuk", "Kök", "Yaprak", "Çiçek"],
     answer: "Kabuk",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 198,
-    question: "Polenlerin dişi organa yapışan kısmı hangisidir?",
-    options: ["Tepecik", "Stilus", "Ovaryum", "Anter"],
-    answer: "Tepecik",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 199,
@@ -1520,225 +856,9 @@ const bitkilerVeBotanik1 = [
     points: 10
   },
   {
-    id: 201,
-    question: "Meyve olgunlaşmasını sağlayan hormon nedir?",
-    options: ["Giberellin", "Oksin", "Etilen", "Absisik asit"],
-    answer: "Giberellin",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 203,
-    question: "İletim dokusunun dışındaki bölge nedir?",
-    options: ["Korteks", "Epidermis", "Endodermis", "Perisikl"],
-    answer: "Korteks",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 204,
-    question: "Hangi bitki güneşe yönelir?",
-    options: ["Ayçiçeği", "Mantar", "Yosun", "Eğrelti otu"],
-    answer: "Ayçiçeği",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 205,
-    question: "Kök ucunu koruyan kısım hangisidir?",
-    options: ["Kök şapkası", "Kök emici tüyleri", "Kök ucu", "Kök gövdesi"],
-    answer: "Kök şapkası",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 207,
-    question: "Tohumla çoğalan bir bitki hangisidir?",
-    options: ["Elma", "Eğrelti otu", "Yosun", "Mantarlar"],
-    answer: "Elma",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 208,
-    question: "Su emen kılcal yapılar nelerdir?",
-    options: ["Kök emici tüyleri", "Yaprak tüyü", "Gövde tüyü", "Çiçek tüyü"],
-    answer: "Kök emici tüyleri",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 210,
-    question: "Çınar ağacı nasıl bir ağaçtır?",
-    options: ["Geniş yapraklı", "İğne yapraklı", "Sert", "Kısa"],
-    answer: "Geniş yapraklı",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 211,
-    question: "Çiçeklenmeyi yöneten faktör hangisidir?",
-    options: ["Gün uzunluğu", "Sıcaklık", "Yağmur", "Toprak"],
-    answer: "Gün uzunluğu",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 212,
-    question: "Fotosentezin gerçekleştiği organel nedir?",
-    options: ["Kloroplast", "Mitokondri", "Golgi", "Ribozom"],
-    answer: "Kloroplast",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 215,
-    question: "Kaktüsler hangi gruptandır?",
-    options: ["Opuntia", "Papatya", "Lale", "Gül"],
-    answer: "Opuntia",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 216,
-    question: "Minerallerin alınması için bitkinin neye ihtiyacı vardır?",
-    options: ["Kök", "Yaprak", "Çiçek", "Gövde"],
-    answer: "Kök",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 217,
-    question: "Azotu toprağa bağlayan nedir?",
-    options: ["Bakteriler", "Solucanlar", "Mantarlar", "Böcekler"],
-    answer: "Bakteriler",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 219,
-    question: "Bitkilerde iletimin ana maddesi nedir?",
-    options: ["Su", "Protein", "Yağ", "Nişasta"],
-    answer: "Su",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 220,
-    question: "Tozlaşmayı sağlayan faktör nedir?",
-    options: ["Böcekler ve Rüzgar", "Rüzgar", "İkisi de", "Hiçbiri"],
-    answer: "İkisi de",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 221,
-    question: "Ayçiçeğinin enerjisi neredendir?",
-    options: ["Güneş", "Mantar", "Yosun", "Eğrelti otu"],
-    answer: "Güneş",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 223,
     question: "Güneşin hareketini gün boyu takip eden meşhur çiçek hangisidir?",
     options: ["Ayçiçeği", "Papatya", "Lale", "Gül"],
-    answer: "Ayçiçeği",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 224,
-    question: "Bitkilerde nişasta sentezinin gerçekleştiği özel organel hangisidir?",
-    options: ["Amiloplast", "Kloroplast", "Golgi", "Ribozom"],
-    answer: "Amiloplast",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 226,
-    question: "Tohumla çoğalan ve meyve veren bitki hangisidir?",
-    options: ["Elma", "Yosun", "Eğrelti otu", "Mantar"],
-    answer: "Elma",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 227,
-    question: "Bitkilerde suyun emilmesini sağlayan kılcal uzantılar nedir?",
-    options: ["Kök emici tüyleri", "Yaprak tüyü", "Gövde tüyü", "Çiçek tüyü"],
-    answer: "Kök emici tüyleri",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 230,
-    question: "Bitkilerde çiçeklenme dönemini yöneten en önemli faktör nedir?",
-    options: ["Gün uzunluğu", "Sıcaklık", "Yağmur", "Toprak"],
-    answer: "Gün uzunluğu",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 231,
-    question: "Bitkilerde fotosentez yapan temel organel hangisidir?",
-    options: ["Kloroplast", "Mitokondri", "Golgi", "Ribozom"],
-    answer: "Kloroplast",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 232,
-    question: "Bitkiler kökleri ile topraktan neyi ararlar?",
-    options: ["Su ve mineral", "Güneş", "Kuşları", "Hava"],
-    answer: "Su ve mineral",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 233,
-    question: "Bitkilerde terleme işlevini gören gözenekler hangisidir?",
-    options: ["Stoma", "Ksilem", "Kütikula", "Floem"],
-    answer: "Stoma",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 234,
-    question: "Bitkilerde boyuna büyümeyi sağlayan hormon nedir?",
-    options: ["Oksin", "Adrenalin", "Testosteron", "İnsülin"],
-    answer: "Oksin",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 235,
-    question: "Bitkiler hangi gazı tüketerek oksijen üretir?",
-    options: ["Karbondioksit", "Oksijen", "Azot", "Metan"],
-    answer: "Karbondioksit",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 236,
-    question: "Besinlerin taşındığı bitki dokusu nedir?",
-    options: ["Floem", "Ksilem", "Kambiyum", "Epidermis"],
-    answer: "Floem",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 237,
-    question: "Kök ucundaki koruyucu bölgeye ne denir?",
-    options: ["Kök şapkası", "Kök emici tüyleri", "Kök ucu", "Kök gövdesi"],
-    answer: "Kök şapkası",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 238,
-    question: "En popüler güneş seven bitki hangisidir?",
-    options: ["Ayçiçeği", "Mantar", "Yosun", "Eğrelti otu"],
     answer: "Ayçiçeği",
     difficulty: "easy",
     points: 10
@@ -1752,22 +872,6 @@ const bitkilerVeBotanik1 = [
     points: 20
   },
   {
-    id: 242,
-    question: "Bitkilerin mineral ihtiyacını karşılayan organ hangisidir?",
-    options: ["Kök", "Yaprak", "Çiçek", "Gövde"],
-    answer: "Kök",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 243,
-    question: "Toprakta azotu bitkiye kazandıran canlılar hangisidir?",
-    options: ["Bakteriler", "Solucanlar", "Mantarlar", "Böcekler"],
-    answer: "Bakteriler",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 244,
     question: "Tohum çimlenmesini uyaran hormon hangisidir?",
     options: ["Giberellin", "Oksin", "Etilen", "Absisik asit"],
@@ -1776,164 +880,12 @@ const bitkilerVeBotanik1 = [
     points: 30
   },
   {
-    id: 245,
-    question: "Nilüfer nerede yetişir?",
-    options: ["Su", "Kaktüs", "Çam", "Sedir"],
-    answer: "Su",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 246,
-    question: "İletimin ana unsuru nedir?",
-    options: ["Su", "Protein", "Yağ", "Nişasta"],
-    answer: "Su",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 247,
     question: "Tozlaşmayı sağlayanlar nelerdir?",
     options: ["Böcek ve Rüzgar", "Sadece rüzgar", "Sadece böcek", "Hiçbiri"],
     answer: "Böcek ve Rüzgar",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 249,
-    question: "Kök ucunu koruyan kısımdır?",
-    options: ["Kök şapkası", "Kök tüyü", "Kök ucu", "Gövde"],
-    answer: "Kök şapkası",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 250,
-    question: "Hücre bölünmesini sağlayan dokudur?",
-    options: ["Meristem", "Epidermis", "Ksilem", "Floem"],
-    answer: "Meristem",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 251,
-    question: "Elma nasıl çoğalır?",
-    options: ["Tohumla", "Sporla", "Yosunla", "Mantarla"],
-    answer: "Tohumla",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 253,
-    question: "Yapısal destek sağlar?",
-    options: ["Lignin", "Selüloz", "Kitin", "Nişasta"],
-    answer: "Lignin",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 254,
-    question: "Çınar yaprağı nasıldır?",
-    options: ["Geniş", "İğne", "Sert", "Kısa"],
-    answer: "Geniş",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 255,
-    question: "Çiçeklenmeyi ne yönetir?",
-    options: ["Gün uzunluğu", "Sıcaklık", "Yağmur", "Toprak"],
-    answer: "Gün uzunluğu",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 258,
-    question: "Fotosentez amacı nedir?",
-    options: ["Besin üretimi", "Güneşlenme", "Büyüme", "Su alımı"],
-    answer: "Besin üretimi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 260,
-    question: "Opuntia nedir?",
-    options: ["Kaktüs", "Papatya", "Lale", "Gül"],
-    answer: "Kaktüs",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 261,
-    question: "Kök ne için gereklidir?",
-    options: ["Mineraller için", "Yaprak için", "Çiçek için", "Gövde için"],
-    answer: "Mineraller için",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 262,
-    question: "Azotu toprağa ne kazandırır?",
-    options: ["Bakteriler", "Solucanlar", "Mantarlar", "Böcekler"],
-    answer: "Bakteriler",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 263,
-    question: "Elma nedir?",
-    options: ["Meyve", "Çam", "Eğrelti otu", "Yosun"],
-    answer: "Meyve",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 264,
-    question: "Isı dengelemek için ne yapılır?",
-    options: ["Terleme", "Besin üretimi", "Büyüme", "Su alımı"],
-    answer: "Terleme",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 265,
-    question: "Giberellin hormonu neyi uyarır?",
-    options: ["Tohum çimlenmesini", "Fotosentezi", "Terlemeyi", "Büyümeyi"],
-    answer: "Tohum çimlenmesini",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 266,
-    question: "Nilüferin yaşam alanı neresidir?",
-    options: ["Su", "Kaktüs", "Çam", "Sedir"],
-    answer: "Su",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 268,
-    question: "Tozlaşma nasıl sağlanır?",
-    options: ["Böcek ve Rüzgar", "Sadece rüzgar", "Sadece böcek", "Hiçbiri"],
-    answer: "Böcek ve Rüzgar",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 269,
-    question: "Kök şapkası neyi korur?",
-    options: ["Kök ucunu", "Kök tüyünü", "Gövdeyi", "Yaprağı"],
-    answer: "Kök ucunu",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 270,
-    question: "Bitkilerde 'klorofil' hangi organel içinde bulunur?",
-    options: ["Kloroplast", "Mitokondri", "Ribozom", "Çekirdek"],
-    answer: "Kloroplast",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 271,
@@ -1953,7 +905,7 @@ const bitkilerVeBotanik1 = [
   },
   {
     id: 273,
-    question: "Bitkilerde 'transpirасyon' ne anlama gelir?",
+    question: "Bitkilerde 'transpirasyon' ne anlama gelir?",
     options: ["Yapraktan su buharı salınması", "Fotosentez", "Kök ile su emilimi", "Tohum çimlenmesi"],
     answer: "Yapraktan su buharı salınması",
     difficulty: "medium",
@@ -1966,22 +918,6 @@ const bitkilerVeBotanik1 = [
     answer: "Rhizobium",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 275,
-    question: "Kaktüsler hangi ortama uyum sağlamak için yapraklarını dikenlere dönüştürmüştür?",
-    options: ["Çöl", "Orman", "Bataklık", "Dağ"],
-    answer: "Çöl",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 276,
-    question: "Bitkilerde ışığa doğru büyüme eğilimi nasıl adlandırılır?",
-    options: ["Fototropizm", "Geotropizm", "Hidrotropizm", "Tigmotropizm"],
-    answer: "Fototropizm",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 277,
@@ -2000,28 +936,12 @@ const bitkilerVeBotanik1 = [
     points: 20
   },
   {
-    id: 279,
-    question: "Hangi bitki türü dünyada en hızlı büyüyen bitkidir?",
-    options: ["Bambu", "Okaliptüs", "Çam", "Kavak"],
-    answer: "Bambu",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 280,
     question: "Dünyanın en büyük çiçeği olarak bilinen Rafflesia arnoldii hangi ülkeye özgüdür?",
     options: ["Endonezya", "Brezilya", "Hindistan", "Avustralya"],
     answer: "Endonezya",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 281,
-    question: "Bitkinin su ve mineralleri kökten yukarı taşıyan doku sistemi nedir?",
-    options: ["Ksilem", "Floem", "Epidermis", "Mezofil"],
-    answer: "Ksilem",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 282,
@@ -2050,16 +970,8 @@ const bitkilerVeBotanik1 = [
   {
     id: 285,
     question: "Türkiye'nin en yaygın iğne yapraklı ağacı hangisidir?",
-    options: ["Karaçam", "Sedir", "Ladin", "Göknar"],
-    answer: "Karaçam",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 286,
-    question: "Eğreltiotu nasıl çoğalır?",
-    options: ["Spor ile", "Tohum ile", "Çiçek ile", "Vejetatif büyüme ile"],
-    answer: "Spor ile",
+    options: ["Kızılçam","Sedir","Ladin","Göknar"],
+    answer: "Kızılçam",
     difficulty: "medium",
     points: 20
   },
@@ -2072,14 +984,6 @@ const bitkilerVeBotanik1 = [
     points: 30
   },
   {
-    id: 288,
-    question: "Yaprak yüzeyindeki gaz alışverişini sağlayan küçük açıklıklara ne denir?",
-    options: ["Stoma", "Klorofil", "Epidermis", "Lentisel"],
-    answer: "Stoma",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 289,
     question: "Çam ve ladin gibi iğne yapraklı ağaçların bilimsel sınıflandırmasındaki ortak adı nedir?",
     options: ["Konifer", "Angiosperm", "Briofita", "Pteridofita"],
@@ -2089,7 +993,7 @@ const bitkilerVeBotanik1 = [
   },
   {
     id: 290,
-    question: "Çiçekli bitkilerde tozlaşma sonrası gelişen meyvenin içindeki tohum taslağına ne denir?",
+    question: "Çiçekli bitkilerde döllenmeden sonra tohuma dönüşen yapıya (tohum taslağı) ne ad verilir?",
     options: ["Ovül", "Polen", "Stigma", "Anter"],
     answer: "Ovül",
     difficulty: "hard",
@@ -2162,7 +1066,7 @@ const bitkilerVeBotanik1 = [
   {
     id: 299,
     question: "Hangi bitki ailesi dünyadaki bitki türlerinin yaklaşık %10'unu oluşturup en geniş aile kabul edilir?",
-    options: ["Papatyagiller", "Baklagiller", "Buğdaygiller", "Gülfüllüler"],
+    options: ["Papatyagiller","Baklagiller","Buğdaygiller","Gülgiller"],
     answer: "Papatyagiller",
     difficulty: "hard",
     points: 30
@@ -2175,9 +1079,6 @@ const bitkilerVeBotanik1 = [
     difficulty: "medium",
     points: 20
   },
-  { id: 301, question: "Yaprakların yüzeyindeki gaz alışverişini sağlayan küçük gözenekler nedir?", options: ["Kloroplast", "Stoma", "Lentisel", "Kallus"], answer: "Stoma", difficulty: "easy", points: 10 },
-  { id: 302, question: "Bitkinin güneş ışığına doğru büyümesine ne denir?", options: ["Geotropizm", "Hidrotropizm", "Fototropizm", "Tigmotropizm"], answer: "Fototropizm", difficulty: "easy", points: 10 },
-  { id: 303, question: "Kaktüsün su depoladığı organ nedir?", options: ["Kök", "Yaprak", "Gövde", "Çiçek"], answer: "Gövde", difficulty: "easy", points: 10 },
   { id: 305, question: "Çiçeklerin tozlaşmasına en çok yardımcı olan böcek nedir?", options: ["Kelebek", "Arı", "Uğur böceği", "Eşek arısı"], answer: "Arı", difficulty: "easy", points: 10 },
   { id: 306, question: "Domates botanik açıdan sebze mi meyvedir?", options: ["Sebze", "Meyve", "Baklagil", "Yumru"], answer: "Meyve", difficulty: "easy", points: 10 },
   { id: 307, question: "Çay hangi bitkinin yapraklarından yapılır?", options: ["Camellia japonica", "Camellia sinensis", "Hibiscus sabdariffa", "Camomilla recutita"], answer: "Camellia sinensis", difficulty: "easy", points: 10 },
@@ -2187,26 +1088,20 @@ const bitkilerVeBotanik1 = [
   { id: 311, question: "Lavanta bitkisi genellikle hangi amaçla kullanılır?", options: ["Mobilya yapımı", "Parfümeri ve aromaterapi", "İnşaat malzemesi", "Boyama"], answer: "Parfümeri ve aromaterapi", difficulty: "easy", points: 10 },
   { id: 312, question: "Vanilya hangi bitkiden elde edilir?", options: ["Kakao ağacı", "Tarçın ağacı", "Vanilla planifolia (orkide)", "Nane bitkisi"], answer: "Vanilla planifolia (orkide)", difficulty: "easy", points: 10 },
   { id: 313, question: "Kahve bitkisi hangi kıtada kökenlenir?", options: ["Asya", "Amerika", "Afrika", "Avustralya"], answer: "Afrika", difficulty: "easy", points: 10 },
-  { id: 314, question: "En büyük çiçek olarak bilinen, çürük koku yayan bitki nedir?", options: ["Lotüs", "Nilüfer", "Rafflesia", "Amorfofallus"], answer: "Rafflesia", difficulty: "easy", points: 10 },
-  { id: 315, question: "Çam ağacının meyvesi nedir?", options: ["Fındık", "Kozalak", "Kabuk", "Meşe palamudu"], answer: "Kozalak", difficulty: "easy", points: 10 },
   { id: 316, question: "Çilek bitkisi nasıl yayılır?", options: ["Sporlarla", "Yan sürgünler ile", "Tohumla", "Kökle"], answer: "Yan sürgünler ile", difficulty: "easy", points: 10 },
   { id: 317, question: "Soğan ve sarımsak hangi bitki ailesindedir?", options: ["Gülgiller", "Ballıbabagiller", "Amaryllidaceae", "Brassicaceae"], answer: "Amaryllidaceae", difficulty: "easy", points: 10 },
   { id: 318, question: "Ağacın yıllık büyüme halkalarından ne anlaşılabilir?", options: ["Yağış miktarı", "Ağacın yaşı", "Toprak türü", "Işık miktarı"], answer: "Ağacın yaşı", difficulty: "easy", points: 10 },
   { id: 319, question: "Brokoli, karnabahar ve lahana hangi aileye aittir?", options: ["Rosaceae", "Lamiaceae", "Fabaceae", "Brassicaceae"], answer: "Brassicaceae", difficulty: "easy", points: 10 },
-  { id: 320, question: "Toprağın organik madde içeren verimli üst tabakasına ne denir?", options: ["Kil", "Humus", "Kum", "Silt"], answer: "Humus", difficulty: "easy", points: 10 },
   { id: 321, question: "Palmiye ağacının meyvesi nedir?", options: ["Zeytin", "Hurma", "Fındık", "İncir"], answer: "Hurma", difficulty: "easy", points: 10 },
-  { id: 322, question: "Kışın yaprağını dökmeyen ağaçlara ne denir?", options: ["Kadidüşür", "Mevsimlik", "Herdem yeşil", "Yaprak döker"], answer: "Herdem yeşil", difficulty: "easy", points: 10 },
+  { id: 322, question: "Kışın yaprağını dökmeyen ağaçlara ne denir?", options: ["Tek yıllık","Mevsimlik","Herdem yeşil","Yaprak döker"], answer: "Herdem yeşil", difficulty: "easy", points: 10 },
   { id: 323, question: "Mangrove ormanları nerede bulunur?", options: ["Dağ eteklerinde", "Çöllerde", "Tropik kıyı ve tuzlu sularda", "Kutup bölgelerinde"], answer: "Tropik kıyı ve tuzlu sularda", difficulty: "easy", points: 10 },
   { id: 324, question: "Zencefil bitkisinin tıbbi amaçla kullanılan kısmı nedir?", options: ["Yaprak", "Çiçek", "Rizom (köksap)", "Meyve"], answer: "Rizom (köksap)", difficulty: "easy", points: 10 },
   { id: 325, question: "Tropikal ormanlara başka adıyla ne denir?", options: ["Boreal orman", "Yağmur ormanları", "Step", "Savana"], answer: "Yağmur ormanları", difficulty: "easy", points: 10 },
   { id: 326, question: "Aloe vera bitkisi ne ile ünlüdür?", options: ["Zehirli özü", "Nemlendirici ve yara iyileştirici jeli", "Hızlı büyümesi", "Dev boyutu"], answer: "Nemlendirici ve yara iyileştirici jeli", difficulty: "easy", points: 10 },
-  { id: 327, question: "Asmanın meyvesi nedir?", options: ["Çilek", "Üzüm", "Elma", "Armut"], answer: "Üzüm", difficulty: "easy", points: 10 },
   { id: 328, question: "Bezelye baklagil midir?", options: ["Hayır, otsu bitkidir", "Evet", "Hayır, tahıldır", "Hayır, yumrulu bitkidir"], answer: "Evet", difficulty: "easy", points: 10 },
   { id: 329, question: "Pirinç hangi koşullarda en iyi yetişir?", options: ["Kurak ve sıcak", "Sulak ve nemli", "Soğuk ve karlı", "Tuzlu ve verimsiz toprak"], answer: "Sulak ve nemli", difficulty: "easy", points: 10 },
   { id: 330, question: "Mısır tarihin hangi kıtasından dünyaya yayılmıştır?", options: ["Afrika", "Asya", "Avrupa", "Amerika"], answer: "Amerika", difficulty: "easy", points: 10 },
-  { id: 331, question: "Biber botanik açıdan meyve midir?", options: ["Hayır, sebzedir", "Evet, meyvedır", "Hayır, yumrudur", "Evet, ama tüketimde sebze sayılır"], answer: "Evet, meyvedır", difficulty: "easy", points: 10 },
   { id: 332, question: "Toprak altındaki yatay gövde yapısına ne denir?", options: ["Stolon", "Rizom", "Yumru", "İpliksi kök"], answer: "Rizom", difficulty: "easy", points: 10 },
-  { id: 333, question: "Bitkilerde su ve minerallerin kökten yaprağa taşındığı doku nedir?", options: ["Floem", "Parankima", "Kollankima", "Ksilem"], answer: "Ksilem", difficulty: "easy", points: 10 },
   { id: 334, question: "Liken iki organizmanın birlikteliğinden oluşur. Bunlar hangileridir?", options: ["Bakteri ve alg", "Mantar ve alg", "Mantar ve bitki", "Bakteri ve bitki"], answer: "Mantar ve alg", difficulty: "easy", points: 10 },
   { id: 335, question: "Endemik bitki ne anlama gelir?", options: ["Tüm dünyada yaşayan", "Suda yaşayan", "Yalnızca belirli bir bölgede yaşayan", "Parazitik yaşayan"], answer: "Yalnızca belirli bir bölgede yaşayan", difficulty: "easy", points: 10 },
   { id: 336, question: "Pamuk hangi bitki parçasından elde edilir?", options: ["Kök", "Yaprak", "Çiçek", "Tohum tüyleri (koza)"], answer: "Tohum tüyleri (koza)", difficulty: "easy", points: 10 },
@@ -2217,25 +1112,18 @@ const bitkilerVeBotanik1 = [
   { id: 342, question: "Çiçeğin renkli yapraklarına botanik'te ne denir?", options: ["Sepal", "Stamen", "Petal", "Pistil"], answer: "Petal", difficulty: "easy", points: 10 },
   { id: 343, question: "Defne bitkisi yemeklerde ne için kullanılır?", options: ["Renk vermek", "Tatlı yapmak", "Aroma vermek", "Kabartmak"], answer: "Aroma vermek", difficulty: "easy", points: 10 },
   { id: 344, question: "Kına bitkisi hangi amaçla kullanılır?", options: ["Doğal boyama", "Tıbbi tedavi", "Gıda üretimi", "Parfüm yapımı"], answer: "Doğal boyama", difficulty: "easy", points: 10 },
-  { id: 345, question: "Doğal bal hangi böcek tarafından üretilir?", options: ["Kelebek", "Arı", "Eşek arısı", "Böcek"], answer: "Arı", difficulty: "easy", points: 10 },
   { id: 346, question: "Ceviz ağacının latince adı nedir?", options: ["Castanea sativa", "Quercus robur", "Juglans regia", "Fagus sylvatica"], answer: "Juglans regia", difficulty: "easy", points: 10 },
   { id: 347, question: "Kestane hangi iklim bölgesinde yetişir?", options: ["Tropikal", "Kutup", "Ilıman", "Çöl"], answer: "Ilıman", difficulty: "easy", points: 10 },
-  { id: 348, question: "Çiçeksiz bitkilerden eğrelti otu nasıl çoğalır?", options: ["Tohumla", "Yumruyla", "Sporla", "Çiçekle"], answer: "Sporla", difficulty: "easy", points: 10 },
   { id: 349, question: "Bitkinin güneş ışığına yönelen organı hangisidir?", options: ["Kök", "Tohum", "Yaprak", "Çiçek"], answer: "Yaprak", difficulty: "easy", points: 10 },
   { id: 350, question: "Sarmaşık bitkiler nasıl ilerleme sağlar?", options: ["Spor atarak", "Sülüklerle tutunarak", "Toprak altından uzayarak", "Rüzgarla"], answer: "Sülüklerle tutunarak", difficulty: "easy", points: 10 },
-  { id: 351, question: "En yaşlı ağaç türü olarak bilinen Methuselah hangi türdendir?", options: ["Ardıç", "Meşe", "Sarıçam (Pinus longaeva)", "Sedir"], answer: "Sarıçam (Pinus longaeva)", difficulty: "easy", points: 10 },
   { id: 352, question: "Bitkilerde klorofil hangi ışık renklerini en fazla emer?", options: ["Sarı ve yeşil", "Kırmızı ve mavi", "Turuncu ve mor", "Beyaz ve siyah"], answer: "Kırmızı ve mavi", difficulty: "easy", points: 10 },
   { id: 353, question: "Orkide hangi coğrafi bölgede çok yaygındır?", options: ["Kutuplar", "Çöller", "Tropikal bölgeler", "Bozkırlar"], answer: "Tropikal bölgeler", difficulty: "easy", points: 10 },
   { id: 354, question: "Nane bitkisi hangi aileye aittir?", options: ["Gülgiller", "Baklagiller", "Ballıbabagiller (Lamiaceae)", "Turunçgiller"], answer: "Ballıbabagiller (Lamiaceae)", difficulty: "easy", points: 10 },
-  { id: 355, question: "Bitkilerde fotosentez ürünü besin (sukroz) hangi doku ile taşınır?", options: ["Ksilem", "Parankima", "Floem", "Kollankima"], answer: "Floem", difficulty: "easy", points: 10 },
   { id: 356, question: "Hint yağı bitkisi (Ricinus communis) neden zehirli sayılır?", options: ["Keskin dikenleri var", "Zehirli protein risin içerir", "Yanıcı öz içerir", "Zehirli toz salgılar"], answer: "Zehirli protein risin içerir", difficulty: "easy", points: 10 },
   { id: 357, question: "Incir bitkisi hangi bölgede kökenlenir?", options: ["Kuzey Avrupa", "Güney Amerika", "Anadolu ve Orta Doğu", "Uzak Doğu"], answer: "Anadolu ve Orta Doğu", difficulty: "easy", points: 10 },
   { id: 358, question: "Doğada et yiyen (karnivore) bir bitki nedir?", options: ["Avokado", "Mango", "Venüs sinekkapanı", "Kaktüs"], answer: "Venüs sinekkapanı", difficulty: "easy", points: 10 },
-  { id: 359, question: "Bitkilerde büyümeyi düzenleyen temel hormon hangisidir?", options: ["İnsülin", "Adrenalin", "Oksin", "Testosteron"], answer: "Oksin", difficulty: "easy", points: 10 },
   { id: 360, question: "Kauçuk ağacının özünden elde edilen madde nedir?", options: ["Tutkal", "Lateks (doğal kauçuk)", "Reçine", "Nişasta"], answer: "Lateks (doğal kauçuk)", difficulty: "easy", points: 10 },
-  { id: 361, question: "Bahçelerde çok yaygın olan ve soğandan elde edilen bitki nedir?", options: ["Sarımsak", "Pırasa", "Soğan", "Yeşil soğan"], answer: "Soğan", difficulty: "easy", points: 10 },
   { id: 362, question: "Bambu hangi ülkede en yaygındır?", options: ["Japonya", "Çin", "Brezilya", "Hindistan"], answer: "Çin", difficulty: "easy", points: 10 },
-  { id: 363, question: "Bitki hücrelerinin çevresindeki sert duvarın ana bileşeni nedir?", options: ["Protein", "Çözünebilir şeker", "Selüloz", "Lipid"], answer: "Selüloz", difficulty: "easy", points: 10 },
   { id: 364, question: "Çiçek tozu (pollen) bitkinin hangi organında üretilir?", options: ["Pistil", "Sepal", "Petal", "Anter (başçık)"], answer: "Anter (başçık)", difficulty: "easy", points: 10 },
   { id: 365, question: "Fotosentezde oksijen hangi molekülden açığa çıkar?", options: ["Karbondioksit", "Su", "Şeker", "Glikoz"], answer: "Su", difficulty: "easy", points: 10 },
   { id: 366, question: "Organik tarımda 'yeşil gübre' olarak kullanılan baklagil bitkisi hangisidir?", options: ["Buğday", "Mısır", "Fiğ / yonca", "Arpa"], answer: "Fiğ / yonca", difficulty: "easy", points: 10 },
@@ -2243,9 +1131,6 @@ const bitkilerVeBotanik1 = [
   { id: 368, question: "Bitkilerdeki stomalar hangi iki işlevi yerine getirir?", options: ["Işık emme ve çoğalma", "Gaz alışverişi ve terleme", "Su depolama ve tozlaşma", "Kök uzatma ve mineral alma"], answer: "Gaz alışverişi ve terleme", difficulty: "medium", points: 20 },
   { id: 369, question: "Fotosentezde karbondioksiti bağlayan enzim hangisidir?", options: ["Amilaz", "RuBisCO", "Lipaz", "Pepsin"], answer: "RuBisCO", difficulty: "medium", points: 20 },
   { id: 370, question: "C4 bitkilerinin C3 bitkilerine karşı üstünlüğü nedir?", options: ["Daha az su ihtiyacı", "Serin ortamda daha iyi büyüme", "Yüksek sıcaklık ve ışıkta daha verimli fotosentez", "Daha uzun ömür"], answer: "Yüksek sıcaklık ve ışıkta daha verimli fotosentez", difficulty: "medium", points: 20 },
-  { id: 371, question: "Baklagillerin kökleriyle simbiyoz yapan ve azot fiksasyonu sağlayan bakteri nedir?", options: ["Salmonella", "E. coli", "Rhizobium", "Clostridium"], answer: "Rhizobium", difficulty: "medium", points: 20 },
-  { id: 372, question: "Bitki büyüme ucundaki aktif hücre bölünme bölgesine ne denir?", options: ["Kambiyum", "Apikal meristem", "Floem", "Endodermis"], answer: "Apikal meristem", difficulty: "medium", points: 20 },
-  { id: 373, question: "Meyve olgunlaşmasını tetikleyen bitki hormonu nedir?", options: ["Oksin", "Gibberellin", "Sitokinin", "Etilen"], answer: "Etilen", difficulty: "medium", points: 20 },
   { id: 374, question: "Bitkinin kuraklığa karşı stres tepkisi için stomataları kapattıran hormon hangisidir?", options: ["Oksin", "Sitokinin", "Giberellin", "Absisik asit (ABA)"], answer: "Absisik asit (ABA)", difficulty: "medium", points: 20 },
   { id: 375, question: "Bitki sınıflandırmasında 'Binomial isimlendirme' sistemini kim kurdu?", options: ["Charles Darwin", "Gregor Mendel", "Carl Linnaeus", "Louis Pasteur"], answer: "Carl Linnaeus", difficulty: "medium", points: 20 },
   { id: 376, question: "Angiosperm ve gymnosperm arasındaki temel fark nedir?", options: ["Kök sayısı farklı", "Hücre duvarı kompozisyonu", "Tohumun meyvede kapalı veya açık olması", "Yaprak sayısı"], answer: "Tohumun meyvede kapalı veya açık olması", difficulty: "medium", points: 20 },
@@ -2257,12 +1142,8 @@ const bitkilerVeBotanik1 = [
   { id: 382, question: "En büyük tohumun sahibi hangi bitkidir?", options: ["Hindistancevizi", "Avokado", "Coco de mer (Lodoicea maldivica)", "Mango"], answer: "Coco de mer (Lodoicea maldivica)", difficulty: "medium", points: 20 },
   { id: 383, question: "Çift çenekli (dikot) bitkide kaç kotiledon bulunur?", options: ["1", "2", "3", "4"], answer: "2", difficulty: "medium", points: 20 },
   { id: 384, question: "Fotosistemi II'de gerçekleşen temel tepkime nedir?", options: ["ATP sentezi", "CO2 fiksasyonu", "Su molekülünün parçalanması (fotoliz)", "Glikoz yapımı"], answer: "Su molekülünün parçalanması (fotoliz)", difficulty: "medium", points: 20 },
-  { id: 385, question: "Çift döllenme (double fertilization) hangi bitki grubunda görülür?", options: ["Açık tohumlular (gymnosperm)", "Eğrelti otları", "Angiospermlerde (örtülü tohumlularda)", "Likenler"], answer: "Angiospermlerde (örtülü tohumlularda)", difficulty: "medium", points: 20 },
-  { id: 386, question: "Bitkinin kök hücresinde ozmotik baskı nasıl artar?", options: ["Çevre sudan mineraller ve şeker birikerek", "Klorofil ile", "Fotosentez ürünleri birikerek", "Hücre bölünmesiyle"], answer: "Çevre sudan mineraller ve şeker birikerek", difficulty: "medium", points: 20 },
-  { id: 387, question: "Vernalizasyon nedir?", options: ["Bitkinin güneşe maruz kalması", "Uzun süre soğuğa maruz kalınca çiçeklenmenin teşvik edilmesi", "Kuraklığa uyum", "Tuzlu toprakta yaşama", ], answer: "Uzun süre soğuğa maruz kalınca çiçeklenmenin teşvik edilmesi", difficulty: "medium", points: 20 },
   { id: 388, question: "Halofitler nerede yaşar?", options: ["Asit topraklarda", "Tuzlu topraklarda", "Bataklıklarda", "Yüksek dağlarda"], answer: "Tuzlu topraklarda", difficulty: "medium", points: 20 },
   { id: 389, question: "Azot fiksasyonunda kullanılan enzim nedir?", options: ["Nitrogenaz", "Katalaz", "ATP sentaz", "Lipaz"], answer: "Nitrogenaz", difficulty: "medium", points: 20 },
-  { id: 390, question: "Bitkide stoma açılışını sağlayan hücreler nelerdir?", options: ["Parankima hücreleri", "Koruyucu hücreler (guard cells)", "Klorenkim hücreleri", "Kollankima hücreleri"], answer: "Koruyucu hücreler (guard cells)", difficulty: "medium", points: 20 },
   { id: 391, question: "Bitki epidermisindeki 'trichomeler' ne işe yarar?", options: ["Fotosentez yapar", "UV koruması ve böcek itkisi sağlar", "Gaz alışverişi yapar", "Su depolar"], answer: "UV koruması ve böcek itkisi sağlar", difficulty: "medium", points: 20 },
   { id: 392, question: "Epifitik bitki ne anlama gelir?", options: ["Parazitik bitki", "Suda yaşayan bitki", "Başka bitki üzerinde parazitik olmadan yaşayan bitki", "Etçil bitki"], answer: "Başka bitki üzerinde parazitik olmadan yaşayan bitki", difficulty: "medium", points: 20 },
   { id: 393, question: "'Sink' ve 'source' kavramları bitkide ne anlama gelir?", options: ["Kök ve gövde", "Yaprak ve kök", "Besin üreten doku (source) ve besin tüketen/depolayan doku (sink)", "Çiçek ve tohum"], answer: "Besin üreten doku (source) ve besin tüketen/depolayan doku (sink)", difficulty: "medium", points: 20 },
@@ -2273,7 +1154,7 @@ const bitkilerVeBotanik1 = [
   { id: 398, question: "Bitki simbiyotik ilişkisinde 'mycorrhizal network' nedir?", options: ["Bitki-böcek simbiyozu", "Mantar ağı ile ağaçlar arasında besin paylaşımı", "Bakteri-bitki simbiyozu", "Su yosunu ile bitki ilişkisi"], answer: "Mantar ağı ile ağaçlar arasında besin paylaşımı", difficulty: "medium", points: 20 },
   { id: 399, question: "Bitkinin fotosentez yapamadığında ne olur?", options: ["Hemen ölür", "Büyümesi durur ve depolardaki besinleri tüketir", "Daha hızlı büyür", "Depoladığı suyu tüketir"], answer: "Büyümesi durur ve depolardaki besinleri tüketir", difficulty: "medium", points: 20 },
   { id: 400, question: "Tropikal yağmur ormanları dünya türlerinin yaklaşık kaçını barındırır?", options: ["Yüzde 10", "Yüzde 25", "Yüzde 50", "Yüzde 75"], answer: "Yüzde 50", difficulty: "medium", points: 20 },
-  { id: 401, question: "Ksenofitler nerede yaşar?", options: ["Bataklıklarda", "Tuzlu sularda", "Kuru ve kurak ortamlarda", "Derin ormanlarda"], answer: "Kuru ve kurak ortamlarda", difficulty: "medium", points: 20 },
+  { id: 401, question: "Kserofitler nerede yaşar?", options: ["Bataklıklarda", "Tuzlu sularda", "Kuru ve kurak ortamlarda", "Derin ormanlarda"], answer: "Kuru ve kurak ortamlarda", difficulty: "medium", points: 20 },
   { id: 402, question: "Bitkide 'totipotens' ne anlama gelir?", options: ["Zehirli öz üretmek", "Tek bir hücreden tüm bitkinin yeniden oluşabilmesi", "Çift döllenme", "Spor üretmek"], answer: "Tek bir hücreden tüm bitkinin yeniden oluşabilmesi", difficulty: "medium", points: 20 },
   { id: 403, question: "Bitkide 'fotoperiodizm' ne anlama gelir?", options: ["Işık yönünde büyüme", "Işığa göre renk değiştirme", "Gün uzunluğuna bağlı büyüme ve çiçeklenme tepkisi", "Güneş ışığıyla enerji üretme"], answer: "Gün uzunluğuna bağlı büyüme ve çiçeklenme tepkisi", difficulty: "medium", points: 20 },
   { id: 404, question: "Bitki aşılamasına (grafting) neden başvurulur?", options: ["Daha hızlı fotosentez için", "Genetik çeşitlilik yaratmak için", "Dayanıklı kök sistemi üzerine verimli çeşit yetiştirmek için", "Kök parazitlerinden korunmak için"], answer: "Dayanıklı kök sistemi üzerine verimli çeşit yetiştirmek için", difficulty: "medium", points: 20 },
@@ -2283,29 +1164,25 @@ const bitkilerVeBotanik1 = [
   { id: 408, question: "Poliploidi bitkide ne anlama gelir?", options: ["Solunum azalması", "Normal sayının üzerinde kromozom seti bulunması", "Yaprak dökmesi", "Hücre ölümü"], answer: "Normal sayının üzerinde kromozom seti bulunması", difficulty: "medium", points: 20 },
   { id: 409, question: "Sekonder metabolitler bitkide ne işlev görür?", options: ["Fotosentez sağlar", "Su taşır", "Savunma, renk, aroma ve polinatör çekimi sağlar", "Hücre bölünmesini düzenler"], answer: "Savunma, renk, aroma ve polinatör çekimi sağlar", difficulty: "medium", points: 20 },
   { id: 410, question: "Bitkide sitoplazmik akış (cytoplasmic streaming) nedir?", options: ["Fotosentez akımı", "Sitoplazmanın hücre içinde hareket etmesi", "Kök suyu emişi", "Yaprak büyümesi"], answer: "Sitoplazmanın hücre içinde hareket etmesi", difficulty: "medium", points: 20 },
-  { id: 411, question: "Pahsad parankiması bitkide nerede bulunur ve ne işe yarar?", options: ["Kökte, su depolama", "Yaprak iç kısmında, fotosentez yapan katman", "Gövdede, mekanik destek", "Çiçekte, renk verme"], answer: "Yaprak iç kısmında, fotosentez yapan katman", difficulty: "medium", points: 20 },
+  { id: 411, question: "Palizat parankiması bitkide nerede bulunur ve ne işe yarar?", options: ["Kökte, su depolama", "Yaprak iç kısmında, fotosentez yapan katman", "Gövdede, mekanik destek", "Çiçekte, renk verme"], answer: "Yaprak iç kısmında, fotosentez yapan katman", difficulty: "medium", points: 20 },
   { id: 412, question: "Ektomikorriza hangi ağaç türleriyle ortaklık kurar?", options: ["Muz ve papaya", "Kaktüs ve aloe", "Meşe, çam, kayın gibi orman ağaçları", "Tropikal çiçekler"], answer: "Meşe, çam, kayın gibi orman ağaçları", difficulty: "medium", points: 20 },
   { id: 413, question: "Bitkide salisilat yolağı neden önemlidir?", options: ["Büyümeyi hızlandırır", "Sistemik edinilmiş direnç ve patojen savunması sağlar", "Suya yönelmeyi sağlar", "Meyve olgunlaştırır"], answer: "Sistemik edinilmiş direnç ve patojen savunması sağlar", difficulty: "medium", points: 20 },
-  { id: 414, question: "Floridejin mekanizması ne sağlar?", options: ["Tohum dağılımı", "Yaprağın döküm sinyal mekanizması", "Stoma açılması", "Fotosentezde ATP üretimi"], answer: "Yaprağın döküm sinyal mekanizması", difficulty: "medium", points: 20 },
   { id: 415, question: "Bitkide 'endosperm' nedir?", options: ["Çiçek merkezi", "Stoma hücresi", "Tohumdaki embriyoyu besleyen doku", "Kök bölgesi"], answer: "Tohumdaki embriyoyu besleyen doku", difficulty: "medium", points: 20 },
   { id: 416, question: "İğne yapraklı ağaçlar neden kışın yaprağını dökmez?", options: ["Büyük yaprakları var", "İnce igne yaprakları su kaybını azaltır", "Kışın uyurlar", "Güneşe daha yakındırlar"], answer: "İnce igne yaprakları su kaybını azaltır", difficulty: "medium", points: 20 },
   { id: 417, question: "Bitkide terpenlerin (terpenoidlerin) işlevi nedir?", options: ["Sadece renk vermek", "Savunma, polinatör çekimi ve yapısal bileşen", "Yalnızca koku üretmek", "Fotosentez yapmak"], answer: "Savunma, polinatör çekimi ve yapısal bileşen", difficulty: "medium", points: 20 },
   { id: 418, question: "Bitkide RNA interferansı (RNAi) hangi amaçla kullanılır?", options: ["Fotosentez artırmak", "Gen susturma (silencing)", "Büyümeyi hızlandırma", "Stoma sayısını artırma"], answer: "Gen susturma (silencing)", difficulty: "medium", points: 20 },
   { id: 419, question: "Bitkide 'apoplast' yolu nasıl işler?", options: ["Hücre içinden sıvı taşıma", "Hücre çeperi ve boşluklar üzerinden su hareketi", "Damar sistemi içinden taşıma", "Stoma kanallarından geçiş"], answer: "Hücre çeperi ve boşluklar üzerinden su hareketi", difficulty: "medium", points: 20 },
-  { id: 420, question: "Bitkide çiçeklenmeyi belirleyen en önemli çevresel faktör nedir?", options: ["Toprak pH'ı", "Su miktarı", "Gün uzunluğu (fotoperiodizm)", "Rüzgar hızı"], answer: "Gün uzunluğu (fotoperiodizm)", difficulty: "medium", points: 20 },
   { id: 421, question: "Plastitlerin farklı tipleri nelerdir?", options: ["Sadece kloroplast", "Kloroplast, kromoplast, amiloplast", "Mitokondri ve ribozom", "Golgi ve lizozom"], answer: "Kloroplast, kromoplast, amiloplast", difficulty: "medium", points: 20 },
   { id: 422, question: "Bitkinin hücre duvarı yeniden düzenlenmesini sağlayan enzimlere ne denir?", options: ["Amilaz", "Lignaz", "Selülaz ve ekspansin", "Proteaz"], answer: "Selülaz ve ekspansin", difficulty: "medium", points: 20 },
   { id: 423, question: "Bitkide gibberellin hormonu ne işe yarar?", options: ["Stoma kapatır", "Tohum çimlenmesi ve gövde uzamasını teşvik eder", "Meyve olgunlaştırır", "Kök uzatır"], answer: "Tohum çimlenmesi ve gövde uzamasını teşvik eder", difficulty: "medium", points: 20 },
   { id: 424, question: "Karasal bitkilerin sudan karaya çıkışında en kritik adaptasyon neydi?", options: ["Daha uzun kök", "Daha büyük yaprak", "Kutikel gelişimi ve su kaybını önleyen dokular", "Daha fazla çiçek"], answer: "Kutikel gelişimi ve su kaybını önleyen dokular", difficulty: "medium", points: 20 },
   { id: 425, question: "Bitkide 'osmoprotektanlar' (osmokoruyucular) nedir?", options: ["Su depolama hücreleri", "Kuraklık stresinde biriken koruyucu maddeler (prolin vb.)", "Su geçiren kanallar", "Tuz tutan yapılar"], answer: "Kuraklık stresinde biriken koruyucu maddeler (prolin vb.)", difficulty: "medium", points: 20 },
   { id: 426, question: "Bitkide 'adaptive radiation' (adaptif radyasyon) ne anlama gelir?", options: ["Işığa uyum", "Tek atadan farklı çevresel nişlere uyum sağlayan türlerin gelişmesi", "UV ışığına direnç", "Radyasyona karşı savunma"], answer: "Tek atadan farklı çevresel nişlere uyum sağlayan türlerin gelişmesi", difficulty: "medium", points: 20 },
-  { id: 427, question: "Bitki 'biyofilm' oluşumu hangi organizmayla ilişkilidir?", options: ["Virüsler", "Mantarlar ve bakteriler", "Böcekler", "Nematodlar"], answer: "Mantarlar ve bakteriler", difficulty: "medium", points: 20 },
   { id: 428, question: "Bitkide 'sitoplazmik kalıtım' neden mitokondri ve kloroplast yoluyla gerçekleşir?", options: ["Bu organeller çok büyüktür", "Bu organeller kendi DNA'larına sahiptir ve anneden miras alınır", "Bu organeller hızlı bölünür", "Çekirdek DNA'sından bağımsız hareket eder"], answer: "Bu organeller kendi DNA'larına sahiptir ve anneden miras alınır", difficulty: "medium", points: 20 },
   { id: 429, question: "Bitkide 'obligat parasite' nedir?", options: ["Güneşten bağımsız bitki", "Sadece canlı konakta yaşabilen parazit bitki", "Sukkulent bitki", "Gece açan bitki"], answer: "Sadece canlı konakta yaşabilen parazit bitki", difficulty: "medium", points: 20 },
   { id: 430, question: "Bitkide 'jasmonik asit' hormonu ne zaman devreye girer?", options: ["Su bolluğunda", "Işık azaldığında", "Böcek saldırısı veya mekanik hasar durumunda savunma için", "Çiçek açmadan önce"], answer: "Böcek saldırısı veya mekanik hasar durumunda savunma için", difficulty: "medium", points: 20 },
   { id: 431, question: "Bitkide 'fitonsitler' nedir?", options: ["Fotosentez ürünleri", "Bitki kaynaklı uçucu antimikrobiyal bileşikler", "Kök sekresyonları", "Yaprak yağları"], answer: "Bitki kaynaklı uçucu antimikrobiyal bileşikler", difficulty: "medium", points: 20 },
   { id: 432, question: "Epigenomik düzenleme bitkide ne anlama gelir?", options: ["Fotosentez hızı artışı", "Hücre bölünmesi", "DNA metilasyonu veya histon modifikasyonuyla gen ifadesinin ayarlanması", "Klorofil yapımı"], answer: "DNA metilasyonu veya histon modifikasyonuyla gen ifadesinin ayarlanması", difficulty: "medium", points: 20 },
-  { id: 433, question: "Bitkinin yüzeyini kaplayan balmumu tabakasına (kutikel) ne denir?", options: ["Epidermis tabakası", "Kutin ve waks içeren kutikuler kaplama", "Parankima tabakası", "Stomal film"], answer: "Kutin ve waks içeren kutikuler kaplama", difficulty: "medium", points: 20 },
   { id: 434, question: "'Heterosis' (melez canlılığı) bitki tarımında ne anlama gelir?", options: ["Doğal seçilim", "İki farklı hattın melezinden üstün verimli F1 döl elde edilmesi", "Genetik mutasyon", "Cinsiyetsiz üreme"], answer: "İki farklı hattın melezinden üstün verimli F1 döl elde edilmesi", difficulty: "medium", points: 20 },
   { id: 435, question: "RuBisCO enziminin görevi nedir?", options: ["Su taşımak", "Hücre bölünmesini sağlamak", "CO2'yi RuBP'ye bağlayarak Calvin döngüsünü başlatmak", "Gaz alışverişi yapmak"], answer: "CO2'yi RuBP'ye bağlayarak Calvin döngüsünü başlatmak", difficulty: "hard", points: 30 },
   { id: 436, question: "Fotorespirasyon bitki verimliliğini nasıl etkiler?", options: ["Verimini artırır", "Değişmez", "CO2 yerine O2 bağlanması nedeniyle verim düşer", "Sadece geceleri etkiler"], answer: "CO2 yerine O2 bağlanması nedeniyle verim düşer", difficulty: "hard", points: 30 },
@@ -2318,13 +1195,11 @@ const bitkilerVeBotanik1 = [
   { id: 443, question: "Calvin döngüsünün (karanlık tepkimelerin) gerçekleştiği yer neresidir?", options: ["Tilakoid zar", "Mitokondri matrisi", "Kloroplast stromesi", "Hücre çekirdeği"], answer: "Kloroplast stromesi", difficulty: "hard", points: 30 },
   { id: 444, question: "Bitkide 'efektör' ve 'R (resistance)' genlerinin rolü nedir?", options: ["Büyümeyi hızlandırır", "Patojene özgü tanıma ve savunma aktivasyonu sağlar", "Su taşır", "Fotosentezi artırır"], answer: "Patojene özgü tanıma ve savunma aktivasyonu sağlar", difficulty: "hard", points: 30 },
   { id: 445, question: "Bitkide 'sistematik edinilmiş direnç' (SAR) mekanizması nedir?", options: ["Yerel yara sarılması", "Bir enfeksiyondan sonra tüm dokuda oluşan geniş çaplı savunma", "Su damarlarının genişlemesi", "Kök sisteminin savunması"], answer: "Bir enfeksiyondan sonra tüm dokuda oluşan geniş çaplı savunma", difficulty: "hard", points: 30 },
-  { id: 446, question: "Bitkide 'sitoplazmik akış' (cytoplasmic streaming) neden önemlidir?", options: ["Işık emimi için", "Hücre içindeki besin ve organel dağıtımı için", "Fotosentez için", "Stoma açılışı için"], answer: "Hücre içindeki besin ve organel dağıtımı için", difficulty: "hard", points: 30 },
   { id: 447, question: "Bitkide 'sterol' metabolizması hangi işlevi görür?", options: ["Klorofil sentezi", "Hücre zarı bütünlüğü ve steroidal hormon öncülüğü", "Su transportu", "Nişasta depolama"], answer: "Hücre zarı bütünlüğü ve steroidal hormon öncülüğü", difficulty: "hard", points: 30 },
   { id: 448, question: "Bitkide 'ksenobiyotik metabolizması' nasıl işler?", options: ["Güneşten enerji alır", "Herbisit gibi toksik maddeleri vakuolde depolar veya parçalar", "Su filtreler", "CO2 depolar"], answer: "Herbisit gibi toksik maddeleri vakuolde depolar veya parçalar", difficulty: "hard", points: 30 },
   { id: 449, question: "Bitkide 'ortolog' ve 'paralog' genler arasındaki fark nedir?", options: ["Aynı şeyler", "Ortolog: farklı türlerde aynı atadan gelen gen; paralog: aynı türde duplikasyonla çoğalan gen", "Birincisi aktif, ikincisi sessiz gen", "İkisi de işlevsel gen"], answer: "Ortolog: farklı türlerde aynı atadan gelen gen; paralog: aynı türde duplikasyonla çoğalan gen", difficulty: "hard", points: 30 },
   { id: 450, question: "En yüksek boylu ağaç türü ve tahmini maksimum boyu nedir?", options: ["Dev sekoya - 80 m", "Kıyı sekoyası (Sequoia sempervirens) - yaklaşık 115 m", "Aspen - 50 m", "Okaliptüs - 90 m"], answer: "Kıyı sekoyası (Sequoia sempervirens) - yaklaşık 115 m", difficulty: "hard", points: 30 },
   { id: 451, question: "Bitkide 'fotoprotektion' ne anlama gelir?", options: ["Güneşten enerji üretmek", "Aşırı ışığa karşı kloroplastı koruma mekanizmaları", "Gece fotosentezi", "Kısmi karanlığa uyum"], answer: "Aşırı ışığa karşı kloroplastı koruma mekanizmaları", difficulty: "hard", points: 30 },
-  { id: 452, question: "Bitkinin odunsu gövdesini oluşturan ikincil büyüme mekanizması nedir?", options: ["Apikal meristem bölünmesi", "Lateral meristem (kambiyum) hücrelerinin bölünmesi", "Interkalar meristem bölünmesi", "Parankima bölünmesi"], answer: "Lateral meristem (kambiyum) hücrelerinin bölünmesi", difficulty: "hard", points: 30 },
   { id: 453, question: "C4 bitkilerinde CO2 ilk olarak hangi bileşiğe bağlanır?", options: ["3-fosfogliserat", "Pirüvat", "Oksalasetat (OAA) - 4 karbonlu bileşik", "Glikoz"], answer: "Oksalasetat (OAA) - 4 karbonlu bileşik", difficulty: "hard", points: 30 },
   { id: 454, question: "Bitkide 'MADS-box transkripsiyon faktörleri' ne işlev görür?", options: ["Su taşımak", "Kloroplast bölünmesi", "Çiçek organlarının gelişimini belirlemek", "Azot fiksasyonu"], answer: "Çiçek organlarının gelişimini belirlemek", difficulty: "hard", points: 30 },
   { id: 455, question: "En uzun ömürlü biyolojik organizma olarak bilinen Pando klonu neden özeldir?", options: ["En hızlı büyüyen bitki", "En büyük tek organizma ve yaklaşık 80.000 yıllık klon kolonisi", "En zehirli bitki", "En küçük gen genomu"], answer: "En büyük tek organizma ve yaklaşık 80.000 yıllık klon kolonisi", difficulty: "hard", points: 30 },
@@ -2343,7 +1218,6 @@ const bitkilerVeBotanik1 = [
   { id: 468, question: "Bitkide 'type II fatty acid synthesis' (tip II yağ asidi sentezi) nerede gerçekleşir?", options: ["Mitokondri", "Sitoplazma", "Ribozom", "Kloroplast stromesi"], answer: "Kloroplast stromesi", difficulty: "hard", points: 30 },
   { id: 469, question: "Bitkide 'osmotic adjustment' (ozmotik düzenleme) nedir?", options: ["Yalnızca su kaybetmek", "Stres döneminde hücre içi çözünmüş madde konsantrasyonu artırarak su tutmak", "Su taşıma hızlanması", "Stoma tamamen kapatılması"], answer: "Stres döneminde hücre içi çözünmüş madde konsantrasyonu artırarak su tutmak", difficulty: "hard", points: 30 },
   { id: 470, question: "Bitkide 'photorespiration' (fotosolunum) hangi molekülle başlar?", options: ["CO2'nin RuBisCO tarafından bağlanmasıyla", "O2'nin RuBisCO tarafından yanlışlıkla RuBP'ye bağlanmasıyla", "Sukrozun parçalanmasıyla", "ADP'nin ATP'ye dönüşümüyle"], answer: "O2'nin RuBisCO tarafından yanlışlıkla RuBP'ye bağlanmasıyla", difficulty: "hard", points: 30 },
-  { id: 471, question: "Bitkilerdeki en uzun yaşayan hücreler hangileridir?", options: ["Parankima hücreleri", "Epidermis hücreleri", "Trake elemanları ve lif hücreleri (sklerenkima)", "Stoma hücreleri"], answer: "Trake elemanları ve lif hücreleri (sklerenkima)", difficulty: "hard", points: 30 },
   { id: 472, question: "Bitkide 'casparian strip' nedir ve nerede bulunur?", options: ["Yaprak yüzeyinde balmumu şerit", "Kök endodermisinde su geçişini düzenleyen mantar-suberin şerit", "Stoma etrafında çevre doku", "Floem etrafında koruyucu tabaka"], answer: "Kök endodermisinde su geçişini düzenleyen mantar-suberin şerit", difficulty: "hard", points: 30 },
   { id: 473, question: "Bitkide 'quiescent center' (sessiz merkez) nerede bulunur ve ne işlev görür?", options: ["Yaprak ucunda, çiçek açma", "Kök apikalinde, hücre bölünmesini organize eden düşük aktiviteli hücre grubu", "Gövde ortasında, depolama", "Çiçekte, üreme"], answer: "Kök apikalinde, hücre bölünmesini organize eden düşük aktiviteli hücre grubu", difficulty: "hard", points: 30 },
   { id: 474, question: "Bitkide 'co-evolution' (eş-evrim) nasıl işler?", options: ["İki tür birbirinden bağımsız evrimleşir", "İki tür birbirini etkileyerek karşılıklı evrimleşir (çiçek-polinatör gibi)", "Tek tür evrimleşir", "Sadece parazit evrimleşir"], answer: "İki tür birbirini etkileyerek karşılıklı evrimleşir (çiçek-polinatör gibi)", difficulty: "hard", points: 30 },
@@ -2355,7 +1229,6 @@ const bitkilerVeBotanik1 = [
   { id: 480, question: "Bitkide 'agrobacterium-mediated transformation' ne işe yarar?", options: ["Fungus saldırısı", "Ti plazmid aracılığıyla bitki genoma yabancı DNA aktarımı", "Toprak beslenmesi", "Kök büyümesi"], answer: "Ti plazmid aracılığıyla bitki genoma yabancı DNA aktarımı", difficulty: "hard", points: 30 },
   { id: 481, question: "Tropikal yağmur ormanlarının yok edilmesi hangi küresel sorunu ağırlaştırır?", options: ["Volkanik aktivite", "İklim değişikliği ve karbon döngüsü bozulması", "Okyanus asitleşmesi", "Jeolojik hareketler"], answer: "İklim değişikliği ve karbon döngüsü bozulması", difficulty: "hard", points: 30 },
   { id: 482, question: "Bitkide 'stoma density' (stoma yoğunluğu) hangi çevresel faktöre göre değişir?", options: ["Toprak tipi", "CO2 konsantrasyonu ve iklim", "Rüzgar hızı", "Toprak pH'ı"], answer: "CO2 konsantrasyonu ve iklim", difficulty: "hard", points: 30 },
-  { id: 483, question: "Bitkide 'mycorrhizal network'ün (mantar ağının) ekosistem işlevi nedir?", options: ["Böceklere mesaj iletmek", "Ağaçlar arasında besin ve su paylaşımı", "Hava temizlemek", "Karbondioksit üretmek"], answer: "Ağaçlar arasında besin ve su paylaşımı", difficulty: "hard", points: 30 },
   { id: 484, question: "Bitkide 'programmed cell death' (programlanmış hücre ölümü - apoptosis) neden gerçekleşir?", options: ["Yalnızca yaşlılıkla", "Gelişim süreci, patojen saldırısı veya stres nedeniyle kontrollü hücre ölümü", "Sadece kuraklıkla", "Çiçek açma öncesi"], answer: "Gelişim süreci, patojen saldırısı veya stres nedeniyle kontrollü hücre ölümü", difficulty: "hard", points: 30 },
   { id: 485, question: "Bitkide 'epigenetic inheritance' (epigenetik kalıtım) ne anlama gelir?", options: ["DNA dizi değişimleri kalıtılır", "DNA dizi değişimi olmadan gen ifade örüntülerinin nesiller arası aktarılması", "Yalnızca çekirdek DNA aktarımı", "Sadece mitokondri DNA'sı aktarımı"], answer: "DNA dizi değişimi olmadan gen ifade örüntülerinin nesiller arası aktarılması", difficulty: "hard", points: 30 },
   { id: 486, question: "Bitkide 'turgor pressure' (turgor basıncı) nasıl oluşur?", options: ["Sıcaklık artışıyla", "Hücre içine su girmesiyle ozmotik basınç artışı sonucu", "Hücre bölünmesiyle", "Işık emişiyle"], answer: "Hücre içine su girmesiyle ozmotik basınç artışı sonucu", difficulty: "hard", points: 30 },
@@ -2366,11 +1239,11 @@ const bitkilerVeBotanik1 = [
   { id: 491, question: "Bitkide 'plant hormone crosstalk' (hormon etkileşimi) neden karmaşıktır?", options: ["Her hormon bağımsız çalışır", "Birden fazla hormon aynı anda farklı sinyal yollarını etkileyerek birbirini değiştirir", "Sadece stres döneminde hormon üretilir", "Hormonlar sadece kökten üretilir"], answer: "Birden fazla hormon aynı anda farklı sinyal yollarını etkileyerek birbirini değiştirir", difficulty: "hard", points: 30 },
   { id: 492, question: "Bitkide 'reactive oxygen species' (ROS - reaktif oksijen türleri) hangi koşullarda artar?", options: ["Yalnızca fotosentezde", "Stres (UV, kuraklık, patojen) altında artar ve hücreye zarar verebilir", "Su bolluğunda", "Gece boyunca"], answer: "Stres (UV, kuraklık, patojen) altında artar ve hücreye zarar verebilir", difficulty: "hard", points: 30 },
   { id: 493, question: "Bitkide 'vernalization pathway' gen ağı hangi proteini içerir?", options: ["FLC (Flowering Locus C) ve FT proteinleri", "RuBisCO ve ATP sentaz", "Klorofil ve karotenoid", "Aktin ve miyozin"], answer: "FLC (Flowering Locus C) ve FT proteinleri", difficulty: "hard", points: 30 },
-  { id: 494, question: "Bitkide 'lignoselülozik biyokütle' kavramı neden önemlidir?", options: ["Yenilenebilir biyoyakıt üretimi için ham madde", "Gübre yapımı için", "Hormon kaynağı", "Tıbbi ilgila"], answer: "Yenilenebilir biyoyakıt üretimi için ham madde", difficulty: "hard", points: 30 },
+  { id: 494, question: "Bitkide 'lignoselülozik biyokütle' kavramı neden önemlidir?", options: ["Yenilenebilir biyoyakıt üretimi için ham madde","Gübre yapımı için","Hormon kaynağı","İlaç yapımı için"], answer: "Yenilenebilir biyoyakıt üretimi için ham madde", difficulty: "hard", points: 30 },
   { id: 495, question: "Bitkide 'lateral inhibition' (yan inhibisyon) gelişimde ne sağlar?", options: ["Yaprak büyümesi", "Komşu hücrelerin birbirinin aynı kadere gitmesini engelleyerek desen oluşturma", "Tohum dağılımı", "Kök elongasyonu"], answer: "Komşu hücrelerin birbirinin aynı kadere gitmesini engelleyerek desen oluşturma", difficulty: "hard", points: 30 },
   { id: 496, question: "Bitkide 'gravitropism' (gravitotropizm) nasıl algılanır?", options: ["Işık algılayıcı ile", "Amiloplastların (statolitlerin) yerçekimiyle hareket etmesiyle", "Manyetik alan ile", "Toprak pH'ı ile"], answer: "Amiloplastların (statolitlerin) yerçekimiyle hareket etmesiyle", difficulty: "hard", points: 30 },
   { id: 497, question: "Bitkide 'PIN proteins' (PIN efluks taşıyıcıları) ne sağlar?", options: ["Su taşımak", "Oksin yönlü transportunu sağlamak (polar auxin transport)", "CO2 yakalamak", "Klorofil taşımak"], answer: "Oksin yönlü transportunu sağlamak (polar auxin transport)", difficulty: "hard", points: 30 },
-  { id: 498, question: "Bitkide 'meristemoid mother cell' (MMC) nedir?", options: ["Yanlış yazılmış kelime", "Stomaların öncül hücresine dönüşebilen epidermis hücre tipi", "Kambiyum hücresi", "Parankima hücresi"], answer: "Stomaların öncül hücresine dönüşebilen epidermis hücre tipi", difficulty: "hard", points: 30 },
+  { id: 498, question: "Bitkide 'meristemoid mother cell' (MMC) nedir?", options: ["Kök tüyü hücresi","Stomaların öncül hücresine dönüşebilen epidermis hücre tipi","Kambiyum hücresi","Parankima hücresi"], answer: "Stomaların öncül hücresine dönüşebilen epidermis hücre tipi", difficulty: "hard", points: 30 },
   { id: 499, question: "Bitkide 'photoperiodism' kısa gün ve uzun gün bitkiler arasındaki fark nedir?", options: ["Kısa gün bitkisi kısa gün uzunluğunda çiçek açar; uzun gün bitkisi uzun gün uzunluğunda çiçek açar", "İkisi aynı şekilde davranır", "Uzun gün bitkisi kışın çiçek açar", "Kısa gün bitkisi güneşe ihtiyaç duymaz"], answer: "Kısa gün bitkisi kısa gün uzunluğunda çiçek açar; uzun gün bitkisi uzun gün uzunluğunda çiçek açar", difficulty: "hard", points: 30 },
   { id: 500, question: "Bitkide 'cotyledon' (kotiledon) nedir ve hangi işlevi görür?", options: ["Çiçek yaprağı", "Tohumdaki embriyonal besleyici yaprak; çimlenme sırasında besin sağlar", "Kökteki absorbsiyon tüyü", "Meyve kabuğu"], answer: "Tohumdaki embriyonal besleyici yaprak; çimlenme sırasında besin sağlar", difficulty: "hard", points: 30 }
 ];

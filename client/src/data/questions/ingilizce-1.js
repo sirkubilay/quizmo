@@ -400,36 +400,12 @@ const ingilizce1 = [
     points: 20
   },
   {
-    id: 51,
-    question: "Boşluğu en uygun seçenekle doldurun: 'The concert was canceled _______ the lead singer's sudden illness.'",
-    options: ["because", "due to", "although", "in spite of"],
-    answer: "due to",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 52,
     question: "Geçmişte yapılmış olması gereken ama yapılmayan bir eylemi belirtmek için hangi yapı kullanılır?",
     options: ["must have done", "should have done", "could do", "would do"],
     answer: "should have done",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 53,
-    question: "Boşluğu tamamlayın: 'No sooner had I arrived at the station _______ the train left.'",
-    options: ["when", "than", "then", "before"],
-    answer: "than",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 54,
-    question: "Aşağıdaki kelimelerden hangisi 'zorunlu, yapılması şart olan' anlamına gelen 'compulsory' kelimesinin eş anlamlısıdır?",
-    options: ["optional", "voluntary", "mandatory", "unnecessary"],
-    answer: "mandatory",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 55,
@@ -778,7 +754,7 @@ const ingilizce1 = [
   {
     id: 98,
     question: "Boşluğu doldurun: 'She acts as if she _______ everything.'",
-    options: ["knows", "knew", "has known", "will know"],
+    options: ["is knowing","knew","has known","will know"],
     answer: "knew",
     difficulty: "medium",
     points: 20
@@ -929,7 +905,7 @@ const ingilizce1 = [
   },
   {
     id: 117,
-    question: "Boşluğu doldurun: 'I can't standalone this cold weather. I'll put _______ a thicker jacket.'",
+    question: "Boşluğu doldurun: 'I can't stand this cold weather. I'll put _______ a thicker jacket.'",
     options: ["on", "off", "up", "away"],
     answer: "on",
     difficulty: "medium",
@@ -950,14 +926,6 @@ const ingilizce1 = [
     answer: "En yakın hastane nerede?",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 120,
-    question: "Boşluğu doldurun: 'You _______ pay for the water; it is included in the service.'",
-    options: ["mustn't", "needn't", "shouldn't", "don't have to"],
-    answer: "don't have to",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 121,
@@ -1298,7 +1266,7 @@ const ingilizce1 = [
   {
     id: 164,
     question: "Boşluğu doldurun: 'The police are looking _______ the cause of the suspicious fire.'",
-    options: ["after", "into", "for", "through"],
+    options: ["after","into","up to","through"],
     answer: "into",
     difficulty: "medium",
     points: 20
@@ -1306,7 +1274,7 @@ const ingilizce1 = [
   {
     id: 165,
     question: "Boşluğu doldurun: 'It is vital that everyone _______ present at the annual board meeting.'",
-    options: ["is", "be", "was", "should be"],
+    options: ["is","be","was","to be"],
     answer: "be",
     difficulty: "hard",
     points: 30
@@ -1318,14 +1286,6 @@ const ingilizce1 = [
     answer: "Sabır",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 167,
-    question: "Boşluğu doldurun: 'We had to put _______ the wedding until my brother returned from abroad.'",
-    options: ["on", "off", "up", "away"],
-    answer: "off",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 168,
@@ -1346,7 +1306,7 @@ const ingilizce1 = [
   {
     id: 170,
     question: "Boşluğu doldurun: 'You _______ bring an umbrella. The weather forecast says it won't rain.'",
-    options: ["mustn't", "needn't", "shouldn't", "don't have to"],
+    options: ["mustn't","needn't","shouldn't","can't"],
     answer: "needn't",
     difficulty: "medium",
     points: 20
@@ -1402,7 +1362,7 @@ const ingilizce1 = [
   {
     id: 177,
     question: "Boşluğu doldurun: 'The data suggests that the market is _______ to stabilize next month.'",
-    options: ["bound", "likely", "about", "owing"],
+    options: ["possible","likely","about","owing"],
     answer: "likely",
     difficulty: "hard",
     points: 30
@@ -1414,14 +1374,6 @@ const ingilizce1 = [
     answer: "To promise",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 179,
-    question: "Boşluğu doldurun: 'He didn't pass the exam, and _______ did his classmate.'",
-    options: ["so", "neither", "either", "too"],
-    answer: "neither",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 180,
@@ -1512,22 +1464,6 @@ const ingilizce1 = [
     points: 10
   },
   {
-    id: 191,
-    question: "Boşluğu doldurun: 'The man _______ wallet was found has been informed.'",
-    options: ["who", "which", "whose", "whom"],
-    answer: "whose",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 192,
-    question: "Boşluğu doldurun: 'No sooner had the plane landed _______ the passengers stood up.'",
-    options: ["when", "than", "then", "before"],
-    answer: "than",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 193,
     question: "'Generous' kelimesinin Türkçe anlamı nedir?",
     options: ["Cimri", "Korkak", "Cömert", "Kibar"],
@@ -1560,14 +1496,6 @@ const ingilizce1 = [
     points: 10
   },
   {
-    id: 197,
-    question: "Boşluğu doldurun: 'It is no use _______ over spilled milk.'",
-    options: ["to cry", "crying", "cry", "cried"],
-    answer: "crying",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 198,
     question: "'Coincide' fiilinin Türkçe karşılığı hangisidir?",
     options: ["Eş zamanlı olmak, çakışmak", "Farklılaşmak", "Ertelemek", "İptal etmek"],
@@ -1582,14 +1510,6 @@ const ingilizce1 = [
     answer: "İyi yolculuklar",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 200,
-    question: "Boşluğu doldurun: 'The meeting was called _______ due to the lack of quorum.'",
-    options: ["off", "on", "up", "away"],
-    answer: "off",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 201,
@@ -1680,28 +1600,12 @@ const ingilizce1 = [
     points: 20
   },
   {
-    id: 212,
-    question: "'Jeopardize' fiilinin Türkçe anlamı nedir?",
-    options: ["Tehlikeye atmak", "Garantiye almak", "Gözlemlemek", "Yenilemek"],
-    answer: "Tehlikeye atmak",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 213,
     question: "Hangisi bir 'akademik unvan' veya okul görevlisi değildir?",
     options: ["Professor", "Principal", "Dean", "Wardrobe"],
     answer: "Wardrobe",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 214,
-    question: "Boşluğu doldurun: 'The man _______ wallet was stolen went straight to the police station.'",
-    options: ["who", "which", "whose", "whom"],
-    answer: "whose",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 215,
@@ -1721,7 +1625,7 @@ const ingilizce1 = [
   },
   {
     id: 217,
-    question: "Boşluğu doldurun: 'I can't standalone this noise. I wish they _______ playing the drums.'",
+    question: "Boşluğu doldurun: 'I can't stand this noise. I wish they _______ playing the drums.'",
     options: ["stop", "would stop", "will stop", "have stopped"],
     answer: "would stop",
     difficulty: "medium",
@@ -1752,28 +1656,12 @@ const ingilizce1 = [
     points: 20
   },
   {
-    id: 221,
-    question: "'Benevolent' kelimesinin Türkçe anlamı nedir?",
-    options: ["Hayırsever, iyiliksever", "Zararlı, kötücül", "Kurnaz", "İlgisiz"],
-    answer: "Hayırsever, iyiliksever",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 222,
     question: "'Beside' edatının Türkçe anlamı nedir?",
     options: ["Arkasında", "Yanında", "Altında", "Karşısında"],
     answer: "Yanında",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 223,
-    question: "Boşluğu doldurun: 'The flight was delayed _______ the heavy storm.'",
-    options: ["because", "due to", "although", "despite"],
-    answer: "due to",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 224,
@@ -1792,52 +1680,12 @@ const ingilizce1 = [
     points: 10
   },
   {
-    id: 226,
-    question: "Boşluğu doldurun: 'He avoids _______ junk food in order to stay healthy.'",
-    options: ["to eat", "eating", "eat", "eaten"],
-    answer: "eating",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 227,
-    question: "'Ambiguous' kelimesinin Türkçe karşılığı hangisidir?",
-    options: ["Net, belirli", "Belirsiz, net olmayan", "Hırslı", "Gereksiz"],
-    answer: "Belirsiz, net olmayan",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 228,
     question: "Hangisi bir 'mutfak aktivitesi' belirtmez?",
-    options: ["Chipping", "Baking", "Boiling", "Snoozing"],
+    options: ["Chopping","Baking","Boiling","Snoozing"],
     answer: "Snoozing",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 229,
-    question: "Boşluğu doldurun: 'The plane took _______ on time despite the fog.'",
-    options: ["off", "up", "away", "in"],
-    answer: "off",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 230,
-    question: "Boşluğu doldurun: 'She strongly objects to _______ treated unfairly.'",
-    options: ["be", "being", "been", "to be"],
-    answer: "being",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 231,
-    question: "Boşluğu doldurun: 'He is capable _______ resolving the conflict quickly.'",
-    options: ["for", "of", "with", "at"],
-    answer: "of",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 232,
@@ -1848,22 +1696,6 @@ const ingilizce1 = [
     points: 10
   },
   {
-    id: 233,
-    question: "Boşluğu doldurun: 'Neither the manager nor the employees _______ present at the meeting.'",
-    options: ["was", "were", "is", "am"],
-    answer: "were",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 234,
-    question: "'Conspicuous' kelimesinin Türkçe anlamı nedir?",
-    options: ["Gizli, saklı", "Göze çarpan, dikkat çekici", "Şüpheli", "Sıradan"],
-    answer: "Göze çarpan, dikkat çekici",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 235,
     question: "Hangisi bir 'coğrafi terim' değildir?",
     options: ["Mountain", "Valley", "Peninsula", "Screwdriver"],
@@ -1872,28 +1704,12 @@ const ingilizce1 = [
     points: 10
   },
   {
-    id: 236,
-    question: "Boşluğu doldurun: 'She came to the office despite _______ ill.'",
-    options: ["she was", "being", "was", "been"],
-    answer: "being",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 237,
     question: "Boşluğu doldurun: 'It's high time we _______ action to prevent further pollution.'",
     options: ["take", "took", "should take", "are taking"],
     answer: "took",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 238,
-    question: "Boşluğu doldurun: 'It is no use _______ over your past mistakes.'",
-    options: ["to cry", "crying", "cry", "cried"],
-    answer: "crying",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 240,
@@ -1920,42 +1736,10 @@ const ingilizce1 = [
     points: 20
   },
   {
-    id: 243,
-    question: "'Thank you' ifadesine verilebilecek en yaygın karşılık hangisidir?",
-    options: ["You're welcome", "Please", "Excuse me", "Sorry"],
-    answer: "You're welcome",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 244,
-    question: "Boşluğu en uygun seçenekle doldurun: 'The cake smells _______.'",
-    options: ["deliciously", "delicious", "more deliciously", "most deliciously"],
-    answer: "delicious",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 245,
-    question: "'She _______ to the gym every morning.' cümlesini doğru tamamlayan seçenek hangisidir?",
-    options: ["goes", "go", "going", "is go"],
-    answer: "goes",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 246,
     question: "Aşağıdaki cümlelerden hangisi Present Perfect Tense ile doğru yazılmıştır?",
     options: ["I have seen that movie twice.", "I have saw that movie twice.", "I seen that movie twice.", "I did see that movie twice."],
     answer: "I have seen that movie twice.",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 247,
-    question: "Boşluğu doldurun: 'If I _______ you, I would apologize immediately.'",
-    options: ["were", "am", "was", "would be"],
-    answer: "were",
     difficulty: "medium",
     points: 20
   },
@@ -2040,14 +1824,6 @@ const ingilizce1 = [
     points: 20
   },
   {
-    id: 258,
-    question: "Boşluğu doldurun: 'You _______ smoke in hospitals. It's forbidden.'",
-    options: ["mustn't", "don't have to", "needn't", "shouldn't"],
-    answer: "mustn't",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 259,
     question: "Boşluğu doldurun: 'You _______ wear a suit; the event is casual.'",
     options: ["don't have to", "mustn't", "can't", "shouldn't"],
@@ -2104,14 +1880,6 @@ const ingilizce1 = [
     points: 10
   },
   {
-    id: 268,
-    question: "Doğru preposition'ı seçin: 'She is good _______ playing the piano.'",
-    options: ["at", "in", "on", "for"],
-    answer: "at",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 269,
     question: "Doğru preposition'ı seçin: 'I'm not interested _______ football.'",
     options: ["in", "at", "on", "for"],
@@ -2154,7 +1922,7 @@ const ingilizce1 = [
   {
     id: 274,
     question: "'Give up' phrasal verb'ünün anlamı nedir?",
-    options: ["Vazgeçmek", "Vermek", "Teslim etmek", "Geri dönmek"],
+    options: ["Vazgeçmek","Vermek","Büyümek","Geri dönmek"],
     answer: "Vazgeçmek",
     difficulty: "easy",
     points: 10
@@ -2204,14 +1972,6 @@ const ingilizce1 = [
     question: "'Ancient' kelimesinin zıt anlamlısı hangisidir?",
     options: ["Modern", "Old", "Aged", "Historic"],
     answer: "Modern",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 281,
-    question: "'Generous' kelimesinin anlamı nedir?",
-    options: ["Cömert", "Sinirli", "Kıskanç", "Tembel"],
-    answer: "Cömert",
     difficulty: "easy",
     points: 10
   },
@@ -2360,8 +2120,6 @@ const ingilizce1 = [
     points: 20
   },
   { id: 301, question: "What is the plural of 'child'?", options: ["Childs", "Children", "Childes", "Childrens"], answer: "Children", difficulty: "easy", points: 10 },
-  { id: 302, question: "Which word means 'happy'?", options: ["Sad", "Angry", "Joyful", "Tired"], answer: "Joyful", difficulty: "easy", points: 10 },
-  { id: 303, question: "What is the past tense of 'go'?", options: ["Goed", "Gone", "Went", "Going"], answer: "Went", difficulty: "easy", points: 10 },
   { id: 304, question: "Which is the correct article? '_____ apple a day keeps the doctor away.'", options: ["A", "An", "The", "Some"], answer: "An", difficulty: "easy", points: 10 },
   { id: 305, question: "What does 'big' mean in Turkish?", options: ["Küçük", "Büyük", "Uzun", "Kısa"], answer: "Büyük", difficulty: "easy", points: 10 },
   { id: 306, question: "Which word is a verb?", options: ["Beautiful", "Quickly", "Run", "Happiness"], answer: "Run", difficulty: "easy", points: 10 },
@@ -2377,7 +2135,6 @@ const ingilizce1 = [
   { id: 316, question: "Which word means the opposite of 'new'?", options: ["Modern", "Recent", "Old", "Fresh"], answer: "Old", difficulty: "easy", points: 10 },
   { id: 317, question: "What is the comparative form of 'good'?", options: ["Gooder", "More good", "Better", "Best"], answer: "Better", difficulty: "easy", points: 10 },
   { id: 318, question: "Which question uses correct grammar?", options: ["Where you live?", "Where do you live?", "Where does you live?", "Where you does live?"], answer: "Where do you live?", difficulty: "easy", points: 10 },
-  { id: 319, question: "What does 'library' mean in Turkish?", options: ["Kitabevi", "Kütüphane", "Okul", "Dükkan"], answer: "Kütüphane", difficulty: "easy", points: 10 },
   { id: 320, question: "Which word is an adverb?", options: ["Quick", "Quickly", "Quickness", "Quicker"], answer: "Quickly", difficulty: "easy", points: 10 },
   { id: 321, question: "What is the superlative of 'bad'?", options: ["Worse", "Worst", "More bad", "Most bad"], answer: "Worst", difficulty: "easy", points: 10 },
   { id: 322, question: "Which sentence is in present continuous tense?", options: ["She reads a book", "She read a book", "She is reading a book", "She will read a book"], answer: "She is reading a book", difficulty: "easy", points: 10 },
@@ -2387,7 +2144,6 @@ const ingilizce1 = [
   { id: 326, question: "What does 'friend' mean in Turkish?", options: ["Düşman", "Arkadaş", "Komşu", "Aile"], answer: "Arkadaş", difficulty: "easy", points: 10 },
   { id: 327, question: "Which is the correct spelling?", options: ["Recieve", "Receive", "Receve", "Receave"], answer: "Receive", difficulty: "easy", points: 10 },
   { id: 328, question: "What is the past tense of 'eat'?", options: ["Eated", "Eaten", "Eat", "Ate"], answer: "Ate", difficulty: "easy", points: 10 },
-  { id: 329, question: "What does 'dangerous' mean in Turkish?", options: ["Güvenli", "Tehlikeli", "Kolay", "Zor"], answer: "Tehlikeli", difficulty: "easy", points: 10 },
   { id: 330, question: "Which sentence uses the future tense correctly?", options: ["She will goes to school", "She will go to school", "She will going to school", "She goes to school tomorrow"], answer: "She will go to school", difficulty: "easy", points: 10 },
   { id: 331, question: "Which word correctly completes the sentence? 'Despite the rain, _____ went for a walk.'", options: ["but they", "they", "however they", "although they"], answer: "they", difficulty: "easy", points: 10 },
   { id: 332, question: "What does 'ancient' mean?", options: ["Modern", "Very old", "Futuristic", "New"], answer: "Very old", difficulty: "easy", points: 10 },
@@ -2395,8 +2151,6 @@ const ingilizce1 = [
   { id: 334, question: "Which word is a preposition?", options: ["Run", "Beautiful", "Under", "Happiness"], answer: "Under", difficulty: "easy", points: 10 },
   { id: 335, question: "What does 'brave' mean in Turkish?", options: ["Korkak", "Cesur", "Akıllı", "Güçlü"], answer: "Cesur", difficulty: "easy", points: 10 },
   { id: 336, question: "Which sentence is correct?", options: ["He don't like coffee", "He doesn't likes coffee", "He doesn't like coffee", "He not like coffee"], answer: "He doesn't like coffee", difficulty: "easy", points: 10 },
-  { id: 337, question: "What is the past participle of 'write'?", options: ["Wrote", "Written", "Writed", "Writing"], answer: "Written", difficulty: "easy", points: 10 },
-  { id: 338, question: "What does 'generous' mean?", options: ["Cimri", "Cömert", "Açgözlü", "Kıskanç"], answer: "Cömert", difficulty: "easy", points: 10 },
   { id: 339, question: "Which is the correct negative form? 'They ___ at home yesterday.'", options: ["wasn't", "weren't", "aren't", "don't were"], answer: "weren't", difficulty: "easy", points: 10 },
   { id: 340, question: "What does 'environment' mean in Turkish?", options: ["Hava", "Çevre", "İklim", "Doğa"], answer: "Çevre", difficulty: "easy", points: 10 },
   { id: 341, question: "What does 'ambiguous' mean?", options: ["Clear", "Uncertain or having multiple meanings", "Obvious", "Simple"], answer: "Uncertain or having multiple meanings", difficulty: "medium", points: 20 },
@@ -2420,7 +2174,7 @@ const ingilizce1 = [
   { id: 359, question: "Choose the correct word: 'The scientist made an important ___.'", options: ["discovery", "discover", "discovering", "discovered"], answer: "discovery", difficulty: "medium", points: 20 },
   { id: 360, question: "What is the meaning of the phrase 'on the fence'?", options: ["Sitting outdoors", "Undecided about something", "Being protective", "Working hard"], answer: "Undecided about something", difficulty: "medium", points: 20 },
   { id: 361, question: "What does 'ephemeral' mean?", options: ["Eternal", "Lasting for a very short time", "Important", "Massive"], answer: "Lasting for a very short time", difficulty: "medium", points: 20 },
-  { id: 362, question: "Which sentence is grammatically correct?", options: ["Neither the students nor the teacher were present", "Neither the students nor the teacher was present", "Neither the students nor the teacher is present", "Neither the students nor the teacher are present"], answer: "Neither the students nor the teacher was present", difficulty: "medium", points: 20 },
+  { id: 362, question: "Which sentence is grammatically correct?", options: ["Neither the students nor the teacher were present","Neither the students nor the teacher was present","Neither the students nor the teacher be present","Neither the students nor the teacher are present"], answer: "Neither the students nor the teacher was present", difficulty: "medium", points: 20 },
   { id: 363, question: "What does 'alleviate' mean?", options: ["Worsen", "Make worse", "Lessen or reduce", "Ignore"], answer: "Lessen or reduce", difficulty: "medium", points: 20 },
   { id: 364, question: "Choose the correct conjunction: '_____ I was tired, I finished the project.'", options: ["Because", "Although", "So", "Since"], answer: "Although", difficulty: "medium", points: 20 },
   { id: 365, question: "What is the meaning of 'omniscient'?", options: ["All-powerful", "All-knowing", "All-seeing", "All-present"], answer: "All-knowing", difficulty: "medium", points: 20 },
@@ -2433,7 +2187,7 @@ const ingilizce1 = [
   { id: 372, question: "Choose the correct word: 'The new policy had a significant ___ on the economy.'", options: ["affect", "effect", "effact", "affact"], answer: "effect", difficulty: "medium", points: 20 },
   { id: 373, question: "What does the phrase 'cost an arm and a leg' mean?", options: ["Cause injury", "Be very expensive", "Involve physical labor", "Take a long time"], answer: "Be very expensive", difficulty: "medium", points: 20 },
   { id: 374, question: "What is the meaning of 'tenacious'?", options: ["Weak", "Holding firm; persistent", "Flexible", "Careless"], answer: "Holding firm; persistent", difficulty: "medium", points: 20 },
-  { id: 375, question: "Choose the correct form: 'The data ___ been analyzed by the team.'", options: ["has", "have", "had been", "were"], answer: "have", difficulty: "medium", points: 20 },
+  { id: 375, question: "Choose the correct form: 'The data ___ been analyzed by the team.'", options: ["having","have","had been","were"], answer: "have", difficulty: "medium", points: 20 },
   { id: 376, question: "What does 'lucid' mean?", options: ["Dark", "Confusing", "Clear and easy to understand", "Hidden"], answer: "Clear and easy to understand", difficulty: "medium", points: 20 },
   { id: 377, question: "Which sentence uses the correct form of 'lie' vs 'lay'?", options: ["She lay the book on the table", "She laid the book on the table", "She lied the book on the table", "She has lay the book"], answer: "She laid the book on the table", difficulty: "medium", points: 20 },
   { id: 378, question: "What does 'superfluous' mean?", options: ["Necessary", "More than needed", "Lacking", "Important"], answer: "More than needed", difficulty: "medium", points: 20 },
@@ -2451,7 +2205,7 @@ const ingilizce1 = [
   { id: 390, question: "What does 'perspicacious' mean?", options: ["Having a ready insight; shrewd", "Easily confused", "Overly emotional", "Physically strong"], answer: "Having a ready insight; shrewd", difficulty: "hard", points: 30 },
   { id: 391, question: "Choose the correct form: 'Not only did she win the race, ___ she broke the world record.'", options: ["but also", "but also did", "and also", "also but"], answer: "but also", difficulty: "hard", points: 30 },
   { id: 392, question: "What is the meaning of 'mendacious'?", options: ["Truthful", "Not telling the truth; lying", "Generous", "Cowardly"], answer: "Not telling the truth; lying", difficulty: "hard", points: 30 },
-  { id: 393, question: "Which usage of 'that' vs 'which' is correct in formal English?", options: ["'That' introduces restrictive clauses; 'which' introduces non-restrictive clauses", "They are always interchangeable", "'Which' introduces restrictive clauses; 'that' introduces non-restrictive clauses", "'That' is only used for people"], answer: "'That' introduces restrictive clauses; 'which' introduces non-restrictive clauses", difficulty: "hard", points: 30 },
+  { id: 393, question: "Which usage of 'that' vs 'which' is correct in formal English?", options: ["'That' introduces restrictive clauses; 'which' introduces non-restrictive clauses","They are always interchangeable","'Which' is only used for people","'That' is only used for people"], answer: "'That' introduces restrictive clauses; 'which' introduces non-restrictive clauses", difficulty: "hard", points: 30 },
   { id: 394, question: "What does 'verisimilitude' mean?", options: ["A complete lie", "The appearance of being true or real", "A detailed story", "A scientific theory"], answer: "The appearance of being true or real", difficulty: "hard", points: 30 },
   { id: 395, question: "Choose the correct form: 'The committee ___ unable to reach a consensus despite their extended discussions.'", options: ["were", "was", "are", "be"], answer: "was", difficulty: "hard", points: 30 },
   { id: 396, question: "What does 'solipsism' mean in philosophy?", options: ["The belief in social responsibility", "The view that only one's own mind is certain to exist", "A theory of language", "A form of altruism"], answer: "The view that only one's own mind is certain to exist", difficulty: "hard", points: 30 },
@@ -2471,17 +2225,15 @@ const ingilizce1 = [
   { id: 410, question: "What does 'pleonasm' mean in writing?", options: ["Using fewer words than necessary", "The use of more words than needed to convey meaning (e.g., 'free gift')", "A type of comparison", "A literary technique for emphasis"], answer: "The use of more words than needed to convey meaning (e.g., 'free gift')", difficulty: "hard", points: 30 },
   { id: 411, question: "What is a 'synecdoche'?", options: ["A form of understatement", "A figure of speech where a part represents the whole or vice versa", "A type of exaggeration", "A comparison using 'like' or 'as'"], answer: "A figure of speech where a part represents the whole or vice versa", difficulty: "hard", points: 30 },
   { id: 412, question: "What does 'vituperative' mean?", options: ["Calm and collected", "Bitter and abusive in language", "Generous in praise", "Soft-spoken"], answer: "Bitter and abusive in language", difficulty: "hard", points: 30 },
-  { id: 413, question: "Choose the correct form: 'I wish I ___ more time to study before the exam.'", options: ["have", "had", "would have", "will have"], answer: "had", difficulty: "hard", points: 30 },
   { id: 414, question: "What does 'inchoate' mean?", options: ["Fully developed", "Just begun and not fully formed", "Ancient", "Completed"], answer: "Just begun and not fully formed", difficulty: "hard", points: 30 },
   { id: 415, question: "Which sentence correctly uses an inversion for emphasis?", options: ["Never I have seen such courage", "Never have I seen such courage", "I never have seen such courage", "Have never I seen such courage"], answer: "Never have I seen such courage", difficulty: "hard", points: 30 },
   { id: 416, question: "What does 'pellucid' mean?", options: ["Opaque", "Translucently clear", "Dark", "Complicated"], answer: "Translucently clear", difficulty: "hard", points: 30 },
   { id: 417, question: "What is 'zeugma' as a figure of speech?", options: ["Repetition at the end of clauses", "A word that applies to two others in different senses (e.g., 'She opened the door and his heart')", "An extended metaphor", "A sudden change in tone"], answer: "A word that applies to two others in different senses (e.g., 'She opened the door and his heart')", difficulty: "hard", points: 30 },
   { id: 418, question: "What does 'parsimonious' mean?", options: ["Generous", "Extremely unwilling to spend money", "Efficient", "Wasteful"], answer: "Extremely unwilling to spend money", difficulty: "hard", points: 30 },
-  { id: 419, question: "Which correctly describes the difference between 'further' and 'farther'?", options: ["They are interchangeable", "'Farther' refers to physical distance; 'further' refers to figurative or additional degree", "'Further' refers to physical distance; 'farther' refers to figurative degree", "Both refer only to physical distance"], answer: "'Farther' refers to physical distance; 'further' refers to figurative or additional degree", difficulty: "hard", points: 30 },
+  { id: 419, question: "Which correctly describes the difference between 'further' and 'farther'?", options: ["'Farther' refers to physical distance; 'further' refers to figurative or additional degree","They have opposite meanings","'Farther' is a verb; 'further' is a noun","Both refer only to physical distance"], answer: "'Farther' refers to physical distance; 'further' refers to figurative or additional degree", difficulty: "hard", points: 30 },
   { id: 420, question: "What does 'loquacious' mean?", options: ["Silent", "Tending to talk a great deal", "Concise", "Formal"], answer: "Tending to talk a great deal", difficulty: "hard", points: 30 },
   { id: 421, question: "What is 'asyndeton' in rhetoric?", options: ["The use of many conjunctions", "The omission of conjunctions between clauses (e.g., 'I came, I saw, I conquered')", "A type of metaphor", "Repetition for emphasis"], answer: "The omission of conjunctions between clauses (e.g., 'I came, I saw, I conquered')", difficulty: "hard", points: 30 },
   { id: 422, question: "What does 'enervate' mean?", options: ["To energize", "To weaken or drain of energy", "To encourage", "To excite"], answer: "To weaken or drain of energy", difficulty: "hard", points: 30 },
-  { id: 423, question: "Choose the correct usage: '_____ information is often misleading.'", options: ["Less", "Fewer", "Little", "Much"], answer: "Less", difficulty: "hard", points: 30 },
   { id: 424, question: "What does 'polysemy' refer to in linguistics?", options: ["The use of many languages", "A word having multiple related meanings", "A word with only one meaning", "A type of metaphor"], answer: "A word having multiple related meanings", difficulty: "hard", points: 30 },
   { id: 425, question: "What is 'litotes' as a figure of speech?", options: ["Exaggeration for effect", "Understatement using a negative to affirm the positive (e.g., 'not bad')", "A comparison using 'like'", "Repetition of a sound"], answer: "Understatement using a negative to affirm the positive (e.g., 'not bad')", difficulty: "hard", points: 30 },
   { id: 426, question: "What does 'obsequious' mean?", options: ["Bold and assertive", "Excessively compliant or fawning", "Independent", "Rude"], answer: "Excessively compliant or fawning", difficulty: "hard", points: 30 },
@@ -2501,7 +2253,6 @@ const ingilizce1 = [
   { id: 440, question: "What does 'apophasis' mean in rhetoric?", options: ["A direct statement of facts", "Mentioning something by claiming not to mention it (e.g., 'I won't say he's dishonest…')", "An appeal to authority", "A logical argument"], answer: "Mentioning something by claiming not to mention it (e.g., 'I won't say he's dishonest…')", difficulty: "hard", points: 30 },
   { id: 441, question: "What is the Sapir-Whorf hypothesis?", options: ["Language is innate and universal", "Language influences or determines thought and perception", "Grammar is separate from meaning", "All languages share the same deep structure"], answer: "Language influences or determines thought and perception", difficulty: "hard", points: 30 },
   { id: 442, question: "What does 'tmesis' refer to in linguistics?", options: ["A punctuation error", "The insertion of a word into the middle of another word (e.g., 'abso-blooming-lutely')", "A form of alliteration", "A vowel change in a word"], answer: "The insertion of a word into the middle of another word (e.g., 'abso-blooming-lutely')", difficulty: "hard", points: 30 },
-  { id: 443, question: "What is 'paralepsis' in rhetoric?", options: ["Drawing attention to something while pretending to ignore it", "A logical paradox", "An extended metaphor", "A type of allusion"], answer: "Drawing attention to something while pretending to ignore it", difficulty: "hard", points: 30 },
   { id: 444, question: "In systemic functional linguistics, what is the 'ideational metafunction'?", options: ["The way language manages social roles", "Language as a resource for constructing experience and representing the world", "The textual organization of language", "The phonological system of language"], answer: "Language as a resource for constructing experience and representing the world", difficulty: "hard", points: 30 },
   { id: 445, question: "What does 'catachresis' mean in rhetoric?", options: ["The correct use of metaphor", "The misuse or strained use of words, or using a word in a far-fetched metaphor", "A type of pun", "An extended comparison"], answer: "The misuse or strained use of words, or using a word in a far-fetched metaphor", difficulty: "hard", points: 30 },
   { id: 446, question: "What is 'polysyndeton' as a rhetorical device?", options: ["Omission of conjunctions", "The use of several conjunctions in close succession (e.g., 'and… and… and…')", "Repetition at the beginning of clauses", "Repetition at the end of clauses"], answer: "The use of several conjunctions in close succession (e.g., 'and… and… and…')", difficulty: "hard", points: 30 },
@@ -2519,8 +2270,6 @@ const ingilizce1 = [
   { id: 458, question: "What does the principle of 'compositionality' state in linguistics?", options: ["The meaning of a complex expression is determined by its structure and the meanings of its parts", "Words can mean different things in different contexts", "Language is culturally determined", "Syntax is separate from semantics"], answer: "The meaning of a complex expression is determined by its structure and the meanings of its parts", difficulty: "hard", points: 30 },
   { id: 459, question: "What is 'metalepsis' as a figure of speech?", options: ["A direct statement", "Referring to something indirectly through something else related to it (a chain of associations)", "A type of simile", "An abrupt change of subject"], answer: "Referring to something indirectly through something else related to it (a chain of associations)", difficulty: "hard", points: 30 },
   { id: 460, question: "What does 'performative utterance' mean in speech act theory (J.L. Austin)?", options: ["A statement that describes reality", "A statement that performs an action by its very utterance (e.g., 'I promise…')", "A false statement", "A question seeking information"], answer: "A statement that performs an action by its very utterance (e.g., 'I promise…')", difficulty: "hard", points: 30 },
-  { id: 461, question: "What does 'tmesis' involve in English grammar?", options: ["Joining two words together", "Separating a compound word or phrase by inserting another word (e.g., 'fan-bloody-tastic')", "Changing word order for emphasis", "Creating a new word from existing roots"], answer: "Separating a compound word or phrase by inserting another word (e.g., 'fan-bloody-tastic')", difficulty: "hard", points: 30 },
-  { id: 462, question: "What is 'anaphora' in linguistics (as distinct from rhetoric)?", options: ["Repetition of a phrase for effect", "A linguistic expression that refers back to an earlier expression in the same discourse", "An extended simile", "A question used for rhetorical effect"], answer: "A linguistic expression that refers back to an earlier expression in the same discourse", difficulty: "hard", points: 30 },
   { id: 463, question: "What does 'exegesis' refer to in textual study?", options: ["Writing a text from scratch", "Critical interpretation or explanation of a text, especially scripture", "Summarizing a text", "Translating a text"], answer: "Critical interpretation or explanation of a text, especially scripture", difficulty: "hard", points: 30 },
   { id: 464, question: "What is the 'Cooperative Principle' in pragmatics (H.P. Grice)?", options: ["Languages share universal grammar", "People should make their contributions appropriate, truthful, relevant, and clear in conversation", "All speech acts are assertions", "Language meaning is fixed and context-independent"], answer: "People should make their contributions appropriate, truthful, relevant, and clear in conversation", difficulty: "hard", points: 30 },
   { id: 465, question: "What does 'bathos' achieve in literature?", options: ["A powerful emotional climax", "An abrupt, often comic descent from the elevated to the trivial or absurd", "Sustained grandeur of expression", "A form of understatement"], answer: "An abrupt, often comic descent from the elevated to the trivial or absurd", difficulty: "hard", points: 30 },
@@ -2533,11 +2282,9 @@ const ingilizce1 = [
   { id: 472, question: "What is 'periphrasis' in language?", options: ["Using a single precise word", "Using more words than necessary to express an idea; circumlocution", "A type of metaphor", "A direct statement"], answer: "Using more words than necessary to express an idea; circumlocution", difficulty: "hard", points: 30 },
   { id: 473, question: "What does 'polyphony' mean in literary theory (Bakhtin)?", options: ["Musical harmony in prose", "A narrative featuring a multiplicity of independent, unmerged voices and perspectives", "A single unified narrator", "Repeated motifs in a text"], answer: "A narrative featuring a multiplicity of independent, unmerged voices and perspectives", difficulty: "hard", points: 30 },
   { id: 474, question: "What is 'auxesis' in rhetoric?", options: ["Understatement", "Arranging words or clauses in order of increasing importance or intensity", "A logical proof", "A type of comparison"], answer: "Arranging words or clauses in order of increasing importance or intensity", difficulty: "hard", points: 30 },
-  { id: 475, question: "What does 'hypallagе' (transferred epithet) mean?", options: ["Repeating an adjective for emphasis", "Applying a modifier to the wrong noun for stylistic effect (e.g., 'restless night')", "Using a noun as a verb", "A type of paradox"], answer: "Applying a modifier to the wrong noun for stylistic effect (e.g., 'restless night')", difficulty: "hard", points: 30 },
+  { id: 475, question: "What does 'hypallage' (transferred epithet) mean?", options: ["Repeating an adjective for emphasis", "Applying a modifier to the wrong noun for stylistic effect (e.g., 'restless night')", "Using a noun as a verb", "A type of paradox"], answer: "Applying a modifier to the wrong noun for stylistic effect (e.g., 'restless night')", difficulty: "hard", points: 30 },
   { id: 476, question: "In discourse analysis, what is 'cohesion'?", options: ["The logical consistency of an argument", "The grammatical and lexical links that bind a text together as a unified whole", "The subject matter of a text", "The emotional tone of a passage"], answer: "The grammatical and lexical links that bind a text together as a unified whole", difficulty: "hard", points: 30 },
   { id: 477, question: "What does 'diacope' mean in rhetoric?", options: ["A type of question", "Repetition of a word with one or more words between the occurrences (e.g., 'The king is dead, long live the king')", "An omission for stylistic effect", "A reversal of word order"], answer: "Repetition of a word with one or more words between the occurrences (e.g., 'The king is dead, long live the king')", difficulty: "hard", points: 30 },
-  { id: 478, question: "What is 'hendiadys' used to achieve in writing?", options: ["To simplify complex ideas", "To express a single complex idea through two nouns joined by 'and' rather than a noun and adjective", "To create a contradiction", "To introduce a new topic"], answer: "To express a single complex idea through two nouns joined by 'and' rather than a noun and adjective", difficulty: "hard", points: 30 },
-  { id: 479, question: "What does 'preterition' (paralipsis) achieve rhetorically?", options: ["Directly stating all key points", "Emphasizing a point by pretending to pass over it", "Building a logical argument step by step", "Using emotional appeal"], answer: "Emphasizing a point by pretending to pass over it", difficulty: "hard", points: 30 },
   { id: 480, question: "What is 'conduplicatio' in classical rhetoric?", options: ["An argumentative structure", "Repetition of a word or words at the beginning of successive clauses for emphasis", "A type of logical proof", "A form of extended metaphor"], answer: "Repetition of a word or words at the beginning of successive clauses for emphasis", difficulty: "hard", points: 30 },
   { id: 481, question: "What does 'epizeuxis' mean in rhetoric?", options: ["Repetition of a word at long intervals", "Immediate repetition of a word for emphasis (e.g., 'Never, never, never')", "A type of comparison", "Omission of a word for effect"], answer: "Immediate repetition of a word for emphasis (e.g., 'Never, never, never')", difficulty: "hard", points: 30 },
   { id: 482, question: "What is 'analepsis' in narrative?", options: ["A flash-forward in time", "A flash-back to earlier events (retrospection)", "A type of metaphor", "A change of narrator"], answer: "A flash-back to earlier events (retrospection)", difficulty: "hard", points: 30 },
@@ -2550,10 +2297,8 @@ const ingilizce1 = [
   { id: 489, question: "What is the 'cooperative maxim of quantity' (Grice)?", options: ["Be truthful", "Be relevant", "Be as informative as required, but not more so", "Be clear and avoid obscurity"], answer: "Be as informative as required, but not more so", difficulty: "hard", points: 30 },
   { id: 490, question: "What does 'enantiosemy' mean in linguistics?", options: ["A word that means the same in two languages", "A word that contains opposite meanings (e.g., 'sanction')", "A borrowed word", "A newly coined word"], answer: "A word that contains opposite meanings (e.g., 'sanction')", difficulty: "hard", points: 30 },
   { id: 491, question: "What is 'gradatio' (climax) in classical rhetoric?", options: ["A sudden descent from the grand to the trivial", "A series of statements in ascending order of importance, each building on the last", "A type of comparison", "Repetition at the end of clauses"], answer: "A series of statements in ascending order of importance, each building on the last", difficulty: "hard", points: 30 },
-  { id: 492, question: "What does 'pleonasm' mean and how does it differ from 'redundancy' in formal English style?", options: ["They are identical", "Pleonasm can be intentional for emphasis while redundancy is always an unintended stylistic flaw", "Redundancy is intentional; pleonasm is always an error", "Pleonasm refers to nouns; redundancy refers to verbs"], answer: "Pleonasm can be intentional for emphasis while redundancy is always an unintended stylistic flaw", difficulty: "hard", points: 30 },
   { id: 493, question: "What is 'merismus' as a rhetorical device?", options: ["A type of comparison", "Referring to something by naming its parts (e.g., 'searched high and low' to mean 'searched everywhere')", "Repeating a word for emphasis", "An abrupt change of tone"], answer: "Referring to something by naming its parts (e.g., 'searched high and low' to mean 'searched everywhere')", difficulty: "hard", points: 30 },
   { id: 494, question: "What does 'cataphora' differ from 'anaphora' in discourse?", options: ["They are the same", "Cataphora refers forward; anaphora refers backward", "Anaphora refers forward; cataphora refers backward", "Cataphora is only in written texts"], answer: "Cataphora refers forward; anaphora refers backward", difficulty: "hard", points: 30 },
-  { id: 495, question: "What is 'occupatio' in classical rhetoric?", options: ["Referring to something directly", "Bringing up a subject while claiming not to bring it up (a form of paralipsis)", "A logical argument", "A type of extended comparison"], answer: "Bringing up a subject while claiming not to bring it up (a form of paralipsis)", difficulty: "hard", points: 30 },
   { id: 496, question: "What does 'parrhesia' mean in rhetoric?", options: ["Speaking carefully and indirectly", "Frankspeaking; telling truths boldly despite potential risk", "A form of flattery", "A type of rhetorical question"], answer: "Frankspeaking; telling truths boldly despite potential risk", difficulty: "hard", points: 30 },
   { id: 497, question: "What is 'epistrophe' in rhetoric?", options: ["Repetition of words at the beginning of clauses", "Repetition of a word or phrase at the end of successive clauses", "An abrupt change of subject", "A type of understatement"], answer: "Repetition of a word or phrase at the end of successive clauses", difficulty: "hard", points: 30 },
   { id: 498, question: "What does 'symploce' mean in rhetoric?", options: ["A type of simile", "The combination of anaphora and epistrophe — repeating words at both the beginning and end of successive clauses", "A form of paradox", "An extended logical proof"], answer: "The combination of anaphora and epistrophe — repeating words at both the beginning and end of successive clauses", difficulty: "hard", points: 30 },

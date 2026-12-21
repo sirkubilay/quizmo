@@ -248,14 +248,6 @@ const muzikDunyasi1 = [
     points: 10
   },
   {
-    id: 32,
-    question: "'Smells Like Teen Spirit' şarkısı hangi müzik grubunun küresel çapta tanınmasını sağlamıştır?",
-    options: ["Nirvana", "Guns N' Roses", "Red Hot Chili Peppers", "Green Day"],
-    answer: "Nirvana",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 33,
     question: "Johann Sebastian Bach hangi barok dönem klavyeli çalgısıyla yaptığı besteler ve doğaçlamalarla tanınır?",
     options: ["Org", "Piyano", "Akordeon", "Sentezleyici"],
@@ -346,8 +338,8 @@ const muzikDunyasi1 = [
   {
     id: 44,
     question: "AC/DC grubunun 'Back in Black' albümünde yer alan ve enerjik riffleriyle tanınan ikonik hard rock şarkısı hangisidir?",
-    options: ["Highway to Hell", "Thunderstruck", "T.N.T.", "You Shook Me All Night Long"],
-    answer: "Highway to Hell",
+    options: ["You Shook Me All Night Long","Highway to Hell","Thunderstruck","T.N.T."],
+    answer: "You Shook Me All Night Long",
     difficulty: "medium",
     points: 20
   },
@@ -440,14 +432,6 @@ const muzikDunyasi1 = [
     points: 20
   },
   {
-    id: 56,
-    question: "Müzikte seslerin kesintisiz, birbirine bağlanarak pürüzsüz bir şekilde söylenmesi veya çalınması tekniğine ne ad verilir?",
-    options: ["Legato", "Staccato", "Glissando", "Tremolo"],
-    answer: "Legato",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 57,
     question: "Genellikle dört telli olan, bir müzik grubunda ritim bölümünü destekleyen ve kalın ses çıkaran enstrüman hangisidir?",
     options: ["Bas Gitar", "Elektro Gitar", "Akustik Gitar", "Mandolin"],
@@ -472,44 +456,12 @@ const muzikDunyasi1 = [
     points: 30
   },
   {
-    id: 60,
-    question: "Bir parça çalınırken hızın veya temponun sabit tutulmasını sağlayan, tık tok sesleri çıkaran elektronik ya da mekanik araca ne denir?",
-    options: ["Metronom", "Akort Aleti", "Amfi", "Mikser"],
-    answer: "Metronom",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 61,
-    question: "İnsan seslerinin en kalını ve pes olan, genellikle operalarda erkek sanatçılar için kullanılan ses türü hangisidir?",
-    options: ["Bas", "Tenör", "Bariton", "Soprano"],
-    answer: "Bas",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 62,
     question: "Dünyaca ünlü 'Hotel California' şarkısıyla rock tarihine adını altın harflerle yazdıran Amerikalı müzik grubu hangisidir?",
     options: ["Eagles", "Fleetwood Mac", "Aerosmith", "The Doors"],
     answer: "Eagles",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 63,
-    question: "Müzikte temel bir sesin, frekans olarak tam iki katı yüksekliğindeki aynı isimli sese olan mesafesine ne denir?",
-    options: ["Oktav", "Aralık", "Akort", "Koma"],
-    answer: "Oktav",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 64,
-    question: "Gitar çalarken parmaklara takılan veya el ile tutulan, tellere vurmaya yarayan üçgen şeklindeki plastik araca ne denir?",
-    options: ["Pena", "Kapo", "Eşik", "Truss Rod"],
-    answer: "Pena",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 65,
@@ -536,22 +488,6 @@ const muzikDunyasi1 = [
     points: 10
   },
   {
-    id: 68,
-    question: "İngiliz pop/rock grubu Coldplay'in, adını dünyaca ünlü bir tablodan alan ve Fransız Devrimi temalı video klibiyle bilinen şarkısı hangisidir?",
-    options: ["Viva la Vida", "Fix You", "The Scientist", "Yellow"],
-    answer: "Viva la Vida",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 69,
-    question: "Bir enstrümanın veya insan sesinin, frekans özelliklerine göre sahip olduğu ve onu diğerlerinden ayıran kendine has ses rengine ne denir?",
-    options: ["Tını", "Rezonans", "Genlik", "Desibel"],
-    answer: "Tını",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 70,
     question: "Müzik parçalarında belirli aralıklarla tekrarlanan, şarkının en akılda kalıcı ve coşkulu bölümüne ne ad verilir?",
     options: ["Nakarat", "Giriş", "Kıta", "Köprü"],
@@ -576,14 +512,6 @@ const muzikDunyasi1 = [
     points: 20
   },
   {
-    id: 73,
-    question: "Müzikte bir akorun seslerinin aynı anda değil de sırayla, aşağıdan yukarıya ya da yukarıdan aşağıya doğru hızlıca çalınması tekniğine ne ad verilir?",
-    options: ["Arpej", "Tremolo", "Glissando", "Pizzicato"],
-    answer: "Arpej",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 74,
     question: "İngiliz rock grubu Queen'in, stadyumlarda taraftarların ritim tutarak eşlik ettiği dünyaca ünlü marş niteliğindeki şarkısı hangisidir?",
     options: ["We Will Rock You", "Bohemian Rhapsody", "Don't Stop Me Now", "Another One Bites the Dust"],
@@ -600,14 +528,6 @@ const muzikDunyasi1 = [
     points: 20
   },
   {
-    id: 77,
-    question: "Keman, çello ve viyola gibi çalgıların tellerine sürtülerek ses çıkarılmasını sağlayan, at kılından yapılan araca ne denir?",
-    options: ["Yay", "Mızrap", "Pena", "Kapo"],
-    answer: "Yay",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 78,
     question: "Metallica grubunun 1991 tarihli kendi adını taşıyan 'Black Album' çalışmasında yer alan, dünyanın en ünlü rock balladlarından biri hangisidir?",
     options: ["Nothing Else Matters", "Enter Sandman", "The Unforgiven", "Master of Puppets"],
@@ -616,26 +536,10 @@ const muzikDunyasi1 = [
     points: 20
   },
   {
-    id: 79,
-    question: "Bir müzik parçasının 'yürüyüş temposunda' çalınacağını belirten İtalyanca terim hangisidir?",
-    options: ["Andante", "Allegro", "Largo", "Presto"],
-    answer: "Andante",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 80,
     question: "Gitar çalarken sap kısmına takılan ve tellerin perdesini değiştirerek şarkının anahtarını yükseltmeye yarayan küçük kelepçeye ne denir?",
     options: ["Kapo", "Pena", "Eşik", "Burgu"],
     answer: "Kapo",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 81,
-    question: "Kadın seslerinin en tizi ve en yüksek perdeye ulaşabilen türüne ne ad verilir?",
-    options: ["Soprano", "Alto", "Mezzo-Soprano", "Tenör"],
-    answer: "Soprano",
     difficulty: "easy",
     points: 10
   },
@@ -648,28 +552,12 @@ const muzikDunyasi1 = [
     points: 20
   },
   {
-    id: 83,
-    question: "Müzikte daha önce diyez veya bemol alarak değişmiş bir notayı tekrar orijinal, doğal haline döndüren işaret hangisidir?",
-    options: ["Natürel", "Çift Diyez", "Çift Bemol", "Koma"],
-    answer: "Natürel",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 84,
     question: "Bateri setinde yer alan, ayak pedalı yardımıyla vurulan ve en kalın sesi çıkaran büyük davula ne ad verilir?",
-    options: ["Kros", "Trampet", "Tom-Tom", "Zil"],
-    answer: "Kros",
+    options: ["Bas davul (kick)","Trampet","Tom-Tom","Zil"],
+    answer: "Bas davul (kick)",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 85,
-    question: "Rihanna'nın küresel çapta bir süperstara dönüşmesini sağlayan, Jay-Z ile düet yaptığı 2007 tarihli büyük hiti hangisidir?",
-    options: ["Umbrella", "Diamonds", "Disturbia", "Don't Stop the Music"],
-    answer: "Umbrella",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 86,
@@ -704,24 +592,8 @@ const muzikDunyasi1 = [
     points: 30
   },
   {
-    id: 90,
-    question: "Üzerinde tuşlar bulunan, körük yardımıyla hava üfleyerek ses çıkaran ve akordeon ailesine benzeyen çalgı hangisidir?",
-    options: ["Akordeon", "Piyano", "Flüt", "Melodika"],
-    answer: "Akordeon",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 91,
-    question: "Müzik dünyasının en prestijli ve en büyük ödülleri olarak kabul edilen, her yıl düzenlenen ödül töreninin adı nedir?",
-    options: ["Grammy Ödülleri", "Oscar Ödülleri", "Emmy Ödülleri", "Tony Ödülleri"],
-    answer: "Grammy Ödülleri",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 92,
-    question: "İngiliz şarkıcı Adele'in dünya çapında rekorlar kıran, 'Hello' sözleriyle başlayan ünlü albüm çıkış hiti hangisidir?",
+    question: "İngiliz şarkıcı Adele'in 2015'te yayımlanan '25' albümünün rekorlar kıran çıkış şarkısı hangisidir?",
     options: ["Hello", "Rolling in the Deep", "Someone Like You", "Set Fire to the Rain"],
     answer: "Hello",
     difficulty: "medium",
@@ -734,14 +606,6 @@ const muzikDunyasi1 = [
     answer: "Presto",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 94,
-    question: "Senfoni orkestralarında en kalabalık grubu oluşturan, omuzda tutularak yayla çalınan dört telli enstrüman hangisidir?",
-    options: ["Keman", "Viyola", "Çello", "Kontrbas"],
-    answer: "Keman",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 95,
@@ -760,156 +624,12 @@ const muzikDunyasi1 = [
     points: 10
   },
   {
-    id: 98,
-    question: "Efsanevi rock grubu Pink Floyd'un prizma ışık kırılması ikonik kapağıyla bilinen, rock tarihinin en çok satan albümlerinden biri hangisidir?",
-    options: ["The Dark Side of the Moon", "The Wall", "Wish You Were Here", "Animals"],
-    answer: "The Dark Side of the Moon",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 99,
-    question: "Müzikte bir parçanın yavaş başlayıp kademeli olarak hızlanacağını belirten İtalyanca terim hangisidir?",
-    options: ["Accelerando", "Ritardando", "Crescendo", "Diminuendo"],
-    answer: "Accelerando",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 100,
-    question: "Senfoni orkestralarında genellikle en ön sırada yer alan, yayla çalınan dört telli en küçük çalgı hangisidir?",
-    options: ["Keman", "Viyola", "Çello", "Kontrbas"],
-    answer: "Keman",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 101,
-    question: "Efsanevi grunge rock grubu Nirvana'nın ikonik solisti ve gitaristi kimdir?",
-    options: ["Kurt Cobain", "Eddie Vedder", "Chris Cornell", "Layne Staley"],
-    answer: "Kurt Cobain",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 102,
-    question: "Müzikte seslerin gürlüğünün kademeli olarak artırılacağını belirten terim hangisidir?",
-    options: ["Crescendo", "Diminuendo", "Legato", "Staccato"],
-    answer: "Crescendo",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 103,
-    question: "Notaların üzerine dizildiği, beş paralel çizgi ve dört aralıktan oluşan yapıya ne denir?",
-    options: ["Porte", "Ölçü", "Akort", "Akor"],
-    answer: "Porte",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 105,
-    question: "Henüz çocuk yaşta besteler yapmaya başlayan, 'Sihirli Flüt' ve 'Türk Marşı' gibi eserlerin sahibi Avusturyalı klasik müzik dehası kimdir?",
-    options: ["Wolfgang Amadeus Mozart", "Johann Sebastian Bach", "Ludwig van Beethoven", "Franz Schubert"],
-    answer: "Wolfgang Amadeus Mozart",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 106,
-    question: "İspanyol kültürüne ait, ritmik ayak vuruşları ve gitar eşliğinde yapılan hareketli dans ve müzik türü hangisidir?",
-    options: ["Flamenko", "Tango", "Salsa", "Vals"],
-    answer: "Flamenko",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 107,
-    question: "Rock 'n' Roll müziğinin öncüsü olan ve tüm dünyada 'Kral' lakabıyla tanınan Amerikalı sanatçı kimdir?",
-    options: ["Elvis Presley", "Johnny Cash", "Chuck Berry", "Buddy Holly"],
-    answer: "Elvis Presley",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 108,
-    question: "Reggae müziğini evrensel bir boyuta taşıyan ve Jamaika kültürünü dünyaya tanıtan efsanevi sanatçı kimdir?",
-    options: ["Bob Marley", "Peter Tosh", "Jimmy Cliff", "Burning Spear"],
-    answer: "Bob Marley",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 110,
-    question: "Bir müzik parçasında seslerin uzunluklarına veya kısalıklarına göre düzenlenmesinden doğan ritmik yapıya ne denir?",
-    options: ["Ritim", "Tını", "Melodi", "Solfej"],
-    answer: "Ritim",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 111,
-    question: "Piyano için bestelediği duygusal ve lirik 'Nocturne' eserleriyle tanınan romantik dönem bestecisi kimdir?",
-    options: ["Frederic Chopin", "Franz Liszt", "Johannes Brahms", "Robert Schumann"],
-    answer: "Frederic Chopin",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 113,
-    question: "Flüt, klarnet ve saksofon gibi enstrümanlar hangi çalgı ailesine aittir?",
-    options: ["Nefesli Çalgılar", "Vurmalı Çalgılar", "Yaylı Çalgılar", "Telli Çalgılar"],
-    answer: "Nefesli Çalgılar",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 114,
-    question: "1960'lı yıllarda İngiltere'den çıkarak dünyayı kasıp kavuran, 'Yesterday' şarkısının sahibi efsanevi rock grubu hangisidir?",
-    options: ["The Beatles", "The Rolling Stones", "Led Zeppelin", "The Who"],
-    answer: "The Beatles",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 116,
-    question: "Gitar çalarken tellere vurmak veya çekmek için kullanılan plastik ya da kemik küçük araca ne denir?",
-    options: ["Pena", "Kapo", "Eşik", "Burgu"],
-    answer: "Pena",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 117,
-    question: "Büyük bir müzisyen topluluğunun bir şef yönetiminde senfonik eserleri icra ettiği topluluğa ne ad verilir?",
-    options: ["Orkestra", "Koro", "Bando", "Grup"],
-    answer: "Orkestra",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 118,
-    question: "Rap ve Hip-Hop kültürünün en etkili isimlerinden biri olan ve 'Lose Yourself' şarkısıyla Akademi Ödülü kazanan sanatçı kimdir?",
-    options: ["Eminem", "Tupac Shakur", "Jay-Z", "Snoop Dogg"],
-    answer: "Eminem",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 119,
     question: "Barok dönemin en büyük ustalarından biri olan ve org için yazdığı 'Toccata ve Füg' eseriyle tanınan Alman besteci kimdir?",
     options: ["Johann Sebastian Bach", "George Frideric Handel", "Antonio Vivaldi", "Henry Purcell"],
     answer: "Johann Sebastian Bach",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 120,
-    question: "Bateri setinde ritim tutmaya yarayan ve ayak pedalıyla vurulan en büyük davula ne ad verilir?",
-    options: ["Kros", "Trampet", "Tom-Tom", "Zil"],
-    answer: "Kros",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 121,
@@ -920,66 +640,10 @@ const muzikDunyasi1 = [
     points: 20
   },
   {
-    id: 122,
-    question: "Müzikte seslerin hiçbir kesintiye uğramadan, birbirine bağlanarak pürüzsüz akması tekniğine ne ad verilir?",
-    options: ["Legato", "Staccato", "Tremolo", "Glissando"],
-    answer: "Legato",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 123,
-    question: "Genellikle kadınlar veya çocuk sesleri için kullanılan, en tiz ve yüksek insan sesi türü hangisidir?",
-    options: ["Soprano", "Alto", "Tenör", "Bas"],
-    answer: "Soprano",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 124,
-    question: "Elektronik dans müziğinin gelişiminde büyük rol oynayan ve 'Wake Me Up' şarkısıyla bilinen merhum İsveçli DJ kimdir?",
-    options: ["Avicii", "David Guetta", "Calvin Harris", "Tiësto"],
-    answer: "Avicii",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 126,
-    question: "Şarkılarda kıtalar arasında yer alan, parçanın en coşkulu ve sürekli tekrarlanan nakarat dışı geçiş bölümüne ne ad verilir?",
+    question: "Bir şarkıda kıta ve nakarattan farklı olan, genellikle son nakarattan önce gelen geçiş bölümüne ne ad verilir?",
     options: ["Köprü", "Giriş", "Kıta", "Kapanış"],
     answer: "Köprü",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 127,
-    question: "Yaylı çalgıların tellerine sürtülerek ses elde edilmesini sağlayan, ahşap ve at kılından yapılan araca ne denir?",
-    options: ["Yay", "Mızrap", "Pena", "Kapo"],
-    answer: "Yay",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 128,
-    question: "Coldplay grubunun küresel bir hit haline gelen, Fransız Devrimi esintileri ve görkemli yaylı düzenlemeleri içeren ünlü şarkısı hangisidir?",
-    options: ["Viva la Vida", "Fix You", "The Scientist", "Yellow"],
-    answer: "Viva la Vida",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 129,
-    question: "Müzikte daha önce diyez ya da bemol alarak değişmiş olan bir notayı tekrar kendi doğal ses tonuna döndüren işaret hangisidir?",
-    options: ["Natürel", "Çift Diyez", "Çift Bemol", "Koma"],
-    answer: "Natürel",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 130,
-    question: "Gitar sapındaki tellerin perdesini değiştirerek enstrümanın anahtarını yükseltmek için kullanılan küçük kelepçeye ne ad verilir?",
-    options: ["Kapo", "Pena", "Eşik", "Burgu"],
-    answer: "Kapo",
     difficulty: "easy",
     points: 10
   },
@@ -992,22 +656,6 @@ const muzikDunyasi1 = [
     points: 20
   },
   {
-    id: 132,
-    question: "Yaylı çalgılarda tellere yay sürtmek yerine parmakla çekerek ses üretme tekniğine ne ad verilir?",
-    options: ["Pizzicato", "Tremolo", "Glissando", "Legato"],
-    answer: "Pizzicato",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 133,
-    question: "Erkek seslerinin en kalını, operalarda en pes tonları çıkaran ses türü hangisidir?",
-    options: ["Bas", "Tenör", "Bariton", "Alto"],
-    answer: "Bas",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 134,
     question: "Efsanevi rock grubu Queen'in, opera elementleri ile rock müziği birleştiren altı dakikalık progresif başyapıtı hangisidir?",
     options: ["Bohemian Rhapsody", "We Will Rock You", "Don't Stop Me Now", "The Show Must Go On"],
@@ -1016,26 +664,10 @@ const muzikDunyasi1 = [
     points: 20
   },
   {
-    id: 135,
-    question: "Müzikte bir parçanın 'yürüyüş hızında' çalınacağını belirten İtalyanca tempo terimi hangisidir?",
-    options: ["Andante", "Allegro", "Largo", "Presto"],
-    answer: "Andante",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 136,
     question: "Körük yardımıyla hava üfleyerek tuşlar vasıtasıyla ses çıkaran, folk ve tango müziklerinde sıkça kullanılan çalgı hangisidir?",
     options: ["Akordeon", "Piyano", "Mızıka", "Flüt"],
     answer: "Akordeon",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 137,
-    question: "Müzik endüstrisinin en prestijli ödülleri kabul edilen, Amerika Kayıt Akademisi tarafından her yıl dağıtılan ödüllerin adı nedir?",
-    options: ["Grammy Ödülleri", "Oscar Ödülleri", "Emmy Ödülleri", "Tony Ödülleri"],
-    answer: "Grammy Ödülleri",
     difficulty: "easy",
     points: 10
   },
@@ -1048,28 +680,12 @@ const muzikDunyasi1 = [
     points: 20
   },
   {
-    id: 139,
-    question: "Müzikte temel bir notanın frekans değerinin tam iki katına ulaştığı, aynı isimdeki bir üst sese olan uzaklığına ne denir?",
-    options: ["Oktav", "Aralık", "Gam", "Ton"],
-    answer: "Oktav",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 140,
     question: "Gövdesi ahşap, telleri ise genellikle çelik olan, mızrap kullanılmadan parmakla ya da penayla çalınan popüler telli çalgı hangisidir?",
     options: ["Akustik Gitar", "Klasik Gitar", "Elektro Gitar", "Ukulele"],
     answer: "Akustik Gitar",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 141,
-    question: "AC/DC grubunun 1980 yılında çıkardığı, rock müzik tarihinin en yüksek satış rakamlarına ulaşan ikonik albümü hangisidir?",
-    options: ["Back in Black", "Highway to Hell", "The Razors Edge", "T.N.T."],
-    answer: "Back in Black",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 142,
@@ -1094,14 +710,6 @@ const muzikDunyasi1 = [
     answer: "Kontrpuan",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 145,
-    question: "Pop müziğin kraliçesi olarak adlandırılan, 'Hung Up' ve 'Vogue' gibi hitlerin sahibi Amerikalı kadın sanatçı kimdir?",
-    options: ["Madonna", "Britney Spears", "Lady Gaga", "Beyoncé"],
-    answer: "Madonna",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 146,
@@ -1144,14 +752,6 @@ const muzikDunyasi1 = [
     points: 20
   },
   {
-    id: 151,
-    question: "Klasik batı müziğinde, iki veya daha fazla bağımsız melodinin birbirine zarar vermeden kurallarla üst üste binmesi tekniğine ne ad verilir?",
-    options: ["Kontrpuan", "Armoni", "Füg", "Arpej"],
-    answer: "Kontrpuan",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 152,
     question: "Bateri setinde yer alan, ayak pedalıyla kontrol edilen ve birbirine bakan iki zilden oluşan düzeneğe ne ad verilir?",
     options: ["Hi-hat", "Crash", "Ride", "Splash"],
@@ -1174,14 +774,6 @@ const muzikDunyasi1 = [
     answer: "Eşlik",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 155,
-    question: "Müzik yazımında seslerin sürelerini belirtmek amacıyla kullanılan, dizek üzerine yerleştirilen yuvarlak ve saplı şekillere ne denir?",
-    options: ["Nota", "Ölçü çizgisi", "Anahtar", "Bemol"],
-    answer: "Nota",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 156,
@@ -1273,19 +865,11 @@ const muzikDunyasi1 = [
   },
   {
     id: 167,
-    question: "Amerikalı heavy metal grubu Metallica'nın, orkestral düzenlemeler barındıran ve klibi bir çocuğun kabuslarını anlatan ünlü 1991 hiti hangisidir?",
+    question: "Metallica'nın 1991'de yayımlanan ve klibinde bir çocuğun kâbuslarını anlatan ünlü hiti hangisidir?",
     options: ["Enter Sandman", "Nothing Else Matters", "Sad but True", "Fade to Black"],
     answer: "Enter Sandman",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 168,
-    question: "Müzikte bir akorun seslerinin aynı anda değil de belirli bir ritmik düzenle sırayla arda arda tıngırdatılması tekniğine ne ad verilir?",
-    options: ["Arpej", "Tremolo", "Glissando", "Pizzicato"],
-    answer: "Arpej",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 169,
@@ -1312,14 +896,6 @@ const muzikDunyasi1 = [
     points: 10
   },
   {
-    id: 173,
-    question: "Pop müziğin efsanevi ismi Michael Jackson'ın, kırmızı deri ceketi ve zombi koreografisiyle pop kültürüne damga vuran 14 dakikalık müzik videosu hangisidir?",
-    options: ["Thriller", "Bad", "Beat It", "Billie Jean"],
-    answer: "Thriller",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 174,
     question: "Müzikte bir parçanın 'orta hızda, ne çok hızlı ne çok yavaş' çalınacağını belirten İtalyanca terim hangisidir?",
     options: ["Moderato", "Allegro", "Andante", "Largo"],
@@ -1332,14 +908,6 @@ const muzikDunyasi1 = [
     question: "Gitar çalarken telleri belirli bir düzene göre gevşetip sıkarak doğru ses perdelerine ulaştırma işlemine ne ad verilir?",
     options: ["Akort", "Akor", "Solfej", "Gam"],
     answer: "Akort",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 176,
-    question: "İnsan seslerinin perdelerine göre sınıflandırılmasında, erkek seslerinin en tizi ve en yüksek tonlara çıkanı hangisidir?",
-    options: ["Tenör", "Bas", "Bariton", "Soprano"],
-    answer: "Tenör",
     difficulty: "easy",
     points: 10
   },
@@ -1366,14 +934,6 @@ const muzikDunyasi1 = [
     answer: "...Baby One More Time",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 181,
-    question: "Yaylı çalgılarda tellere yay sürtmek yerine, parmak ucuyla telleri çekip bırakarak ses üretme tekniğine ne ad verilir?",
-    options: ["Pizzicato", "Tremolo", "Glissando", "Legato"],
-    answer: "Pizzicato",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 182,
@@ -1404,14 +964,6 @@ const muzikDunyasi1 = [
     question: "Piyano çalarken seslerin uzamasını veya sönümlenmesini kontrol etmek amacıyla ayakla basılan mekanizmalara ne ad verilir?",
     options: ["Pedal", "Körük", "Tuş", "Çekiç"],
     answer: "Pedal",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 186,
-    question: "Her yıl Amerika'da düzenlenen ve müzik dünyasının en prestijli ödülleri kabul edilen etkinlik hangisidir?",
-    options: ["Grammy Ödülleri", "Oscar Ödülleri", "Emmy Ödülleri", "Altın Küre"],
-    answer: "Grammy Ödülleri",
     difficulty: "easy",
     points: 10
   },
@@ -1464,14 +1016,6 @@ const muzikDunyasi1 = [
     points: 20
   },
   {
-    id: 195,
-    question: "Pink Floyd'un eğitim sistemini ve totaliter yapıyı eleştiren, rock tarihinin en ünlü konsept albümlerinden biri hangisidir?",
-    options: ["The Wall", "The Dark Side of the Moon", "Animals", "Wish You Were Here"],
-    answer: "The Wall",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 196,
     question: "Bir müzik parçasının icra edilme hızını belirten ve genellikle 'vuruş/dakika' cinsinden ölçülen kavrama ne ad verilir?",
     options: ["Tempo", "Nüans", "Tını", "Gam"],
@@ -1505,7 +1049,7 @@ const muzikDunyasi1 = [
   },
   {
     id: 200,
-    question: "İngiliz elektro-pop grubu Depeche Mode'un, klip çekimleri derin anlamlar barındıran ve 'Enjoy the Silence' sözleriyle hafızalara kazınan ünlü 1990 hiti hangisidir?",
+    question: "Depeche Mode'un 'Violator' albümünde yer alan ve klibinde solistin kral kılığında dolaştığı 1990 hiti hangisidir?",
     options: ["Enjoy the Silence", "Personal Jesus", "Policy of Truth", "Just Can't Get Enough"],
     answer: "Enjoy the Silence",
     difficulty: "medium",
@@ -1529,7 +1073,7 @@ const muzikDunyasi1 = [
   },
   {
     id: 203,
-    question: "İrlandalı ünlü rock grubu U2'nun, piyanoyla başlayan ve 'One love, one blood' sözleriyle barış mesajı veren efsanevi ballad şarkısı hangisidir?",
+    question: "İrlandalı rock grubu U2'nun 'Achtung Baby' albümünde yer alan, birlik mesajı veren ünlü ballad şarkısı hangisidir?",
     options: ["One", "With or Without You", "Beautiful Day", "Sunday Bloody Sunday"],
     answer: "One",
     difficulty: "medium",
@@ -1561,19 +1105,11 @@ const muzikDunyasi1 = [
   },
   {
     id: 207,
-    question: "İngiliz rock grubu Dire Straits'in, animasyon klip teknolojisinin ilk örneklerinden birini barındıran ve 'Money for Nothing' sözleriyle ikonikleşen ünlü şarkısı hangisidir?",
+    question: "Dire Straits'in erken dönem bilgisayar animasyonlu klibiyle bilinen ve 'I want my MTV' sözünü içeren şarkısı hangisidir?",
     options: ["Money for Nothing", "Sultans of Swing", "Brothers in Arms", "Walk of Life"],
     answer: "Money for Nothing",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 208,
-    question: "Piyano edebiyatında hırçın tarzı, devrimci besteleri ve 'Macar Rapsodileri' eseriyle romantik dönemin zirve piyanistlerinden kabul edilen Macar deha kimdir?",
-    options: ["Franz Liszt", "Frederic Chopin", "Johannes Brahms", "Robert Schumann"],
-    answer: "Franz Liszt",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 209,
@@ -1641,7 +1177,7 @@ const muzikDunyasi1 = [
   },
   {
     id: 217,
-    question: "Amerikalı pop/rock grubu Maroon 5'ın, Victoria's Secret mankenlerinin de klibinde yer aldığı ve dünya listelerinde bir numaraya yükselen ünlü hareketli şarkısı hangisidir?",
+    question: "Maroon 5'ın Christina Aguilera ile seslendirdiği ve listelerde bir numaraya yükselen 2011 hiti hangisidir?",
     options: ["Moves Like Jagger", "Sugar", "She Will Be Loved", "This Love"],
     answer: "Moves Like Jagger",
     difficulty: "medium",
@@ -1744,76 +1280,12 @@ const muzikDunyasi1 = [
     points: 10
   },
   {
-    id: 230,
-    question: "Efsanevi rock grubu Guns N' Roses'ın, klibindeki yağmurlu düğün sahnesi ve Slash'in ikonik çöl solosuyla hafızalara kazınan 9 dakikalık başyapıtı hangisidir?",
-    options: ["November Rain", "Sweet Child O' Mine", "Welcome to the Jungle", "Don't Cry"],
-    answer: "November Rain",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 231,
-    question: "Müzik teorisinde, bir ana sesin yedi ses yukarısındaki veya aşağısındaki aynı isimli diğer sese olan mesafesine ne denir?",
-    options: ["Oktav", "Aralık", "Akort", "Koma"],
-    answer: "Oktav",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 232,
-    question: "Elektro ve bas gitarlardan çıkan zayıf elektrik sinyalini güçlendirerek dışarıya net ses veren kabinli cihazlara ne ad verilir?",
-    options: ["Amfi", "Mikser", "Efekt Pedalı", "Prosesör"],
-    answer: "Amfi",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 233,
-    question: "Fransız elektronik müzik ikilisi Daft Punk'ın, Pharrell Williams ile iş birliği yaptığı ve 2013 yılına damgasını vuran devasa funk hiti hangisidir?",
-    options: ["Get Lucky", "One More Time", "Instant Crush", "Around the World"],
-    answer: "Get Lucky",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 235,
-    question: "Efsanevi rock grubu Pink Floyd'un, eğitim sistemini ve totaliter toplum yapısını eleştiren, duvar metaforuyla ünlü konsept albümü hangisidir?",
-    options: ["The Wall", "The Dark Side of the Moon", "Wish You Were Here", "Animals"],
-    answer: "The Wall",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 237,
-    question: "İngiliz soul/caz sanatçısı Amy Winehouse'un, bağımlılık tedavisi görmeyi reddedişini konu alan dünyaca ünlü ikonik şarkısı hangisidir?",
-    options: ["Rehab", "Back to Black", "You Know I'm No Good", "Valerie"],
-    answer: "Rehab",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 239,
-    question: "Gitar sapında tellerin üzerine basılarak farklı perdeler elde edilmesini sağlayan ön yüzdeki ahşap katmana ne ad verilir?",
-    options: ["Klavye", "Gövde", "Köprü", "Manyetik"],
-    answer: "Klavye",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 240,
     question: "Pop müziğin kraliçesi Madonna'nın, 2000'li yıllarda ABBA'nın örneklerini kullanarak çıkardığı ve disko tarzıyla listeleri sallayan hiti hangisidir?",
     options: ["Hung Up", "Vogue", "Like a Prayer", "Music"],
     answer: "Hung Up",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 241,
-    question: "Müzikte en az iki veya daha fazla sesin aynı anda tınlamasıyla oluşan, müzikal dikey uyuma ne ad verilir?",
-    options: ["Akor", "Melodi", "Ritim", "Gam"],
-    answer: "Akor",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 242,
@@ -1856,38 +1328,6 @@ const muzikDunyasi1 = [
     points: 10
   },
   {
-    id: 247,
-    question: "Efsanevi rock grubu Queen'in, stadyumlarda dinleyicilerin el çırpıp tempo tutarak eşlik ettiği, dünya çapında bir spor marşına dönüşen şarkısı hangisidir?",
-    options: ["We Will Rock You", "Bohemian Rhapsody", "We Are the Champions", "Another One Bites the Dust"],
-    answer: "We Will Rock You",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 248,
-    question: "Müzikte bir parçanın ses şiddetinin kademeli olarak azaltılacağını belirten İtalyanca terim hangisidir?",
-    options: ["Diminuendo", "Crescendo", "Accelerando", "Ritardando"],
-    answer: "Diminuendo",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 249,
-    question: "Gitar çalarken parmaklara takılan veya el ile tutulan, tellere vurarak ses çıkarmaya yarayan küçük plastik araca ne denir?",
-    options: ["Pena", "Kapo", "Eşik", "Burgu"],
-    answer: "Pena",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 250,
-    question: "Michael Jackson'ın 1982 yılında çıkardığı, müzik tarihinde tüm zamanların en çok satan albümü unvanına sahip olan ikonik eseri hangisidir?",
-    options: ["Thriller", "Bad", "Off the Wall", "Dangerous"],
-    answer: "Thriller",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 251,
     question: "Müzik teorisinde, yan yana gelen iki ses arasındaki en küçük frekans farkını ifade eden yarım seslik perde birimine ne ad verilir?",
     options: ["Semiton", "Oktav", "Koma", "Aralık"],
@@ -1900,70 +1340,6 @@ const muzikDunyasi1 = [
     question: "1990'lı yıllarda grunge rock akımının öncüsü olan Nirvana grubunun trajik bir şekilde hayata veda eden efsanevi solisti kimdir?",
     options: ["Kurt Cobain", "Eddie Vedder", "Chris Cornell", "Layne Staley"],
     answer: "Kurt Cobain",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 254,
-    question: "Klasik batı müziğinde, bir müzikal temanın farklı enstrümanlar veya sesler tarafından belirli zaman aralıklarıyla taklit edilerek üst üste bindirilmesi tekniğine ne denir?",
-    options: ["Kanon", "Füg", "Sonat", "Senfoni"],
-    answer: "Kanon",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 255,
-    question: "Gitarın tellerini sıkıp gevşeterek doğru notalara ayarlama işlemine ne ad verilir?",
-    options: ["Akort", "Akor", "Solfej", "Gam"],
-    answer: "Akort",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 256,
-    question: "İnsan seslerinin perdelerine göre sınıflandırılmasında, kadın sesleri arasında en ince ve en yüksek tona sahip olan türe ne ad verilir?",
-    options: ["Soprano", "Alto", "Mezzo-Soprano", "Tenör"],
-    answer: "Soprano",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 257,
-    question: "Efsanevi heavy metal grubu Metallica'nın ritim gitaristliğini üstlenen ve aynı zamanda grubun ana vokalisti olan isim kimdir?",
-    options: ["James Hetfield", "Lars Ulrich", "Kirk Hammett", "Slash"],
-    answer: "James Hetfield",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 258,
-    question: "Müzikte bir parçanın 'yürüyüş temposunda', yani ne çok hızlı ne çok yavaş bir hızda çalınacağını belirten İtalyanca terim hangisidir?",
-    options: ["Andante", "Allegro", "Largo", "Presto"],
-    answer: "Andante",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 259,
-    question: "Gitar sapında tellerin üzerine basılarak farklı ses perdeleri elde edilmesini sağlayan dikey metal bölmelere ne ad verilir?",
-    options: ["Perde", "Eşik", "Burgu", "Klavye"],
-    answer: "Perde",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 261,
-    question: "Müzik teorisinde, bir ana sesin frekans değerinin tam iki katına ulaştığı, aynı isimdeki bir üst sese olan uzaklığına ne denir?",
-    options: ["Oktav", "Aralık", "Gam", "Ton"],
-    answer: "Oktav",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 267,
-    question: "Klasik dönem ile romantik dönem arasında köprü görevi gören, işitme engeline rağmen '9. Senfoni'yi besteleyen Alman müzik dehası kimdir?",
-    options: ["Ludwig van Beethoven", "Wolfgang Amadeus Mozart", "Johann Sebastian Bach", "Franz Schubert"],
-    answer: "Ludwig van Beethoven",
     difficulty: "medium",
     points: 20
   },
@@ -2025,7 +1401,7 @@ const muzikDunyasi1 = [
   },
   {
     id: 281,
-    question: "The Beatles'ın en çok satan albümü olarak kabul edilen, 1969'da yayımlanan albüm hangisidir?",
+    question: "The Beatles'ın 1969'da yayımlanan ve kapağında grubu yaya geçidinde gösteren albümü hangisidir?",
     options: ["Abbey Road", "Sgt. Pepper's", "Let It Be", "Revolver"],
     answer: "Abbey Road",
     difficulty: "medium",
@@ -2040,44 +1416,12 @@ const muzikDunyasi1 = [
     points: 20
   },
   {
-    id: 283,
-    question: "Freddie Mercury hangi grubun solisti idi?",
-    options: ["Queen", "The Rolling Stones", "Led Zeppelin", "Pink Floyd"],
-    answer: "Queen",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 284,
-    question: "Michael Jackson'ın tarihin en çok satan albümü olarak kayıtlara geçen albümü hangisidir?",
-    options: ["Thriller", "Bad", "Off the Wall", "Dangerous"],
-    answer: "Thriller",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 285,
-    question: "Kurt Cobain hangi grubun solisti ve gitaristiydi?",
-    options: ["Nirvana", "Pearl Jam", "Soundgarden", "Alice in Chains"],
-    answer: "Nirvana",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 286,
-    question: "Pink Floyd'un 'The Dark Side of the Moon' albümü kaç hafta Billboard listesinde kalmıştır?",
+    question: "Pink Floyd'un 'The Dark Side of the Moon' albümü 1973-1988 arasında Billboard 200 listesinde toplam kaç hafta kalmıştır?",
     options: ["741 hafta", "200 hafta", "100 hafta", "500 hafta"],
     answer: "741 hafta",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 287,
-    question: "Jazz müziğinin doğduğu Amerikan şehri hangisidir?",
-    options: ["New Orleans", "New York", "Chicago", "Memphis"],
-    answer: "New Orleans",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 288,
@@ -2112,42 +1456,10 @@ const muzikDunyasi1 = [
     points: 10
   },
   {
-    id: 292,
-    question: "Müzikte 'adagio' tempo terimi ne anlama gelir?",
-    options: ["Yavaş ve akıcı", "Çok hızlı", "Orta hızda", "Giderek yavaşlayan"],
-    answer: "Yavaş ve akıcı",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 293,
     question: "Bir majör gamda kaç nota bulunur?",
     options: ["7", "5", "8", "12"],
     answer: "7",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 294,
-    question: "Müzikte 'crescendo' ne anlama gelir?",
-    options: ["Sesi giderek yükseltmek", "Sesi giderek kısmak", "Ani sessizlik", "Hızlanmak"],
-    answer: "Sesi giderek yükseltmek",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 295,
-    question: "Dünyada en fazla çalınan çalgı aleti olduğu tahmin edilen enstrüman hangisidir?",
-    options: ["Gitar", "Piyano", "Keman", "Flüt"],
-    answer: "Gitar",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 296,
-    question: "Türklere özgü olup divan edebiyatıyla özdeşleşen telli çalgı hangisidir?",
-    options: ["Ud", "Saz", "Kanun", "Kemençe"],
-    answer: "Ud",
     difficulty: "medium",
     points: 20
   },
@@ -2175,14 +1487,6 @@ const muzikDunyasi1 = [
     difficulty: "hard",
     points: 30
   },
-  {
-    id: 300,
-    question: "Türk müziğinin temelini oluşturan ve birçok Anadolu türküsünde kullanılan çalgı hangisidir?",
-    options: ["Bağlama", "Ud", "Keman", "Kanun"],
-    answer: "Bağlama",
-    difficulty: "easy",
-    points: 10
-  }
 ];
 
 export default muzikDunyasi1;

@@ -114,7 +114,7 @@ const dunyaEdebiyati1 = [
   {
     id: 15,
     question: "Goethe'nin ünlü eseri 'Faust'ta Faust ruhunu kime satar?",
-    options: ["Mephistopheles'e", "Lucifer'e", "Şeytan'a", "Kötülüğe"],
+    options: ["Mephistopheles'e","Lucifer'e","Wagner'e","Helena'ya"],
     answer: "Mephistopheles'e",
     difficulty: "hard",
     points: 30
@@ -320,14 +320,6 @@ const dunyaEdebiyati1 = [
     points: 20
   },
   {
-    id: 42,
-    question: "Kendi kendine kısırlık nedir?",
-    options: ["Tozlaşma engeli", "Üreme engeli", "Büyüme engeli", "Yaşam engeli"],
-    answer: "Tozlaşma engeli",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 43,
     question: "İki Şehrin Hikayesi'nin yazarı kimdir?",
     options: ["Charles Dickens", "Jane Austen", "Oscar Wilde", "William Shakespeare"],
@@ -374,14 +366,6 @@ const dunyaEdebiyati1 = [
     answer: "James Joyce",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 49,
-    question: "Suç ve Ceza kaç cilttir?",
-    options: ["Tek cilt", "İki cilt", "Üç cilt", "Dört cilt"],
-    answer: "Tek cilt",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 50,
@@ -658,7 +642,7 @@ const dunyaEdebiyati1 = [
   {
     id: 84,
     question: "Oscar Wilde'ın en ünlü oyunlarından biri hangisidir?",
-    options: ["Ciddi Olmanın Önemi", "Dorian Gray", "Salome", "Lady Windermere"],
+    options: ["Ciddi Olmanın Önemi","Godot'yu Beklerken","Pygmalion","Vişne Bahçesi"],
     answer: "Ciddi Olmanın Önemi",
     difficulty: "easy",
     points: 10
@@ -694,14 +678,6 @@ const dunyaEdebiyati1 = [
     answer: "Varoluşçuluk",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 89,
-    question: "Yorkshire'da geçen en ünlü gotik roman hangisidir?",
-    options: ["Uğultulu Tepeler", "Jane Eyre", "Emma", "Northanger Manastırı"],
-    answer: "Uğultulu Tepeler",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 90,
@@ -745,7 +721,7 @@ const dunyaEdebiyati1 = [
   },
   {
     id: 95,
-    question: "Charles Dickens'ın 'Büyük Beklentiler'indeki Pip'in koruyucusu kimdir?",
+    question: "Charles Dickens'ın 'Büyük Beklentiler'inde Pip'in gizli hamisi kimdir?",
     options: ["Magwitch", "Miss Havisham", "Joe", "Estella"],
     answer: "Magwitch",
     difficulty: "hard",
@@ -760,14 +736,6 @@ const dunyaEdebiyati1 = [
     points: 10
   },
   {
-    id: 97,
-    question: "Tolstoy'un hangi eseri bir aşk üçgeniyle başlar?",
-    options: ["Anna Karenina", "Savaş ve Barış", "Diriliş", "İvan İlyiç"],
-    answer: "Anna Karenina",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 98,
     question: "Joyce'un Dublin insanlarını anlattığı eser hangisidir?",
     options: ["Dublinliler", "Ulysses", "Finnegan", "Portre"],
@@ -776,28 +744,12 @@ const dunyaEdebiyati1 = [
     points: 30
   },
   {
-    id: 99,
-    question: "Suç ve Ceza'da Raskolnikov'un suçu nedir?",
-    options: ["Cani bir cinayet", "Hırsızlık", "Yalan söylemek", "İhanet"],
-    answer: "Cani bir cinayet",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 100,
     question: "Dorian Gray'in Portresi'nin ana teması nedir?",
     options: ["Narsisizm ve ahlak", "Savaş", "Politika", "Tarih"],
     answer: "Narsisizm ve ahlak",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 101,
-    question: "Dostoyevski'nin 'Suç ve Ceza' romanının başkahramanı Raskolnikov'un işlediği suç nedir?",
-    options: ["Tefeciyi öldürmek", "Hırsızlık yapmak", "İhanet etmek", "Yalan söylemek"],
-    answer: "Tefeciyi öldürmek",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 102,
@@ -872,30 +824,6 @@ const dunyaEdebiyati1 = [
     points: 20
   },
   {
-    id: 112,
-    question: "William Faulkner'ın 'Döşeğimde Ölürken' romanı hangi anlatım tekniğiyle yazılmıştır?",
-    options: ["Bilinç akışı", "Doğrusal", "Mektup", "Günlük"],
-    answer: "Bilinç akışı",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 113,
-    question: "Stefan Zweig'ın 'Satranç' eserinde oynanan oyun nedir?",
-    options: ["Satranç", "Poker", "Briç", "Dama"],
-    answer: "Satranç",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 114,
-    question: "Umberto Eco'nun 'Gülün Adı' eserinde hangi tarihsel dönem işlenir?",
-    options: ["Orta Çağ", "Rönesans", "Aydınlanma", "Modernizm"],
-    answer: "Orta Çağ",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 115,
     question: "Antoine de Saint-Exupéry'nin 'Küçük Prens'inde Prens nereden gelir?",
     options: ["B-612 asteroidi", "Mars", "Ay", "Güneş"],
@@ -912,17 +840,9 @@ const dunyaEdebiyati1 = [
     points: 20
   },
   {
-    id: 117,
-    question: "Virginia Woolf'un 'Deniz Feneri'ne' romanında hangi zaman dilimi anlatılır?",
-    options: ["Bir gün ve sonrası", "10 yıl", "Bir hafta", "Bir ömür"],
-    answer: "Bir gün ve sonrası",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 118,
-    question: "Frankenstein'ı kim yaratmıştır?",
-    options: ["Victor Frankenstein", "Mary Shelley", "Bram Stoker", "Edgar Poe"],
+    question: "Mary Shelley'nin romanındaki ünlü canavarı yaratan bilim insanı kimdir?",
+    options: ["Victor Frankenstein","Van Helsing","Dr. Jekyll","Dr. Moreau"],
     answer: "Victor Frankenstein",
     difficulty: "easy",
     points: 10
@@ -932,30 +852,6 @@ const dunyaEdebiyati1 = [
     question: "İnce Memed karakterinin yazarı kimdir?",
     options: ["Yaşar Kemal", "Orhan Pamuk", "Sabahattin Ali", "Tanpınar"],
     answer: "Yaşar Kemal",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 120,
-    question: "Marcel Proust'un eserinde zamanı hatırlatan 'Madeleine' keki nedir?",
-    options: ["Duyusal bir uyarıcı", "Bir yiyecek", "Bir anı", "Bir tarih"],
-    answer: "Duyusal bir uyarıcı",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 121,
-    question: "Ernest Hemingway'in 'Yaşlı Adam ve Deniz'indeki balıkçı kimdir?",
-    options: ["Santiago", "Manolo", "Antonio", "Pedro"],
-    answer: "Santiago",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 122,
-    question: "Jane Austen'in en ünlü eseri hangisidir?",
-    options: ["Aşk ve Gurur", "Emma", "Northanger", "Persuasion"],
-    answer: "Aşk ve Gurur",
     difficulty: "medium",
     points: 20
   },
@@ -976,36 +872,12 @@ const dunyaEdebiyati1 = [
     points: 10
   },
   {
-    id: 125,
-    question: "Fyodor Dostoyevski'nin 'Budala'sındaki prensin adı nedir?",
-    options: ["Mişkin", "Raskolnikov", "Ivan", "Dmitri"],
-    answer: "Mişkin",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 126,
-    question: "Salman Rüşdi'nin romanındaki çocukların güçleri nedir?",
+    question: "Salman Rüşdi'nin 'Geceyarısı Çocukları' romanında başkahraman Salim Sina'nın olağanüstü gücü nedir?",
     options: ["Telepati", "Uçma", "Görünmezlik", "Zamanda yolculuk"],
     answer: "Telepati",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 127,
-    question: "Charles Dickens'ın 'İki Şehrin Hikayesi'ndeki şehirler hangileridir?",
-    options: ["Londra ve Paris", "New York ve Londra", "Paris ve Berlin", "Roma ve Londra"],
-    answer: "Londra ve Paris",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 128,
-    question: "Dumas'nın Kontu kimden intikam alır?",
-    options: ["Hapis edenlerden", "Ailesinden", "Devletten", "Kendi kaderinden"],
-    answer: "Hapis edenlerden",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 131,
@@ -1016,36 +888,12 @@ const dunyaEdebiyati1 = [
     points: 20
   },
   {
-    id: 132,
-    question: "Dublinliler'in türü nedir?",
-    options: ["Öykü", "Roman", "Oyun", "Anı"],
-    answer: "Öykü",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 133,
-    question: "Raskolnikov'u kim kurtarır?",
-    options: ["Sonya", "Annesi", "Dunya", "Razumihin"],
-    answer: "Sonya",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 137,
     question: "Uğultulu Tepeler'deki aşk kimedir?",
     options: ["Catherine", "Isabella", "Frances", "Ellen"],
     answer: "Catherine",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 138,
-    question: "Shakespeare'in en ünlü oyunu?",
-    options: ["Hamlet", "Macbeth", "Othello", "Kral Lear"],
-    answer: "Hamlet",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 139,
@@ -1056,44 +904,12 @@ const dunyaEdebiyati1 = [
     points: 20
   },
   {
-    id: 140,
-    question: "Joyce'un 'Finnegans Wake'i nasıl yazılmıştır?",
-    options: ["Rüya mantığıyla", "Tarihi", "Siyasetle", "Didaktik"],
-    answer: "Rüya mantığıyla",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 143,
-    question: "Proust'ta zaman nasıl geri gelir?",
-    options: ["Duyusal hafıza", "Tarih", "Mektup", "Fotoğraf"],
-    answer: "Duyusal hafıza",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 144,
-    question: "Fareler ve İnsanlar nerede geçer?",
-    options: ["Kaliforniya", "Teksas", "New York", "Londra"],
-    answer: "Kaliforniya",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 145,
     question: "Hesse'nin Siddharthası'nın teması?",
     options: ["Aydınlanma", "Aşk", "Para", "Savaş"],
     answer: "Aydınlanma",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 146,
-    question: "Heathcliff'in evi neresidir?",
-    options: ["Wuthering Heights", "Thornfield", "Pemberley", "Lowood"],
-    answer: "Wuthering Heights",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 147,
@@ -1104,114 +920,10 @@ const dunyaEdebiyati1 = [
     points: 10
   },
   {
-    id: 149,
-    question: "Fyodor Dostoyevski'nin 'Suç ve Ceza' romanında Raskolnikov'un işlediği cinayetin kurbanı kimdir?",
-    options: ["Tefeci kadın", "Kendi annesi", "Polis memuru", "Sokak çocuğu"],
-    answer: "Tefeci kadın",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 150,
-    question: "Leo Tolstoy'un 'Anna Karenina' romanında ana izlek nedir?",
-    options: ["Evlilik ve toplumsal normlar", "Savaş ve barış", "Dini inançlar", "Devrimci mücadele"],
-    answer: "Evlilik ve toplumsal normlar",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 151,
-    question: "James Joyce'un 'Ulysses' romanında geçen 16 Haziran 1904 gününe ne ad verilir?",
-    options: ["Bloomsday", "Joyce Day", "Dublin Day", "Odyssey Day"],
-    answer: "Bloomsday",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 152,
-    question: "Victor Hugo'nun 'Sefiller' romanında Jean Valjean'ı takip eden müfettişin ismi nedir?",
-    options: ["Javert", "Marius", "Thénardier", "Enjolras"],
-    answer: "Javert",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 153,
-    question: "Oscar Wilde'ın 'Dorian Gray'in Portresi' eserinde Dorian'ın günahlarını çeken nesne nedir?",
-    options: ["Bir tablo", "Bir kolye", "Bir kitap", "Bir ayna"],
-    answer: "Bir tablo",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 154,
-    question: "Franz Kafka'nın 'Dava' adlı eserinde Josef K. neden suçlanır?",
-    options: ["Nedeni belirtilmez", "Cinayetten", "Hırsızlıktan", "Casusluktan"],
-    answer: "Nedeni belirtilmez",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 156,
-    question: "Emily Bronte'nin 'Uğultulu Tepeler'inde başkarakter Heathcliff'in yaşadığı yer neresidir?",
-    options: ["Wuthering Heights", "Thornfield Hall", "Pemberley", "Gateshead"],
-    answer: "Wuthering Heights",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 157,
-    question: "Albert Camus'nün 'Yabancı' romanı nasıl başlar?",
-    options: ["Annesinin ölümüyle", "İşsizlik haberiyle", "Bir cinayetle", "Bir yolculukla"],
-    answer: "Annesinin ölümüyle",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 158,
-    question: "Sherlock Holmes'un yaratıcısı kimdir?",
-    options: ["Arthur Conan Doyle", "Agatha Christie", "Edgar Allan Poe", "Raymond Chandler"],
-    answer: "Arthur Conan Doyle",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 159,
-    question: "Paulo Coelho'nun 'Simyacı' eserindeki ana karakterin amacı nedir?",
-    options: ["Hazineyi bulmak", "Dini bir arayış", "Aşkı bulmak", "Kral olmak"],
-    answer: "Hazineyi bulmak",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 161,
     question: "Stefan Zweig'ın 'Satranç'ında karakterin oyunla ilişkisi nedir?",
     options: ["Akıl sağlığını koruma aracı", "Zengin olma yolu", "Bir tutku", "Bir meslek"],
     answer: "Akıl sağlığını koruma aracı",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 162,
-    question: "Umberto Eco'nun 'Gülün Adı' hangi dönemde geçer?",
-    options: ["Orta Çağ", "Rönesans", "Aydınlanma", "Modernizm"],
-    answer: "Orta Çağ",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 163,
-    question: "Küçük Prens'in geldiği gezegenin adı nedir?",
-    options: ["B-612", "Mars", "Ay", "Güneş"],
-    answer: "B-612",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 164,
-    question: "Orwell'in '1984' romanındaki Büyük Birader neyi simgeler?",
-    options: ["Totaliter yönetim", "Demokrasi", "Özgürlük", "Bireysellik"],
-    answer: "Totaliter yönetim",
     difficulty: "medium",
     points: 20
   },
@@ -1222,14 +934,6 @@ const dunyaEdebiyati1 = [
     answer: "Çukurova",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 167,
-    question: "Proust'un eserinde zamanı hatırlatan şey nedir?",
-    options: ["Duyusal hafıza", "Tarih kitapları", "Mektuplar", "Fotoğraflar"],
-    answer: "Duyusal hafıza",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 168,
@@ -1248,68 +952,12 @@ const dunyaEdebiyati1 = [
     points: 20
   },
   {
-    id: 170,
-    question: "T.S. Eliot'ın şiirlerinde 'Çorak Ülke' neyi ifade eder?",
-    options: ["Modernitenin çöküşü", "Bir savaş alanı", "Çöl", "Tarihi mirası"],
-    answer: "Modernitenin çöküşü",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 171,
-    question: "Don Kişot'un yaveri kimdir?",
-    options: ["Sancho Panza", "Dulcinea", "Rocinante", "Squire"],
-    answer: "Sancho Panza",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 172,
-    question: "Dostoyevski'nin 'Budala'sındaki prens?",
-    options: ["Mişkin", "Raskolnikov", "Ivan", "Dmitri"],
-    answer: "Mişkin",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 173,
-    question: "Geceyarısı Çocukları'nın gücü nedir?",
-    options: ["Telepati", "Uçma", "Görünmezlik", "Zamanda yolculuk"],
-    answer: "Telepati",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 174,
-    question: "İki Şehrin Hikayesi şehirleri?",
-    options: ["Londra ve Paris", "New York ve Londra", "Paris ve Berlin", "Roma ve Londra"],
-    answer: "Londra ve Paris",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 175,
-    question: "Dumas'nın Kontu intikamını nasıl alır?",
-    options: ["Zeka ve sabır", "Silah", "Para", "Güç"],
-    answer: "Zeka ve sabır",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 176,
     question: "Dickens'ın Büyük Beklentiler'indeki Pip'in sevdiği kız?",
     options: ["Estella","Biddy","Havisham","Clara"],
     answer: "Estella",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 178,
-    question: "Anna Karenina'nın kocası kimdir?",
-    options: ["Karenin", "Vronski", "Levin", "Oblonski"],
-    answer: "Karenin",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 180,
@@ -1320,92 +968,12 @@ const dunyaEdebiyati1 = [
     points: 10
   },
   {
-    id: 181,
-    question: "Dorian Gray portresini yapan?",
-    options: ["Basil Hallward", "Lord Henry", "Dorian", "Sibyl"],
-    answer: "Basil Hallward",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 182,
-    question: "Faulkner'ın Benjy karakterinin durumu?",
-    options: ["Zihinsel engelli", "Kör", "Sakat", "Dilsiz"],
-    answer: "Zihinsel engelli",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 183,
-    question: "Siddhartha'nın dini?",
-    options: ["Budizm", "Hristiyanlık", "İslam", "Hinduizm"],
-    answer: "Budizm",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 186,
-    question: "Finnegans Wake'in yazılışı?",
-    options: ["Rüya mantığı", "Tarihi", "Siyaset", "Didaktik"],
-    answer: "Rüya mantığı",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 187,
-    question: "Wilde'ın oyunu?",
-    options: ["Ciddi Olmanın Önemi", "Salome", "Dorian Gray", "Lady Windermere"],
-    answer: "Ciddi Olmanın Önemi",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 188,
-    question: "Austen'in teması?",
-    options: ["Evlilik", "Savaş", "Polisiye", "Korku"],
-    answer: "Evlilik",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 189,
-    question: "Fareler ve İnsanlar mekanı?",
-    options: ["Kaliforniya", "Teksas", "New York", "Londra"],
-    answer: "Kaliforniya",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 196,
-    question: "Virginia Woolf'un 'Deniz Feneri'ne' romanında anlatılan süre nedir?",
-    options: ["Bir gün ve sonrası", "Bir hafta", "On yıl", "Bir ömür"],
-    answer: "Bir gün ve sonrası",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 198,
-    question: "Salman Rüşdi'nin 'Geceyarısı Çocukları'ndaki çocukların özelliği nedir?",
-    options: ["Telepatik yetenekler", "Ölümsüzlük", "Görünmezlik", "Uçabilmek"],
-    answer: "Telepatik yetenekler",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 199,
     question: "James Joyce'un 'Dublinliler'i hangi türdür?",
     options: ["Öykü derlemesi", "Roman", "Oyun", "Anı"],
     answer: "Öykü derlemesi",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 200,
-    question: "Suç ve Ceza'da Raskolnikov'u kim kurtarır?",
-    options: ["Sonya", "Annesi", "Dunya", "Razumihin"],
-    answer: "Sonya",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 201,
@@ -1422,38 +990,6 @@ const dunyaEdebiyati1 = [
     answer: "Zihinsel engelli",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 203,
-    question: "Hermann Hesse'nin 'Siddhartha'sı hangi dindedir?",
-    options: ["Budizm", "Hristiyanlık", "İslam", "Hinduizm"],
-    answer: "Budizm",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 204,
-    question: "Oscar Wilde'ın en bilinen oyunu nedir?",
-    options: ["Ciddi Olmanın Önemi", "Salome", "Dorian Gray", "Lady Windermere"],
-    answer: "Ciddi Olmanın Önemi",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 205,
-    question: "Jane Austen'in romanlarının teması nedir?",
-    options: ["Evlilik ve sınıf", "Savaş", "Polisiye", "Korku"],
-    answer: "Evlilik ve sınıf",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 206,
-    question: "Siddhartha'nın teması nedir?",
-    options: ["Aydınlanma", "Aşk", "Para", "Savaş"],
-    answer: "Aydınlanma",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 208,
@@ -1568,14 +1104,6 @@ const dunyaEdebiyati1 = [
     points: 20
   },
   {
-    id: 222,
-    question: "Albert Camus'nün varoluşçu romanı 'Yabancı'nın başkahramanının adı nedir?",
-    options: ["Meursault", "Sisyphe", "Tarrou", "Rieux"],
-    answer: "Meursault",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 223,
     question: "Marcel Proust'un yedi ciltlik başyapıtı hangi adla bilinir?",
     options: ["Kayıp Zamanın İzinde", "İnsanlık Komedisi", "Sefiller", "Kızıl ve Siyah"],
@@ -1608,17 +1136,9 @@ const dunyaEdebiyati1 = [
     points: 10
   },
   {
-    id: 227,
-    question: "Franz Kafka'nın 'Dönüşüm' adlı eserinde Gregor Samsa neye dönüşür?",
-    options: ["Dev bir böceğe", "Fareye", "Köpeğe", "Kuşa"],
-    answer: "Dev bir böceğe",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 228,
-    question: "Kafka'nın ölümünden sonra yayımlanan, bitirilmemiş romanı hangisidir?",
-    options: ["Şato ve Dava", "Dönüşüm", "Amerika", "Ceza Sömürgesi"],
+    question: "Kafka'nın ölümünden sonra yayımlanan romanları hangileridir?",
+    options: ["Şato ve Dava","Dönüşüm","Bir Köy Hekimi","Ceza Sömürgesi"],
     answer: "Şato ve Dava",
     difficulty: "hard",
     points: 30
@@ -1644,14 +1164,6 @@ const dunyaEdebiyati1 = [
     question: "Charles Dickens'ın kendi çocukluğundan izler taşıdığı ve Oliver adlı bir yetimi konu alan romanı nedir?",
     options: ["Oliver Twist", "David Copperfield", "Büyük Umutlar", "Iki Şehrin Hikâyesi"],
     answer: "Oliver Twist",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 232,
-    question: "Jane Austen'ın 'Gurur ve Önyargı' romanının başkahramanı kimdir?",
-    options: ["Elizabeth Bennet", "Emma Woodhouse", "Elinor Dashwood", "Anne Elliot"],
-    answer: "Elizabeth Bennet",
     difficulty: "easy",
     points: 10
   },
@@ -1686,22 +1198,6 @@ const dunyaEdebiyati1 = [
     answer: "Ulysses",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 237,
-    question: "Oscar Wilde'ın tek romanı olan ve estetizmi ele alan yapıtı hangisidir?",
-    options: ["Dorian Gray'in Portresi", "Önemi Yok", "İdeal Koca", "Salome"],
-    answer: "Dorian Gray'in Portresi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 238,
-    question: "Ernest Hemingway'in Nobel ödüllü kısa romanı 'İhtiyar Adam ve Deniz'in başkahramanı kimdir?",
-    options: ["Santiago", "Jake Barnes", "Frederic Henry", "Robert Jordan"],
-    answer: "Santiago",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 239,
@@ -1744,14 +1240,6 @@ const dunyaEdebiyati1 = [
     points: 20
   },
   {
-    id: 244,
-    question: "Gabriel García Márquez'in sihirli gerçekçilik akımının başyapıtı kabul edilen romanı hangisidir?",
-    options: ["Yüz Yıllık Yalnızlık", "Kolera Günlerinde Aşk", "Sonbahar Patriği", "Kırmızı Pazartesi"],
-    answer: "Yüz Yıllık Yalnızlık",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 245,
     question: "Jorge Luis Borges hangi ülkenin yazarıdır?",
     options: ["Arjantin", "Kolombiya", "Meksika", "Şili"],
@@ -1784,26 +1272,10 @@ const dunyaEdebiyati1 = [
     points: 30
   },
   {
-    id: 249,
-    question: "Homeros'a atfedilen iki büyük Yunan destanının adları nelerdir?",
-    options: ["İlyada ve Odysseia", "Aeneis ve İlyada", "Theogonia ve İlyada", "Odysseia ve Aeneis"],
-    answer: "İlyada ve Odysseia",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 250,
     question: "Dante Alighieri'nin 'İlahi Komedya'sı kaç bölümden oluşur?",
     options: ["3", "2", "4", "7"],
     answer: "3",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 251,
-    question: "Dante'nin İlahi Komedya'sında ona rehberlik eden şair kimdir?",
-    options: ["Vergilius", "Homeros", "Ovidius", "Horatius"],
-    answer: "Vergilius",
     difficulty: "medium",
     points: 20
   },
@@ -2090,7 +1562,7 @@ const dunyaEdebiyati1 = [
   {
     id: 288,
     question: "Leo Tolstoy'un 'Anna Karenina' romanı hangi cümleyle başlar?",
-    options: ["'Bütün mutlu aileler birbirine benzer; mutsuz her aile kendi tarzında mutsuzdur.'", "'Çok uzun zaman önce...'", "'Çağın en iyisi, çağın en kötüsüydü.'", "'Varlıklı bir bekar erkeğin iyi bir servete ihtiyacı vardır.'"],
+    options: ["'Bütün mutlu aileler birbirine benzer; mutsuz her aile kendi tarzında mutsuzdur.'","'Zamanların en iyisiydi, zamanların en kötüsüydü.'","'Bugün annem öldü. Belki de dün, bilmiyorum.'","'Bana İsmail deyin.'"],
     answer: "'Bütün mutlu aileler birbirine benzer; mutsuz her aile kendi tarzında mutsuzdur.'",
     difficulty: "medium",
     points: 20
@@ -2191,55 +1663,27 @@ const dunyaEdebiyati1 = [
     difficulty: "medium",
     points: 20
   },
-  { id: 301, question: "William Shakespeare'in en ünlü trajedisi hangisidir?", options: ["Hamlet", "Macbeth", "Othello", "Kral Lear"], answer: "Hamlet", difficulty: "easy", points: 10 },
   { id: 302, question: "Leo Tolstoy'un Napolyon savaşları dönemini anlatan dev romanı nedir?", options: ["Savaş ve Barış", "Anna Karenina", "Diriliş", "İvan İlyiç'in Ölümü"], answer: "Savaş ve Barış", difficulty: "easy", points: 10 },
-  { id: 303, question: "'Don Kişot' adlı eserin yazarı kimdir?", options: ["Miguel de Cervantes", "Lope de Vega", "Francisco de Quevedo", "Garcia Lorca"], answer: "Miguel de Cervantes", difficulty: "easy", points: 10 },
-  { id: 304, question: "Franz Kafka'nın böceğe dönüşen kahramanını anlattığı eseri hangisidir?", options: ["Dönüşüm", "Dava", "Şato", "Amerika"], answer: "Dönüşüm", difficulty: "easy", points: 10 },
   { id: 305, question: "Victor Hugo'nun Notre Dame Katedrali'ni konu alan eseri hangisidir?", options: ["Notre-Dame'ın Kamburu", "Sefiller", "Doksan Üç", "Güldürücü Adam"], answer: "Notre-Dame'ın Kamburu", difficulty: "easy", points: 10 },
   { id: 306, question: "Homeros'a atfedilen Truva Savaşı'nı anlatan destan nedir?", options: ["İlyada", "Odysseia", "Eneidos", "Argonautika"], answer: "İlyada", difficulty: "easy", points: 10 },
-  { id: 307, question: "George Orwell'in distopik 'Büyük Birader' romanı nedir?", options: ["1984", "Hayvan Çiftliği", "Burma Günleri", "Katalunya'ya Saygı"], answer: "1984", difficulty: "easy", points: 10 },
-  { id: 308, question: "Fyodor Dostoyevski'nin bir cinayeti konu alan romanı hangisidir?", options: ["Suç ve Ceza", "Karamazov Kardeşler", "Budala", "Ecinniler"], answer: "Suç ve Ceza", difficulty: "easy", points: 10 },
-  { id: 309, question: "'Simyacı' adlı eserin yazarı kimdir?", options: ["Paulo Coelho", "Gabriel García Márquez", "Jorge Luis Borges", "Isabel Allende"], answer: "Paulo Coelho", difficulty: "easy", points: 10 },
-  { id: 310, question: "Gabriel García Márquez'in büyülü gerçekçilik akımındaki başyapıtı nedir?", options: ["Yüzyıllık Yalnızlık", "Kolera Günlerinde Aşk", "Ekim Günlüğü", "Patriyarkanın Sonbaharı"], answer: "Yüzyıllık Yalnızlık", difficulty: "easy", points: 10 },
   { id: 311, question: "Dante Alighieri'nin ahiret seyahatini anlatan eseri nedir?", options: ["İlahi Komedya", "Yeni Hayat", "Şölen", "Monarşi"], answer: "İlahi Komedya", difficulty: "easy", points: 10 },
   { id: 312, question: "Homeros'a atfedilen Odysseus'un macerasını anlatan destan nedir?", options: ["Odysseia", "İlyada", "Eneidos", "Theogonia"], answer: "Odysseia", difficulty: "easy", points: 10 },
   { id: 313, question: "Albert Camus'un absürd felsefesini yansıtan başyapıtı hangisidir?", options: ["Yabancı", "Veba", "Düşüş", "Başkaldıran İnsan"], answer: "Yabancı", difficulty: "easy", points: 10 },
-  { id: 314, question: "Gustave Flaubert'in Fransız taşra burjuvazisini eleştirdiği romanı nedir?", options: ["Madame Bovary", "Duygusal Eğitim", "Salammbô", "Bouvard ve Pécuchet"], answer: "Madame Bovary", difficulty: "easy", points: 10 },
   { id: 315, question: "Nobel edebiyat ödülü alan ilk Latin Amerikalı yazar kimdir?", options: ["Gabriela Mistral", "Pablo Neruda", "Gabriel García Márquez", "Octavio Paz"], answer: "Gabriela Mistral", difficulty: "easy", points: 10 },
-  { id: 316, question: "Tolstoy'un Anna'nın trajik hikâyesini anlattığı romanı nedir?", options: ["Anna Karenina", "Savaş ve Barış", "Diriliş", "Delikanlılık"], answer: "Anna Karenina", difficulty: "easy", points: 10 },
   { id: 317, question: "'Gurur ve Önyargı'nın yazarı kimdir?", options: ["Jane Austen", "Charlotte Brontë", "George Eliot", "Mary Shelley"], answer: "Jane Austen", difficulty: "easy", points: 10 },
   { id: 318, question: "Antik Yunan trajedisinin üç büyük ustası kimlerdir?", options: ["Aiskhylos, Sophokles ve Euripides", "Homeros, Hesiodos ve Pindaros", "Aristofanes, Menandros ve Epiktetos", "Platon, Aristoteles ve Sokrates"], answer: "Aiskhylos, Sophokles ve Euripides", difficulty: "easy", points: 10 },
   { id: 319, question: "Rus edebiyatının kurucusu sayılan şair kimdir?", options: ["Aleksandr Puşkin", "Leo Tolstoy", "Dostoyevski", "Çehov"], answer: "Aleksandr Puşkin", difficulty: "easy", points: 10 },
-  { id: 320, question: "Franz Kafka bürokrasiyi ve yabancılaşmayı hangi eserinde işler?", options: ["Şato", "Dava", "Amerika", "Dönüşüm"], answer: "Şato", difficulty: "easy", points: 10 },
   { id: 321, question: "Kısa öykü türünün ustası sayılan Rus yazar kimdir?", options: ["Anton Çehov", "Tolstoy", "Dostoyevski", "Gorki"], answer: "Anton Çehov", difficulty: "easy", points: 10 },
-  { id: 322, question: "'Sefiller' romanının yazarı kimdir?", options: ["Victor Hugo", "Honoré de Balzac", "Émile Zola", "Alexandre Dumas"], answer: "Victor Hugo", difficulty: "easy", points: 10 },
-  { id: 323, question: "Amerikan edebiyatında 'Moby Dick' adlı romanı kim yazmıştır?", options: ["Herman Melville", "Mark Twain", "Nathaniel Hawthorne", "Edgar Allan Poe"], answer: "Herman Melville", difficulty: "easy", points: 10 },
   { id: 324, question: "George Orwell'in hayvan alegorisi romanı hangisidir?", options: ["Hayvan Çiftliği", "1984", "Katalonya'ya Saygı", "Burmalı Günler"], answer: "Hayvan Çiftliği", difficulty: "easy", points: 10 },
   { id: 325, question: "García Márquez hangi edebiyat akımıyla özdeşleşmiştir?", options: ["Büyülü gerçekçilik", "Gerçekçilik", "Sürrealizm", "Modernizm"], answer: "Büyülü gerçekçilik", difficulty: "easy", points: 10 },
-  { id: 326, question: "İngiliz gotik romanın öncü eseri 'Frankenstein'ın yazarı kimdir?", options: ["Mary Shelley", "Bram Stoker", "Ann Radcliffe", "Horace Walpole"], answer: "Mary Shelley", difficulty: "easy", points: 10 },
-  { id: 327, question: "F. Scott Fitzgerald'ın Amerikan rüyasını eleştirdiği romanı nedir?", options: ["Muhteşem Gatsby", "Cennet Bu Taraf", "Gece Yumuşakken", "Çöküş"], answer: "Muhteşem Gatsby", difficulty: "easy", points: 10 },
-  { id: 328, question: "Marcel Proust'un devasa anı roman serisi hangi adı taşır?", options: ["Kayıp Zamanın İzinde", "Swann'ların Tarafı", "Sodom ve Gomorra", "Tutsak"], answer: "Kayıp Zamanın İzinde", difficulty: "easy", points: 10 },
-  { id: 329, question: "Goethe'nin büyük Alman destanı nedir?", options: ["Faust", "Genç Werther'in Acıları", "Wilhelm Meister", "İpigenie"], answer: "Faust", difficulty: "easy", points: 10 },
   { id: 330, question: "Arjantin edebiyatının labirentler ustası kimdir?", options: ["Jorge Luis Borges", "Julio Cortázar", "Ernesto Sábato", "Manuel Puig"], answer: "Jorge Luis Borges", difficulty: "easy", points: 10 },
   { id: 331, question: "İngiliz modernist romancı Virginia Woolf'un 'Mrs. Dalloway'i hangi teknikle yazdı?", options: ["Bilinç akışı (stream of consciousness)", "Geriye dönüş anlatım", "Paralel anlatı", "Güvenilmez anlatıcı"], answer: "Bilinç akışı (stream of consciousness)", difficulty: "easy", points: 10 },
-  { id: 332, question: "Japonya'nın en ünlü çağdaş romancısı kimdir?", options: ["Haruki Murakami", "Yasunari Kawabata", "Yukio Mishima", "Kenzaburō Ōe"], answer: "Haruki Murakami", difficulty: "easy", points: 10 },
   { id: 333, question: "Virgil'in Romalı kimliğini anlattığı destanı nedir?", options: ["Eneidos", "Georgika", "Eklogae", "Bukolika"], answer: "Eneidos", difficulty: "easy", points: 10 },
-  { id: 334, question: "Samuel Beckett'ın en ünlü tiyatro eserinin adı nedir?", options: ["Godot'yu Beklerken", "Oyun Sonu", "Mutlu Günler", "Nefes"], answer: "Godot'yu Beklerken", difficulty: "easy", points: 10 },
   { id: 335, question: "İngiliz edebiyatında 'Canterbury Hikayeleri'ni kim yazmıştır?", options: ["Geoffrey Chaucer", "William Langland", "John Gower", "Thomas Malory"], answer: "Geoffrey Chaucer", difficulty: "easy", points: 10 },
-  { id: 336, question: "İspanyol dili şairi Pablo Neruda hangi ülkedendir?", options: ["Şili", "Arjantin", "İspanya", "Meksika"], answer: "Şili", difficulty: "easy", points: 10 },
-  { id: 337, question: "Dostoyevski'nin büyük üçlemesinin son romanı nedir?", options: ["Karamazov Kardeşler", "Suç ve Ceza", "Budala", "Ecinniler"], answer: "Karamazov Kardeşler", difficulty: "easy", points: 10 },
-  { id: 338, question: "İtalyan Umberto Eco'nun ortaçağ gizemini konu alan romanı nedir?", options: ["Gülün Adı", "Foucault Sarkacı", "Baudolino", "Prag Mezarlığı"], answer: "Gülün Adı", difficulty: "easy", points: 10 },
-  { id: 339, question: "John Steinbeck'in Büyük Buhran dönemini anlattığı ünlü romanı nedir?", options: ["Gazap Üzümleri", "Fareler ve İnsanlar", "Cennet Doğusu", "Huzurlu Koy"], answer: "Gazap Üzümleri", difficulty: "easy", points: 10 },
-  { id: 340, question: "Giovanni Boccaccio'nun kara ölüm döneminde anlatılan hikâyeler olarak yazdığı eseri nedir?", options: ["Decameron", "Filostrato", "Teseide", "Corbaccio"], answer: "Decameron", difficulty: "easy", points: 10 },
   { id: 341, question: "John Steinbeck'in en kısa ve en ünlü romanı nedir?", options: ["Fareler ve İnsanlar", "Gazap Üzümleri", "Cennet Doğusu", "Doğu Vadisi"], answer: "Fareler ve İnsanlar", difficulty: "easy", points: 10 },
-  { id: 342, question: "Boris Pasternak'ın Rus Devrimini anlattığı Nobel ödüllü romanı nedir?", options: ["Doktor Jivago", "Güvenli Geçiş", "Sibirya Teyze", "Kuşatılmış Şehir"], answer: "Doktor Jivago", difficulty: "easy", points: 10 },
   { id: 343, question: "İlk modern roman olarak kabul edilen Japonca eser nedir?", options: ["Genji Monogatari", "Pillow Book", "Heike Monogatari", "Tales of Ise"], answer: "Genji Monogatari", difficulty: "easy", points: 10 },
-  { id: 344, question: "Aldous Huxley'in distopya romanı nedir?", options: ["Güzel Yeni Dünya", "Karşı Nokta", "Kor Akşam", "Adaya Gelince"], answer: "Güzel Yeni Dünya", difficulty: "easy", points: 10 },
-  { id: 346, question: "Nobel ödüllü Toni Morrison'ın hangi ülkenin yazarıdır?", options: ["Amerika Birleşik Devletleri", "Jamaika", "Nijerya", "Güney Afrika"], answer: "Amerika Birleşik Devletleri", difficulty: "easy", points: 10 },
+  { id: 346, question: "Nobel ödüllü Toni Morrison hangi ülkenin yazarıdır?", options: ["Amerika Birleşik Devletleri", "Jamaika", "Nijerya", "Güney Afrika"], answer: "Amerika Birleşik Devletleri", difficulty: "easy", points: 10 },
   { id: 347, question: "Haruki Murakami'nin aşk ve kayıp temalı romanı nedir?", options: ["Norveç Ormanı", "Sputnik Sevgilim", "Kafka Sahilde", "1Q84"], answer: "Norveç Ormanı", difficulty: "easy", points: 10 },
-  { id: 348, question: "Birinci Dünya Savaşı'nı anlatan Remarque'ın ünlü romanı nedir?", options: ["Batı Cephesinde Yeni Bir Şey Yok", "Üç Yoldaş", "Sevdim Seni Sevdim", "Sığınak"], answer: "Batı Cephesinde Yeni Bir Şey Yok", difficulty: "easy", points: 10 },
-  { id: 349, question: "T.S. Eliot'ın modernist şiirinin başyapıtı nedir?", options: ["The Waste Land", "The Love Song of J. Alfred Prufrock", "Four Quartets", "Ash Wednesday"], answer: "The Waste Land", difficulty: "easy", points: 10 },
-  { id: 350, question: "Alman edebiyatının büyük ismi Thomas Mann'ın en ünlü ailе romanı nedir?", options: ["Buddenbrooks", "Sihirli Dağ", "Ölüm Venedik'te", "Doktor Faustus"], answer: "Buddenbrooks", difficulty: "easy", points: 10 },
   { id: 351, question: "Hindistan'dan Nobel ödülü alan ilk yazar kimdir?", options: ["Rabindranath Tagore", "R.K. Narayan", "Arundhati Roy", "Salman Rushdie"], answer: "Rabindranath Tagore", difficulty: "easy", points: 10 },
   { id: 352, question: "'Uçurtma Avcısı' adlı romanın yazarı kimdir?", options: ["Khaled Hosseini", "Orhan Pamuk", "Elif Şafak", "Paulo Coelho"], answer: "Khaled Hosseini", difficulty: "easy", points: 10 },
   { id: 353, question: "Alice Harikalar Diyarında'nın yazarı kimdir?", options: ["Lewis Carroll", "J.M. Barrie", "A.A. Milne", "Kenneth Grahame"], answer: "Lewis Carroll", difficulty: "easy", points: 10 },
@@ -2247,12 +1691,8 @@ const dunyaEdebiyati1 = [
   { id: 355, question: "Japonya'nın ilk Nobel edebiyat ödülünü alan yazarı kimdir?", options: ["Yasunari Kawabata", "Yukio Mishima", "Kenzaburō Ōe", "Haruki Murakami"], answer: "Yasunari Kawabata", difficulty: "easy", points: 10 },
   { id: 356, question: "Nobel ödüllü Güney Afrikalı yazar J.M. Coetzee'nin en bilinen romanı nedir?", options: ["Düşüş (Disgrace)", "Barbarlara Beklerken", "Çocukluk", "Elizabeth Costello"], answer: "Düşüş (Disgrace)", difficulty: "easy", points: 10 },
   { id: 357, question: "Mısır'dan Nobel ödülü alan Naguib Mahfouz hangi şehirde geçen romanlarıyla ünlüdür?", options: ["Kahire", "İskenderiye", "Luxor", "Asvan"], answer: "Kahire", difficulty: "easy", points: 10 },
-  { id: 358, question: "Nobel ödüllü Perulu yazar Mario Vargas Llosa hangi ülkedendir?", options: ["Peru", "Kolombiya", "Arjantin", "Brezilya"], answer: "Peru", difficulty: "easy", points: 10 },
-  { id: 359, question: "Milan Kundera varoluşçu temasını işlediği Çek romanında neyi anlatır?", options: ["Varlığın Dayanılmaz Hafifliği ile Çekoslovak gençlerin özgürlük arayışını", "Komünist Çekya'da bir askerin hikâyesini", "Rus işgalinin korkunçluğunu", "Prag tarihini"], answer: "Varlığın Dayanılmaz Hafifliği ile Çekoslovak gençlerin özgürlük arayışını", difficulty: "easy", points: 10 },
   { id: 360, question: "İngiliz romantik şairi Lord Byron hangi dönemde yaşamıştır?", options: ["19. yüzyıl başı", "18. yüzyıl sonu", "17. yüzyıl", "20. yüzyıl başı"], answer: "19. yüzyıl başı", difficulty: "easy", points: 10 },
-  { id: 361, question: "Norveçli Henrik İbsen'in ataerkil toplumu eleştirdiği tiyatro eseri nedir?", options: ["Bebek Evi", "Yaban Ördeği", "Hedda Gabler", "Peer Gynt"], answer: "Bebek Evi", difficulty: "easy", points: 10 },
   { id: 362, question: "Şair Federico García Lorca hangi ülkede doğmuştur?", options: ["İspanya", "Arjantin", "Meksika", "Küba"], answer: "İspanya", difficulty: "easy", points: 10 },
-  { id: 363, question: "Nobel ödüllü Çinli yazar Mo Yan hangi ülkedendir?", options: ["Çin", "Tayvan", "Japonya", "Güney Kore"], answer: "Çin", difficulty: "easy", points: 10 },
   { id: 364, question: "J.D. Salinger'ın ergenlik dramını anlatan ünlü romanı nedir?", options: ["Çavdar Tarlasında Çocuklar", "Nine Stories", "Franny ve Zooey", "Raise High the Roof Beam"], answer: "Çavdar Tarlasında Çocuklar", difficulty: "easy", points: 10 },
   { id: 365, question: "Çin'in en büyük klasik romanı olan 18. yüzyıl eseri nedir?", options: ["Kırmızı Oda Rüyası", "Üç Krallık", "Su Kenarı", "Batıya Yolculuk"], answer: "Kırmızı Oda Rüyası", difficulty: "easy", points: 10 },
   { id: 366, question: "Rus Devrimini ve Stalin dönemini anlatan Bulgakov'un romanı nedir?", options: ["Usta ve Margarita", "Beyaz Muhafız", "Köpek Kalbi", "Sıkıntı"], answer: "Usta ve Margarita", difficulty: "easy", points: 10 },
@@ -2263,19 +1703,13 @@ const dunyaEdebiyati1 = [
   { id: 371, question: "T.S. Eliot'ın 'The Waste Land' şiirinin yayımlandığı yıl hangisidir?", options: ["1922", "1915", "1930", "1945"], answer: "1922", difficulty: "medium", points: 20 },
   { id: 372, question: "Samuel Beckett'ın 'Godot'yu Beklerken' eserinde iki ana karakter kimlerdir?", options: ["Vladimir ve Estragon", "Pozzo ve Lucky", "Boy ve Godot", "Winnie ve Willie"], answer: "Vladimir ve Estragon", difficulty: "medium", points: 20 },
   { id: 373, question: "Japonya'da 'I-novel' (shi-shōsetsu) nedir?", options: ["Yazarın kendi deneyimlerini yarı oto-biyografik biçimde yazdığı roman türü", "Birinci şahıs macera romanı", "Saray romanı geleneği", "Tarihi roman türü"], answer: "Yazarın kendi deneyimlerini yarı oto-biyografik biçimde yazdığı roman türü", difficulty: "medium", points: 20 },
-  { id: 374, question: "Nobel ödüllü Toni Morrison'ın Amerikalı köleliği anlattığı romanı nedir?", options: ["Sevilen (Beloved)", "En Mavi Göz", "Sula", "Song of Solomon"], answer: "Sevilen (Beloved)", difficulty: "medium", points: 20 },
   { id: 375, question: "Stendhal'ın Fransız gerçekçiliğinin öncü eseri sayılan romanı nedir?", options: ["Kırmızı ve Siyah", "Parma Manastırı", "Lucien Leuwen", "Armance"], answer: "Kırmızı ve Siyah", difficulty: "medium", points: 20 },
-  { id: 376, question: "Günter Grass'ın İkinci Dünya Savaşı Almanya'sını anlattığı başyapıtı nedir?", options: ["Teneke Trampet", "Kedi ve Fare", "Köpek Yılları", "Flounder"], answer: "Teneke Trampet", difficulty: "medium", points: 20 },
-  { id: 377, question: "Salman Rushdie'nin tartışmalı romanı nedir?", options: ["Şeytan Ayetleri", "Gecenin Çocukları", "Doğu-Batı", "Utanç"], answer: "Şeytan Ayetleri", difficulty: "medium", points: 20 },
-  { id: 378, question: "Brecht'in 'yabancılaştırma etkisi' (Verfremdungseffekt) tiyatroda ne anlama gelir?", options: ["Seyircinin eleştirel düşünmesini sağlamak için duygusal özdeşimi engellemek", "Sahnede gerçekçilik yaratmak", "Tarihi doğru aktarmak", "Karakterlerin iç dünyasını göstermek"], answer: "Seyircinin eleştirel düşünmesini sağlamak için duygusal özdeşimi engellemek", difficulty: "medium", points: 20 },
   { id: 379, question: "Danimarkalı yazar Hans Christian Andersen hangi türde tanınır?", options: ["Peri masalları", "Kısa öykü", "Roman", "Destan"], answer: "Peri masalları", difficulty: "medium", points: 20 },
   { id: 380, question: "Hermann Hesse'nin Doğu felsefesini Batı kültürüyle sentezlediği romanı nedir?", options: ["Siddhartha", "Stepenwolf", "Demian", "Narsis ve Goldmund"], answer: "Siddhartha", difficulty: "medium", points: 20 },
   { id: 381, question: "Japonya'da haiku şiirini zirveye taşıyan şair kimdir?", options: ["Matsuo Bashō", "Yosa Buson", "Kobayashi Issa", "Masaoka Shiki"], answer: "Matsuo Bashō", difficulty: "medium", points: 20 },
   { id: 382, question: "Patrick Süskind'in 18. yüzyıl Fransası'nda geçen romanı nedir?", options: ["Koku", "Güvercin", "Kontrbas", "Mürebiyenin Kuyusu"], answer: "Koku", difficulty: "medium", points: 20 },
   { id: 383, question: "İsrailli Nobel ödüllü yazar Shmuel Agnon hangi dilde yazmıştır?", options: ["İbranice", "Yidiş", "Almanca", "İngilizce"], answer: "İbranice", difficulty: "medium", points: 20 },
   { id: 384, question: "Nobel ödüllü Macar yazar Imre Kertész'in Holokost deneyimini anlattığı eseri nedir?", options: ["Kadersizlik", "Fiyasko", "Galya Günlüğü", "Tasfiye"], answer: "Kadersizlik", difficulty: "medium", points: 20 },
-  { id: 385, question: "Mısır'dan Nobel ödülü alan Naguib Mahfouz'un Kahire'yi anlattığı üçlemesi hangi adı taşır?", options: ["Kahire Üçlemesi", "Mısır Destanı", "Nil Üçlemesi", "Piramitler Destanı"], answer: "Kahire Üçlemesi", difficulty: "medium", points: 20 },
-  { id: 386, question: "Varoluşçu Fransız düşünür ve romancı Jean-Paul Sartre'ın en ünlü oyunu nedir?", options: ["Kapalı Kapılar", "Sinekler", "Kirli Eller", "Mahkûmların Diyalogu"], answer: "Kapalı Kapılar", difficulty: "medium", points: 20 },
   { id: 387, question: "Nikolay Gogol'ün Rus bürokrasisini hicvettiği tiyatro eseri nedir?", options: ["Müfettiş", "Ölü Canlar", "Burnu", "Palto"], answer: "Müfettiş", difficulty: "medium", points: 20 },
   { id: 388, question: "İran edebiyatının büyük şairi Ömer Hayyam hangi şiir biçimini kullanmıştır?", options: ["Rubai (dörtlük)", "Kaside", "Mesnevi", "Gazel"], answer: "Rubai (dörtlük)", difficulty: "medium", points: 20 },
   { id: 389, question: "Çek yazar Jaroslav Hašek'in birinci dünya savaşını hicveden romanı nedir?", options: ["Cesur Asker Şveyk", "Ateşin Altında", "Karanlık Dünya", "Savaş Komedi"], answer: "Cesur Asker Şveyk", difficulty: "medium", points: 20 },
@@ -2284,13 +1718,12 @@ const dunyaEdebiyati1 = [
   { id: 392, question: "Nobel ödüllü İtalyan şair Salvatore Quasimodo hangi şiir akımıyla özdeşleşir?", options: ["Hermetizm", "Fütürizm", "Gerçekçilik", "Sembolizm"], answer: "Hermetizm", difficulty: "medium", points: 20 },
   { id: 393, question: "Avusturyalı Stefan Zweig'ın otobiyografik eseri nedir?", options: ["Dünün Dünyası", "Bir Kadının Yaşamından 24 Saat", "Satranç", "Amok Koşucusu"], answer: "Dünün Dünyası", difficulty: "medium", points: 20 },
   { id: 394, question: "Yeni Zelanda edebiyatının önemli kısa öykü yazarı kimdir?", options: ["Katherine Mansfield", "Janet Frame", "Keri Hulme", "Maurice Shadbolt"], answer: "Katherine Mansfield", difficulty: "medium", points: 20 },
-  { id: 395, question: "Polonya'nın Nobel ödüllü yazar Stanisław Lem'in en ünlü bilim kurgu romanı nedir?", options: ["Solaris", "Fiasco", "His Master's Voice", "Cyberiad"], answer: "Solaris", difficulty: "medium", points: 20 },
+  { id: 395, question: "Polonyalı yazar Stanisław Lem'in en ünlü bilim kurgu romanı nedir?", options: ["Solaris", "Fiasco", "His Master's Voice", "Cyberiad"], answer: "Solaris", difficulty: "medium", points: 20 },
   { id: 396, question: "Rus şair Anna Ahmatova'nın Stalin dönemi acılarını anlattığı şiir döngüsü nedir?", options: ["Rekviyem", "Anno Domini", "Rozetler", "Akşam"], answer: "Rekviyem", difficulty: "medium", points: 20 },
   { id: 397, question: "Nobel ödüllü Meksikalı şair Octavio Paz'ın Meksika kimliğini incelediği deneme eseri nedir?", options: ["Yalnızlığın Labirenti", "Güneş Taşı", "Blanco", "Şiir ve Tarih"], answer: "Yalnızlığın Labirenti", difficulty: "medium", points: 20 },
   { id: 398, question: "Güney Koreli Nobel ödüllü yazar Han Kang'ın kanibalizm ve şiddeti işlediği romanı nedir?", options: ["Vejetaryen", "İnsani Eylemler", "Beyaz Kitap", "Dek Gidiyorum"], answer: "Vejetaryen", difficulty: "medium", points: 20 },
   { id: 399, question: "İngiliz edebiyatında 'Prelude' şiirinin yazarı kimdir?", options: ["William Wordsworth", "Samuel Taylor Coleridge", "John Keats", "Percy Bysshe Shelley"], answer: "William Wordsworth", difficulty: "medium", points: 20 },
-  { id: 400, question: "İngiliz postkolonyal edebiyatın önemli isimlerinden Salman Rushdie'nin hangi ülkenin bağımsızlığını anlatan romanı Nobel'e yaklaştırdı?", options: ["Gecenin Çocukları (Hindistan)", "Şeytan Ayetleri", "Doğu-Batı", "Utanç"], answer: "Gecenin Çocukları (Hindistan)", difficulty: "medium", points: 20 },
-  { id: 401, question: "Nobel ödüllü Türk-Avusturyalı yazar Elias Canetti'nin toplumsal psikolojiyi incelediği başyapıtı nedir?", options: ["Kitleler ve İktidar", "Körleşme", "Başkalaşmanın Bitimliliği", "Teslis"], answer: "Kitleler ve İktidar", difficulty: "medium", points: 20 },
+  { id: 401, question: "Bulgaristan doğumlu Nobel ödüllü yazar Elias Canetti'nin toplumsal psikolojiyi incelediği başyapıtı nedir?", options: ["Kitleler ve İktidar", "Körleşme", "Başkalaşmanın Bitimliliği", "Teslis"], answer: "Kitleler ve İktidar", difficulty: "medium", points: 20 },
   { id: 402, question: "Finlandiyalı Tove Jansson hangi çocuk edebiyatı serisiyle tanınmıştır?", options: ["Moomin (Mumin) serisi", "Pippi serisi", "Winnie the Pooh serisi", "Narnia serisi"], answer: "Moomin (Mumin) serisi", difficulty: "medium", points: 20 },
   { id: 403, question: "Perulu Mario Vargas Llosa'nın otoriter sistemi ve orduyu eleştirdiği romanı nedir?", options: ["Pantaleón ve Ziyaretçiler", "Şehir ve Köpekler", "Yeşil Ev", "Teyze Julia ve Kalemşor"], answer: "Pantaleón ve Ziyaretçiler", difficulty: "medium", points: 20 },
   { id: 404, question: "Suriyeli şair Adonis hangi dilde yazar?", options: ["Arapça", "Farsça", "Türkçe", "Fransızca"], answer: "Arapça", difficulty: "medium", points: 20 },
@@ -2306,23 +1739,23 @@ const dunyaEdebiyati1 = [
   { id: 414, question: "Nobel ödüllü Avusturyalı yazar Peter Handke hangi tartışmasıyla öne çıkmıştır?", options: ["Sırbistan'a sempatiyle yaklaşması", "Almanya dil politikası", "Feminist karşıtlığı", "Rusya sempatisi"], answer: "Sırbistan'a sempatiyle yaklaşması", difficulty: "medium", points: 20 },
   { id: 415, question: "Rus Sembolizm akımının önemli temsilcisi Alexander Blok hangi şiiriyle tanınır?", options: ["On İkiler", "Çirkin Kadın", "Tanrıça", "Skifler"], answer: "On İkiler", difficulty: "medium", points: 20 },
   { id: 416, question: "Nobel ödüllü İspanyol yazar Juan Ramón Jiménez'in hangi eseri en ünlüsüdür?", options: ["Platero ve Ben", "Ağlayan Kaya", "Mavi Labirent", "Sonsuz Yolculuk"], answer: "Platero ve Ben", difficulty: "medium", points: 20 },
-  { id: 417, question: "İsveçli Nobel ödüllü yazar Sigrid Undset'in ortaçağ üçlemesi nedir?", options: ["Kristin Lavransdatter", "Olav Audunssøn", "Mutlu Çağlar", "Nehir Akıyor"], answer: "Kristin Lavransdatter", difficulty: "medium", points: 20 },
+  { id: 417, question: "Norveçli Nobel ödüllü yazar Sigrid Undset'in ortaçağ üçlemesi nedir?", options: ["Kristin Lavransdatter", "Olav Audunssøn", "Mutlu Çağlar", "Nehir Akıyor"], answer: "Kristin Lavransdatter", difficulty: "medium", points: 20 },
   { id: 418, question: "Nobel ödüllü Çin'li yazar Mo Yan'ın Çin taşrasını anlattığı romanı nedir?", options: ["Kırmızı Darı Tarlası", "Kurbağa", "Yarım Yüzyılın Kanı", "At Yaygısı"], answer: "Kırmızı Darı Tarlası", difficulty: "medium", points: 20 },
   { id: 419, question: "Avrupalı sürrealizm şiirinin öncüsü André Breton kaç yılında Sürrealizm Manifestosu'nu yayımladı?", options: ["1924", "1915", "1930", "1919"], answer: "1924", difficulty: "medium", points: 20 },
   { id: 420, question: "Polonya'nın büyük roman ustası Bruno Schulz'un labirent ülkesini anlattığı eseri nedir?", options: ["Tarçın Dükkânları", "Kum Saati Altında Sanatoryum", "Cumartesi", "Çoban"], answer: "Tarçın Dükkânları", difficulty: "medium", points: 20 },
   { id: 421, question: "Nobel ödüllü Heinrich Böll İkinci Dünya Savaşı sonrası Almanya'yı hangi eserde eleştirir?", options: ["Katharina Blum'un Onurunun Yitirilmesi", "Bilardo Saat Dokuzda", "Bonn Yazıları", "Palyaço'nun Görüşleri"], answer: "Katharina Blum'un Onurunun Yitirilmesi", difficulty: "medium", points: 20 },
   { id: 422, question: "Amerikalı Henry James'in eserlerinde öne çıkan gerilim nedir?", options: ["Amerikan masumiyeti ile Avrupalı sofistike kültür gerilimi", "Siyah-beyaz eşitsizliği", "Doğu-Batı felsefesi çatışması", "Kapitalizm-sosyalizm çatışması"], answer: "Amerikan masumiyeti ile Avrupalı sofistike kültür gerilimi", difficulty: "medium", points: 20 },
-  { id: 423, question: "Nobel ödüllü Türk-İsviçreli Elias Canetti hangi şehirde doğmuştur?", options: ["Ruse (Bulgaristan)", "Viyana", "Zürih", "İstanbul"], answer: "Ruse (Bulgaristan)", difficulty: "medium", points: 20 },
+  { id: 423, question: "Nobel ödüllü yazar Elias Canetti hangi şehirde doğmuştur?", options: ["Ruse (Bulgaristan)", "Viyana", "Zürih", "İstanbul"], answer: "Ruse (Bulgaristan)", difficulty: "medium", points: 20 },
   { id: 424, question: "Fransız Yeni Roman (Nouveau Roman) akımı hangi dönemde ortaya çıkmıştır?", options: ["1950'ler", "1920'ler", "1970'ler", "1940'lar"], answer: "1950'ler", difficulty: "medium", points: 20 },
   { id: 425, question: "Çek yazar Milan Kundera Fransız vatandaşlığına neden geçmiştir?", options: ["Sovyet işgali sonrası sürgün", "Seyahat özgürlüğü", "Fransız edebiyatı etkisi", "Evlilik nedeniyle"], answer: "Sovyet işgali sonrası sürgün", difficulty: "medium", points: 20 },
   { id: 426, question: "Japonya'nın Genji Monogatari'yi kim yazmıştır?", options: ["Murasaki Shikibu", "Sei Shōnagon", "Izumi Shikibu", "Lady Nijō"], answer: "Murasaki Shikibu", difficulty: "medium", points: 20 },
   { id: 427, question: "Aimé Césaire'in kurucusu olduğu 'Négritude' akımı nedir?", options: ["Fransızca konuşan Siyah entelektüellerin sömürgeciliğe karşı kültürel direnişi", "Afrika sözlü geleneği", "Fransız Sürrealizm geleneği", "Karibyalı tarihi roman akımı"], answer: "Fransızca konuşan Siyah entelektüellerin sömürgeciliğe karşı kültürel direnişi", difficulty: "medium", points: 20 },
-  { id: 428, question: "Rus şairi Anna Ahmatova Stalin döneminin hangi trajedisini yaşamıştır?", options: ["Oğlunun tutuklanması ve kendi eserlerinin yasaklanması", "Sürgüne gönderilmesi", "Kocasının idam edilmesi", "Hepsi"], answer: "Hepsi", difficulty: "medium", points: 20 },
+  { id: 428, question: "Rus şair Anna Ahmatova Stalin döneminde hangi trajediyi yaşamıştır?", options: ["Oğlunun tutuklanması ve eserlerinin yasaklanması","Kürek mahkûmu olarak Sibirya'ya gönderilmesi","Fransa'ya sınır dışı edilmesi","Nobel Ödülü'nün geri alınması"], answer: "Oğlunun tutuklanması ve eserlerinin yasaklanması", difficulty: "medium", points: 20 },
   { id: 429, question: "Alman Nobel ödüllü Günter Grass 'Teneke Trampet' ile Almanya tarihinin hangi dönemini anlatır?", options: ["Nazizm, İkinci Dünya Savaşı ve sonrası", "Bismarck dönemi", "Weimar Cumhuriyeti", "Soğuk Savaş dönemi"], answer: "Nazizm, İkinci Dünya Savaşı ve sonrası", difficulty: "medium", points: 20 },
   { id: 430, question: "Nobel ödüllü Japonya'lı Kenzaburō Ōe hangi kişisel deneyimini roman malzemesi yapmıştır?", options: ["Engelli oğluyla yaşadığı deneyim", "Hiroshima travması", "Savaş sonrası sürgün", "Çevre felaketi"], answer: "Engelli oğluyla yaşadığı deneyim", difficulty: "medium", points: 20 },
   { id: 431, question: "'Çavdar Tarlasında Çocuklar' romanında Holden Caulfield neden okulu terk eder?", options: ["Sahtelik ve yetişkin dünyasına karşı duyduğu tiksintiyle", "Ailesiyle anlaşamaması yüzünden", "Arkadaşını kaybettiği için", "Akademik başarısızlık nedeniyle"], answer: "Sahtelik ve yetişkin dünyasına karşı duyduğu tiksintiyle", difficulty: "medium", points: 20 },
   { id: 432, question: "Faulkner'ın 'Ses ve Öfke' romanındaki anlatı yapısı neden alışılmadık kabul edilir?", options: ["Dört farklı anlatıcı bakış açısı ve doğrusal olmayan zaman yapısı", "Tek anlatıcı ama güvenilmez bakış açısı", "Hiç diyalog olmaması", "Herkes ölü anlatıcı"], answer: "Dört farklı anlatıcı bakış açısı ve doğrusal olmayan zaman yapısı", difficulty: "medium", points: 20 },
-  { id: 433, question: "İspanya Boom kuşağı Latin Amerika romancıları hangi ortak özelliği taşır?", options: ["Büyülü gerçekçilik, siyasi eleştiri ve anlatı yenilikçiliği", "Gerçekçilik ve toplumcu edebiyat", "Bireysel psikoloji ve çözülme", "Folklor ve sözlü gelenek"], answer: "Büyülü gerçekçilik, siyasi eleştiri ve anlatı yenilikçiliği", difficulty: "medium", points: 20 },
+  { id: 433, question: "Latin Amerika 'Boom' kuşağı romancıları hangi ortak özelliği taşır?", options: ["Büyülü gerçekçilik, siyasi eleştiri ve anlatı yenilikçiliği", "Gerçekçilik ve toplumcu edebiyat", "Bireysel psikoloji ve çözülme", "Folklor ve sözlü gelenek"], answer: "Büyülü gerçekçilik, siyasi eleştiri ve anlatı yenilikçiliği", difficulty: "medium", points: 20 },
   { id: 434, question: "Nabokov'un 'Lolita' romanı hangi dilde yazılmıştır?", options: ["İngilizce", "Rusça", "Fransızca", "Almanca"], answer: "İngilizce", difficulty: "medium", points: 20 },
   { id: 435, question: "Postkolonyal edebiyat teorisinin önemli metni kabul edilen Frantz Fanon'un eseri nedir?", options: ["Yeryüzünün Lanetlileri", "Siyah Deri Beyaz Maskeler", "Cezayir'de Sömürgecilik", "Marjinal İnsan"], answer: "Yeryüzünün Lanetlileri", difficulty: "hard", points: 30 },
   { id: 436, question: "Mikhail Bakhtin'in roman teorisinde 'diyalojizm' (dialogism) nedir?", options: ["Romanda birden fazla sesin ve bakış açısının birlikte var olması", "Diyalog yazma tekniği", "Yazar-karakter ilişkisi", "İntermetinsel anlam üretimi"], answer: "Romanda birden fazla sesin ve bakış açısının birlikte var olması", difficulty: "hard", points: 30 },
@@ -2347,7 +1780,6 @@ const dunyaEdebiyati1 = [
   { id: 455, question: "Nabokov'un 'Lolita' romanının özünde ne tür bir anlatı güvenilirliği sorunu yatar?", options: ["Pedofil ve güvenilmez anlatıcının kendi suçunu estetikleştirmesi", "Gerçek olayların aktarımı", "Bilinçdışı anlatım", "Toplumun ahlaki çöküşü"], answer: "Pedofil ve güvenilmez anlatıcının kendi suçunu estetikleştirmesi", difficulty: "hard", points: 30 },
   { id: 456, question: "Faulkner'in 'Ses ve Öfke'sinde 'idiot' Benjy'nin anlatı perspektifinin önemi nedir?", options: ["Doğrusal olmayan bilinçsiz bakış açısı zamanı parçalayarak anlamı sorgulatır", "Olayları kronolojik aktarır", "Nesnel gerçekliği yansıtır", "Tanrı sesi işlevi görür"], answer: "Doğrusal olmayan bilinçsiz bakış açısı zamanı parçalayarak anlamı sorgulatır", difficulty: "hard", points: 30 },
   { id: 457, question: "Baudelaire'in 'Les Fleurs du Mal' yayımlandığı yıl ve hukuki sonucu nedir?", options: ["1857; müstehcenlik suçlamasıyla dava", "1869; sansür", "1850; yasaklama", "1860; toplatma"], answer: "1857; müstehcenlik suçlamasıyla dava", difficulty: "hard", points: 30 },
-  { id: 458, question: "Cervantes'in Don Quixote'sinin edebiyat tarihindeki yeri nedir?", options: ["İlk modern roman; gerçeklik ve kurgu sorununu işler", "İlk romantik roman", "İlk sürgün edebiyatı", "İlk felsefi roman"], answer: "İlk modern roman; gerçeklik ve kurgu sorununu işler", difficulty: "hard", points: 30 },
   { id: 459, question: "Chimamanda Ngozi Adichie'nin 'Tek Hikâyenin Tehlikesi' vurgusu nedir?", options: ["Kültürlerin tek bir anlatıyla basitleştirilmesinin önyargı yarattığı", "Afrika sözlü geleneğinin önemi", "Çok dilli edebiyatın gerekliliği", "Sömürgeci yazarlara karşı çıkma"], answer: "Kültürlerin tek bir anlatıyla basitleştirilmesinin önyargı yarattığı", difficulty: "hard", points: 30 },
   { id: 460, question: "Chekhov'un 'Vişne Bahçesi' oyununda vişne bahçesi neyi simgeler?", options: ["Geçmekte olan eski Rus soyluluk düzeni ve nostaljik bağlılık", "Doğanın kutsallığı", "Ekonomik değer", "Sınıf mücadelesi"], answer: "Geçmekte olan eski Rus soyluluk düzeni ve nostaljik bağlılık", difficulty: "hard", points: 30 },
   { id: 461, question: "W.E.B. Du Bois'un 'çift bilinç' (double consciousness) kavramı edebiyat açısından ne ifade eder?", options: ["Siyah Amerikalının hem Afrikalı hem Amerikalı kimliğini taşımasının yarattığı gerilim", "İki kültür arasında yetişmek", "Kolektif ve bireysel kimlik çatışması", "Hybrid kimlik oluşumu"], answer: "Siyah Amerikalının hem Afrikalı hem Amerikalı kimliğini taşımasının yarattığı gerilim", difficulty: "hard", points: 30 },
@@ -2367,28 +1799,23 @@ const dunyaEdebiyati1 = [
   { id: 475, question: "Julio Cortázar'ın okuyucuyu aktif oyuna sokan romanı nedir?", options: ["Sıçan Oyunu (Rayuela)", "Vahşet Habercisi", "Final del juego", "Aktarma"], answer: "Sıçan Oyunu (Rayuela)", difficulty: "hard", points: 30 },
   { id: 476, question: "Cormac McCarthy'nin apokaliptik romanı nedir?", options: ["Yol (The Road)", "Meridian'ın Kanı", "Koşarken Atları Seviyorum", "No Country for Old Men"], answer: "Yol (The Road)", difficulty: "hard", points: 30 },
   { id: 477, question: "Elena Ferrante'nin kimliğini açıklamaması edebiyat açısından hangi soruyu gündeme getirir?", options: ["Yazarlık kimliğinin eserin okunmasını ve yorumlanmasını nasıl etkilediği", "İtalyan yasal haklar sorunu", "Kadın yazarlara yönelik baskı", "Ticari bir strateji"], answer: "Yazarlık kimliğinin eserin okunmasını ve yorumlanmasını nasıl etkilediği", difficulty: "hard", points: 30 },
-  { id: 478, question: "Patrick Süskind'in 'Koku' romanındaki anlatıcı kim ya da nedir?", options: ["Üçüncü şahıs ama kokuları son derece yoğun biçimde aktaran sinestezik bakış", "Parfümcü Jean-Baptiste'in kendisi", "Kurbanlardan biri", "Omnisyant tanrı sesi"], answer: "Üçüncü şahıs ama kokuları son derece yoğun biçimde aktaran sinestezik bakış", difficulty: "hard", points: 30 },
   { id: 479, question: "Beckett'ın en kısa oyunu 'Breath' ne kadar sürer ve ne gösterir?", options: ["Yaklaşık 35 saniye; çöp üzerinde insan sesinin doğum ve ölümünü temsil eder", "5 dakika; yalnız bir adam", "Bir saat; sessizlik", "Tek bir sözcük tekrar edilir"], answer: "Yaklaşık 35 saniye; çöp üzerinde insan sesinin doğum ve ölümünü temsil eder", difficulty: "hard", points: 30 },
   { id: 480, question: "Mikhail Bulgakov'un 'Usta ve Margarita' romanında iki anlatı katmanı nelerdir?", options: ["Sovyet Moskova'sı ve Pontius Pilatus dönemindeki Kudüs", "Rusya ve Türkiye", "Gerçeklik ve rüya", "Geçmiş ve gelecek"], answer: "Sovyet Moskova'sı ve Pontius Pilatus dönemindeki Kudüs", difficulty: "hard", points: 30 },
   { id: 481, question: "Japonya'da Genji Monogatari'nin dünya edebiyatındaki önemi nedir?", options: ["Dünyanın ilk romanı olarak kabul edilir (11. yüzyıl)", "İlk saray şiiri", "İlk savaş destanı", "İlk Budist din edebiyatı"], answer: "Dünyanın ilk romanı olarak kabul edilir (11. yüzyıl)", difficulty: "hard", points: 30 },
   { id: 482, question: "Polonya'lı Bruno Schulz'un öykü evreni hangi özelliğiyle tanımlanır?", options: ["Şiirsel nesir, mitolojik imgelem ve zaman çözülmesi", "Sert gerçekçilik", "Absürd bürokratik dünya", "Tarihi roman geleneği"], answer: "Şiirsel nesir, mitolojik imgelem ve zaman çözülmesi", difficulty: "hard", points: 30 },
   { id: 483, question: "Umberto Eco'nun 'Yorum ve Aşırı Yorum' tartışmasındaki temel argümanı nedir?", options: ["Metnin sonsuz yorum kabul etmediği; aşırı yorum meşru okuma değildir", "Her okuma eşit değerdedir", "Yazar niyeti belirleyicidir", "Okuyucu anlam yaratır"], answer: "Metnin sonsuz yorum kabul etmediği; aşırı yorum meşru okuma değildir", difficulty: "hard", points: 30 },
   { id: 484, question: "Kavafis'in şiirlerinde tekrar eden Alexandria ve tarih imgesi ne anlama gelir?", options: ["Geçip gitmiş güzellik, kayıp medeniyetler ve melankolik bellek", "Yunan milliyetçiliği", "Sömürgeciliğe karşı direniş", "Bireysel aşk acısı"], answer: "Geçip gitmiş güzellik, kayıp medeniyetler ve melankolik bellek", difficulty: "hard", points: 30 },
-  { id: 485, question: "Arap edebiyatının Nobel ödüllü İsveçli Tranströmer'ın Naguib Mahfouz ile benzerliği nedir?", options: ["İkisi de ücra kültürel çevrelerden evrensel anlatılar üretmişlerdir", "İkisi de sürgün deneyimi yaşamıştır", "Her ikisi de sosyalist gerçekçilik akımındandır", "İkisi de siyasi baskıya maruz kalmıştır"], answer: "İkisi de ücra kültürel çevrelerden evrensel anlatılar üretmişlerdir", difficulty: "hard", points: 30 },
   { id: 486, question: "Joseph Conrad'ın 'Karanlığın Yüreği'ndeki Marlow anlatısı neden 'güvenilmez anlatıcı' örneği sayılır?", options: ["Marlow'un Kurtz'u idealize etmesi ve hafızasının seçici olması", "Marlow hiç Afrika'ya gitmemiş", "Kurtz'un bakış açısından anlatılıyor", "Anlatı sahnelerde değil mektuplarda geçiyor"], answer: "Marlow'un Kurtz'u idealize etmesi ve hafızasının seçici olması", difficulty: "hard", points: 30 },
   { id: 487, question: "Dostoyevski'nin 'Karamazov Kardeşler'deki 'Büyük Engizitör' bölümünün felsefi önemi nedir?", options: ["Özgürlük, otorite ve insan doğasını sorgulayan metin içi hikâye", "İsa'nın dönüşü ile ilgili dini spekülatif metin", "Ahlaki yozlaşmanın eleştirisi", "Siyasi devrim savunusu"], answer: "Özgürlük, otorite ve insan doğasını sorgulayan metin içi hikâye", difficulty: "hard", points: 30 },
   { id: 488, question: "Beckett'ın 'Godot'yu Beklerken' oyununda Godot'nun temsil ettiği anlam üzerine ne söylenebilir?", options: ["Kesin bir cevap yok; anlam belirsizliği metnin özüdür", "Godot Tanrı'yı temsil eder", "Godot varoluşçu anlamı temsil eder", "Godot beklenen bir devrimdir"], answer: "Kesin bir cevap yok; anlam belirsizliği metnin özüdür", difficulty: "hard", points: 30 },
   { id: 489, question: "Postkolonyal çalışmalarda 'hybridity' kavramını Homi K. Bhabha nasıl tanımlar?", options: ["Sömürgeci ve sömürülmüş kültürlerin karşılaşmasından doğan ara mekân ve kimlik", "İki kültürün birleşmesi", "Kimlik kaybı", "Kültürel asimilasyon"], answer: "Sömürgeci ve sömürülmüş kültürlerin karşılaşmasından doğan ara mekân ve kimlik", difficulty: "hard", points: 30 },
   { id: 490, question: "Calvino'nun 'Görünmez Kentler'de şehirler gerçekte hangi özelliği paylaşır?", options: ["Hepsinin farklı bir kadın adını taşıdığı gizli bir birlik", "Hepsinin antik Roma'yı temel aldığı", "Hepsinin labirent yapısında olduğu", "Hepsinin deniz kıyısında konumlandığı"], answer: "Hepsinin farklı bir kadın adını taşıdığı gizli bir birlik", difficulty: "hard", points: 30 },
   { id: 491, question: "Brecht'in 'Üç Kuruşluk Opera'sı hangi kaynak esere dayanır?", options: ["John Gay'in 'The Beggar's Opera'sı (1728)", "Schiller'in 'Haydutlar'ı", "Marlowe'un 'Doktor Faustus'u", "Shakespeare'in 'Othello'su"], answer: "John Gay'in 'The Beggar's Opera'sı (1728)", difficulty: "hard", points: 30 },
-  { id: 492, question: "Yoknapatawpha County isimli hayali bir bölgede geçen eserler hangi yazara aittir?", options: ["William Faulkner", "Cormac McCarthy", "Flannery O'Connor", "Carson McCullers"], answer: "William Faulkner", difficulty: "hard", points: 30 },
   { id: 493, question: "Zola'nın Rougon-Macquart serisi kaç romanı kapsamaktadır?", options: ["20 roman", "10 roman", "30 roman", "15 roman"], answer: "20 roman", difficulty: "hard", points: 30 },
   { id: 494, question: "Samuel Beckett Nobel ödülünü aldığında neden ödül törenine katılmadı?", options: ["Törenlerden kaçınmayı tercih ettiğinden ve kamudan uzak durduğundan", "Hasta olduğundan", "Siyasi gerekçelerle reddettiğinden", "Ödülü kabul etmediğinden"], answer: "Törenlerden kaçınmayı tercih ettiğinden ve kamudan uzak durduğundan", difficulty: "hard", points: 30 },
-  { id: 495, question: "Tolstoy'un 'Diriliş' romanında ahlaki yenilenme ve toplumsal eleştiri nasıl iç içe geçer?", options: ["Anlatı karakterinin kişisel günahlarıyla Rus toplumunun adaletsizliklerini paralel olarak gösterir", "Bireysel özgürlük ile devlet baskısı arasındaki gerilimi anlatır", "Köylü sınıfının soylular karşısındaki mücadelesini anlatır", "Devrimci karakterlerin hikayesini anlatır"], answer: "Anlatı karakterinin kişisel günahlarıyla Rus toplumunun adaletsizliklerini paralel olarak gösterir", difficulty: "hard", points: 30 },
-  { id: 496, question: "Hüzün ve derin karanlığı işleyen 'çekilme şiiri' (reclusive poetry) geleneği hangi kültüre aittir?", options: ["Çin (özellikle Tao Yuan-ming gibi şairler)", "Japonya", "İran", "Hindistan"], answer: "Çin (özellikle Tao Yuan-ming gibi şairler)", difficulty: "hard", points: 30 },
   { id: 497, question: "Naguib Mahfouz'un Nobel ödülü kazanması Arap dünyasında nasıl karşılanmıştır?", options: ["Genel kutlama, ama İslamizciler ve bazı Arap milliyetçilerinin eleştirisi", "Tüm Arap ülkelerinde sevinçle karşılandı", "Yalnızca Mısır'da sevinç, diğer ülkelerde kayıtsızlık", "Mahfouz ödülü reddetti"], answer: "Genel kutlama, ama İslamizciler ve bazı Arap milliyetçilerinin eleştirisi", difficulty: "hard", points: 30 },
   { id: 498, question: "Şili'li Nobel ödüllü Pablo Neruda'nın 'Yirmi Aşk Şiiri'ndeki temel imgeler nelerdir?", options: ["Deniz, beden ve gece imgesiyle aşkın tutku ve kaybının işlenmesi", "Siyasi özgürlük ve devrim", "Şili doğası ve nehirleri", "Ölüm ve diriliş"], answer: "Deniz, beden ve gece imgesiyle aşkın tutku ve kaybının işlenmesi", difficulty: "hard", points: 30 },
-  { id: 499, question: "D.H. Lawrence'ın 'Aşk Mektupları' ve 'Lady Chatterley'nin Sevgilisi' eserlerinin toplumla çatışmasının nedeni nedir?", options: ["Sınıf farklılıkları ve cinselliği açık biçimde işlemesi", "Dini eleştirisi", "Siyasi muhalefeti", "Savaş karşıtlığı"], answer: "Sınıf farklılıkları ve cinselliği açık biçimde işlemesi", difficulty: "hard", points: 30 },
+  { id: 499, question: "D.H. Lawrence'ın 'Lady Chatterley'nin Sevgilisi' romanının yasaklanmasının temel nedeni nedir?", options: ["Sınıf farklılıkları ve cinselliği açık biçimde işlemesi", "Dini eleştirisi", "Siyasi muhalefeti", "Savaş karşıtlığı"], answer: "Sınıf farklılıkları ve cinselliği açık biçimde işlemesi", difficulty: "hard", points: 30 },
   { id: 500, question: "Edebiyatta 'unreliable narrator' (güvenilmez anlatıcı) kavramını teorik olarak ilk sistematize eden kim sayılır?", options: ["Wayne Booth (The Rhetoric of Fiction)", "Roland Barthes", "Mikhail Bakhtin", "Gerard Genette"], answer: "Wayne Booth (The Rhetoric of Fiction)", difficulty: "hard", points: 30 },
 ];
 

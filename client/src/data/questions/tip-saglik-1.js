@@ -24,14 +24,6 @@ const tipVeSaglik1 = [
     points: 30
   },
   {
-    id: 4,
-    question: "Akciğerlerin temel görevi vücuda hangi gazı almaktır?",
-    options: ["Oksijen", "Karbondioksit", "Azot", "Hidrojen"],
-    answer: "Oksijen",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 5,
     question: "Kan şekerini düzenleyen hormonu üreten organ hangisidir?",
     options: ["Pankreas", "Karaciğer", "Böbrek", "Mide"],
@@ -232,14 +224,6 @@ const tipVeSaglik1 = [
     points: 30
   },
   {
-    id: 30,
-    question: "Vücudun dik durmasını sağlayan ve hareket etmemize yardımcı olan yapı nedir?",
-    options: ["Kas Sistemi", "İskelet Sistemi", "Deri Sistemi", "Sinir Sistemi"],
-    answer: "Kas Sistemi",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 31,
     question: "Kalp atış hızının normalden çok daha yavaş olması durumuna ne ad verilir?",
     options: ["Bradikardi", "Taşikardi", "Aritmi", "Hipertansiyon"],
@@ -262,14 +246,6 @@ const tipVeSaglik1 = [
     answer: "Corpus Callosum",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 34,
-    question: "Vücudumuzdaki en küçük kemikler nerede bulunur?",
-    options: ["Kulak", "El", "Ayak", "Burun"],
-    answer: "Kulak",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 35,
@@ -345,7 +321,7 @@ const tipVeSaglik1 = [
   },
   {
     id: 44,
-    question: "Dilimizle algıladığımız temel tatlardan hangisi yanlıştır?",
+    question: "Aşağıdakilerden hangisi dilimizle algıladığımız temel tatlardan biri değildir?",
     options: ["Sıcak", "Tatlı", "Tuzlu", "Acı"],
     answer: "Sıcak",
     difficulty: "easy",
@@ -366,14 +342,6 @@ const tipVeSaglik1 = [
     answer: "İris",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 47,
-    question: "Vücudumuzdaki en küçük kemik olan 'üzengi' kemiği nerede bulunur?",
-    options: ["Kulak", "Burun", "El", "Ayak"],
-    answer: "Kulak",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 48,
@@ -432,14 +400,6 @@ const tipVeSaglik1 = [
     points: 10
   },
   {
-    id: 55,
-    question: "Sindirim sisteminde yağların mekanik sindirimini kolaylaştıran safra sıvısı hangi organda üretilir?",
-    options: ["Karaciğer", "Pankreas", "Safra Kesesi", "Mide"],
-    answer: "Karaciğer",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 56,
     question: "İnsan vücudunda protein sentezinden sorumlu olan ve hücre içinde 'protein fabrikası' olarak bilinen organel hangisidir?",
     options: ["Ribozom", "Mitokondri", "Golgi Aygıtı", "Endoplazmik Retikulum"],
@@ -488,14 +448,6 @@ const tipVeSaglik1 = [
     points: 10
   },
   {
-    id: 62,
-    question: "Hangi hastalık 'insülin direnci' veya yetersizliği ile karakterize edilen bir endokrin bozukluktur?",
-    options: ["Diyabet", "Hipertansiyon", "Astım", "Gastrit"],
-    answer: "Diyabet",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 63,
     question: "İnsan vücudunda, vücudun su dengesini ve elektrolit dengesini koruyan en önemli organ hangisidir?",
     options: ["Böbrek", "Karaciğer", "Akciğer", "Kalp"],
@@ -510,14 +462,6 @@ const tipVeSaglik1 = [
     answer: "Antisepsi",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 65,
-    question: "Sinir sisteminde impuls iletimini sağlayan temel yapı birimi nedir?",
-    options: ["Nöron", "Nefron", "Akson", "Dendrit"],
-    answer: "Nöron",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 66,
@@ -544,14 +488,6 @@ const tipVeSaglik1 = [
     points: 20
   },
   {
-    id: 69,
-    question: "Vücutta antikor üreten özel hücrelere ne ad verilir?",
-    options: ["Plazma B hücreleri", "T-yardımcı hücreleri", "Nötrofiller", "Makrofajlar"],
-    answer: "Plazma B hücreleri",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 70,
     question: "İnsan iskelet sisteminde, kafatası ile omurga arasında yer alan ilk iki boyun omuruna ne ad verilir?",
     options: ["Atlas ve Aksis", "Torakal omurlar", "Lumbar omurlar", "Sakrum"],
@@ -574,14 +510,6 @@ const tipVeSaglik1 = [
     answer: "Sol Karıncık",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 73,
-    question: "İnsülin hormonunun işlevini yerine getirememesi veya üretilmemesi sonucu kan şekerinin yükseldiği metabolik hastalık hangisidir?",
-    options: ["Diabetes Mellitus", "Hipertiroidizm", "Adisson Hastalığı", "Cushing Sendromu"],
-    answer: "Diabetes Mellitus",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 74,
@@ -636,14 +564,6 @@ const tipVeSaglik1 = [
     question: "Enfeksiyonlara karşı vücuda bağışıklık kazandıran biyolojik işlem nedir?",
     options: ["Aşılanma", "Antibiyotik Kullanımı", "Egzersiz", "Diyet"],
     answer: "Aşılanma",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 81,
-    question: "Göz bebeğini küçülten veya büyüten, gözün renkli halkasına ne ad verilir?",
-    options: ["İris", "Kornea", "Lens", "Retina"],
-    answer: "İris",
     difficulty: "easy",
     points: 10
   },
@@ -704,38 +624,6 @@ const tipVeSaglik1 = [
     points: 20
   },
   {
-    id: 89,
-    question: "İnsan vücudunda kanın pıhtılaşmasını başlatan protein hangisidir?",
-    options: ["Fibrinojen", "İnsülin", "Adrenalin", "Kolajen"],
-    answer: "Fibrinojen",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 90,
-    question: "Bacakları kalçaya bağlayan ve vücudun en uzun kemiği olan yapı hangisidir?",
-    options: ["Femur", "Humerus", "Radius", "Ulna"],
-    answer: "Femur",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 91,
-    question: "İnsan vücudunda besinlerin emiliminin en yoğun olduğu bölge hangisidir?",
-    options: ["İnce bağırsak", "Mide", "Kalın bağırsak", "Yemek borusu"],
-    answer: "İnce bağırsak",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 92,
-    question: "Bir insanın kanı pıhtılaşmıyorsa, kanda hangi eksiklik olabilir?",
-    options: ["Trombosit", "Alyuvar", "Demir", "Glikoz"],
-    answer: "Trombosit",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 93,
     question: "İnsan beyninde duyusal bilgilerin ilk işlendiği bölge hangisidir?",
     options: ["Talamus", "Beyincik", "Omurilik", "Hipotalamus"],
@@ -792,38 +680,6 @@ const tipVeSaglik1 = [
     points: 30
   },
   {
-    id: 100,
-    question: "Hangi vitamin kemik gelişimi için gereklidir?",
-    options: ["D Vitamini", "A Vitamini", "C Vitamini", "B12 Vitamini"],
-    answer: "D Vitamini",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 101,
-    question: "İnsan vücudunda kanı temizlenerek vücuda pompalandığı ana dolaşım organı olan kalbin, oksijenli kanı vücuda gönderen odacığı hangisidir?",
-    options: ["Sol karıncık", "Sağ karıncık", "Sol kulakçık", "Sağ kulakçık"],
-    answer: "Sol karıncık",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 102,
-    question: "Vücudumuzda enfeksiyonlarla savaşan ve bağışıklık sisteminin temel taşlarından biri olan beyaz kan hücrelerine ne ad verilir?",
-    options: ["Lökosit", "Eritrosit", "Trombosit", "Hemoglobin"],
-    answer: "Lökosit",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 103,
-    question: "İnsülin hormonunun eksikliği veya etkisizliği sonucu kan şekerinin yükselmesiyle karakterize edilen kronik hastalık hangisidir?",
-    options: ["Diyabet", "Anemi", "Gastrit", "Hipertansiyon"],
-    answer: "Diyabet",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 104,
     question: "Vücudumuzda idrarı böbreklerden mesaneye taşıyan kanalın adı nedir?",
     options: ["Üreter", "Üretra", "Nefron", "Aort"],
@@ -832,68 +688,12 @@ const tipVeSaglik1 = [
     points: 20
   },
   {
-    id: 105,
-    question: "İnsan vücudunun en uzun kemiği olan Femur kemiği hangi bölgede bulunur?",
-    options: ["Uyluk", "Kaval", "Kol", "Kafatası"],
-    answer: "Uyluk",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 107,
     question: "Aşağıdakilerden hangisi merkezi sinir sisteminin temel bir parçası değildir?",
     options: ["Sinir düğümleri", "Beyin", "Omurilik", "Beyincik"],
     answer: "Sinir düğümleri",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 108,
-    question: "D Vitamini eksikliği çocuklarda hangi kemik gelişim bozukluğuna neden olur?",
-    options: ["Raşitizm", "Skorbüt", "Anemi", "Beriberi"],
-    answer: "Raşitizm",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 109,
-    question: "İnsan vücudunda karbondioksit taşıyan kan hücreleri hangisidir?",
-    options: ["Alyuvar", "Akyuvar", "Trombosit", "Plazma"],
-    answer: "Alyuvar",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 111,
-    question: "Vücudun dış dünyaya karşı ilk savunma hattı olan ve en büyük organımız hangisidir?",
-    options: ["Deri", "Karaciğer", "Akciğer", "Mide"],
-    answer: "Deri",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 112,
-    question: "Hücre içinde enerji üretiminden sorumlu olan organel hangisidir?",
-    options: ["Mitokondri", "Ribozom", "Lizozom", "Golgi"],
-    answer: "Mitokondri",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 113,
-    question: "İnsan vücudunda proteinlerin sindirimini başlatan temel mide enzimi hangisidir?",
-    options: ["Pepsin", "Amilaz", "Lipaz", "Tripsin"],
-    answer: "Pepsin",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 114,
-    question: "Kalbin her atışında vücuda kan pompalayan ana atardamar hangisidir?",
-    options: ["Aort", "Akciğer atardamarı", "Şah damarı", "Kapı toplardamarı"],
-    answer: "Aort",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 115,
@@ -920,50 +720,10 @@ const tipVeSaglik1 = [
     points: 20
   },
   {
-    id: 118,
-    question: "İnsan vücudunda en fazla bulunan ve dokuların yapısal bütünlüğünü sağlayan protein hangisidir?",
-    options: ["Kolajen", "Keratin", "İnsülin", "Hemoglobin"],
-    answer: "Kolajen",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 119,
-    question: "Kanda bulunan ve enfeksiyonlara karşı koruyan beyaz kan hücreleri hangisidir?",
-    options: ["Lökosit", "Eritrosit", "Trombosit", "Hemoglobin"],
-    answer: "Lökosit",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 121,
-    question: "İnsan vücudunda su ve elektrolit dengesini koruyan en önemli boşaltım organı hangisidir?",
-    options: ["Böbrek", "Karaciğer", "Akciğer", "Kalp"],
-    answer: "Böbrek",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 122,
     question: "Hangi duyu organı denge merkezi olarak da görev yapar?",
     options: ["Kulak", "Göz", "Burun", "Deri"],
     answer: "Kulak",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 123,
-    question: "Hücrelerde atık maddeleri ve yaşlanmış organelleri sindiren organel hangisidir?",
-    options: ["Lizozom", "Mitokondri", "Ribozom", "Golgi"],
-    answer: "Lizozom",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 124,
-    question: "Vücutta kanın pıhtılaşmasını sağlayan kan hücresi hangisidir?",
-    options: ["Trombosit", "Alyuvar", "Akyuvar", "Plazma"],
-    answer: "Trombosit",
     difficulty: "easy",
     points: 10
   },
@@ -976,50 +736,10 @@ const tipVeSaglik1 = [
     points: 10
   },
   {
-    id: 127,
-    question: "Bağırsak hareketlerini artıran ve sindirim sisteminin düzenli çalışmasını sağlayan lifli maddelere ne ad verilir?",
-    options: ["Lif", "Protein", "Karbonhidrat", "Yağ"],
-    answer: "Lif",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 128,
     question: "İnsan vücudundaki lenf sisteminin temel görevi nedir?",
     options: ["Vücut bağışıklığı ve sıvı dengesi", "Kanı temizlemek", "Besinleri emmek", "Oksijen taşımak"],
     answer: "Vücut bağışıklığı ve sıvı dengesi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 129,
-    question: "Aşağıdakilerden hangisi bir hastalıktan korunma yöntemidir?",
-    options: ["Aşılanma", "Düzensiz uyku", "Hareketsizlik", "Kötü beslenme"],
-    answer: "Aşılanma",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 130,
-    question: "İnsan vücudunda safra üreten organ hangisidir?",
-    options: ["Karaciğer", "Pankreas", "Safra Kesesi", "Mide"],
-    answer: "Karaciğer",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 131,
-    question: "İnsan vücudunda antikor üretimi hangi tip lenfositler tarafından gerçekleştirilir?",
-    options: ["B lenfositler", "T lenfositler", "Nötrofiller", "Makrofajlar"],
-    answer: "B lenfositler",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 133,
-    question: "İnsan beyninde hafıza süreçlerinin merkezi olan bölge hangisidir?",
-    options: ["Hipokampus", "Talamus", "Hipotalamus", "Beyincik"],
-    answer: "Hipokampus",
     difficulty: "hard",
     points: 30
   },
@@ -1040,14 +760,6 @@ const tipVeSaglik1 = [
     points: 20
   },
   {
-    id: 136,
-    question: "Aşağıdakilerden hangisi temizlik ve hijyen kurallarından biridir?",
-    options: ["Elleri sık sık yıkamak", "Diş fırçalamamak", "Banyo yapmamak", "Kirlenmiş su içmek"],
-    answer: "Elleri sık sık yıkamak",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 137,
     question: "Hangi hastalıkta vücudun kendi hücrelerine karşı antikor üretmesi söz konusudur?",
     options: ["Otoimmün hastalıklar", "Bulaşıcı hastalıklar", "Genetik hastalıklar", "Beslenme hastalıkları"],
@@ -1056,28 +768,12 @@ const tipVeSaglik1 = [
     points: 20
   },
   {
-    id: 138,
-    question: "Göz bebeğinin büyüklüğünü kontrol eden ve göze renk veren yapı hangisidir?",
-    options: ["İris", "Kornea", "Retina", "Lens"],
-    answer: "İris",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 139,
     question: "Hangi besin grubu vücudun temel enerji kaynağıdır?",
     options: ["Karbonhidratlar", "Proteinler", "Mineraller", "Vitaminler"],
     answer: "Karbonhidratlar",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 140,
-    question: "Hangi organ kanın temizlenmesinde ve süzülmesinde en önemli rolü oynar?",
-    options: ["Böbrek", "Mide", "Pankreas", "Dalak"],
-    answer: "Böbrek",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 141,
@@ -1096,34 +792,10 @@ const tipVeSaglik1 = [
     points: 10
   },
   {
-    id: 143,
-    question: "Vücudumuzdaki kanı kalpten vücuda taşıyan ana damara ne ad verilir?",
-    options: ["Atardamar", "Toplardamar", "Kılcal Damar", "Lenf"],
-    answer: "Atardamar",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 144,
-    question: "Hangi madde sindirim enzimlerinin üretiminden sorumludur?",
+    question: "Sindirim enzimlerinin büyük bölümünü üretip ince bağırsağa gönderen organ hangisidir?",
     options: ["Pankreas", "Karaciğer", "Böbrek", "Akciğer"],
     answer: "Pankreas",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 145,
-    question: "İnsan vücudunun en uzun ve en güçlü kemiği hangisidir?",
-    options: ["Femur", "Humerus", "Radius", "Ulna"],
-    answer: "Femur",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 146,
-    question: "Hangi kan hücresi vücudu mikroplara karşı savunur?",
-    options: ["Akyuvar", "Alyuvar", "Trombosit", "Plazma"],
-    answer: "Akyuvar",
     difficulty: "medium",
     points: 20
   },
@@ -1132,30 +804,6 @@ const tipVeSaglik1 = [
     question: "Hücresel solunum sonucunda üretilen enerji molekülü hangisidir?",
     options: ["ATP", "Glikoz", "Protein", "DNA"],
     answer: "ATP",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 148,
-    question: "İnsan vücudunda akciğerlerin görevi nedir?",
-    options: ["Gaz değişimi yapmak", "Kan pompalamak", "Sindirim yapmak", "Boşaltım yapmak"],
-    answer: "Gaz değişimi yapmak",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 149,
-    question: "Hangi organ vücudun şeker dengesini düzenleyen insülini üretir?",
-    options: ["Pankreas", "Karaciğer", "Böbrek", "Mide"],
-    answer: "Pankreas",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 150,
-    question: "İnsan vücudundaki en büyük kemik hangisidir?",
-    options: ["Femur", "Humerus", "Kafatası", "Leğen kemiği"],
-    answer: "Femur",
     difficulty: "hard",
     points: 30
   },
@@ -1176,14 +824,6 @@ const tipVeSaglik1 = [
     points: 10
   },
   {
-    id: 153,
-    question: "İnsan vücudunda, kanın temizlenmesinde ve toksinlerin atılmasında görevli en büyük organ hangisidir?",
-    options: ["Karaciğer", "Böbrek", "Akciğer", "Dalak"],
-    answer: "Karaciğer",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 154,
     question: "Sinir hücreleri arasında elektriksel sinyallerin iletimini sağlayan kimyasal maddelere ne ad verilir?",
     options: ["Nörotransmitter", "Hormon", "Enzim", "Antikor"],
@@ -1193,7 +833,7 @@ const tipVeSaglik1 = [
   },
   {
     id: 155,
-    question: "İnsan iskeletinin temelini oluşturan, kemikleri birbirine bağlayan doku yapısı nedir?",
+    question: "İki veya daha fazla kemiğin birleştiği ve çoğunlukla hareketi sağlayan yapıya ne ad verilir?",
     options: ["Eklem", "Kas", "Tendon", "Sinir"],
     answer: "Eklem",
     difficulty: "easy",
@@ -1232,36 +872,12 @@ const tipVeSaglik1 = [
     points: 20
   },
   {
-    id: 160,
-    question: "İnsan vücudunda en fazla bulunan ve doku bütünlüğünü sağlayan lifli protein nedir?",
-    options: ["Kolajen", "Keratin", "İnsülin", "Hemoglobin"],
-    answer: "Kolajen",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 161,
     question: "Bir insana dışarıdan verilen, hastalık yapıcı mikrobun zayıflatılmış veya ölü haline ne ad verilir?",
     options: ["Aşı", "Antibiyotik", "Antikor", "Analjezik"],
     answer: "Aşı",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 162,
-    question: "İnsan vücudunda besinlerin emiliminin tamamlandığı sindirim organı hangisidir?",
-    options: ["İnce bağırsak", "Mide", "Kalın bağırsak", "Karaciğer"],
-    answer: "İnce bağırsak",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 163,
-    question: "Kanın pH seviyesini dengede tutan, böbrekler tarafından üretilen veya atılan iyon hangisidir?",
-    options: ["Bikarbonat", "Sodyum", "Kalsiyum", "Demir"],
-    answer: "Bikarbonat",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 164,
@@ -1272,36 +888,12 @@ const tipVeSaglik1 = [
     points: 30
   },
   {
-    id: 165,
-    question: "Aşağıdakilerden hangisi bir hastalıktan korunma önlemidir?",
-    options: ["Düzenli el yıkama", "Az uyuma", "Düzensiz beslenme", "Stres"],
-    answer: "Düzenli el yıkama",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 166,
-    question: "Hangi vitamin kemiklerin yapısı ve gelişimi için hayati öneme sahiptir?",
-    options: ["D Vitamini", "A Vitamini", "C Vitamini", "B12 Vitamini"],
-    answer: "D Vitamini",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 167,
     question: "İnsan vücudunda kan hücrelerinin üretildiği doku hangisidir?",
     options: ["Kemik iliği", "Karaciğer", "Dalak", "Böbrek"],
     answer: "Kemik iliği",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 168,
-    question: "Vücut ağırlığının çoğunu oluşturan temel madde hangisidir?",
-    options: ["Su", "Protein", "Yağ", "Karbonhidrat"],
-    answer: "Su",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 169,
@@ -1352,28 +944,12 @@ const tipVeSaglik1 = [
     points: 30
   },
   {
-    id: 175,
-    question: "Hangi sindirim sistemi organı besinlerin kimyasal sindiriminin tamamlandığı yerdir?",
-    options: ["İnce bağırsak", "Mide", "Yemek borusu", "Kalın bağırsak"],
-    answer: "İnce bağırsak",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 176,
     question: "Kalbin en dışındaki zarı ve bu zarın oluşturduğu boşluğu tanımlayan terim nedir?",
     options: ["Perikard", "Plevra", "Periton", "Dura Mater"],
     answer: "Perikard",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 177,
-    question: "Hangi kan grubuna sahip bireyler 'genel alıcı' olarak adlandırılır?",
-    options: ["AB", "0", "A", "B"],
-    answer: "AB",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 178,
@@ -1416,22 +992,6 @@ const tipVeSaglik1 = [
     points: 20
   },
   {
-    id: 183,
-    question: "İnsan kalbinin vücuda temiz kan pompalayan ana atardamarı hangisidir?",
-    options: ["Aort", "Akciğer atardamarı", "Şah damarı", "Kapı toplardamarı"],
-    answer: "Aort",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 184,
-    question: "Vücudun ihtiyacı olan oksijeni kanımıza kazandıran temel organ nedir?",
-    options: ["Akciğer", "Mide", "Karaciğer", "Pankreas"],
-    answer: "Akciğer",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 185,
     question: "İnsanlarda kaç çift kromozom bulunur?",
     options: ["23", "46", "22", "12"],
@@ -1446,78 +1006,6 @@ const tipVeSaglik1 = [
     answer: "İnsülin",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 188,
-    question: "Hangi kan hücresi pıhtılaşmada görevlidir?",
-    options: ["Trombosit", "Alyuvar", "Akyuvar", "Plazma"],
-    answer: "Trombosit",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 190,
-    question: "Vücudumuzdaki kanı kalpten vücuda taşıyan damar nedir?",
-    options: ["Atardamar", "Toplardamar", "Kılcal damar", "Lenf"],
-    answer: "Atardamar",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 191,
-    question: "Hangi duyu organı dengeyi sağlar?",
-    options: ["Kulak", "Göz", "Burun", "Dil"],
-    answer: "Kulak",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 192,
-    question: "İnsan vücudunda proteinin sindirimini başlatan enzim hangisidir?",
-    options: ["Pepsin", "Amilaz", "Lipaz", "Tripsin"],
-    answer: "Pepsin",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 194,
-    question: "Hangi hastalık bulaşıcı değildir?",
-    options: ["Diyabet", "Grip", "Verem", "Su çiçeği"],
-    answer: "Diyabet",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 195,
-    question: "İnsülin hormonunu hangi organ üretir?",
-    options: ["Pankreas", "Karaciğer", "Böbrek", "Mide"],
-    answer: "Pankreas",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 196,
-    question: "Kanın pH değerini dengeleyen sistem nedir?",
-    options: ["Bikarbonat sistemi", "Sodyum sistemi", "Demir sistemi", "Kalsiyum sistemi"],
-    answer: "Bikarbonat sistemi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 199,
-    question: "İnsan beynindeki hafıza merkezi hangisidir?",
-    options: ["Hipokampus", "Talamus", "Hipotalamus", "Beyincik"],
-    answer: "Hipokampus",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 201,
-    question: "Vücudun tüm organlarına kan pompalayan kaslı organ hangisidir?",
-    options: ["Kalp", "Akciğer", "Karaciğer", "Böbrek"],
-    answer: "Kalp",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 202,
@@ -1552,14 +1040,6 @@ const tipVeSaglik1 = [
     points: 20
   },
   {
-    id: 206,
-    question: "İnsan vücudunda en fazla bulunan ve kan damarlarını oluşturan protein hangisidir?",
-    options: ["Kolajen", "Keratin", "İnsülin", "Hemoglobin"],
-    answer: "Kolajen",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 207,
     question: "İnsan vücudundaki en küçük kemikler kulak içinde bulunur, bunların adı nedir?",
     options: ["Çekiç-Örs-Üzengi", "Femur-Humerus", "Radius-Ulna", "Tibia-Fibula"],
@@ -1584,24 +1064,8 @@ const tipVeSaglik1 = [
     points: 10
   },
   {
-    id: 211,
-    question: "Vücut ısısını düzenleyen ve beynin orta kısmında bulunan yapı nedir?",
-    options: ["Hipotalamus", "Talamus", "Beyincik", "Omurilik"],
-    answer: "Hipotalamus",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 212,
-    question: "Alyuvar hücrelerinin ortalama yaşam ömrü ne kadardır?",
-    options: ["120 gün", "30 gün", "1 yıl", "10 gün"],
-    answer: "120 gün",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 213,
-    question: "İnsan vücudundaki en uzun sinir hücresi olan ve omurilikten bacağa uzanan sinir nedir?",
+    question: "İnsan vücudunun en uzun siniri olan ve omurilikten bacağa uzanan sinir hangisidir?",
     options: ["Siyatik sinir", "Vagus siniri", "Optik sinir", "Fasiyal sinir"],
     answer: "Siyatik sinir",
     difficulty: "hard",
@@ -1625,8 +1089,8 @@ const tipVeSaglik1 = [
   },
   {
     id: 216,
-    question: "Hücre bölünmesi sonucu oluşan iki yeni hücrenin genetik yapısı nasıldır?",
-    options: ["Ana hücreyle tamamen aynı", "Ana hücreden farklı", "Yarı yarıya farklı", "Hiçbiri"],
+    question: "Mitoz bölünme sonucu oluşan iki yeni hücrenin genetik yapısı nasıldır?",
+    options: ["Ana hücreyle tamamen aynı","Ana hücreden farklı","Yarı yarıya farklı","Kromozom sayısı yarıya inmiş"],
     answer: "Ana hücreyle tamamen aynı",
     difficulty: "hard",
     points: 30
@@ -1640,16 +1104,8 @@ const tipVeSaglik1 = [
     points: 10
   },
   {
-    id: 218,
-    question: "Kanın temizlenmesi için süzüldüğü temel organ hangisidir?",
-    options: ["Böbrek", "Akciğer", "Karaciğer", "Dalak"],
-    answer: "Böbrek",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 219,
-    question: "Proteinlerin sindirimi için ince bağırsaktan salgılanan enzim hangisidir?",
+    question: "Pankreastan ince bağırsağa salgılanan ve proteinleri sindiren enzim hangisidir?",
     options: ["Tripsin", "Pepsin", "Amilaz", "Lipaz"],
     answer: "Tripsin",
     difficulty: "hard",
@@ -1744,30 +1200,6 @@ const tipVeSaglik1 = [
     points: 10
   },
   {
-    id: 231,
-    question: "Vitamin C eksikliğinde görülen hastalık nedir?",
-    options: ["Skorbüt", "Raşitizm", "Anemi", "Gece körlüğü"],
-    answer: "Skorbüt",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 232,
-    question: "Hangi hücreler antikor üretir?",
-    options: ["B Lenfositler", "T Lenfositler", "Makrofajlar", "Alyuvarlar"],
-    answer: "B Lenfositler",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 233,
-    question: "Vücut ağırlığının kaçta kaçı sudur?",
-    options: ["Yaklaşık 2/3", "Yaklaşık 1/10", "Yaklaşık 1/2", "Sabit değildir"],
-    answer: "Yaklaşık 2/3",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 234,
     question: "İnsan vücudunda en çok bulunan mineral hangisidir?",
     options: ["Kalsiyum", "Demir", "Sodyum", "Potasyum"],
@@ -1776,116 +1208,12 @@ const tipVeSaglik1 = [
     points: 10
   },
   {
-    id: 235,
-    question: "Hangi hastalık virüs nedeniyle oluşmaz?",
-    options: ["Verem", "Grip", "Kızamık", "Su çiçeği"],
-    answer: "Verem",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 236,
-    question: "İnsan beyninde koordinasyonu sağlayan bölge hangisidir?",
-    options: ["Beyincik", "Omurilik soğanı", "Talamus", "Hipotalamus"],
-    answer: "Beyincik",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 237,
     question: "Hangi sindirim sistemi parçası ağızdadır?",
     options: ["Dil", "Mide", "İnce bağırsak", "Karaciğer"],
     answer: "Dil",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 238,
-    question: "Kanın vücutta asit-baz dengesini sağlayan temel yapı nedir?",
-    options: ["Bikarbonat iyonları", "Demir iyonları", "Kalsiyum iyonları", "Sodyum iyonları"],
-    answer: "Bikarbonat iyonları",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 239,
-    question: "İnsan vücudunda en fazla bulunan protein hangisidir?",
-    options: ["Kolajen", "Hemoglobin", "İnsülin", "Keratin"],
-    answer: "Kolajen",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 240,
-    question: "Vücut ısısını düşürmek için ne yapılır?",
-    options: ["Terleme", "Titreme", "Damar büzülmesi", "Kasılma"],
-    answer: "Terleme",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 241,
-    question: "İnsan vücudunda solunum sisteminin parçası nedir?",
-    options: ["Akciğer", "Mide", "Kalp", "Böbrek"],
-    answer: "Akciğer",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 242,
-    question: "Hangi hastalıkta insülin direnci görülür?",
-    options: ["Diyabet", "Hipertansiyon", "Astım", "Reflü"],
-    answer: "Diyabet",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 243,
-    question: "Kanda pıhtılaşmayı sağlayan hücre nedir?",
-    options: ["Trombosit", "Alyuvar", "Akyuvar", "Plazma"],
-    answer: "Trombosit",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 245,
-    question: "Hangi hormon kan şekerini düşürür?",
-    options: ["İnsülin", "Adrenalin", "Glukagon", "Tiroksin"],
-    answer: "İnsülin",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 247,
-    question: "Enfeksiyonlara karşı vücudu koruyan hücre nedir?",
-    options: ["Akyuvar", "Alyuvar", "Trombosit", "Plazma"],
-    answer: "Akyuvar",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 249,
-    question: "İnsan vücudunda en büyük iç organ hangisidir?",
-    options: ["Karaciğer", "Akciğer", "Mide", "Böbrek"],
-    answer: "Karaciğer",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 250,
-    question: "İnsan vücudunda kaç kemik bulunur?",
-    options: ["206", "186", "226", "196"],
-    answer: "206",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 251,
-    question: "Kalbin sol ventrikülü kanı nereye pompalar?",
-    options: ["Aortaya", "Akciğerlere", "Sağ atriyuma", "Koroner arterlere"],
-    answer: "Aortaya",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 253,
@@ -1924,14 +1252,6 @@ const tipVeSaglik1 = [
     question: "İnsan derisinin kaç tabakası vardır?",
     options: ["3", "2", "4", "5"],
     answer: "3",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 259,
-    question: "İnsan kanındaki kırmızı kan hücrelerinin ömrü yaklaşık kaç gündür?",
-    options: ["120 gün", "30 gün", "60 gün", "200 gün"],
-    answer: "120 gün",
     difficulty: "medium",
     points: 20
   },
@@ -1985,7 +1305,7 @@ const tipVeSaglik1 = [
   },
   {
     id: 267,
-    question: "Hipertansiyon için eşik değer kaç mmHg olarak kabul edilmektedir?",
+    question: "Avrupa kılavuzlarına göre muayenehane ölçümünde hipertansiyon tanısı için eşik değer nedir?",
     options: ["140/90 mmHg ve üzeri", "120/80 mmHg", "160/100 mmHg", "130/85 mmHg"],
     answer: "140/90 mmHg ve üzeri",
     difficulty: "medium",
@@ -2100,14 +1420,6 @@ const tipVeSaglik1 = [
     question: "Vücutta enerji depolama ve yağda çözünen vitaminlerin taşınmasında görevli makrobesin hangisidir?",
     options: ["Yağlar", "Karbonhidratlar", "Proteinler", "Mineraller"],
     answer: "Yağlar",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 282,
-    question: "Hangi vitamin kan pıhtılaşması için zorunludur?",
-    options: ["K vitamini", "C vitamini", "D vitamini", "B12 vitamini"],
-    answer: "K vitamini",
     difficulty: "medium",
     points: 20
   },
