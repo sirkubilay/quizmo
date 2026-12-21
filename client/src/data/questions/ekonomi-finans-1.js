@@ -90,7 +90,7 @@ const ekonomiVeFinans1 = [
   {
     id: 12,
     question: "1930'lardaki Büyük Buhran'ı aşmak için devletin ekonomiye müdahale etmesini, kamu harcamalarıyla talebi artırmasını savunan ünlü İngiliz ekonomist kimdir?",
-    options: ["John Maynard Keynes", "Milton Friedman", "Friedrich Hayek", "Thomas Malthis"],
+    options: ["John Maynard Keynes","Milton Friedman","Friedrich Hayek","Thomas Malthus"],
     answer: "John Maynard Keynes",
     difficulty: "hard",
     points: 30
@@ -312,14 +312,6 @@ const ekonomiVeFinans1 = [
     points: 30
   },
   {
-    id: 40,
-    question: "Bir finansal işlemde, borç alan tarafın borç veren tarafa anaparanın yanında ödemeyi taahhüt ettiği ekstra yüzdeye ne ad verilir?",
-    options: ["Faiz Oranı", "Komisyon", "Amortisman", "Kâr Marjı"],
-    answer: "Faiz Oranı",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 41,
     question: "Kripto para piyasalarında, bir varlığın fiyatının gelecekte çok hızlı yükseleceği beklentisiyle panik halinde alım yapılması durumunu açıklayan psikolojik finans terimi hangisidir?",
     options: ["FOMO", "FUD", "HODL", "Whale"],
@@ -361,7 +353,7 @@ const ekonomiVeFinans1 = [
   },
   {
     id: 46,
-    question: "Bankacılık sisteminde, bir müşterinin hesabında para olmasa dahi bankanın tanıdığı limit dahilinde hardeme yapabilmesini sağlayan kart türü hangisidir?",
+    question: "Bankacılık sisteminde, bir müşterinin hesabında para olmasa dahi bankanın tanıdığı limit dahilinde harcama yapabilmesini sağlayan kart türü hangisidir?",
     options: ["Kredi Kartı", "Banka Kartı", "Ön Ödemeli Kart", "Hediye Kartı"],
     answer: "Kredi Kartı",
     difficulty: "easy",
@@ -416,14 +408,6 @@ const ekonomiVeFinans1 = [
     points: 20
   },
   {
-    id: 53,
-    question: "Ekonomide serbest piyasanın kendi haline bırakıldığında kaynak dağılımında adaleti sağlayamayacağını, dolayısıyla devlet müdahalesinin şart olduğunu savunan 'Refah Ekonomisi' teorisyenlerinden ünlü İtalyan iktisatçı kimdir?",
-    options: ["Vilfredo Pareto", "Arthur Pigou", "Enrico Barone", "Léon Walras"],
-    answer: "Vilfredo Pareto",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 54,
     question: "Bankaların, devletlerin veya şirketlerin borç ödeme güçlerini ve finansal güvenilirliklerini ölçerek yatırımcılara not veren Moody's ve Fitch gibi kurumlara ne ad verilir?",
     options: ["Kredi Derecelendirme Kuruluşu", "Aracı Kurum", "Denetim Firması", "Varlık Yönetim Şirketi"],
@@ -465,9 +449,9 @@ const ekonomiVeFinans1 = [
   },
   {
     id: 59,
-    question: "Tarihte modern anlamda kurulan ve diğer bankalara kağıt para basma yetkisi vererek öncülük eden, 1694 yılında faaliyete geçen dünyanın ilk gerçek merkez bankası hangisidir?",
+    question: "1668 yılında kurulan ve hâlâ faaliyette olan dünyanın en eski merkez bankası hangisidir?",
     options: ["İngiltere Merkez Bankası", "İsveç Merkez Bankası", "Fransa Merkez Bankası", "Amerikan Merkez Bankası"],
-    answer: "İngiltere Merkez Bankası",
+    answer: "İsveç Merkez Bankası",
     difficulty: "hard",
     points: 30
   },
@@ -496,16 +480,8 @@ const ekonomiVeFinans1 = [
     points: 30
   },
   {
-    id: 63,
-    question: "Yatırımcıların bankalardaki vadeli hesaplarında duran paralarından elde ettikleri, anaparanın üzerine eklenen net getiriye ne ad verilir?",
-    options: ["Faiz Geliri", "Temettü", "Sermaye Kazancı", "Kira Geliri"],
-    answer: "Faiz Geliri",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 64,
-    question: "Bir ülkenin para biriminin değerinin, altın veya gümüş gibi fiziksel bir madene endekslendiği, 20. yüzyılın ortalarına kadar uygulanan para sistemine ne ad verilir?",
+    question: "Bir ülkenin para biriminin değerinin belirli bir miktar altına sabitlendiği, 20. yüzyılda terk edilen para sistemine ne ad verilir?",
     options: ["Altın Standardı Sistemi", "Fiat Para Sistemi", "Bimetalizm", "Serbest Kur Sistemi"],
     answer: "Altın Standardı Sistemi",
     difficulty: "medium",
@@ -537,9 +513,9 @@ const ekonomiVeFinans1 = [
   },
   {
     id: 68,
-    question: "Bir ekonomide, üretim faktörlerinin tamamının kullanılması durumunda üretilebilecek maksimum mal ve hizmet kapasitesini gösteren makroekonomik sınıra ne ad verilir?",
-    options: ["Potansiyel Büyüme", "Cari Denge Üst Sınırı", "Likidite Sınırı", "Arz Eğrisi"],
-    answer: "Potansiyel Büyüme",
+    question: "Bir ekonomide üretim faktörlerinin tam ve verimli kullanılması durumunda ulaşılabilecek toplam üretim düzeyine ne ad verilir?",
+    options: ["Potansiyel Hasıla","Cari Denge Üst Sınırı","Likidite Sınırı","Arz Eğrisi"],
+    answer: "Potansiyel Hasıla",
     difficulty: "hard",
     points: 30
   },
@@ -553,7 +529,7 @@ const ekonomiVeFinans1 = [
   },
   {
     id: 70,
-    question: "Bir ekonomide, toplam arzın toplam talebi karşılayamaması sonucu ürün kıtlığından dolayı fiyatların yükselmesiyle oluşan enflasyon türüne ne ad verilir?",
+    question: "Bir ekonomide toplam talebin toplam arzı aşması sonucu fiyatların yükselmesiyle oluşan enflasyon türüne ne ad verilir?",
     options: ["Talep Enflasyonu", "Maliyet Enflasyonu", "Yapısal Enflasyon", "Çekirdek Enflasyon"],
     answer: "Talep Enflasyonu",
     difficulty: "medium",
@@ -569,9 +545,9 @@ const ekonomiVeFinans1 = [
   },
   {
     id: 72,
-    question: "Borsada işlem gören şirketlerin yatırımcılara dağıtacakları kâr payı miktarını ve dağıtım tarihini belirleyen en üst yönetim organına ne ad verilir?",
+    question: "Anonim şirketlerde kâr payı (temettü) dağıtımına karar veren, pay sahiplerinden oluşan organ hangisidir?",
     options: ["Yönetim Kurulu", "Denetim Kurulu", "Genel Kurul", "İcra Komitesi"],
-    answer: "Yönetim Kurulu",
+    answer: "Genel Kurul",
     difficulty: "easy",
     points: 10
   },
@@ -650,8 +626,8 @@ const ekonomiVeFinans1 = [
   {
     id: 82,
     question: "Hissedarlarına düzenli temettü ödeyen, finansal yapısı son derece güçlü, sektör lideri olan dev şirketlerin borsadaki genel adı nedir?",
-    options: ["Mavi Boncuk Şirketler", "Start-up", "Zombi Şirketler", "Kabuk Şirketler"],
-    answer: "Mavi Boncuk Şirketler",
+    options: ["Mavi Çip (Blue Chip) Şirketler","Start-up","Zombi Şirketler","Kabuk Şirketler"],
+    answer: "Mavi Çip (Blue Chip) Şirketler",
     difficulty: "medium",
     points: 20
   },
@@ -662,14 +638,6 @@ const ekonomiVeFinans1 = [
     answer: "Batık Maliyet",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 84,
-    question: "Bir finansal varlığın pazar değerini kaybetmeden, çok hızlı ve kolay bir şekilde nakit paraya dönüştürülebilme yeteneğine ne ad verilir?",
-    options: ["Likidite", "Oynaklık", "Kaldıraç", "Arbitraj"],
-    answer: "Likidite",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 85,
@@ -737,7 +705,7 @@ const ekonomiVeFinans1 = [
   },
   {
     id: 93,
-    question: "Bir finansal varlığın üzerinde yazan, şirketin kuruluşu sırasında belirlenen ilk resmi nominal değerine ne ad verilir?",
+    question: "Bir hisse senedinin veya tahvilin üzerinde yazılı olan, piyasa fiyatından bağımsız resmi değere ne ad verilir?",
     options: ["Nominal Değer", "Piyasa Değeri", "Rayiç Bedel", "Tasfiye Değeri"],
     answer: "Nominal Değer",
     difficulty: "easy",
@@ -800,14 +768,6 @@ const ekonomiVeFinans1 = [
     points: 20
   },
   {
-    id: 101,
-    question: "Bir şirketin veya bankanın vadesi gelmiş kısa vadeli borçlarını ödeme yeteneğini ve nakit dengesini gösteren kavrama ne ad verilir?",
-    options: ["Likidite", "Solvabilite", "Kaldıraç", "Amortisman"],
-    answer: "Likidite",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 102,
     question: "Borsada bir hisse senedini almak veya satmak için fiyat kısıtlaması koymadan, o an piyasada bulunan en iyi fiyattan anında işlem yapmayı sağlayan emir türüne ne ad verilir?",
     options: ["Piyasa Emri", "Limitli Emir", "Zarar Durdur Emri", "Koşullu Emir"],
@@ -822,14 +782,6 @@ const ekonomiVeFinans1 = [
     answer: "Likidite Tuzağı",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 104,
-    question: "Yatırım dünyasında, birikimlerin enflasyon karşısında erimesini engellemek amacıyla gayrimenkul, altın veya döviz gibi araçlara yatırılması eylemine genel olarak ne ad verilir?",
-    options: ["Yatırım", "Tüketim", "Arbitraj", "Spekülasyon"],
-    answer: "Yatırım",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 105,
@@ -872,16 +824,8 @@ const ekonomiVeFinans1 = [
     points: 30
   },
   {
-    id: 110,
-    question: "Borsada bir şirketin gelecekteki büyüme potansiyeline inanarak uzun vadeli hisse senedi alan ve şirketin kâr payı dağıtımlarından yararlanan kişilere ne ad verilir?",
-    options: ["Yatırımcı", "Spekülatör", "Broker", "Girişimci"],
-    answer: "Yatırımcı",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 111,
-    question: "Bir finansal varlığın fiyatının belirli bir destek seviyesini sert bir hacimle yukarı yönlü kırarak yeni bir yükseliş trendi başlatması durumuna teknik analizde ne ad verilir?",
+    question: "Bir finansal varlığın fiyatının önemli bir direnç seviyesini yüksek hacimle yukarı yönlü geçerek yeni bir yükseliş hareketi başlatmasına teknik analizde ne ad verilir?",
     options: ["Kırılım", "Düzeltme", "Ayı Tuzağı", "Konsolidasyon"],
     answer: "Kırılım",
     difficulty: "medium",
@@ -1001,7 +945,7 @@ const ekonomiVeFinans1 = [
   },
   {
     id: 126,
-    question: "Merkez bankalarının para arzını kısmak amacıyla ticari bankaların meclis kararıyla merkez bankasında tutmak zorunda oldukları mevduat oranına ne ad verilir?",
+    question: "Ticari bankaların topladıkları mevduatın merkez bankasında tutmak zorunda oldukları kısmını belirleyen orana ne ad verilir?",
     options: ["Zorunlu Karşılık Oranı", "Reeskont Oranı", "Politika Faizi", "Likidite Oranı"],
     answer: "Zorunlu Karşılık Oranı",
     difficulty: "medium",
@@ -1026,7 +970,7 @@ const ekonomiVeFinans1 = [
   {
     id: 129,
     question: "Borsada bir şirketin hisse senedinin piyasa değerinin, şirketin toplam net kârına bölünmesiyle elde edilen ve şirketin ucuz mu pahalı mı olduğunu ölçen ünlü rasyo hangisidir?",
-    options: ["F/K Oranı", "PD/DD Oranı", "ROA Orasyosu", "Kaldıraç Oranı"],
+    options: ["F/K Oranı","PD/DD Oranı","ROA Oranı","Kaldıraç Oranı"],
     answer: "F/K Oranı",
     difficulty: "medium",
     points: 20
@@ -1097,27 +1041,11 @@ const ekonomiVeFinans1 = [
   },
   {
     id: 138,
-    question: "Uluslararası finans dünyasında, bankaların kendi aralarında kısa vadeli borç para verirken referans aldıkları, Londra Bankalararası Faiz Oranı'nın küresel adı nedir?",
+    question: "Londra Bankalararası Faiz Oranı'nın, 2020'lerin başında kademeli olarak kullanımdan kaldırılana dek küresel referans olan kısaltması nedir?",
     options: ["LIBOR", "EURIBOR", "SOFR", "FED Funds"],
     answer: "LIBOR",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 139,
-    question: "Ekonomide, bir vergi türünün oranları arttıkça devletin topladığı toplam vergi gelirlerinin bir noktaya kadar artacağını, ancak o noktadan sonra üretimi baltalayacağı için gelirlerin düşeceğini gösteren eğri hangisidir?",
-    options: ["Laffer Eğrisi", "Lorenz Eğrisi", "Phillips Eğrisi", "Kuznets Eğrisi"],
-    answer: "Laffer Eğrisi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 140,
-    question: "Borsada bir şirketin finansal tablolarını, borçluluk oranlarını, kârlılık durumunu ve yönetim yapısını inceleyerek hisse fiyatı hakkında sonuca varan analiz türü hangisidir?",
-    options: ["Temel Analiz", "Teknik Analiz", "Grafik Analizi", "Hacim Analizi"],
-    answer: "Temel Analiz",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 141,
@@ -1136,17 +1064,9 @@ const ekonomiVeFinans1 = [
     points: 30
   },
   {
-    id: 143,
-    question: "Borsada hisse senedi fiyatlarının gelecekteki yönünü tahmin etmek amacıyla sadece geçmiş fiyat hareketlerini ve mum grafiklerini kullanan analiz türü hangisidir?",
-    options: ["Teknik Analiz", "Temel Analiz", "Sektörel Analiz", "Makroekonomik Analiz"],
-    answer: "Teknik Analiz",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 144,
-    question: "Merkez bankalarının piyasaya doğrudan para sürmek yerine, ticari bankaların merkez bankasından aldıkları kredilerin faiz oranını belirlediği ana faiz türüne ne ad verilir?",
-    options: ["Politika Faizi", "Mevduat Faizi", "Reeskont Faizi", "Gecelik Faiz"],
+    question: "Merkez bankalarının para politikasını yürütmek için belirlediği, piyasadaki diğer faizlere yön veren ana faiz oranına ne ad verilir?",
+    options: ["Politika Faizi","Mevduat Faizi","Gecikme Faizi","Gecelik Faiz"],
     answer: "Politika Faizi",
     difficulty: "medium",
     points: 20
@@ -1182,14 +1102,6 @@ const ekonomiVeFinans1 = [
     answer: "Servet Etkisi",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 149,
-    question: "Bir ülkenin bütçe planlamasında, devletin yapacağı toplam harcamaların topladığı toplam gelirlerden daha az olması durumunda bütçede oluşan pozitif dengeye ne ad verilir?",
-    options: ["Bütçe Fazlası", "Bütçe Açığı", "Cari Açık", "Dış Ticaret Açığı"],
-    answer: "Bütçe Fazlası",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 150,
@@ -1264,22 +1176,6 @@ const ekonomiVeFinans1 = [
     points: 20
   },
   {
-    id: 159,
-    question: "Ekonomide, fiyatlardaki yapay artışlar veya spekülatif balonlar sırasında, insanların rasyonel analizleri bir kenara bırakıp sürü psikolojisiyle piyasayı aşırı şişirmesini ifade eden, Alan Greenspan'in ünlü terimi hangisidir?",
-    options: ["Irrasyonel Coşku", "Siyah Kuğu", "Büyük Aptal Riski", "Ayı Tuzağı"],
-    answer: "Irrasyonel Coşku",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 160,
-    question: "Bir finansal kurumun veya bankanın, müşterilerinin yatırdığı mevduatları geri ödeyemeyecek duruma gelmesi, yani borçlarını karşılayamaması riskine ne ad verilir?",
-    options: ["İflas", "Likidite Sıkışıklığı", "Kaldıraç Riski", "Arbitraj Farkı"],
-    answer: "İflas",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 161,
     question: "Kripto para ekosisteminde, madencilerin işlem gücü yerine, ellerinde tuttukları koin miktarı oranında ağda söz sahibi olmalarını ve ödül kazanmalarını sağlayan konsensüs algoritması hangisidir?",
     options: ["Proof of Stake", "Proof of Work", "Proof of History", "Proof of Authority"],
@@ -1296,14 +1192,6 @@ const ekonomiVeFinans1 = [
     points: 30
   },
   {
-    id: 163,
-    question: "Yatırımcıların vadeli işlem yapmak, borsa grafiklerini incelemek ve hisse senedi portföylerini takip etmek için kullandıkları resmi borsa platformlarına genel olarak ne ad verilir?",
-    options: ["Aracı Kurum Platformu / Terminal", "Döviz Bürosu", "Hazine Havuzu", "Kalkınma Ajansı"],
-    answer: "Aracı Kurum Platformu / Terminal",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 164,
     question: "Borsada bir şirketin özsermayesinin toplam hisse senedi sayısına bölünmesiyle elde edilen ve şirketin muhasebe kayıtlarındaki teorik değerini gösteren kavrama ne ad verilir?",
     options: ["Defter Değeri", "Piyasa Değeri", "Nominal Değer", "Tasfiye Bedeli"],
@@ -1313,7 +1201,7 @@ const ekonomiVeFinans1 = [
   },
   {
     id: 165,
-    question: "Ekonomide, üretilen son birim malın sağladığı faydanın, o malın tüketim miktarı arttıkça kademeli olarak azalacağını savunan ünlü mikroskobik kural hangisidir?",
+    question: "Ekonomide, bir maldan tüketilen miktar arttıkça son birimin sağladığı ek faydanın kademeli olarak azalacağını savunan ilke hangisidir?",
     options: ["Azalan Marjinal Fayda Kanunu", "Engel Yasası", "Say Kanunu", "Gresham İlkeleri"],
     answer: "Azalan Marjinal Fayda Kanunu",
     difficulty: "hard",
@@ -1400,28 +1288,12 @@ const ekonomiVeFinans1 = [
     points: 10
   },
   {
-    id: 176,
-    question: "Bir ekonomide, merkez bankalarının ticari bankaların nakit ihtiyaçlarını karşılamak amacıyla onlara verdiği kredilerin faiz oranına finans literatüründe ne ad verilir?",
-    options: ["Reeskont Faizi", "Mevduat Faizi", "Bono Getirisi", "Gecelik Repo"],
-    answer: "Reeskont Faizi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 177,
     question: "Ekonomide, her arzın kendi talebini yaratacağını, dolayısıyla serbest piyasada kalıcı bir genel üretim fazlası olamayacağını savunan klasik iktisat kuralı hangisidir?",
     options: ["Say Kanunu", "Gresham Yasası", "Engel Kanunu", "Okun Yasası"],
     answer: "Say Kanunu",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 178,
-    question: "Borsada bir şirketin hisse senetlerinin gelecekteki yönünü grafik formasyonları ve mum yapıları üzerinden inceleyen uzmanlara ne ad verilir?",
-    options: ["Teknik Analist / Grafikör", "Temel Analist", "Portföy Yöneticisi", "Broker"],
-    answer: "Teknik Analist / Grafikör",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 179,
@@ -1440,14 +1312,6 @@ const ekonomiVeFinans1 = [
     points: 30
   },
   {
-    id: 181,
-    question: "Finansal işlemlerde, bir varlığın gelecekteki fiyat riskinden korunmak amacıyla yapılan sigortalama ve dengeleme işlemine ne ad verilir?",
-    options: ["Hedge Etme", "Arbitraj", "Kaldıraç", "Spekülasyon"],
-    answer: "Hedge Etme",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 182,
     question: "Bir devletin stratejik öneme sahip dev şirketleri, gayrimenkulleri ve nakit rezervleri tek bir çatı altında toplayarak uzun vadeli yatırımlar yaptığı fona ne ad verilir?",
     options: ["Ulusal Varlık Fonu", "Hazine Havuzu", "Merkez Rezervi", "Emeklilik Fonu"],
@@ -1462,14 +1326,6 @@ const ekonomiVeFinans1 = [
     answer: "PD/DD Oranı",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 184,
-    question: "Bankaların kredi kartı veya ihtiyaç kredisi kullandırırken müşterilerinden aldıkları, yasal sınırları devlet tarafından belirlenen ekstra kullanım bedeline ne ad verilir?",
-    options: ["Kredi Faizi", "Mevduat Faizi", "Komisyon Marjı", "Dosya Masrafı"],
-    answer: "Kredi Faizi",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 185,
@@ -1488,14 +1344,6 @@ const ekonomiVeFinans1 = [
     points: 30
   },
   {
-    id: 187,
-    question: "Bir ülkenin bütçe planlamasında, devletin topladığı toplam vergi ve harç gelirlerinin yapacağı kamu harcamalarından daha az olması durumuna ne ad verilir?",
-    options: ["Bütçe Açığı", "Bütçe Fazlası", "Cari Fazla", "Dış Ticaret Fazlası"],
-    answer: "Bütçe Açığı",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 188,
     question: "Borsada fiyat grafikleri incelenirken, fiyatın düşüş trendini kırıp yükseliş trendine geçeceğini gösteren, iki dip seviyesinin aynı hizada oluştuğu formasyona ne ad verilir?",
     options: ["İkili Dip Formasyonu", "İkili Tepe", "OBO", "Bayrak Formasyonu"],
@@ -1504,36 +1352,12 @@ const ekonomiVeFinans1 = [
     points: 20
   },
   {
-    id: 189,
-    question: "Ekonomide, gelir dağılımındaki adaletsizliği Lorenz Eğrisi üzerinden matematiksel olarak hesaplayan ve 0 ile 1 arasında değer alan katsayı hangisidir?",
-    options: ["Gini Katsayısı", "Paasche Endeksi", "Laspeyres Katsayısı", "Deflatör Çarpanı"],
-    answer: "Gini Katsayısı",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 190,
-    question: "Yatırım fonlarının, hisse senetlerinin ve diğer menkul kıymetlerin profesyonel finans uzmanları tarafından belirli bir risk dağılımıyla yönetildiği kurumlara ne ad verilir?",
-    options: ["Portföy Yönetim Şirketi", "Döviz Bürosu", "Kalkınma Ajansı", "Faktoring Firması"],
-    answer: "Portföy Yönetim Şirketi",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 191,
     question: "Uluslararası ticarette, iki ülkenin para birimlerinin birbirine olan oranını ifade eden finansal kavrama ne ad verilir?",
     options: ["Parite", "Spread", "Kaldıraç", "Swap"],
     answer: "Parite",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 192,
-    question: "Ekonomide, hanehalkının elindeki varlıkların değer kazanması sonucu, cari gelirleri artmasa bile kendilerini daha zengin hissederek tüketim harcamalarını artırması etkisine ne ad verilir?",
-    options: ["Servet Etkisi", "Gelir Etkisi", "Çarpan Etkisi", "İkame Etkisi"],
-    answer: "Servet Etkisi",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 193,
@@ -1560,44 +1384,12 @@ const ekonomiVeFinans1 = [
     points: 30
   },
   {
-    id: 196,
-    question: "Bir finansal varlığın gün içindeki toplam alım ve satım işlemlerinin adet olarak miktarını gösteren finansal veriye ne ad verilir?",
-    options: ["İşlem Adedi / Hacim", "Piyasa Değeri", "Endeks Katsayısı", "Spread Katsayısı"],
-    answer: "İşlem Adedi / Hacim",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 197,
-    question: "Döviz bürolarında veya bankalarda, bir yabancı para biriminin alış fiyatı ile satış fiyatı arasında oluşan kur farkına ne ad verilir?",
-    options: ["Spread", "Parite", "Kaldıraç", "Swap Bedeli"],
-    answer: "Spread",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 198,
     question: "Ekonomide, bireylerin kazandıkları ek gelirden ne kadarlık bir kısmı tüketime değil de tasarrufa ayıracaklarını gösteren makroekonomik katsayıya ne ad verilir?",
     options: ["Marjinal Tasarruf Eğilimi", "Marjinal Tüketim Eğilimi", "Ortalama Yatırım Çarpanı", "Sermaye Katsayısı"],
     answer: "Marjinal Tasarruf Eğilimi",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 199,
-    question: "Bir ülkenin merkez bankasının, ticari bankaların kısa vadeli borçlanma limitlerini ve piyasadaki nakit akışını belirlemek için kullandığı en temel faiz oranına ne ad verilir?",
-    options: ["Politika Faizi", "Mevduat Faizi", "Kredi Faizi", "Gecelik Faiz"],
-    answer: "Politika Faizi",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 200,
-    question: "Borsada bir yatırımcının satın aldığı hisse senedinin fiyatı düşerken, daha fazla zarar etmemek amacıyla önceden sisteme girilen otomatik satış emrine ne ad verilir?",
-    options: ["Zarar Durdur Emri", "Piyasa Emri", "Limitli Emir", "İptale Kadar Geçerli Emir"],
-    answer: "Zarar Durdur Emri",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 201,
@@ -1616,36 +1408,12 @@ const ekonomiVeFinans1 = [
     points: 20
   },
   {
-    id: 203,
-    question: "Ekonomide, bir hükümetin bütçe açığını kapatmak amacıyla piyasadan aşırı borçlanması sonucu faiz oranlarının yükselmesi ve bu durumun özel sektör yatırımlarını engellemesi etkisine ne ad verilir?",
-    options: ["Dışlama Etkisi", "Çarpan Etkisi", "Hızlandıran Etkisi", "Kelebek Etkisi"],
-    answer: "Dışlama Etkisi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 204,
-    question: "Finansal piyasalarda, yatırımcıların gelecekteki fiyat düşüşlerinden kâr elde etmek amacıyla ellerinde olmayan bir varlığı ödünç alarak satıp, daha düşük fiyattan geri alarak yerine koyma işlemine ne ad verilir?",
-    options: ["Açığa Satış", "Kaldıraçlı Alım", "Arbitraj", "Hedging"],
-    answer: "Açığa Satış",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 205,
     question: "Bir ülkenin merkez bankasının piyasaya sürdüğü toplam kağıt ve madeni para miktarı ile bankacılık sistemindeki vadesiz mevduatların toplamından oluşan en dar para arzı tanımına ne ad verilir?",
     options: ["M1 Para Arzı", "M2 Para Arzı", "M3 Para Arzı", "Emisyon Hacmi"],
     answer: "M1 Para Arzı",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 206,
-    question: "Ekonomide, işsizlik oranı ile enflasyon oranı arasında kısa dönemde ters yönlü bir ilişki olduğunu, yani enflasyon düştükçe işsizliğin artacağını savunan ünlü eğri hangisidir?",
-    options: ["Phillips Eğrisi", "Lorenz Eğrisi", "Laffer Eğrisi", "Kuznets Eğrisi"],
-    answer: "Phillips Eğrisi",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 207,
@@ -1657,27 +1425,11 @@ const ekonomiVeFinans1 = [
   },
   {
     id: 208,
-    question: "Borsada işlem gören bir şirketin toplam borçlarının, şirketin toplam özsermayesine oranını gösteren ve şirketin finansal risk düzeyini ölçen rasyoya ne ad verilir?",
-    options: ["Kaldıraç Oranı", "Cari Oran", "Fiyat/Kazanç Oranı", "Özsermaye Kârlılığı"],
-    answer: "Kaldıraç Oranı",
+    question: "Bir şirketin toplam borçlarının özsermayesine bölünmesiyle bulunan ve finansal riskini ölçen rasyo hangisidir?",
+    options: ["Borç/Özsermaye Oranı","Cari Oran","Fiyat/Kazanç Oranı","Özsermaye Kârlılığı"],
+    answer: "Borç/Özsermaye Oranı",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 209,
-    question: "Ekonomide, tüketicilerin gelirleri arttıkça patates, ekmek gibi temel gıda maddelerine ayırdıkları bütçe payının azalacağını savunan ünlü ampirik kural hangisidir?",
-    options: ["Engel Kanunu", "Say Kanunu", "Gresham Yasası", "Okun Yasası"],
-    answer: "Engel Kanunu",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 210,
-    question: "Bir finansal piyasada, fiyatların sürekli yükseldiği, yatırımcıların iyimser olduğu ve piyasaya alıcıların hakim olduğu döneme küresel olarak ne ad verilir?",
-    options: ["Boğa Piyasası", "Ayı Piyasası", "Yatay Piyasa", "Sığ Piyasa"],
-    answer: "Boğa Piyasası",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 211,
@@ -1688,36 +1440,12 @@ const ekonomiVeFinans1 = [
     points: 20
   },
   {
-    id: 212,
-    question: "Tarihte ilk kez 17. yüzyılda Hollanda'da ortaya çıkan, bir çiçek soğanının fiyatının lüks bir ev fiyatını aşmasıyla sonuçlanan ve tarihteki ilk spekülatif finansal balon kabul edilen olay hangisidir?",
-    options: ["Lale Çılgınlığı", "Güney Denizi Balonu", "Mississippi Şirketi Krizi", "1929 Büyük Buhranı"],
-    answer: "Lale Çılgınlığı",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 213,
-    question: "Bir finansal piyasada, fiyatların sürekli düştüğü, yatırımcıların kötümser olduğu ve piyasaya satıcıların hakim olduğu karamsar döneme küresel olarak ne ad verilir?",
-    options: ["Ayı Piyasası", "Boğa Piyasası", "Spot Piyasa", "Türev Piyasa"],
-    answer: "Ayı Piyasası",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 214,
     question: "Borsada bir şirketin net kârının, şirketin toplam özsermayesine bölünmesiyle elde edilen ve ortakların koyduğu sermayenin ne kadar verimli kullanıldığını gösteren ünlü rasyo hangisidir?",
     options: ["Özsermaye Kârlılığı", "Aktif Kârlılık", "Fiyat/Kazanç Oranı", "Defter Değeri"],
     answer: "Özsermaye Kârlılığı",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 215,
-    question: "Merkez bankalarının para arzını artırmak amacıyla piyasadan doğrudan uzun vadeli devlet tahvili ve finansal varlık satın alarak ekonomiye likidite enjekte etmesi stratejisine ne ad verilir?",
-    options: ["Parasal Genişleme", "Parasal Sıkılaşma", "Sterilizasyon", "Reeskont Politikası"],
-    answer: "Parasal Genişleme",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 216,
@@ -1734,22 +1462,6 @@ const ekonomiVeFinans1 = [
     answer: "Alım Opsiyonu",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 218,
-    question: "Ekonomide, piyasada tedavülde bulunan kötü paranın, iyi parayı piyasadan kovacağını ve insanların değerli parayı saklayacağını savunan ünlü finans ilkesi hangisidir?",
-    options: ["Gresham Yasası", "Say Kanunu", "Okun Yasası", "Lucas Eleştirisi"],
-    answer: "Gresham Yasası",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 219,
-    question: "Bir finansal varlığın fiyatında meydana gelen dalgalanmaların sıklığını ve şiddetini, yani piyasadaki oynaklık derecesini ifade eden finansal kavrama ne ad verilir?",
-    options: ["Oynaklık", "Likidite", "Kaldıraç", "Arbitraj"],
-    answer: "Oynaklık",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 220,
@@ -1792,14 +1504,6 @@ const ekonomiVeFinans1 = [
     points: 30
   },
   {
-    id: 225,
-    question: "Borsada halka açık bir şirketin ortaklarına, şirketin elde ettiği yıllık net kârdan hisse payları oranında nakit veya hisse olarak dağıttığı kâr payına ne ad verilir?",
-    options: ["Temettü", "Faiz", "Kira", "Pris"],
-    answer: "Temettü",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 226,
     question: "Kripto para piyasalarında, bir yatırımcının fiyatın düşeceği beklentisiyle geleceğe yönelik satış pozisyonu açmasını ifade eden vadeli işlem terimi hangisidir?",
     options: ["Short Pozisyon", "Long Pozisyon", "Staking", "Arbitraj"],
@@ -1838,14 +1542,6 @@ const ekonomiVeFinans1 = [
     answer: "Reeskont",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 231,
-    question: "Bir yatırımcının tüm parasını tek bir hisse senedine veya varlığa yatırmak yerine, riski bölmek amacıyla farklı varlıklardan oluşturduğu sepete ne ad verilir?",
-    options: ["Portföy", "Endeks", "Bilanço", "Hacim Havuzu"],
-    answer: "Portföy",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 232,

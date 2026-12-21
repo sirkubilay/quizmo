@@ -74,7 +74,7 @@ const psikoloji1 = [
   {
     id: 10,
     question: "Bir insanın, karşısındaki kişinin duygu, düşünce ve durumunu anlamaya çalışarak kendisini onun yerine koyabilme yeteneğine ne ad verilir?",
-    options: ["Empati", "Sempati", "Telepati", "Apatı"],
+    options: ["Empati","Sempati","Telepati","Apati"],
     answer: "Empati",
     difficulty: "easy",
     points: 10
@@ -114,7 +114,7 @@ const psikoloji1 = [
   {
     id: 15,
     question: "Bir konuda yetersiz veya niteliksiz olan insanların, kendi becerilerini abartma, buna karşın gerçekten nitelikli olan insanların ise kendi becerilerini küçümseme eğilimini açıklayan psikolojik yanılgı nedir?",
-    options: ["Dunning-Kruger Etkisi", "Zegarnik Etkisi", "Stroop Etkisi", "Pygmalion Etkisi"],
+    options: ["Dunning-Kruger Etkisi","Zeigarnik Etkisi","Stroop Etkisi","Pygmalion Etkisi"],
     answer: "Dunning-Kruger Etkisi",
     difficulty: "hard",
     points: 30
@@ -681,7 +681,7 @@ const psikoloji1 = [
   },
   {
     id: 86,
-    question: "Bireyin, hissettiği yoğun suçluluk veya yetersizlik duygusundan kaçmak için, hayran olduğu güçlü bir kişinin veya grubun özelliklerini, tavırlarını tamamen benimseyip taklit etmesi dikişi hangisidir?",
+    question: "Bireyin, hissettiği yoğun suçluluk veya yetersizlik duygusundan kaçmak için, hayran olduğu güçlü bir kişinin veya grubun özelliklerini ve tavırlarını benimseyip taklit etmesi savunma mekanizması hangisidir?",
     options: ["Özdeşim Kurma", "Yansıtma", "Ödünleme", "Karşıt Tepki Geliştirme"],
     answer: "Özdeşim Kurma",
     difficulty: "hard",
@@ -744,14 +744,6 @@ const psikoloji1 = [
     points: 10
   },
   {
-    id: 94,
-    question: "Kişinin maruz kaldığı olumsuz bir durum karşısında, asıl tepki göstermesi gereken güçlü odağa gücü yetmediği için, öfkesini evdeki köpeğe veya eşyaya yöneltmesi nedir?",
-    options: ["Yer Değiştirme", "Yansıtma", "Mantığa Büründürme", "İnkar"],
-    answer: "Yer Değiştirme",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 95,
     question: "Bilişsel psikolojide, insanların bir olayın gerçekleştikten sonra 'Ben bunun böyle olacağını zaten biliyordum' diyerek geçmiş tahmin yeteneklerini abartması yanılgısına ne ad verilir?",
     options: ["Geriye Bakış Yanlılığı", "Doğrulama Yanlılığı", "Çapalama Etkisi", "Hale Etkisi"],
@@ -774,14 +766,6 @@ const psikoloji1 = [
     answer: "Mantığa Büründürme",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 98,
-    question: "Kişinin, sergilediği bir davranışın altında yatan asıl bencilce veya ayıplanacak motifi gizlemek için, o motifin tam aksine aşırı derecede kibar ve yapıcı bir tepki vermesi mekanizması hangisidir?",
-    options: ["Karşıt Tepki Geliştirme", "Yansıtma", "Bastırma", "Ödünleme"],
-    answer: "Karşıt Tepki Geliştirme",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 99,
@@ -872,14 +856,6 @@ const psikoloji1 = [
     points: 30
   },
   {
-    id: 110,
-    question: "Kişinin zihnindeki takıntılı düşünceleri yatıştırmak, kaygısını azaltmak amacıyla yaptığı tekrarlayıcı ve durdurulamaz fiziksel ritüellere ne ad verilir?",
-    options: ["Kompulsiyon", "Obsesyon", "Fobi", "Sanrı"],
-    answer: "Kompulsiyon",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 111,
     question: "Beyindeki ödül mekanizmasıyla doğrudan ilişkili olan, bir şeyi başardığımızda veya keyifli bir eylem gerçekleştirdiğimizde salgılanan motivasyon ve haz nörotransmitteri hangisidir?",
     options: ["Dopamin", "Serotonin", "Melatonin", "Endorfin"],
@@ -894,22 +870,6 @@ const psikoloji1 = [
     answer: "Yanlış Konsensüs Etkisi",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 113,
-    question: "Kişinin mantıklı bir nedeni olmaksızın, bir durum, nesne veya eyleme karşı hissettiği, günlük hayatını kısıtlayan kronik ve aşırı korku durumuna ne ad verilir?",
-    options: ["Fobi", "Anksiyete", "Melankoli", "Dejavu"],
-    answer: "Fobi",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 114,
-    question: "Bireyin, kendisinde yoğun öfke uyandıran bir olay karşısında, bu duyguyu asıl muhatabına göstermek yerine tamamen suçsuz bir nesneye veya daha zayıf bir kişiye yöneltmesi mekanizması nedir?",
-    options: ["Yer Değiştirme", "Yansıtma", "İnkar", "Yüceltme"],
-    answer: "Yer Değiştirme",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 115,
@@ -976,14 +936,6 @@ const psikoloji1 = [
     points: 10
   },
   {
-    id: 123,
-    question: "Kişinin, toplum tarafından hoş karşılanmayan bencil veya ilkel dürtülerini, tamamen bilinç dışı bir süreçle sosyal olarak takdir edilen sanatsal veya sportif faaliyetlere dönüştürmesi mekanizması nedir?",
-    options: ["Yüceltme", "Karşıt Tepki Geliştirme", "Ödünleme", "Yansıtma"],
-    answer: "Yüceltme",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 124,
     question: "1968 yılında Jane Elliott tarafından ilkokul çocuklarında ayrımcılık ve ön yargı bilinci oluşturmak amacıyla yapılan, çocukları göz renklerine göre üstün ve aşağı olarak ayıran meşhur sosyal deney hangisidir?",
     options: ["Mavi Gözler / Kahverengi Gözler Deneyi", "Asch Deneyi", "Robbers Cave Deneyi", "Bobo Doll Deneyi"],
@@ -1000,18 +952,10 @@ const psikoloji1 = [
     points: 10
   },
   {
-    id: 126,
-    question: "Kişinin karşılaştığı travmatik veya şoke edici acı bir gerçeği zihninin savunma amacıyla hiç yaşanmamış gibi sayması mekanizması hangisidir?",
-    options: ["İnkar", "Yansıtma", "Mantığa Büründürme", "Yön Değiştirme"],
-    answer: "İnkar",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 127,
     question: "Kişinin, kendi hatasından kaynaklanan olumsuz bir sonucu dışsal faktörlere bağlarken, başarılarını tamamen kendi yeteneğine bağlama eğilimini açıklayan sosyal psikoloji terimi nedir?",
-    options: ["Self-Serving Bias", "Temel Atıf Hatası", "Hale Etkisi", "Bilişsel Çelişki"],
-    answer: "Self-Serving Bias",
+    options: ["Kendine Hizmet Eden Yanlılık","Temel Atıf Hatası","Hale Etkisi","Bilişsel Çelişki"],
+    answer: "Kendine Hizmet Eden Yanlılık",
     difficulty: "hard",
     points: 30
   },
@@ -1022,14 +966,6 @@ const psikoloji1 = [
     answer: "Bağlanma Teorisi",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 129,
-    question: "Kişinin kendi iç dünyasındaki kabul edilemez kusurları, kıskançlıkları veya düşmanca hisleri sanki kendisine değil de tamamen karşı tarafa aitmiş gibi algılaması savunma mekanizması hangisidir?",
-    options: ["Yansıtma", "İnkar", "Mantığa Büründürme", "Gerileme"],
-    answer: "Yansıtma",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 130,
@@ -1048,14 +984,6 @@ const psikoloji1 = [
     points: 10
   },
   {
-    id: 132,
-    question: "Kişinin hissettiği yoğun suçluluk veya yetersizlik duygusundan kurtulmak amacıyla, hayran olduğu güçlü bir figürün veya grubun tavırlarını, tarzını tamamen taklit edip benimsemesi mekanizması nedir?",
-    options: ["Özdeşim Kurma", "Ödünleme", "Yansıtma", "Karşıt Tepki Geliştirme"],
-    answer: "Özdeşim Kurma",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 133,
     question: "Terapistin, hastanın seans sırasındaki tutumlarına veya aktarımlarına farkında olmadan kendi bilinç dışı duygularıyla tepki vermesi, kendi geçmiş çatışmalarını hastaya yansıtması durumuna ne ad verilir?",
     options: ["Karşıt Aktarım", "Aktarım", "Direnç", "Ayna Etkisi"],
@@ -1072,30 +1000,6 @@ const psikoloji1 = [
     points: 10
   },
   {
-    id: 136,
-    question: "Bilişsel psikolojide, bir konu hakkında karar verirken zihnimize gelen ilk, en çarpıcı ve duygusal olarak yoğun bilgi kırıntısına güvenerek hatalı çıkarım yapma eğilimine ne ad verilir?",
-    options: ["Kullanılabilirlik Kısayolu", "Temsilîlik Kısayolu", "Bilişsel Çapa", "Kayıptan Kaçınma"],
-    answer: "Kullanılabilirlik Kısayolu",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 137,
-    question: "Kişinin, toplum içindeki diğer insanların veya yabancıların önünde konuşurken, rezil olma veya yargılanma korkusuyla yaşadığı aşırı heyecan ve kaygı durumuna ne ad verilir?",
-    options: ["Sosyal Kaygı Bozukluğu", "Agorafobi", "Klostrofobi", "Akrofobi"],
-    answer: "Sosyal Kaygı Bozukluğu",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 138,
-    question: "Kişinin, bastırılmış dürtülerinin veya kabul edilemez bencil isteklerinin yarattığı kaygıyı azaltmak için, bu isteklerinin tam aksine aşırı derecede kibar, ahlaki ve yapıcı davranışlar sergilemesi mekanizması nedir?",
-    options: ["Karşıt Tepki Geliştirme", "Yansıtma", "Yüceltme", "Gerileme"],
-    answer: "Karşıt Tepki Geliştirme",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 140,
     question: "Psikanalitik terapide, hastanın aklına gelen her türlü düşünceyi, kelimeyi veya anıyı hiçbir sansür, filtre uygulamadan doğrudan sesli olarak dile getirmesi tekniğine ne ad verilir?",
     options: ["Serbest Çağrışım", "Katarsis", "Ayna Tekniği", "Bilişsel Yeniden Yapılandırma"],
@@ -1104,90 +1008,10 @@ const psikoloji1 = [
     points: 10
   },
   {
-    id: 141,
-    question: "Bireyin stresli, zorlayıcı veya olgunluk gerektiren bir durum karşısında, zihinsel savunma amacıyla çocukluk dönemindeki küsme, ağlama veya parmak emme gibi ilkel davranış kalıplarına dönmesi mekanizması hangisidir?",
-    options: ["Gerileme", "Bastırma", "Ödünleme", "İnkar"],
-    answer: "Gerileme",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 142,
     question: "Özellikle sanat eserleri karşısında, estetik güzelliğin ve büyüleyiciliğin dozu nedeniyle kişide oluşan kalp çarpıntısı, baş dönmesi ve halüsinasyon gibi fiziksel belirtilerle kendini gösteren sendrom hangisidir?",
     options: ["Stendhal Sendromu", "Stockholm Sendromu", "Capgras Sendromu", "Kudüs Sendromu"],
     answer: "Stendhal Sendromu",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 143,
-    question: "Kişinin, beden kitle indeksi ölümcül derecede düşük olmasına rağmen kendisini aynada kilolu görmesi ve yemek yemeyi inatla reddetmesiyle bilinen ağır yeme bozukluğu hangisidir?",
-    options: ["Anoreksiya Nervoza", "Bulimiya Nervoza", "Pika Sendromu", "Ortoreksiya"],
-    answer: "Anoreksiya Nervoza",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 144,
-    question: "Hafızadaki bilgilerin birbirini karıştırması sürecinde, yeni öğrenilen taze bilgilerin, geçmişte öğrenilmiş olan eski bilgilerin hatırlanmasını zorlaştırması durumuna ne ad verilir?",
-    options: ["Geriye Ket Vurma", "İleriye Ket Vurma", "Hafıza Kaybı", "Amnezi"],
-    answer: "Geriye Ket Vurma",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 146,
-    question: "Kişinin çok miktarda yemek yedikten sonra pişmanlık duyarak kilo almamak amacıyla kendini zorla kusturması ve bunu döngü haline getirmesiyle bilinen yeme bozukluğu hangisidir?",
-    options: ["Bulimiya Nervoza", "Anoreksiya Nervoza", "Pika Sendromu", "Tıkınırcasına Yeme Bozukluğu"],
-    answer: "Bulimiya Nervoza",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 147,
-    question: "Hafızadaki bilgilerin karışması sürecinde, geçmişte öğrenilmiş olan eski köklü bilgilerin, yeni öğrenilen güncel bilgilerin hatırlanmasını zorlaştırması durumuna ne ad verilir?",
-    options: ["İleriye Ket Vurma", "Geriye Ket Vurma", "Kaynak Amnezisi", "Seçici Unutma"],
-    answer: "İleriye Ket Vurma",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 149,
-    question: "Kişinin aşırı neşeli, coşkulu ve az uykulu olduğu 'mani' dönemi ile hayattan keyif alamadığı 'depresyon' dönemi arasında keskin geçişler yaşamasına neden olan hastalık hangisidir?",
-    options: ["Bipolar Bozukluk", "Şizofreni", "Panik Bozukluk", "Obsesif Kompulsif Bozukluk"],
-    answer: "Bipolar Bozukluk",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 151,
-    question: "Bir kişinin yeni tanıştığı insanların isimlerini ya da az önce okuduğu bir metindeki detayları hafızasında sadece birkaç saniye tutabilmesini sağlayan bellek türü hangisidir?",
-    options: ["Kısa Süreli Bellek", "Uzun Süreli Bellek", "Semantik Bellek", "Prosedürel Bellek"],
-    answer: "Kısa Süreli Bellek",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 153,
-    question: "Özellikle çok zengin, görkemli sanat eserleri veya tarihi dokular karşısında bireyin yaşadığı hayranlık hissinin kalp çarpıntısı, baş dönmesi ve halüsinasyonlara yol açmasıyla bilinen psikolojik sendrom hangisidir?",
-    options: ["Stendhal Sendromu", "Stockholm Sendromu", "Capgras Sendromu", "Kudüs Sendromu"],
-    answer: "Stendhal Sendromu",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 156,
-    question: "Bir listedeki kelimeleri veya sayıları ezberlerken, listenin en başında yer alan elemanların en sondakilere kıyasla hafızada daha net ve güçlü tutulması durumuna ne ad verilir?",
-    options: ["Öncelik Etkisi", "Sonralık Etkisi", "Geriye Ket Vurma", "Kaynak Bellek"],
-    answer: "Öncelik Etkisi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 157,
-    question: "Terapide hastanın, geçmişte ebeveynlerine veya hayatındaki önemli figürlere karşı beslediği bilinçdışı duygu ve öfkeleri farkında olmadan doğrudan terapistine yöneltmesi durumuna ne ad verilir?",
-    options: ["Aktarım", "Karşıt Aktarım", "Katarsis", "Serbest Çağrışım"],
-    answer: "Aktarım",
     difficulty: "hard",
     points: 30
   },
@@ -1200,22 +1024,6 @@ const psikoloji1 = [
     points: 10
   },
   {
-    id: 161,
-    question: "Yeni öğrenilen taze bilgilerin, geçmişte öğrenilmiş ve hafızaya kaydedilmiş olan eski bilgileri unutturması veya hatırlanmasını zorlaştırması durumuna ne ad verilir?",
-    options: ["Geriye Ket Vurma", "İleriye Ket Vurma", "Hafıza Kaybı", "Seçici Unutma"],
-    answer: "Geriye Ket Vurma",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 162,
-    question: "İnsanların bir kaza veya acil durum anında çevrelerinde çok fazla insan olduğunu gördüklerinde 'Nasılsa başkası yardım eder' diyerek sorumluluk almaktan kaçınması durumuna sosyal psikolojide ne ad verilir?",
-    options: ["Sorumluluğun Dağılması", "Sosyal Kolaylaştırma", "Hale Etkisi", "Grup Düşüncesi"],
-    answer: "Sorumluluğun Dağılması",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 163,
     question: "Kişinin yüksek yerlerde bulunmaktan, uçurum kenarlarından veya yüksek binaların pencerelerinden bakmaktan duyduğu aşırı ve mantıksız korku durumuna ne ad verilir?",
     options: ["Akrofobi", "Klostrofobi", "Agorafobi", "Mizofobi"],
@@ -1223,87 +1031,6 @@ const psikoloji1 = [
     difficulty: "easy",
     points: 10
   },
-  {
-    id: 164,
-    question: "Geçmişte öğrenilmiş olan eski köklü bilgilerin, yeni öğrenilen güncel bilgilerin zihinden geri çağrılmasını zorlaştırması veya engellemesi durumuna ne ad verilir?",
-    options: ["İleriye Ket Vurma", "Geriye Ket Vurma", "Bellek İzinin Silinmesi", "Amnezi"],
-    answer: "İleriye Ket Vurma",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 165,
-    question: "Bilişsel psikolojide, insanların bir karar verirken akıllarına gelen ilk, en güncel ve duygusal açıdan çarpıcı örneklere güvenerek hızlıca hatalı kararlar vermesi eğilimine ne ad verilir?",
-    options: ["Kullanılabilirlik Kısayolu", "Temsilîlik Kısayolu", "Çapalama Etkisi", "Çerçeveleme Etkisi"],
-    answer: "Kullanılabilirlik Kısayolu",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 167,
-    question: "İnsan beyninde yeni anıların öğrenilmesinden, kısa vadeli bilgilerin uzun vadeli kalıcı hafızaya aktarılmasından sorumlu olan denizatı şeklindeki yapı hangisidir?",
-    options: ["Hipokampus", "Amigdala", "Prefrontal Korteks", "Hipotalamus"],
-    answer: "Hipokampus",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 168,
-    question: "Bilişsel psikolojide, insanların bir tahminde bulunurken kendilerine ilk sunulan sayısal değere bağımlı kalarak sonraki tüm kararlarını şekillendirmesi hatasına ne ad verilir?",
-    options: ["Çapalama Etkisi", "Çerçeveleme Etkisi", "Hale Etkisi", "Kumarbaz Yanılgısı"],
-    answer: "Çapalama Etkisi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 180,
-    question: "Zihnin, şoke edici ve toplumsal olarak çok sarsıcı anları adeta bir fotoğraf gibi aşırı detaylı ve net kaydetmesi durumuna ne ad verilir?",
-    options: ["Flaş Bellek Anıları", "Kaynak Belleği", "Geriye Ket Vurma", "Kriptomnezi"],
-    answer: "Flaş Bellek Anıları",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 182,
-    question: "Bir insanın çok istediği bir işe veya okula kabul edilmediğinde 'Zaten oranın ortamı çok kötüydü, girmemem benim için daha iyi oldu' diyerek kaygısını azaltması hangi mekanizmadır?",
-    options: ["Mantığa Büründürme", "Yansıtma", "Gerileme", "Yüceltme"],
-    answer: "Mantığa Büründürme",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 192,
-    question: "Bir kişinin girdiği bir ortamda, herkesin dikkatinin tamamen kendi üzerinde olduğunu, her hareketinin insanlar tarafından yargılandığını sanması şeklindeki psikolojik yanılgıya ne ad verilir?",
-    options: ["Sahne Işığı Etkisi", "Hale Etkisi", "Seyirci Etkisi", "Barnum Etkisi"],
-    answer: "Sahne Işığı Etkisi",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 198,
-    question: "İnsan psikolojisinde mutluluk, canlılık ve zindelik hissi veren, eksikliğinde depresyon eğilimini artıran kilit sinirsel iletici hangisidir?",
-    options: ["Serotonin", "Dopamin", "Asetilkolin", "GABA"],
-    answer: "Serotonin",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 204,
-    question: "Kişinin zihnini sürekli meşgul eden takıntılı düşünceleri rahatlatmak için yaptığı tekrarlayıcı ve kontrol edilemeyen fiziksel eylemlere ne ad verilir?",
-    options: ["Kompulsiyon", "Obsesyon", "Sanrı", "Fobi"],
-    answer: "Kompulsiyon",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 208,
-    question: "Kişinin zihnini sürekli meşgul eden, irade dışı gelen takıntılı düşünce, fikir veya dürtülere psikolojide ne ad verilir?",
-    options: ["Obsesyon", "Kompulsiyon", "Hezeyan", "Halüsinasyon"],
-    answer: "Obsesyon",
-    difficulty: "easy",
-    points: 10
-  }
-  ,
   {
     id: 209,
     question: "Kişiliğin beş temel boyutunu tanımlayan ve kısaltmasıyla OCEAN olarak bilinen kişilik modeli hangisidir?",
@@ -1576,7 +1303,7 @@ const psikoloji1 = [
   ,
   {
     id: 239,
-    question: "Çocuklarda zeka düzeyini ölçmek amacıyla 1905 yılında geliştirilen ve IQ kavramını kullanan ilk standart zeka testini kim geliştirmiştir?",
+    question: "Çocukların zihinsel düzeyini ölçmek amacıyla 1905 yılında Théodore Simon ile birlikte ilk modern zeka testini geliştiren Fransız psikolog kimdir?",
     options: ["Alfred Binet", "Lewis Terman", "David Wechsler", "Francis Galton"],
     answer: "Alfred Binet",
     difficulty: "easy",
@@ -1594,7 +1321,7 @@ const psikoloji1 = [
   ,
   {
     id: 241,
-    question: "Freud tarafından önerilen; çocuğun fallik dönemde karşı cinsteki ebeveynine karşı bilinçdışı çekim ve aynı cinsteki ebeveyne karşı rekabet-korku duygusu yaşadığı varsayılan psikoanalitik kavram hangisidir?",
+    question: "Freud'un kuramında, fallik dönemdeki erkek çocuğun annesine karşı bilinçdışı bir çekim, babasına karşı ise rekabet ve korku duyması hangi kavramla açıklanır?",
     options: ["Oidipus Kompleksi", "Kastrasyon Anksiyetesi", "Elektra Kompleksi", "Penis Kıskançlığı"],
     answer: "Oidipus Kompleksi",
     difficulty: "hard",
@@ -1998,15 +1725,6 @@ const psikoloji1 = [
   }
   ,
   {
-    id: 286,
-    question: "Abraham Maslow'un ihtiyaçlar hiyerarşisinin en üst basamağı olan; bireyin tam anlamıyla kendi potansiyelini gerçekleştirmesine, olabileceği en iyi haline ulaşmasına verilen ad nedir?",
-    options: ["Öz-Gerçekleştirme", "Öz Saygı", "Ait Olma İhtiyacı", "Güvenlik İhtiyacı"],
-    answer: "Öz-Gerçekleştirme",
-    difficulty: "hard",
-    points: 30
-  }
-  ,
-  {
     id: 287,
     question: "John B. Watson tarafından 1913 yılında yayımlanan ve psikolojinin yalnızca gözlemlenebilir davranışları incelemesi gerektiğini, zihinsel olayların bilimsel konu olamayacağını ilan eden psikoloji akımı hangisidir?",
     options: ["Davranışçılık", "Yapısalcılık", "İşlevselcilik", "Gestalt Psikolojisi"],
@@ -2085,15 +1803,6 @@ const psikoloji1 = [
     answer: "Gestalt Terapisi",
     difficulty: "hard",
     points: 30
-  }
-  ,
-  {
-    id: 296,
-    question: "İnsanların duygu ve davranışlarının büyük ölçüde kendi düşünceleri tarafından belirlendiğini savunan, rasyonel olmayan inançları sorgulayan Aaron Beck ve Albert Ellis'in psikoterapi ekolü hangisidir?",
-    options: ["Bilişsel Terapi", "Davranışçı Terapi", "Psikanaliz", "Varoluşçu Terapi"],
-    answer: "Bilişsel Terapi",
-    difficulty: "easy",
-    points: 10
   }
   ,
   {
