@@ -249,7 +249,7 @@ const oyunlarVeHobi1 = [
   },
   {
     id: 33,
-    question: "Video oyun tarihinde, 'Gelmiş geçmiş en çok satan el konsolu' unvanını elinde bulunduran ve çift ekranlı yapısıyla sektöre yön veren ikonik Nintendo cihazı hangisidir?",
+    question: "2004 yılında çıkan, çift ekranı ve dokunmatik kalemiyle taşınabilir oyunculuğa yön veren, 150 milyondan fazla satan Nintendo el konsolu hangisidir?",
     options: ["Nintendo DS", "Game Boy", "Nintendo Switch", "PSP"],
     answer: "Nintendo DS",
     difficulty: "hard",
@@ -378,7 +378,7 @@ const oyunlarVeHobi1 = [
   {
     id: 49,
     question: "Özellikle kış aylarında veya film gecelerinde hanehalkı tarafından mısır patlatılarak oynanan, torbadan çekilen numaraların kartlardaki sayılarla eşleştirildiği şans oyunu hangisidir?",
-    options: ["Tombala", "Bingo", "Loto", "Domino"],
+    options: ["Tombala","Okey","Loto","Domino"],
     answer: "Tombala",
     difficulty: "easy",
     points: 10
@@ -505,7 +505,7 @@ const oyunlarVeHobi1 = [
   },
   {
     id: 66,
-    question: "Satranç oyununda, iki tarafın da birbirini mat edemeyeceği bir pozisyona gelmesi veya hamle sırası kendisinde olan oyuncunun şahının tehdit altında olmamasına rağmen gidecek yasal yerinin kalmaması durumundaki beraberliğe ne ad verilir?",
+    question: "Satrançta hamle sırası kendisinde olan oyuncunun şahı tehdit altında değilken yapabileceği hiçbir yasal hamlenin kalmaması sonucu oluşan beraberliğe ne ad verilir?",
     options: ["Pat", "Mat", "Rok", "Gambit"],
     answer: "Pat",
     difficulty: "easy",
@@ -664,22 +664,6 @@ const oyunlarVeHobi1 = [
     points: 20
   },
   {
-    id: 86,
-    question: "Oyuncuların Orta Çağ İspanyası'nda bir şövalye, tüccar ya da çiftçi olarak tarım arazilerini büyütüp katedral inşaatlarına katkı sağladığı, 'Zar atma' mekanizması içermeyen ünlü eurogame strateji oyunu hangisidir?",
-    options: ["Agricola", "Puerto Rico", "Caylus", "Troyes"],
-    answer: "Agricola",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 87,
-    question: "Genellikle bir torbadan çekilen numaralı taşların, oyuncuların elindeki kartlarda yer alan sayılarla eşleştirilerek tüm kartın kapatılmasına dayanan geleneksel yılbaşı eğlencesi oyunu hangisidir?",
-    options: ["Tombala", "Bingo", "Okey", "Domino"],
-    answer: "Tombala",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 88,
     question: "Hobi dünyasında, kurutulmuş yaprakların, çiçeklerin veya bitki parçalarının bir defter ya da karton arasında preslenerek koleksiyon haline getirilmesi sanatına ne ad verilir?",
     options: ["Herbaryum", "Teraryum", "Bonsai", "İkebana"],
@@ -690,7 +674,7 @@ const oyunlarVeHobi1 = [
   {
     id: 89,
     question: "Video oyun tarihindeki en büyük ticari başarısızlıklardan biri kabul edilen, 1982 yılında New Mexico çölüne binlerce satılmayan kartuşunun gömülmesiyle efsaneleşen o meşhur Atari oyunu hangisidir?",
-    options: ["E.T. the Extra-Terrestrial", "Pac-Man Atari", "Pac-Man 2600", "Custer's Revenge"],
+    options: ["E.T. the Extra-Terrestrial","Space Invaders","Raiders of the Lost Ark","Custer's Revenge"],
     answer: "E.T. the Extra-Terrestrial",
     difficulty: "hard",
     points: 30
@@ -736,14 +720,6 @@ const oyunlarVeHobi1 = [
     points: 20
   },
   {
-    id: 95,
-    question: "Oyuncuların 14. yüzyıl Fransa'sındaki büyük veba salgınında köylerini ve ailelerini hayatta tutmaya çalıştığı, ödüllü ve oldukça karmaşık 'zar işçiliği' mekanizmalı ağır strateji kutu oyunu hangisidir?",
-    options: ["Troyes", "Caylus", "Orléans", "The Castles of Burgundy"],
-    answer: "Troyes",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 96,
     question: "Standart bir iskambil destesinde yer alan ve genellikle gücü, adaleti ya da askeri simgeleyen, üzerinde 'Bıyıklı ve kılıçlı bir erkek figürü' bulunan kart sınıfına ne ad verilir?",
     options: ["Papaz", "Kız", "Vale", "As"],
@@ -776,28 +752,12 @@ const oyunlarVeHobi1 = [
     points: 10
   },
   {
-    id: 100,
-    question: "Kutu oyunları literatüründe, oyuncuların ellerindeki kartları birbirlerine göstererek veya gizli teklifler vererek kaynak takası yaptığı 'Açık Artırma ve Ticaret' mekanizmalı oyunların en ünlü örneği hangisidir?",
-    options: ["Catan", "Monopoly", "Dixit", "Carcassonne"],
-    answer: "Catan",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 101,
     question: "Masa oyunları terminolojisinde, oyuncuların birbirine karşı yarışmak yerine, oyunun kendi mekaniklerine karşı ortaklaşa takım halinde mücadele ettiği oyun türüne ne ad verilir?",
     options: ["Kooperatif Oyun", "Rekabetçi Oyun", "Asimetrik Oyun", "Soyut Strateji"],
     answer: "Kooperatif Oyun",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 102,
-    question: "Tavla oyununda, oyuncunun attığı iki zarın da 6 gelmesi durumuna geleneksel olarak ne ad verilir?",
-    options: ["Düşeş", "Dübeş", "Duhar", "Şeşbeş"],
-    answer: "Düşeş",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 103,
@@ -822,14 +782,6 @@ const oyunlarVeHobi1 = [
     answer: "Karo",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 106,
-    question: "1990'ların ortasında çıkan, oyuncuların bir orta çağ kilisesinde bir keşiş veya başrahip olarak işçilerini bira üretimi, el yazması kitap kopyalama ve kaynak yönetimine atadığı, 'Zar yerleştirme' mekanizmalı meşhur eurogame hangisidir?",
-    options: ["Orléans", "Troyes", "Caylus", "The Pillars of the Earth"],
-    answer: "Orléans",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 107,
@@ -880,14 +832,6 @@ const oyunlarVeHobi1 = [
     points: 30
   },
   {
-    id: 113,
-    question: "Genellikle bir kutu içinde sunulan, parçaların birbirine kilitlenerek binalar, figürler veya araçlar yapıldığı, hobi dünyasının en popüler plastik tuğla markası hangisidir?",
-    options: ["Lego", "Mega Bloks", "K'Nex", "Playmobil"],
-    answer: "Lego",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 114,
     question: "İskambil kartlarında 'Kupa, Karo, Maça ve Sinek' olmak üzere dört ana sınıf vardır. Bu sınıflardan hangisi genellikle kırmızı renkli bir kalkan veya elmas şekliyle sembolize edilir?",
     options: ["Karo", "Kupa", "Maça", "Sinek"],
@@ -898,8 +842,8 @@ const oyunlarVeHobi1 = [
   {
     id: 115,
     question: "Video oyun dünyasında, her seferinde rastgele oluşturulan zindan tasarımları, kalıcı ölüm sistemi ve sıra tabanlı oynanışla karakterize olan oyun janrına ne ad verilir?",
-    options: ["Roguclike", "Metroidvania", "Soulsborne", "Sandbox"],
-    answer: "Roguclike",
+    options: ["Roguelike","Metroidvania","Soulsborne","Sandbox"],
+    answer: "Roguelike",
     difficulty: "hard",
     points: 30
   },
@@ -910,22 +854,6 @@ const oyunlarVeHobi1 = [
     answer: "Vampir Köylü",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 117,
-    question: "Hobi dünyasında, özellikle bahçe veya balkonlarda saksı içinde çilek, biber veya kiraz domates gibi küçük sebze-meyveleri organik olarak yetiştirme uğraşına ne ad verilir?",
-    options: ["Ev Bahçıvanlığı / Indoor Gardening", "Hidroponik", "Permakültür", "Bonsai"],
-    answer: "Ev Bahçıvanlığı / Indoor Gardening",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 118,
-    question: "Masa oyunlarında, oyuncuların gizli bir şekilde puan veya hamle teklifleri verdiği, kaynakları en yüksek teklifi verenin kazandığı 'Kör Müzayede' mekanizmasının en ikonik örneği olan oyun hangisidir?",
-    options: ["Modern Art", "Amun-Re", "Power Grid", "Ra"],
-    answer: "Modern Art",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 119,
@@ -960,14 +888,6 @@ const oyunlarVeHobi1 = [
     points: 10
   },
   {
-    id: 123,
-    question: "9x9'luk bir bulmaca karesinde, her satır, her sütun ve her kalın hatlı 3x3'lük bölgede 1'den 9'a kadar rakamların sadece birer kez yer alması esasına dayanan akıl oyunu hangisidir?",
-    options: ["Sudoku", "Kakuro", "Kendoku", "Çengel Bulmaca"],
-    answer: "Sudoku",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 124,
     question: "1980'lerin sonunda oyun dünyasında çığır açan, büyük haritalar keşfetme, karakter geliştirme ve platform ögelerini birleştiren 'Castlevania' ve 'Metroid' serilerinden türeyen oyun janrının adı nedir?",
     options: ["Metroidvania", "Roguelike", "Soulsborne", "Hack and Slash"],
@@ -982,14 +902,6 @@ const oyunlarVeHobi1 = [
     answer: "Anagram",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 126,
-    question: "Hobi dünyasında, kırılan seramik veya porselen kapların altın tozu karıştırılmış özel bir reçineyle yapıştırılarak kusurların sanata dönüştürüldüğü geleneksel Japon felsefesi hangisidir?",
-    options: ["Kintsugi", "Wabi-Sabi", "Ikebana", "Bonsai"],
-    answer: "Kintsugi",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 127,
@@ -1041,9 +953,9 @@ const oyunlarVeHobi1 = [
   },
   {
     id: 133,
-    question: "Tavla oyununda, atılan iki zarın da 4 gelmesi durumuna geleneksel olarak ne ad verilir?",
-    options: ["Dort-Cahar", "Dübeş", "Düşeş", "Düse"],
-    answer: "Dort-Cahar",
+    question: "Tavlada iki zarın da 4 gelmesi durumuna geleneksel olarak ne ad verilir?",
+    options: ["Dörtcihar","Dübeş","Düşeş","Düse"],
+    answer: "Dörtcihar",
     difficulty: "easy",
     points: 10
   },
@@ -1064,14 +976,6 @@ const oyunlarVeHobi1 = [
     points: 30
   },
   {
-    id: 136,
-    question: "Genellikle bir duvara asılan dairesel bir hedefe, el ile küçük ince oklu iğnelerin fırlatılarak tam merkezdeki 'boğa gözü' bölgesinin vurulmaya çalışıldığı hobi oyunu hangisidir?",
-    options: ["Dart", "Bowling", "Bilye", "Bocce"],
-    answer: "Dart",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 138,
     question: "Oyuncuların bir kuş gözlemcisi veya araştırmacısı olarak en estetik ve yüksek puanlı kuş türlerini kendi koruma alanlarına çekmeye çalıştığı, ödüllü modern kart kombinasyonu oyunu hangisidir?",
     options: ["Wingspan", "Everdell", "Root", "Calico"],
@@ -1088,18 +992,10 @@ const oyunlarVeHobi1 = [
     points: 20
   },
   {
-    id: 141,
-    question: "Masa oyunlarında, her oyuncunun kendi başlangıç destesini oyun sırasında satın aldığı daha güçlü kartlarla geliştirdiği ve elini sürekli yenilediği 'Deste Oluşturma' türünün öncüsü olan efsanevi oyun hangisidir?",
-    options: ["Dominion", "Ascension", "Star Realms", "Clank!"],
-    answer: "Dominion",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 145,
     question: "Tavla oyununda oyuncunun attığı iki zarın da 2 gelmesi durumuna geleneksel olarak ne ad verilir?",
-    options: ["Dübeş", "Düse", "Dübezer", "Cahar"],
-    answer: "Dübezer",
+    options: ["Dubara","Dübeş","Düse","Dörtcihar"],
+    answer: "Dubara",
     difficulty: "easy",
     points: 10
   },
@@ -1112,52 +1008,12 @@ const oyunlarVeHobi1 = [
     points: 20
   },
   {
-    id: 166,
-    question: "Almanya'da kurulan, modern mimari ve endüstriyel tasarımı 'işlev formu takip eder' felsefesiyle birleştirerek 20. yüzyıl rasyonel mimarisinde devrim yaratan okul akımı hangisidir?",
-    options: ["Bauhaus", "Beaux-Arts", "De Stijl", "Art Nouveau"],
-    answer: "Bauhaus",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 167,
-    question: "Amerika Birleşik Devletleri'nin San Francisco şehrinde bulunan, uluslararası turuncu rengi ve devasa çelik halat kuleleriyle tanınan dünyaca ünlü asma köprü hangisidir?",
-    options: ["Golden Gate Köprüsü", "Brooklyn Köprüsü", "Manhattan Köprüsü", "Bay Bridge"],
-    answer: "Golden Gate Köprüsü",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 168,
-    question: "Bizans döneminde İstanbul Sultanahmet Meydanı'nda bulunan, at arabası yarışlarının yapıldığı, günümüze Örme Sütun ve Yılanlı Sütun gibi anıtları kalan devasa antik alanın adı nedir?",
-    options: ["Hipodrom", "Roma Forumu", "Augusteon", "Altın Kapı"],
-    answer: "Hipodrom",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 169,
     question: "Satranç oyununda, tahtada her yöne istediği kadar kare gidebilen, hem kalenin hem de filin hareket yeteneğine sahip en güçlü taş hangisidir?",
     options: ["Vezir", "Şah", "At", "Kale"],
     answer: "Vezir",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 185,
-    question: "Genellikle kış aylarında hanehalkı tarafından torbadan çekilen numaraların kartlardaki sayılarla eşleştirildiği şans oyunu hangisidir?",
-    options: ["Tombala", "Bingo", "Loto", "Domino"],
-    answer: "Tombala",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 187,
-    question: "1972 yılında Atari tarafından piyasaya sürülen ve ticari olarak büyük başarı kazanan ilk arcade video oyunu hangisidir?",
-    options: ["Pong", "Space Invaders", "Pac-Man", "Asteroids"],
-    answer: "Pong",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 188,
@@ -1168,22 +1024,6 @@ const oyunlarVeHobi1 = [
     points: 10
   },
   {
-    id: 189,
-    question: "Dünyanın en çok satan video oyunu olan ve 2011'de çıkan, açık dünya hayatta kalma ve inşa oyunu hangisidir?",
-    options: ["Minecraft", "Fortnite", "Roblox", "Terraria"],
-    answer: "Minecraft",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 190,
-    question: "Sony'nin 1994'te Japonya'da piyasaya sürdüğü ilk ev oyun konsolu hangisidir?",
-    options: ["PlayStation 1", "PlayStation 2", "Sega Saturn", "Nintendo 64"],
-    answer: "PlayStation 1",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 191,
     question: "Microsoft'un 2001'de piyasaya sürdüğü ilk oyun konsolu hangisidir?",
     options: ["Xbox", "Xbox 360", "Xbox One", "Xbox Series X"],
@@ -1192,26 +1032,10 @@ const oyunlarVeHobi1 = [
     points: 10
   },
   {
-    id: 192,
-    question: "1980'de Namco tarafından geliştirilen ve 'bip bip' sesi ile labirentte top yiyen sarı karakterin oyunu hangisidir?",
-    options: ["Pac-Man", "Galaga", "Donkey Kong", "Frogger"],
-    answer: "Pac-Man",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 193,
     question: "Rockstar Games'in 2013'te çıkardığı, Los Santos şehrinde geçen açık dünya aksiyon oyunu hangisidir?",
     options: ["GTA V", "GTA IV", "Red Dead Redemption 2", "Max Payne 3"],
     answer: "GTA V",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 194,
-    question: "Nintendo'nun 1986'da çıkardığı, Link karakteriyle oynanan ve Hyrule Krallığı'nı kurtarmayı hedefleyen aksiyon-macera serisi hangisidir?",
-    options: ["The Legend of Zelda", "Metroid", "Kid Icarus", "Castlevania"],
-    answer: "The Legend of Zelda",
     difficulty: "easy",
     points: 10
   },
@@ -1329,7 +1153,7 @@ const oyunlarVeHobi1 = [
   },
   {
     id: 209,
-    question: "Nintendo'nun yarattığı, İtalyan tesisatçı mario'nun kız kardeşi veya kardeşi değil, ikiz kardeşi yeşil kostümlü karakterin adı nedir?",
+    question: "Nintendo'nun ünlü tesisatçı karakteri Mario'nun yeşil kostümlü ikiz kardeşinin adı nedir?",
     options: ["Luigi", "Wario", "Waluigi", "Toad"],
     answer: "Luigi",
     difficulty: "easy",
@@ -1368,14 +1192,6 @@ const oyunlarVeHobi1 = [
     points: 30
   },
   {
-    id: 214,
-    question: "Türk kültüründe çok yaygın olan ve iki zar atılarak 24 üçgenden oluşan tahtada pulların hareket ettirildiği masa oyununun adı nedir?",
-    options: ["Tavla", "Dama", "Mangala", "Bilardo"],
-    answer: "Tavla",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 215,
     question: "Tavla oyununda her oyuncunun oyun başında kaç pulu vardır?",
     options: ["15", "12", "18", "20"],
@@ -1408,14 +1224,6 @@ const oyunlarVeHobi1 = [
     points: 10
   },
   {
-    id: 219,
-    question: "Klaus Teuber tarafından 1995'te tasarlanan, ada kaynaklarını toplayıp şehirler kuran ödüllü strateji masa oyunu hangisidir?",
-    options: ["Catan", "Carcassonne", "Ticket to Ride", "Puerto Rico"],
-    answer: "Catan",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 220,
     question: "Anthony Pratt tarafından 1943'te icat edilen ve bir cinayet gizemiyle oynanan dedektif masa oyununun adı nedir?",
     options: ["Cluedo", "Dixit", "Mysterium", "Sherlock Holmes"],
@@ -1425,9 +1233,9 @@ const oyunlarVeHobi1 = [
   },
   {
     id: 221,
-    question: "Risk masa oyununda temel amaç nedir?",
-    options: ["Tüm kıtaları ele geçirerek rakipleri elinemye zorlamak", "En çok para kazanmak", "Kendi ülkesini savunmak", "En çok şehir kurmak"],
-    answer: "Tüm kıtaları ele geçirerek rakipleri elinemye zorlamak",
+    question: "Risk masa oyununun klasik kurallarında temel amaç nedir?",
+    options: ["Tüm bölgeleri ele geçirerek rakipleri elemek","En çok parayı kazanmak","Yalnızca kendi ülkesini savunmak","En çok şehri kurmak"],
+    answer: "Tüm bölgeleri ele geçirerek rakipleri elemek",
     difficulty: "easy",
     points: 10
   },
@@ -1440,52 +1248,12 @@ const oyunlarVeHobi1 = [
     points: 10
   },
   {
-    id: 223,
-    question: "Bilardo oyununda oyuncuların vurmaya çalıştığı beyaz topa ne ad verilir?",
-    options: ["İşaret topu", "Ana top", "Hedef top", "Siyah top"],
-    answer: "İşaret topu",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 224,
-    question: "Türkiye'de 'Tombala' olarak bilinen, rastgele çekilen numaraların kartlarda işaretlendiği şans oyununun uluslararası adı nedir?",
-    options: ["Bingo", "Lotto", "Keno", "Pachinko"],
-    answer: "Bingo",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 225,
-    question: "Blackjack oyununda kazanmak için elde edilmesi gereken hedef kart değeri nedir?",
-    options: ["21", "20", "19", "22"],
-    answer: "21",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 226,
-    question: "Erno Rubik tarafından 1974'te icat edilen ve 6 renkli 3x3'lük yüzlere sahip üç boyutlu bulmaca oyununun adı nedir?",
-    options: ["Rubik Küpü", "Pyraminx", "Skewb", "Megaminx"],
-    answer: "Rubik Küpü",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 227,
-    question: "Bir Rubik Küpü'nü resmi olarak çözmenin mümkün olan maksimum hamle sayısı kaçtır?",
+    question: "Rubik Küpü'nün en karışık hâli bile en fazla kaç hamlede çözülebilir ('Tanrı'nın Sayısı')?",
     options: ["20", "26", "30", "18"],
     answer: "20",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 228,
-    question: "Japonya kökenli, 9x9'luk ızgarada 1'den 9'a kadar rakamları her satır, sütun ve 3x3 kareye bir kez gelecek şekilde yerleştirmeye dayanan bulmaca oyununun adı nedir?",
-    options: ["Sudoku", "Kakuro", "Nonogram", "Hashi"],
-    answer: "Sudoku",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 229,
@@ -1608,30 +1376,6 @@ const oyunlarVeHobi1 = [
     points: 10
   },
   {
-    id: 244,
-    question: "Pul koleksiyonculuğunun bilimsel adı nedir?",
-    options: ["Filatelie", "Numizmatik", "Sfragistik", "Deltikoloji"],
-    answer: "Filatelie",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 245,
-    question: "Madeni para ve banknotların koleksiyonculuğunun bilimsel adı nedir?",
-    options: ["Numizmatik", "Filatelie", "Deltikoloji", "Arkeofili"],
-    answer: "Numizmatik",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 246,
-    question: "Bonsai sanatı hangi ülkede ortaya çıkmış ve yaygınlaşmıştır?",
-    options: ["Japonya", "Çin", "Kore", "Vietnam"],
-    answer: "Japonya",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 247,
     question: "Bonsai kelimesinin anlamı nedir?",
     options: ["Tepside büyütülen ağaç", "Küçük orman", "Cüce bitki", "Kutsal ağaç"],
@@ -1648,17 +1392,9 @@ const oyunlarVeHobi1 = [
     points: 10
   },
   {
-    id: 249,
-    question: "Satrançta bir oyuncunun hamle sırası gelmeden rakibine kazandıran pozisyon olan ve oyunu bitiren hamle adı nedir?",
-    options: ["Şah mat", "Pat", "Rok", "En passant"],
-    answer: "Şah mat",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 250,
     question: "Satranç oyunu hangi ülkede icat edilmiştir?",
-    options: ["Hindistan", "Çin", "Persia", "Mısır"],
+    options: ["Hindistan","Çin","İran","Mısır"],
     answer: "Hindistan",
     difficulty: "medium",
     points: 20
@@ -1670,14 +1406,6 @@ const oyunlarVeHobi1 = [
     answer: "13",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 252,
-    question: "Satrançta bilgisayarın bir insan dünya şampiyonunu ilk kez yendiği olay 1997'de hangi bilgisayar sistemi ile gerçekleşmiştir?",
-    options: ["Deep Blue", "Alpha Zero", "Stockfish", "Komodo"],
-    answer: "Deep Blue",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 253,
@@ -1702,14 +1430,6 @@ const oyunlarVeHobi1 = [
     answer: "2011",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 256,
-    question: "1974'te Gary Gygax ve Dave Arneson tarafından yaratılan ve modern rol yapma oyunlarının öncüsü sayılan masa üstü RPG hangisidir?",
-    options: ["Dungeons & Dragons", "Pathfinder", "Vampire: The Masquerade", "Call of Cthulhu"],
-    answer: "Dungeons & Dragons",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 257,
@@ -1760,14 +1480,6 @@ const oyunlarVeHobi1 = [
     points: 10
   },
   {
-    id: 263,
-    question: "Capcom'un geliştirdiği ve hayatta kalan korkusunu tanımlayan 'survival horror' türünün öncüsü olan oyun serisi hangisidir?",
-    options: ["Resident Evil", "Silent Hill", "Amnesia", "Dead Space"],
-    answer: "Resident Evil",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 264,
     question: "Konami'nin geliştirdiği, Hideo Kojima imzalı ve gizli/stealth oyun türünün efsanesi sayılan askeri aksiyon serisi hangisidir?",
     options: ["Metal Gear Solid", "Splinter Cell", "Hitman", "Deus Ex"],
@@ -1777,7 +1489,7 @@ const oyunlarVeHobi1 = [
   },
   {
     id: 265,
-    question: "İlk olarak 1993'te id Software tarafından çıkarılan ve birinci şahıs nişancı türünü başlatan efsanevi oyun hangisidir?",
+    question: "1993'te id Software tarafından çıkarılan, cehennem yaratıklarıyla savaşılan ve birinci şahıs nişancı türünü kitlelere yayan efsanevi oyun hangisidir?",
     options: ["Doom", "Quake", "Wolfenstein 3D", "Duke Nukem 3D"],
     answer: "Doom",
     difficulty: "medium",
@@ -1809,7 +1521,7 @@ const oyunlarVeHobi1 = [
   },
   {
     id: 269,
-    question: "Sega'nın 1988'de Kuzey Amerika'da piyasaya sürdüğü ve dünyanın en çok satan 16-bit konsolu olan cihazın adı nedir?",
+    question: "Sega'nın 16-bit konsolu Mega Drive, Kuzey Amerika'da hangi adla satılmıştır?",
     options: ["Sega Genesis", "Sega Saturn", "Sega Master System", "Sega Game Gear"],
     answer: "Sega Genesis",
     difficulty: "hard",
@@ -1818,14 +1530,14 @@ const oyunlarVeHobi1 = [
   {
     id: 270,
     question: "PlayStation 2, tüm zamanların en çok satan oyun konsolu unvanını elinde bulundurmaktadır. Yaklaşık kaç adet satmıştır?",
-    options: ["155 milyon", "100 milyon", "120 milyon", "180 milyon"],
-    answer: "155 milyon",
+    options: ["160 milyon","100 milyon","120 milyon","200 milyon"],
+    answer: "160 milyon",
     difficulty: "hard",
     points: 30
   },
   {
     id: 271,
-    question: "Nintendo Switch, handbeld ve TV modu arasında geçiş yapabilen hibrit bir konsoldur. Kaç yılında piyasaya sürülmüştür?",
+    question: "Taşınabilir mod ile TV modu arasında geçiş yapabilen hibrit konsol Nintendo Switch hangi yılda piyasaya sürülmüştür?",
     options: ["2017", "2016", "2018", "2015"],
     answer: "2017",
     difficulty: "easy",
@@ -1836,22 +1548,6 @@ const oyunlarVeHobi1 = [
     question: "Spor amaçlı yapılan sinek oltası balıkçılığının İngilizce adı nedir?",
     options: ["Fly fishing", "Spinning", "Ice fishing", "Bottom fishing"],
     answer: "Fly fishing",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 273,
-    question: "Yön bulmak amacıyla harita ve pusulayla yapılan spor ya da hobi etkinliğinin adı nedir?",
-    options: ["Oryantiring", "Trekking", "Geocaching", "Bushcraft"],
-    answer: "Oryantiring",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 274,
-    question: "GPS koordinatlarını kullanarak dış mekânda saklı kutuları bulmaya dayanan modern hazine avı hobisinin adı nedir?",
-    options: ["Geocaching", "Letterboxing", "Orienteering", "Waymarking"],
-    answer: "Geocaching",
     difficulty: "medium",
     points: 20
   },
@@ -1977,23 +1673,15 @@ const oyunlarVeHobi1 = [
   },
   {
     id: 290,
-    question: "Valve'ın geliştirdiği, portals açarak bulmacaları çözdüğünüz ve GLaDOS adlı yapay zekânın rehberlik ettiği bulmaca oyunu hangisidir?",
-    options: ["Portal", "Portal 2", "Half-Life 2", "Team Fortress 2"],
+    question: "Valve'ın 2007'de çıkardığı, portallar açarak bulmacaları çözdüğünüz ve GLaDOS adlı yapay zekânın yer aldığı oyun hangisidir?",
+    options: ["Portal","Left 4 Dead","Half-Life 2","Team Fortress 2"],
     answer: "Portal",
     difficulty: "easy",
     points: 10
   },
   {
-    id: 291,
-    question: "Oyun dünyasında 'FPS' kısaltması ne anlama gelir?",
-    options: ["First-Person Shooter", "Frames Per Second", "Her ikisi de doğru", "Full Polygon Simulation"],
-    answer: "Her ikisi de doğru",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 292,
-    question: "Dünyanın en büyük yıllık oyun fuarı ve ticaret fuarı olan ve Los Angeles'ta düzenlenen etkinliğin adı nedir?",
+    question: "2023'te kalıcı olarak sonlandırılana kadar Los Angeles'ta düzenlenen, dünyanın en ünlü video oyunu fuarının adı nedir?",
     options: ["E3", "Gamescom", "Tokyo Game Show", "PAX"],
     answer: "E3",
     difficulty: "medium",
@@ -2006,14 +1694,6 @@ const oyunlarVeHobi1 = [
     answer: "Dragon Age: Inquisition",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 294,
-    question: "Multiplayer oyunlarda 'MOBA' kısaltması ne anlama gelir?",
-    options: ["Multiplayer Online Battle Arena", "Massive Online Battle Assault", "Mobile Online Battle Action", "Multi-Option Battle Arena"],
-    answer: "Multiplayer Online Battle Arena",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 295,
@@ -2057,7 +1737,7 @@ const oyunlarVeHobi1 = [
   },
   {
     id: 300,
-    question: "Mangala oyunu hangi bölgelerde kökenlenmiş, dünyada en eski strateji oyunları arasında gösterilen geleneksel tahta oyunudur?",
+    question: "Dünyanın en eski strateji oyunları arasında gösterilen mangala ailesi (mancala) oyunlarının kökeni hangi bölgelere dayandırılır?",
     options: ["Afrika ve Orta Doğu", "Asya ve Uzak Doğu", "Latin Amerika", "Avrupa"],
     answer: "Afrika ve Orta Doğu",
     difficulty: "medium",

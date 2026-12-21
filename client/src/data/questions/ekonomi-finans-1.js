@@ -1584,16 +1584,8 @@ const ekonomiVeFinans1 = [
     points: 30
   },
   {
-    id: 237,
-    question: "Bir ülkenin para biriminin, yabancı para birimleri karşısındaki satın alma gücünün ve değerinin hükümet kararıyla resmi olarak düşürülmesi işlemine ne ad verilir?",
-    options: ["Devalüasyon", "Revalüasyon", "Enflasyon", "Stagflasyon"],
-    answer: "Devalüasyon",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 238,
-    question: "Borsada fiyat grafikleri incelenirken, fiyatların düşüş trendinin zirvesinde oluşan, önce yükselip sonra ana zirveyi yapıp ardından tekrar düşen ve trendin kesin olarak aşağı döneceğini gösteren ünlü formasyon hangisidir?",
+    question: "Teknik analizde, bir yükseliş trendinin sonunda oluşan, ortadaki tepesi yanlardakilerden yüksek olan ve trendin aşağı döneceğine işaret eden formasyon hangisidir?",
     options: ["OBO Formasyonu", "TOBO Formasyonu", "İkili Dip", "Fincan Kulp Formasyonu"],
     answer: "OBO Formasyonu",
     difficulty: "medium",
@@ -1632,14 +1624,6 @@ const ekonomiVeFinans1 = [
     points: 30
   },
   {
-    id: 243,
-    question: "Uluslararası ticarette, bir ülkenin ihraç ettiği toplam mal ve hizmet değerinin, ithal ettiği toplam değerden fazla olması durumunda oluşan pozitif ticari tabloya ne ad verilir?",
-    options: ["Dış Ticaret Fazlası", "Dış Ticaret Açığı", "Cari Açık", "Bütçe Açığı"],
-    answer: "Dış Ticaret Fazlası",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 244,
     question: "Kripto para borsalarında, kaldıraçlı işlem yapan bir yatırımcının zararının teminat limitini aşması sonucu, borsanın yatırımcının pozisyonunu otomatik olarak kapatıp parasına el koyması durumuna ne ad verilir?",
     options: ["Likidasyon", "Staking", "Airdrop", "Arbitraj"],
@@ -1656,92 +1640,12 @@ const ekonomiVeFinans1 = [
     points: 30
   },
   {
-    id: 246,
-    question: "Bir şirketin borsada işlem gören hisse senetlerinin piyasada serbestçe dönen kısmını değil, kurucu ortakların ve büyük kurumların elinde kilitli duran paylarını ifade eden kavrama ne ad verilir?",
-    options: ["Bloke Hisseler", "Fiili Dolaşımdaki Paylar", "Bedelsiz Hisseler", "İmtiyazlı Paylar"],
-    answer: "Bloke Hisseler",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 247,
-    question: "Borsada bir şirketin hisse senedi fiyatının, şirketin hisse başına düşen net kârına bölünmesiyle hesaplanan ve şirketin yatırılan parayı kaç yılda amorti edeceğini gösteren rasyo hangisidir?",
-    options: ["F/K Oranı", "PD/DD Oranı", "Cari Oran", "Kaldıraç Çarpanı"],
-    answer: "F/K Oranı",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 248,
-    question: "Ekonomide, bir ülkenin toplam üretim miktarında ardı ardına iki çeyrek boyunca negatif büyüme, yani ekonomik daralma yaşanması durumuna resmi olarak ne ad verilir?",
-    options: ["Resesyon", "Stagflasyon", "Slumpflasyon", "Deflasyon"],
-    answer: "Resesyon",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 249,
     question: "Borsada bir hisse senedinin fiyatı tavan yaptığında, o fiyattan satmak isteyenlerin karşısında sırada bekleyen ancak hisse kalmadığı için alamayan alıcıların oluşturduğu listeye ne ad verilir?",
     options: ["Tavan Alış Sırası", "Taban Sırası", "Spread Aralığı", "Derinlik Havuzu"],
     answer: "Tavan Alış Sırası",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 250,
-    question: "Kripto para piyasalarında, bir dijital varlığın fiyatının gelecekte aşırı yükseleceği düşüncesiyle, treni kaçırma korkusu ve panikle en zirveden satın alma psikolojisine küresel olarak ne ad verilir?",
-    options: ["FOMO", "FUD", "HODL", "ATH"],
-    answer: "FOMO",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 251,
-    question: "Bir ekonomide tedavüldeki para miktarının mal ve hizmet üretimine kıyasla aşırı artması sonucu paranın satın alma gücünün düşmesine ne ad verilir?",
-    options: ["Enflasyon", "Deflasyon", "Stagflasyon", "Devalüasyon"],
-    answer: "Enflasyon",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 253,
-    question: "Ekonomide, bir hükümetin bütçe açığını kapatmak için aşırı borçlanması sonucu faizlerin yükselmesi ve özel sektör yatırımlarının piyasadan silinmesi etkisine ne ad verilir?",
-    options: ["Dışlama Etkisi", "Çarpan Etkisi", "Hızlandıran Etkisi", "Kelebek Etkisi"],
-    answer: "Dışlama Etkisi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 254,
-    question: "Bir finansal varlığın piyasada asılsız haberlerle rasyonel değerinin çok üzerine çıkması ve ardından aniden çökerek yatırımcıyı sarsması durumuna ne ad verilir?",
-    options: ["Spekülatif Balon", "Likidite Sıkışıklığı", "Devalüasyon", "Kaldıraç Çöküşü"],
-    answer: "Spekülatif Balon",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 257,
-    question: "Bir ülkenin para biriminin, yabancı para birimleri karşısındaki değerinin hükümet veya merkez bankası kararıyla resmi olarak düşürülmesi işlemine ne ad verilir?",
-    options: ["Devalüasyon", "Revalüasyon", "Enflasyon", "Stagflasyon"],
-    answer: "Devalüasyon",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 258,
-    question: "Borsada fiyat grafikleri incelenirken, fiyatların düşüş trendinin zirvesinde oluşan ve trendin kesin olarak aşağı döneceğini gösteren ünlü formasyon hangisidir?",
-    options: ["OBO Formasyonu", "TOBO Formasyonu", "İkili Dip", "Fincan Kulp Formasyonu"],
-    answer: "OBO Formasyonu",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 260,
-    question: "Merkez bankalarının piyasadan döviz satın alırken piyasadaki yerli para arzının değişmesini engellemek için ters yönde açık piyasa işlemi yapması eylemine ne ad verilir?",
-    options: ["Sterilizasyon", "Reeskont", "Sözlü Yönlendirme", "Kaldıraçlı Finansman"],
-    answer: "Sterilizasyon",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 265,
@@ -1769,7 +1673,7 @@ const ekonomiVeFinans1 = [
   },
   {
     id: 268,
-    question: "Ekonomide, bir ülkenin para biriminin değer kazanması sonucu ithalatın ucuzlaması, ihracatın ise pahalılaşarak dış ticaret dengesinin önce kötüleşip ardından uzun vadede düzelmesini açıklayan makroekonomik eğri hangisidir?",
+    question: "Bir ülkenin para biriminin değer kaybetmesinin ardından dış ticaret dengesinin önce kötüleşip sonra iyileşmesini açıklayan ekonomik eğri hangisidir?",
     options: ["J Eğrisi Etkisi", "Laffer Eğrisi", "Lorenz Eğrisi", "Phillips Eğrisi"],
     answer: "J Eğrisi Etkisi",
     difficulty: "hard",
@@ -1808,62 +1712,6 @@ const ekonomiVeFinans1 = [
     points: 20
   },
   {
-    id: 274,
-    question: "Kripto varlık ekosisteminde, kodların tamamen matematiksel kurallarla çalıştığı, hiçbir yönetim kurulu veya başkanı bulunmayan, topluluk oylamalarıyla yönetilen merkeziyetsiz organizasyonların genel adı nedir?",
-    options: ["DAO", "DeFi", "DApp", "NFT"],
-    answer: "DAO",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 275,
-    question: "Borsada bir şirketin ihraç ettiği toplam hisse senedi sayısının, anlık piyasa fiyatı ile çarpılması sonucu bulunan toplam finansal büyüklüğe ne ad verilir?",
-    options: ["Piyasa Değeri", "Defter Değeri", "Özsermaye", "Nominal Bedel"],
-    answer: "Piyasa Değeri",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 277,
-    question: "Kripto para piyasalarında, bir akıllı sözleşmenin siber güvenlik açığı barındırıp barındırmadığını ölçmek amacıyla bağımsız yazılım şirketleri tarafından yapılan resmi kod denetimine ne ad verilir?",
-    options: ["Smart Contract Audit", "Minting", "Forking", "Staking"],
-    answer: "Smart Contract Audit",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 285,
-    question: "Ekonomide işsizlik oranı ile ekonomik büyüme arasındaki ampirik ilişkiyi inceleyen, işsizlikteki her %1'lik artışın büyümede %2'lik düşüş getirdiğini savunan kural hangisidir?",
-    options: ["Okun Yasası", "Say Kanunu", "Phillips Eğrisi", "Laffer Eğrisi"],
-    answer: "Okun Yasası",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 289,
-    question: "Borsada fiyatların genel olarak düşüş trendinde olduğu, yatırımcıların geleceğe karamsar baktığı piyasa dönemini tanımlamak için hangi hayvan sembolü kullanılır?",
-    options: ["Ayı", "Boğa", "Kurt", "Kartal"],
-    answer: "Ayı",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 291,
-    question: "Bir ülkede belirli bir dönemde üretilen tüm mal ve hizmetlerin piyasa değerinin toplamına ne ad verilir?",
-    options: ["Gayri Safi Yurt İçi Hasıla", "Gayri Safi Milli Hasıla", "Net Milli Hasıla", "Kişi Başı Gelir"],
-    answer: "Gayri Safi Yurt İçi Hasıla",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 292,
-    question: "Merkez bankalarının para arzını artırmak için piyasadan tahvil satın alarak sisteme para enjekte etmesi işlemine ne ad verilir?",
-    options: ["Niceliksel Genişleme", "Açık Piyasa İşlemleri", "Zorunlu Karşılık", "Faiz İndirimi"],
-    answer: "Niceliksel Genişleme",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 293,
     question: "Piyasada tek bir alıcının bulunduğu ve bu alıcının fiyat belirleyici güce sahip olduğu piyasa yapısına ne ad verilir?",
     options: ["Monopsoni", "Monopol", "Oligopol", "Duopol"],
@@ -1880,28 +1728,12 @@ const ekonomiVeFinans1 = [
     points: 10
   },
   {
-    id: 295,
-    question: "Bir şirketin hisse senetlerini ilk kez halka arz etmesi işlemine ne ad verilir?",
-    options: ["İlk Halka Arz", "Tahvil İhracı", "Sermaye Artırımı", "Birleşme ve Satın Alma"],
-    answer: "İlk Halka Arz",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 296,
     question: "Döviz kurundaki değişimlerin ithalat ve ihracat dengesini uzun vadede iyileştireceğini savunan, elastikiyetlerin yeterince yüksek olması koşulunu öne süren ekonomi teorisi hangisidir?",
     options: ["Marshall-Lerner Koşulu", "Satın Alma Gücü Paritesi", "Faiz Paritesi", "Mundell-Fleming Modeli"],
     answer: "Marshall-Lerner Koşulu",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 297,
-    question: "Bir varlığın gerçek değerinin çok üzerinde fiyatlanması ve ardından ani bir değer kaybı yaşaması durumuna ekonomide ne ad verilir?",
-    options: ["Ekonomik Balon", "Deflasyon", "Stagflasyon", "Resesyon"],
-    answer: "Ekonomik Balon",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 298,
@@ -1918,14 +1750,6 @@ const ekonomiVeFinans1 = [
     answer: "Vergi Planlaması",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 300,
-    question: "Yatırımcıların bir varlığın değeri hakkında ortak bir yanılgıya düşerek fiyatların gerçek değerden kopmasına yol açan ve 1637 Hollanda Lale Çılgınlığı'nın en erken örnek kabul edildiği piyasa davranışına ne ad verilir?",
-    options: ["Sürü Davranışı", "Ahlaki Tehlike", "Asimetrik Bilgi", "Piyasa Başarısızlığı"],
-    answer: "Sürü Davranışı",
-    difficulty: "hard",
-    points: 30
   },
   { id: 301, question: "Bir ülkenin merkez bankasının temel görevi nedir?", options: ["Para politikasını yönetmek ve fiyat istikrarını sağlamak", "Devlet bütçesini hazırlamak", "Vergi toplamak", "Dış ticareti düzenlemek"], answer: "Para politikasını yönetmek ve fiyat istikrarını sağlamak", difficulty: "easy", points: 10 },
   { id: 302, question: "Enflasyon nedir?", options: ["Fiyatlar genel düzeyinin sürekli artması", "Fiyatların düşmesi", "Para arzının azalması", "İthalatın artması"], answer: "Fiyatlar genel düzeyinin sürekli artması", difficulty: "easy", points: 10 },
@@ -1950,14 +1774,13 @@ const ekonomiVeFinans1 = [
   { id: 321, question: "Kredi notu (rating) ne işe yarar?", options: ["Borçlunun geri ödeme kapasitesini değerlendiren ölçüt", "Faiz oranını belirler", "Enflasyonu ölçer", "Büyüme hızını gösterir"], answer: "Borçlunun geri ödeme kapasitesini değerlendiren ölçüt", difficulty: "easy", points: 10 },
   { id: 322, question: "Tekelci piyasada ne olur?", options: ["Tek bir satıcı fiyat belirleme gücüne sahip olur", "Çok sayıda satıcı rekabet eder", "Tüketici fiyatı belirler", "Devlet tüm fiyatları denetler"], answer: "Tek bir satıcı fiyat belirleme gücüne sahip olur", difficulty: "easy", points: 10 },
   { id: 323, question: "Yatırım fonu nedir?", options: ["Birden fazla yatırımcının parasının bir araya getirilip yönetildiği araç", "Bireysel hisse senedi hesabı", "Devlet tahvili", "Sigorta ürünü"], answer: "Birden fazla yatırımcının parasının bir araya getirilip yönetildiği araç", difficulty: "easy", points: 10 },
-  { id: 324, question: "Cari açık ne anlama gelir?", options: ["İthalatın ihracattan fazla olduğu dış ticaret dengesi", "Bütçe fazlası", "Kamu borcu azalması", "Merkez bankası rezervleri"], answer: "İthalatın ihracattan fazla olduğu dış ticaret dengesi", difficulty: "easy", points: 10 },
+  { id: 324, question: "Cari açık ne anlama gelir?", options: ["Ülkenin mal, hizmet ve gelir işlemlerinde dışarıya yaptığı ödemelerin elde ettiği gelirleri aşması","Bütçe fazlası","Kamu borcu azalması","Merkez bankası rezervleri"], answer: "Ülkenin mal, hizmet ve gelir işlemlerinde dışarıya yaptığı ödemelerin elde ettiği gelirleri aşması", difficulty: "easy", points: 10 },
   { id: 325, question: "Para politikası ile maliye politikası arasındaki fark nedir?", options: ["Para politikası merkez bankası; maliye politikası hükümet tarafından yürütülür", "İkisi aynı şeydir", "Maliye politikası merkez bankasına ait", "Para politikası hükümete ait"], answer: "Para politikası merkez bankası; maliye politikası hükümet tarafından yürütülür", difficulty: "easy", points: 10 },
   { id: 326, question: "Fırsat maliyeti nedir?", options: ["Bir seçim yapıldığında vazgeçilen en iyi alternatifin değeri", "Üretim maliyeti", "Nakliye maliyeti", "Hammadde maliyeti"], answer: "Bir seçim yapıldığında vazgeçilen en iyi alternatifin değeri", difficulty: "easy", points: 10 },
   { id: 327, question: "Küresel finansal sistem açısından IMF'nin rolü nedir?", options: ["Üye ülkelere ekonomik istikrar için finansman ve danışmanlık sağlamak", "Dünya ticaretini düzenlemek", "Uluslararası mahkeme kurmak", "Çevresel standartları belirlemek"], answer: "Üye ülkelere ekonomik istikrar için finansman ve danışmanlık sağlamak", difficulty: "easy", points: 10 },
   { id: 328, question: "Arz eğrisi neyi gösterir?", options: ["Farklı fiyat düzeylerinde üreticilerin ne kadar mal arz edeceğini", "Tüketicilerin ne kadar harcayacağını", "Devlet harcamalarını", "Para arzını"], answer: "Farklı fiyat düzeylerinde üreticilerin ne kadar mal arz edeceğini", difficulty: "easy", points: 10 },
   { id: 329, question: "Talep eğrisi neyi gösterir?", options: ["Farklı fiyat düzeylerinde tüketicilerin ne kadar satın almak istediğini", "Üretim miktarını", "Devlet alımlarını", "Para talebini"], answer: "Farklı fiyat düzeylerinde tüketicilerin ne kadar satın almak istediğini", difficulty: "easy", points: 10 },
   { id: 330, question: "Emtia piyasası nedir?", options: ["Ham madde ve tarım ürünlerinin alınıp satıldığı piyasa", "Hisse senedi piyasası", "Döviz piyasası", "Tahvil piyasası"], answer: "Ham madde ve tarım ürünlerinin alınıp satıldığı piyasa", difficulty: "easy", points: 10 },
-  { id: 331, question: "Gelir dağılımı eşitsizliğini ölçen endeks nedir?", options: ["Gini katsayısı", "TÜFE", "GSYİH", "HDI"], answer: "Gini katsayısı", difficulty: "easy", points: 10 },
   { id: 332, question: "Kâr marjı nedir?", options: ["Satış gelirinin ne kadarının kâra dönüştüğünü gösteren oran", "Toplam gelir", "Vergi oranı", "Faiz gideri"], answer: "Satış gelirinin ne kadarının kâra dönüştüğünü gösteren oran", difficulty: "easy", points: 10 },
   { id: 333, question: "İşsizlik oranı nasıl hesaplanır?", options: ["İş arayan işsiz sayısının işgücüne oranı", "Toplam nüfusun iş arayan kısmı", "Çalışmayan tüm bireyler", "Emekli sayısı"], answer: "İş arayan işsiz sayısının işgücüne oranı", difficulty: "easy", points: 10 },
   { id: 334, question: "Fibonacci dizisi finans dünyasında ne için kullanılır?", options: ["Teknik analizde destek/direnç seviyeleri hesaplamak için", "Faiz hesabı için", "Enflasyon tahmini için", "GSYİH hesabı için"], answer: "Teknik analizde destek/direnç seviyeleri hesaplamak için", difficulty: "easy", points: 10 },
@@ -2000,10 +1823,9 @@ const ekonomiVeFinans1 = [
   { id: 371, question: "Verimlilik paradoksu (productivity paradox) teknoloji yatırımlarında ne anlama gelir?", options: ["Teknolojiye yapılan büyük yatırımların beklenen verimlilik artışlarını her zaman getirmemesi", "Teknoloji her zaman verimliliği artırır", "Teknoloji pahalılaştıkça verimliliği düşürür", "Teknoloji yatırımı gereksizdir"], answer: "Teknolojiye yapılan büyük yatırımların beklenen verimlilik artışlarını her zaman getirmemesi", difficulty: "medium", points: 20 },
   { id: 372, question: "Ricardian eşdeğerlik teorisi nedir?", options: ["Bugünkü vergi indirimi yerine borçlanma seçilirse tüketiciler gelecekteki yükü öngörüp tasarrufa yönelir", "Borçlanmanın büyümeyi daima artırdığı", "Vergi indirimi tüketimi daima artırır", "Devlet harcaması ekonomiyi iyileştirir"], answer: "Bugünkü vergi indirimi yerine borçlanma seçilirse tüketiciler gelecekteki yükü öngörüp tasarrufa yönelir", difficulty: "medium", points: 20 },
   { id: 373, question: "Mundell-Fleming modeli neden önemlidir?", options: ["Açık ekonomide para ve maliye politikası etkileşimini faiz ve döviz kuru bağlamında açıklar", "Yalnızca kapalı ekonomi modeli", "Vergi sistemini açıklar", "Yalnızca ticaret politikasını analiz eder"], answer: "Açık ekonomide para ve maliye politikası etkileşimini faiz ve döviz kuru bağlamında açıklar", difficulty: "medium", points: 20 },
-  { id: 374, question: "Kuantum teorisinin finansa uyarlandığı 'Black-Scholes modeli' ne için kullanılır?", options: ["Opsiyon fiyatlaması için matematiksel model", "Hisse senedi değerlemesi", "Tahvil getirisi hesabı", "Döviz kuru tahmini"], answer: "Opsiyon fiyatlaması için matematiksel model", difficulty: "medium", points: 20 },
+  { id: 374, question: "Finansta 'Black-Scholes modeli' ne için kullanılır?", options: ["Opsiyon fiyatlaması için matematiksel model", "Hisse senedi değerlemesi", "Tahvil getirisi hesabı", "Döviz kuru tahmini"], answer: "Opsiyon fiyatlaması için matematiksel model", difficulty: "medium", points: 20 },
   { id: 375, question: "Ahlaki tehlike (moral hazard) sorunu neden oluşur?", options: ["Kişi/kuruluşun risklerden korunduğunu bilince daha riskli davranması", "Bilgi eksikliğinden", "Rekabet yetersizliğinden", "Devlet müdahalesinden"], answer: "Kişi/kuruluşun risklerden korunduğunu bilince daha riskli davranması", difficulty: "medium", points: 20 },
   { id: 376, question: "Fiat para sistemi ne anlama gelir?", options: ["Değeri devlet güvencesine dayanan ve altın karşılığı olmayan para sistemi", "Altın standardına dayalı sistem", "Gümüş karşılıklı sistem", "Dijital para sistemi"], answer: "Değeri devlet güvencesine dayanan ve altın karşılığı olmayan para sistemi", difficulty: "medium", points: 20 },
-  { id: 377, question: "Phillips Eğrisi ne arasındaki ilişkiyi gösterir?", options: ["İşsizlik ile enflasyon arasındaki ters yönlü ilişki", "Büyüme ile döviz kuru", "Tasarruf ile tüketim", "Borç ile faiz"], answer: "İşsizlik ile enflasyon arasındaki ters yönlü ilişki", difficulty: "medium", points: 20 },
   { id: 378, question: "Çarpan etkisi (multiplier effect) nedir?", options: ["Başlangıçtaki harcama artışının ekonomide katlanarak daha büyük çıktı artışına yol açması", "Para arzının artması", "Faiz oranının düşmesi", "Vergi oranının değişmesi"], answer: "Başlangıçtaki harcama artışının ekonomide katlanarak daha büyük çıktı artışına yol açması", difficulty: "medium", points: 20 },
   { id: 379, question: "Dünya Ticaret Örgütü (DTÖ) neyi düzenler?", options: ["Uluslararası ticaret kurallarını ve anlaşmazlık çözüm mekanizmalarını", "Para politikasını", "Kalkınma yardımlarını", "Göç hukukunu"], answer: "Uluslararası ticaret kurallarını ve anlaşmazlık çözüm mekanizmalarını", difficulty: "medium", points: 20 },
   { id: 380, question: "Dışsallık (externality) ekonomide ne anlama gelir?", options: ["Bir işlemin piyasa dışı üçüncü taraflara yansıyan yan etkisi", "Dış ticaret etkisi", "Yabancı yatırım etkisi", "Devlet müdahalesi"], answer: "Bir işlemin piyasa dışı üçüncü taraflara yansıyan yan etkisi", difficulty: "medium", points: 20 },
@@ -2015,18 +1837,17 @@ const ekonomiVeFinans1 = [
   { id: 386, question: "Beklenti enflasyonu neden önemlidir?", options: ["Bugünkü fiyat kararlarını ve ücret pazarlıklarını etkilediğinden gelecekteki enflasyonu şekillendirir", "Yalnızca geçmiş fiyatları etkiler", "Para arzıyla ilgisizdir", "Ekonomi için zararsızdır"], answer: "Bugünkü fiyat kararlarını ve ücret pazarlıklarını etkilediğinden gelecekteki enflasyonu şekillendirir", difficulty: "medium", points: 20 },
   { id: 387, question: "Yapısal işsizlik ile devresel işsizlik arasındaki fark nedir?", options: ["Yapısal; ekonominin yapısındaki değişimden, devresel; ekonomik durgunluk dönemlerinden kaynaklanır", "İkisi aynıdır", "Yapısal daha kısa sürer", "Devresel kalıcıdır"], answer: "Yapısal; ekonominin yapısındaki değişimden, devresel; ekonomik durgunluk dönemlerinden kaynaklanır", difficulty: "medium", points: 20 },
   { id: 388, question: "Talep yönlü enflasyon nasıl oluşur?", options: ["Toplam talebin toplam arzı aşmasıyla fiyatların yükselmesi", "Üretim maliyetlerinin artmasıyla", "Para arzının azalmasıyla", "İthalatın azalmasıyla"], answer: "Toplam talebin toplam arzı aşmasıyla fiyatların yükselmesi", difficulty: "medium", points: 20 },
-  { id: 389, question: "Bant dışı döviz müdahalesi ne anlama gelir?", options: ["Merkez bankasının piyasada döviz alım/satımıyla kuru etkilemesi", "Yasal döviz sınırlandırması", "Döviz vergisi", "Sabit kur uygulaması"], answer: "Merkez bankasının piyasada döviz alım/satımıyla kuru etkilemesi", difficulty: "medium", points: 20 },
+  { id: 389, question: "Merkez bankasının 'döviz müdahalesi' yapması ne anlama gelir?", options: ["Merkez bankasının piyasada döviz alım/satımıyla kuru etkilemesi", "Yasal döviz sınırlandırması", "Döviz vergisi", "Sabit kur uygulaması"], answer: "Merkez bankasının piyasada döviz alım/satımıyla kuru etkilemesi", difficulty: "medium", points: 20 },
   { id: 390, question: "Stagflasyonla mücadelede hangi politika ikilemine düşülür?", options: ["Enflasyonu düşürmek için sıkılaşma durgunluğu derinleştirir; gevşeme enflasyonu artırır", "Her iki sorunu aynı anda çözmek kolaydır", "Yalnızca para politikası yeterlidir", "Vergi indirimi her iki sorunu da çözer"], answer: "Enflasyonu düşürmek için sıkılaşma durgunluğu derinleştirir; gevşeme enflasyonu artırır", difficulty: "medium", points: 20 },
   { id: 391, question: "Verimlilik sınırı (production possibility frontier - PPF) neden içbükey şekle sahiptir?", options: ["Kaynaklar iki mal arasında transfer edildikçe artan fırsat maliyetiyle karşılaşılır", "Tüm kaynaklar aynı verimlilikte", "Her iki malın maliyeti sabittir", "Teknoloji sabittir"], answer: "Kaynaklar iki mal arasında transfer edildikçe artan fırsat maliyetiyle karşılaşılır", difficulty: "medium", points: 20 },
   { id: 392, question: "Karşılaştırmalı üstünlük teorisi neden ticaretin tüm tarafları zenginleştirdiğini savunur?", options: ["Her ülke fırsat maliyeti düşük olan malı üretip ihraç edince toplam refah artar", "Güçlü ülkeler her zaman kazanır", "Eşit ticaret dengesi gerekmez", "Yalnızca mutlak üstünlük belirleyicidir"], answer: "Her ülke fırsat maliyeti düşük olan malı üretip ihraç edince toplam refah artar", difficulty: "medium", points: 20 },
   { id: 393, question: "Neden bazı ülkeler kaynak zenginliğine rağmen az gelişmiş kalır (kaynak laneti)?", options: ["Kurumsal bozulma, rant ekonomisi ve üretken sektörlerin zayıflaması", "Kaynakları çok hızlı tüketmeleri", "İhracat fazlası vermeleri", "Teknoloji geliştirmeyi ihmal etmedikleri için"], answer: "Kurumsal bozulma, rant ekonomisi ve üretken sektörlerin zayıflaması", difficulty: "medium", points: 20 },
-  { id: 394, question: "Parasal aktarım mekanizması nedir?", options: ["Merkez bankası faiz kararlarının reel ekonomiye yayılma süreci", "Para basımının enflasyona etkisi", "Döviz kurununun ihracata etkisi", "Vergilerin tüketime etkisi"], answer: "Merkez bankası faiz kararlarının reel ekonomiye yayılma süreci", difficulty: "medium", points: 20 },
-  { id: 395, question: "Olağanüstü parasal genişleme (quantitative easing) nedir?", options: ["Merkez bankasının piyasadan varlık satın alarak para arzını artırması", "Para birimini değer düşürme", "Zorunlu karşılık oranını artırma", "Faiz oranını yükseltme"], answer: "Merkez bankasının piyasadan varlık satın alarak para arzını artırması", difficulty: "medium", points: 20 },
+  { id: 394, question: "Parasal aktarım mekanizması nedir?", options: ["Merkez bankası faiz kararlarının reel ekonomiye yayılma süreci","Para basımının enflasyona etkisi","Döviz kurunun ihracata etkisi","Vergilerin tüketime etkisi"], answer: "Merkez bankası faiz kararlarının reel ekonomiye yayılma süreci", difficulty: "medium", points: 20 },
   { id: 396, question: "Korelasyon ile nedensellik arasındaki fark ekonomide neden önemlidir?", options: ["İki değişken birlikte hareket edebilir ama biri diğerine neden olmayabilir; politika hatalarına yol açar", "Ekonomide daima nedensellik vardır", "Korelasyon her zaman nedenselliktir", "Fark önemsizdir"], answer: "İki değişken birlikte hareket edebilir ama biri diğerine neden olmayabilir; politika hatalarına yol açar", difficulty: "medium", points: 20 },
   { id: 397, question: "Rasyonel beklentiler teorisi (rational expectations) ne söyler?", options: ["İnsanlar mevcut tüm bilgiyi kullanarak hata payını minimize eden öngörüler geliştirir", "İnsanlar sistematik olarak hata yapar", "Geçmiş beklentiler geleceği belirler", "Beklentiler ekonomiyle ilgisizdir"], answer: "İnsanlar mevcut tüm bilgiyi kullanarak hata payını minimize eden öngörüler geliştirir", difficulty: "medium", points: 20 },
   { id: 398, question: "Optimum para alanı teorisi (optimal currency area) neyi irdeler?", options: ["Hangi koşullarda ülkelerin ortak para birimi benimsemesinin avantajlı olduğunu", "En iyi döviz kurunu", "Hangi paranın rezerv para olacağını", "Merkez bankası yönetimini"], answer: "Hangi koşullarda ülkelerin ortak para birimi benimsemesinin avantajlı olduğunu", difficulty: "medium", points: 20 },
   { id: 399, question: "Finansal derinlik göstergesi nedir?", options: ["Finansal sektörün ekonomiye (GSYİH'ye) oranı; genellikle özel sektör kredisi/GSYİH", "Borsa büyüklüğü", "Banka sayısı", "Tasarruf oranı"], answer: "Finansal sektörün ekonomiye (GSYİH'ye) oranı; genellikle özel sektör kredisi/GSYİH", difficulty: "medium", points: 20 },
-  { id: 400, question: "İktisat teorisinde 'büyük itişme' (big push) nedir?", options: ["Koordinasyon başarısızlığını aşmak için birden fazla sektörün eş zamanlı yatırım gerektirmesi", "Tek büyük yatırım", "Devletin tüm ekonomiyi devralması", "Ani fiyat artışı politikası"], answer: "Koordinasyon başarısızlığını aşmak için birden fazla sektörün eş zamanlı yatırım gerektirmesi", difficulty: "medium", points: 20 },
+  { id: 400, question: "İktisat teorisinde 'büyük itiş' (big push) nedir?", options: ["Koordinasyon başarısızlığını aşmak için birden fazla sektörün eş zamanlı yatırım gerektirmesi", "Tek büyük yatırım", "Devletin tüm ekonomiyi devralması", "Ani fiyat artışı politikası"], answer: "Koordinasyon başarısızlığını aşmak için birden fazla sektörün eş zamanlı yatırım gerektirmesi", difficulty: "medium", points: 20 },
   { id: 401, question: "Oyun teorisinde 'mahkumun ikilemi' işbirliğinin neden zor olduğunu nasıl açıklar?", options: ["Her oyuncu ihanet etmenin bireysel olarak en iyi strateji olduğunu görse de birlikte işbirliği daha iyi sonuç verir", "İşbirliği her zaman mümkündür", "Karşılıklı ihanet en iyi sonucu verir", "Bilgi önemsizdir"], answer: "Her oyuncu ihanet etmenin bireysel olarak en iyi strateji olduğunu görse de birlikte işbirliği daha iyi sonuç verir", difficulty: "medium", points: 20 },
   { id: 402, question: "Şirket değerleme yöntemi DCF nedir?", options: ["Gelecekteki nakit akışlarının bugünkü değerine indirgenerek değer belirlenmesi", "Defter değeri hesabı", "Piyasa değeri hesabı", "Varlık envanteri"], answer: "Gelecekteki nakit akışlarının bugünkü değerine indirgenerek değer belirlenmesi", difficulty: "medium", points: 20 },
   { id: 403, question: "Düzeltici vergi (Pigouvian tax) ne amaca hizmet eder?", options: ["Negatif dışsallıkların maliyetini üreten üzerine yükleyerek etkin kaynak dağılımı sağlamak", "Devlet gelirini artırmak", "İthalatı kısıtlamak", "Enflasyonu kontrol etmek"], answer: "Negatif dışsallıkların maliyetini üreten üzerine yükleyerek etkin kaynak dağılımı sağlamak", difficulty: "medium", points: 20 },
@@ -2043,7 +1864,7 @@ const ekonomiVeFinans1 = [
   { id: 414, question: "İşlem maliyetleri teorisi (transaction cost theory) neden firmalar piyasa yerine hiyerarşi kullanır?", options: ["Fırsatçılık ve belirsizlik nedeniyle piyasa işlemleri çok pahalıya gelirse firma içi organizasyon daha etkin", "Firmalar her zaman hiyerarşi tercih eder", "Piyasalar her zaman daha etkilidir", "Yönetim maliyetleri önemsizdir"], answer: "Fırsatçılık ve belirsizlik nedeniyle piyasa işlemleri çok pahalıya gelirse firma içi organizasyon daha etkin", difficulty: "medium", points: 20 },
   { id: 415, question: "Finansal baskı (financial repression) nedir?", options: ["Devletin faiz oranlarını enflasyonun altında tutarak borç yükünü düşürmesi", "Bankacılık sektörünü sıkılaştırma", "Yüksek faiz politikası", "Döviz kısıtlaması"], answer: "Devletin faiz oranlarını enflasyonun altında tutarak borç yükünü düşürmesi", difficulty: "medium", points: 20 },
   { id: 416, question: "Uzun vadeli ekonomik büyümenin Solow modeline göre ana belirleyicileri nelerdir?", options: ["Sermaye birikimi, işgücü büyümesi ve teknolojik ilerleme", "Sadece sermaye birikimi", "Yalnızca nüfus büyümesi", "Yalnızca ihracat"], answer: "Sermaye birikimi, işgücü büyümesi ve teknolojik ilerleme", difficulty: "medium", points: 20 },
-  { id: 417, question: "Ters Phillips eğrisi zamanla neden geçerliliğini yitirdi?", options: ["Stagflasyon deneyimi, rasyonel beklentiler ve kalıcı olmayan istihdam-enflasyon takasını gösterdi", "Daima geçerliydi", "Ters yönde ilişki yeniden bulundu", "Enflasyon ve işsizlik ilişkisizdir"], answer: "Stagflasyon deneyimi, rasyonel beklentiler ve kalıcı olmayan istihdam-enflasyon takasını gösterdi", difficulty: "medium", points: 20 },
+  { id: 417, question: "1970'lerde basit Phillips eğrisi neden sorgulanmaya başlandı?", options: ["Yüksek enflasyon ve işsizliğin aynı anda görülmesi, aradaki ödünleşmenin kalıcı olmadığını gösterdi","Daima geçerliydi","Ters yönde ilişki yeniden bulundu","Enflasyon ve işsizlik ilişkisizdir"], answer: "Yüksek enflasyon ve işsizliğin aynı anda görülmesi, aradaki ödünleşmenin kalıcı olmadığını gösterdi", difficulty: "medium", points: 20 },
   { id: 418, question: "Döviz krizi ne zaman ortaya çıkar?", options: ["Yatırımcıların sabit kur sistemine olan güveni sarsıldığında spekülatif saldırı gelir", "Merkez bankası rezerv biriktirdiğinde", "GSYİH büyüdüğünde", "Enflasyon düştüğünde"], answer: "Yatırımcıların sabit kur sistemine olan güveni sarsıldığında spekülatif saldırı gelir", difficulty: "medium", points: 20 },
   { id: 419, question: "Likidite tuzağı nedir?", options: ["Faizler sıfıra yaklaştığında para politikasının ekonomiyi canlandırma gücünü yitirmesi", "Bankaların kredi vermediği durum", "Yüksek faiz dönemi", "Varlık fiyatlarının aşırı yükselmesi"], answer: "Faizler sıfıra yaklaştığında para politikasının ekonomiyi canlandırma gücünü yitirmesi", difficulty: "medium", points: 20 },
   { id: 420, question: "LIBOR nedir ve neden tartışmalı hale geldi?", options: ["Bankalar arası borçlanma faiz oranı; 2012'de manipülasyon skandalıyla güvenilirliği sorgulandı", "Merkez bankası politika faizi", "Devlet tahvil faizi", "Reel faiz oranı"], answer: "Bankalar arası borçlanma faiz oranı; 2012'de manipülasyon skandalıyla güvenilirliği sorgulandı", difficulty: "medium", points: 20 },
@@ -2056,25 +1877,22 @@ const ekonomiVeFinans1 = [
   { id: 427, question: "Dijital para birimleri (CBDC) geleneksel bankacılığı nasıl etkileyebilir?", options: ["Merkez bankası dijital parası bankaların aracılık işlevini kısaltabilir; finansal istikrar riski doğurabilir", "Hiçbir etkisi yoktur", "Yalnızca işlem hızını artırır", "Bankacılığı tamamen ortadan kaldırır"], answer: "Merkez bankası dijital parası bankaların aracılık işlevini kısaltabilir; finansal istikrar riski doğurabilir", difficulty: "medium", points: 20 },
   { id: 428, question: "Fiscal multiplier (maliye çarpanı) hangi durumlarda daha büyüktür?", options: ["Ekonomi durgunluktayken, faizler sıfıra yakınken ve para politikası gevşek kalacaksa", "Ekonomi büyüme dönemindeyken", "Yüksek faiz ortamında", "Her koşulda eşittir"], answer: "Ekonomi durgunluktayken, faizler sıfıra yakınken ve para politikası gevşek kalacaksa", difficulty: "medium", points: 20 },
   { id: 429, question: "Fiyat ayrımcılığı nedir ve üç derecesi ne anlama gelir?", options: ["Aynı malı farklı tüketici gruplarına farklı fiyata satma; I. derece tam ayrım, II. miktar, III. segment bazlı", "Yalnızca rekabetçi piyasalarda görülür", "Yalnızca monopolde mümkündür", "Yasal ve ekonomik olarak anlamsızdır"], answer: "Aynı malı farklı tüketici gruplarına farklı fiyata satma; I. derece tam ayrım, II. miktar, III. segment bazlı", difficulty: "medium", points: 20 },
-  { id: 430, question: "Neoklasiik iktisatta tam rekabet piyasasının koşulları nelerdir?", options: ["Çok sayıda alıcı-satıcı, homojen mal, serbest giriş-çıkış, tam bilgi", "Tek satıcı", "Farklılaştırılmış ürün", "Giriş engelleri"], answer: "Çok sayıda alıcı-satıcı, homojen mal, serbest giriş-çıkış, tam bilgi", difficulty: "medium", points: 20 },
+  { id: 430, question: "Neoklasik iktisatta tam rekabet piyasasının koşulları nelerdir?", options: ["Çok sayıda alıcı-satıcı, homojen mal, serbest giriş-çıkış, tam bilgi", "Tek satıcı", "Farklılaştırılmış ürün", "Giriş engelleri"], answer: "Çok sayıda alıcı-satıcı, homojen mal, serbest giriş-çıkış, tam bilgi", difficulty: "medium", points: 20 },
   { id: 431, question: "Otomatik stabilizatörler nelerdir?", options: ["Ekonomik dalgalanmaları kendiliğinden dengeleyen işsizlik yardımı ve vergi gibi mekanizmalar", "Yalnızca para politikası araçları", "Bütçe dışı enstrümanlar", "Merkez bankası politikası"], answer: "Ekonomik dalgalanmaları kendiliğinden dengeleyen işsizlik yardımı ve vergi gibi mekanizmalar", difficulty: "medium", points: 20 },
-  { id: 432, question: "İktisatta 'crowding out' (dışlama etkisi) nedir?", options: ["Artan devlet borçlanmasının faizleri yükselterek özel yatırımları azaltması", "Devlet harcamasının ekonomiyi büyütmesi", "Dış yatırımı caydırması", "Vergi artışının tüketimi kısması"], answer: "Artan devlet borçlanmasının faizleri yükselterek özel yatırımları azaltması", difficulty: "medium", points: 20 },
   { id: 433, question: "Finansal krizin ardından Basel anlaşmaları ne amaca hizmet eder?", options: ["Bankaların sermaye yeterliliği ve risk yönetimi için uluslararası standartlar belirlemek", "Merkez bankası bağımsızlığını güvence altına almak", "Döviz kurunu sabitlemek", "Kamu borcunu sınırlamak"], answer: "Bankaların sermaye yeterliliği ve risk yönetimi için uluslararası standartlar belirlemek", difficulty: "medium", points: 20 },
   { id: 434, question: "Ekonomik rant (economic rent) nedir?", options: ["Bir faktörün fırsat maliyetinin üzerinde elde ettiği ek gelir", "Kira geliri", "Faiz geliri", "Kâr payı"], answer: "Bir faktörün fırsat maliyetinin üzerinde elde ettiği ek gelir", difficulty: "medium", points: 20 },
   { id: 435, question: "2008 küresel finansal krizinin temel tetikleyicisi neydi?", options: ["ABD konut piyasasındaki balon, toksik mortgage menkul kıymetleri ve kaldıraçlı bankacılık", "Petrol fiyatı şoku", "Döviz krizi", "Merkez bankası hatası"], answer: "ABD konut piyasasındaki balon, toksik mortgage menkul kıymetleri ve kaldıraçlı bankacılık", difficulty: "hard", points: 30 },
   { id: 436, question: "Trilemma (imkansız üçlü) nedir?", options: ["Sabit döviz kuru, serbest sermaye hareketi ve bağımsız para politikasını aynı anda elde etmek imkansız", "Enflasyon, işsizlik ve büyüme üçlüsü", "Ticaret, finans ve üretim denklemi", "Her üç politika hedefine ulaşılabilir"], answer: "Sabit döviz kuru, serbest sermaye hareketi ve bağımsız para politikasını aynı anda elde etmek imkansız", difficulty: "hard", points: 30 },
-  { id: 437, question: "Birinci düzey ve ikinci düzey oyunlar (first-order/second-order games) firma stratejisinde ne anlama gelir?", options: ["İlk düzey fiyat/miktar kararları; ikinci düzey rakiplerin tepkilerini öngörüp strateji belirleme", "İlk ve ikinci tur satış", "Farklı ürün grupları", "Kısa ve uzun vade stratejisi"], answer: "İlk düzey fiyat/miktar kararları; ikinci düzey rakiplerin tepkilerini öngörüp strateji belirleme", difficulty: "hard", points: 30 },
   { id: 438, question: "Neden bazı IMF kurtarma programları karışık sonuç üretmiştir?", options: ["Kemer sıkma koşulları iç talebi kısar, borç sürdürülebilirliğini tehdit eder; Asya krizi bunu gösterdi", "IMF programları her zaman işe yarar", "Sadece teknik başarısızlık", "Siyasi müdahale yoktur"], answer: "Kemer sıkma koşulları iç talebi kısar, borç sürdürülebilirliğini tehdit eder; Asya krizi bunu gösterdi", difficulty: "hard", points: 30 },
   { id: 439, question: "Finansal düzenlemenin pro-cyclical doğası neden krizleri derinleştirebilir?", options: ["Basel sermaye kuralları iyiyle kötü dönemlerde banka davranışını aynı yönde güçlendirirse sistemi kırılganlaştırır", "Düzenleme her zaman istikrarı artırır", "Sermaye kuralları krizleri önler", "Bankalar düzenlemeden bağımsız davranır"], answer: "Basel sermaye kuralları iyiyle kötü dönemlerde banka davranışını aynı yönde güçlendirirse sistemi kırılganlaştırır", difficulty: "hard", points: 30 },
-  { id: 440, question: "Kaldırım taşı ekonomisi (sidewalk economy / informal economy) neden ölçülmesi zordur?", options: ["Kayıt dışı işlemler GSYİH ve vergi istatistiklerine yansımaz; istatistiksel yöntemlerle tahmin gerekir", "Küçük ölçekli olduğundan", "Yasal olduğundan", "Devlet takip ettiğinden"], answer: "Kayıt dışı işlemler GSYİH ve vergi istatistiklerine yansımaz; istatistiksel yöntemlerle tahmin gerekir", difficulty: "hard", points: 30 },
+  { id: 440, question: "Kayıt dışı ekonominin (informal economy) ölçülmesi neden zordur?", options: ["Kayıt dışı işlemler GSYİH ve vergi istatistiklerine yansımaz; istatistiksel yöntemlerle tahmin gerekir", "Küçük ölçekli olduğundan", "Yasal olduğundan", "Devlet takip ettiğinden"], answer: "Kayıt dışı işlemler GSYİH ve vergi istatistiklerine yansımaz; istatistiksel yöntemlerle tahmin gerekir", difficulty: "hard", points: 30 },
   { id: 441, question: "Ortalamaya dönüş (mean reversion) finans teorisinde neyi ifade eder?", options: ["Varlık fiyatlarının uzun vadeli ortalamadan sapmasının ardından tekrar ortalamaya yaklaşma eğilimi", "Fiyatların sürekli artması", "Piyasanın her zaman etkin olması", "Volatilitenin sabit kalması"], answer: "Varlık fiyatlarının uzun vadeli ortalamadan sapmasının ardından tekrar ortalamaya yaklaşma eğilimi", difficulty: "hard", points: 30 },
-  { id: 442, question: "Borç deflasyonu (debt deflation) sarmalı nasıl işler?", options: ["Düşen fiyatlar reel borç yükünü artırır, tüketim ve yatırım azalır, deflasyon derinleşir; Fisher bu mekanizmayı tanımladı", "Deflasyon borç yükünü azaltır", "Deflasyon her zaman iyidir", "Borç deflasyon ilişkisi yoktur"], answer: "Düşen fiyatlar reel borç yükünü artırır, tüketim ve yatırım azalır, deflasyon derinleşir; Fisher bu mekanizmayı tanımladı", difficulty: "hard", points: 30 },
   { id: 443, question: "Avrupa para birliği (Euro bölgesi) teorik olarak hangi sorunla mücadele etmektedir?", options: ["Ülkelere özgü şoklara karşı merkezi para politikası yetersiz kalır; asimetrik şok sorunu", "Tek para birimi her zaman optimaldır", "Mali uyum otomatik gerçekleşir", "İşgücü hareketliliği yeterlidir"], answer: "Ülkelere özgü şoklara karşı merkezi para politikası yetersiz kalır; asimetrik şok sorunu", difficulty: "hard", points: 30 },
   { id: 444, question: "Endüstriyel politikanın piyasaya müdahale gerekçesi nedir?", options: ["Piyasa başarısızlıkları, öğrenme etkileri ve koordinasyon eksikliği devlet yönlendirmesini meşrulaştırabilir", "Devlet her zaman piyasayı bilir", "Serbest piyasa her zaman optimal sonuç verir", "İthal ikamesini teşvik etmek"], answer: "Piyasa başarısızlıkları, öğrenme etkileri ve koordinasyon eksikliği devlet yönlendirmesini meşrulaştırabilir", difficulty: "hard", points: 30 },
   { id: 445, question: "Modern para teorisi (MMT) merkez bankası bağımsızlığı konusunda ne iddia eder?", options: ["Para egemenliğine sahip hükümetler kendi para biriminde iflasa uğramaz; kısıt enflasyondur", "Merkez bankaları tamamen bağımsız olmalı", "Borç sınırı katı tutulmalı", "Para arzı sabittir"], answer: "Para egemenliğine sahip hükümetler kendi para biriminde iflasa uğramaz; kısıt enflasyondur", difficulty: "hard", points: 30 },
   { id: 446, question: "Kredi temerrüt takası (CDS) 2008 krizinde nasıl sistemik risk yarattı?", options: ["Karşı taraf riskini gizleyerek ve AIG gibi şirketleri aşırı büyük yükümlülüklere sokarak domino etkisi yarattı", "Riski dağıtarak krizü önledi", "Yalnızca küçük kurumları etkiledi", "Yasal yükümlülükleri azalttı"], answer: "Karşı taraf riskini gizleyerek ve AIG gibi şirketleri aşırı büyük yükümlülüklere sokarak domino etkisi yarattı", difficulty: "hard", points: 30 },
   { id: 447, question: "Oyun teorisinde Stackelberg rekabeti Cournot rekabetinden nasıl ayrılır?", options: ["Stackelberg'de bir firma lider olarak önce hareket eder; Cournot'da eş zamanlı miktar belirlenir", "İkisi aynıdır", "Stackelberg fiyat, Cournot miktar rekabeti", "Cournot daha verimlidir"], answer: "Stackelberg'de bir firma lider olarak önce hareket eder; Cournot'da eş zamanlı miktar belirlenir", difficulty: "hard", points: 30 },
-  { id: 448, question: "Sermaye hesabı liberalizasyonunun geliş mekte olan ülkeler için riskleri nelerdir?", options: ["Ani sermaye girişi ve çıkışı döviz kurunu istikrarsızlaştırır; finansal krizlere zemin hazırlar", "Her zaman faydalıdır", "Yalnızca büyük ekonomileri etkiler", "Sermaye liberalizasyonu kriz yaratmaz"], answer: "Ani sermaye girişi ve çıkışı döviz kurunu istikrarsızlaştırır; finansal krizlere zemin hazırlar", difficulty: "hard", points: 30 },
+  { id: 448, question: "Sermaye hesabı liberalizasyonunun gelişmekte olan ülkeler için riskleri nelerdir?", options: ["Ani sermaye girişi ve çıkışı döviz kurunu istikrarsızlaştırır; finansal krizlere zemin hazırlar", "Her zaman faydalıdır", "Yalnızca büyük ekonomileri etkiler", "Sermaye liberalizasyonu kriz yaratmaz"], answer: "Ani sermaye girişi ve çıkışı döviz kurunu istikrarsızlaştırır; finansal krizlere zemin hazırlar", difficulty: "hard", points: 30 },
   { id: 449, question: "Principal-agent teorisi (asil-vekil teorisi) şirket yönetimini nasıl açıklar?", options: ["Sahip (asil) ile yönetici (vekil) çıkarlarının ayrışması izleme maliyeti ve ahlaki tehlikeye yol açar", "Sahip ve yönetici her zaman hemfikirdir", "Teori yalnızca kamu kurumlarına uygulanır", "Çıkar ayrışması önemsizdir"], answer: "Sahip (asil) ile yönetici (vekil) çıkarlarının ayrışması izleme maliyeti ve ahlaki tehlikeye yol açar", difficulty: "hard", points: 30 },
   { id: 450, question: "İktisatta 'kurumlar önemlidir' (institutions matter) tezi hangi Nobel çalışmalarıyla güçlenmiştir?", options: ["Coase, North ve Williamson; mülkiyet hakları, işlem maliyetleri ve örgütsel ekonomi teorileri", "Yalnızca makroekonomik çalışmalar", "Yalnızca oyun teorisi", "Yalnızca gelişim ekonomisi"], answer: "Coase, North ve Williamson; mülkiyet hakları, işlem maliyetleri ve örgütsel ekonomi teorileri", difficulty: "hard", points: 30 },
   { id: 451, question: "Finansal içerme (financial inclusion) neden kalkınma perspektifinden önemlidir?", options: ["Yoksul bireylerin bankacılık, kredi ve sigorta sistemine erişimi verimliliği ve sosyal refahı artırır", "Yalnızca bankacılık gelirini artırmak için", "Sadece büyük şehirlerde geçerlidir", "Kalkınmayla ilgisi yoktur"], answer: "Yoksul bireylerin bankacılık, kredi ve sigorta sistemine erişimi verimliliği ve sosyal refahı artırır", difficulty: "hard", points: 30 },
@@ -2092,7 +1910,7 @@ const ekonomiVeFinans1 = [
   { id: 463, question: "Finans matematiğinde stokastik hesap (stochastic calculus) neden gereklidir?", options: ["Varlık fiyatları rastgele süreçler izler; Ito lemması gibi araçlar opsiyon fiyatlaması ve risk yönetimi için gereklidir", "Sadece istatistiksel hesap yeterlidir", "Kesin fiyat tahminleri için", "Yalnızca bono hesaplamalarında"], answer: "Varlık fiyatları rastgele süreçler izler; Ito lemması gibi araçlar opsiyon fiyatlaması ve risk yönetimi için gereklidir", difficulty: "hard", points: 30 },
   { id: 464, question: "Etkin piyasa hipotezinin (EMH) üç formu nedir?", options: ["Zayıf form geçmiş fiyatlar; yarı güçlü kamuya açık bilgi; güçlü tüm bilginin fiyata yansıdığını savunur", "İki form vardır: zayıf ve güçlü", "Tek form tüm bilgi yansır", "Piyasa hiçbir zaman etkin değildir"], answer: "Zayıf form geçmiş fiyatlar; yarı güçlü kamuya açık bilgi; güçlü tüm bilginin fiyata yansıdığını savunur", difficulty: "hard", points: 30 },
   { id: 465, question: "Modern portföy teorisinde (MPT) Sharpe oranı neyi ölçer?", options: ["Alınan birim risk başına elde edilen fazla getiri (risk-adjusted return)", "Toplam portföy getirisi", "Volatilite düzeyi", "Beklenen getiri"], answer: "Alınan birim risk başına elde edilen fazla getiri (risk-adjusted return)", difficulty: "hard", points: 30 },
-  { id: 466, question: "Kabalcı-Fischer dengesi (Fisher equation) nominali reel faize nasıl bağlar?", options: ["Nominal faiz ≈ Reel faiz + Beklenen enflasyon; enflasyon beklentisi faiz kanalıyla ekonomiyi etkiler", "Nominal faiz = Reel faiz", "Enflasyon faizi etkilemez", "Sadece döviz kurunu belirler"], answer: "Nominal faiz ≈ Reel faiz + Beklenen enflasyon; enflasyon beklentisi faiz kanalıyla ekonomiyi etkiler", difficulty: "hard", points: 30 },
+  { id: 466, question: "Fisher denklemi nominal faizi reel faize nasıl bağlar?", options: ["Nominal faiz ≈ Reel faiz + Beklenen enflasyon; enflasyon beklentisi faiz kanalıyla ekonomiyi etkiler", "Nominal faiz = Reel faiz", "Enflasyon faizi etkilemez", "Sadece döviz kurunu belirler"], answer: "Nominal faiz ≈ Reel faiz + Beklenen enflasyon; enflasyon beklentisi faiz kanalıyla ekonomiyi etkiler", difficulty: "hard", points: 30 },
   { id: 467, question: "Dijital platform ekonomisinde neden ağ dışsallıkları natural monopol eğilimi doğurur?", options: ["Kullanıcı sayısı arttıkça platformun değeri katlanarak artar; geç girenlerin rakip olması güçleşir", "Platformlar her zaman rekabetle karşılaşır", "Küçük platformlar her zaman hayatta kalır", "Regülasyon bu eğilimi tamamen önler"], answer: "Kullanıcı sayısı arttıkça platformun değeri katlanarak artar; geç girenlerin rakip olması güçleşir", difficulty: "hard", points: 30 },
   { id: 468, question: "Kalkınma ekonomisinde 'orta gelir tuzağı' nedir?", options: ["Orta gelir seviyesine ulaşan ülkelerin ucuz emek avantajını yitirip yüksek teknolojiye geçemeden takılması", "Yoksulluk tuzağı", "Bütçe açığı sorunu", "Enflasyon sorunu"], answer: "Orta gelir seviyesine ulaşan ülkelerin ucuz emek avantajını yitirip yüksek teknolojiye geçemeden takılması", difficulty: "hard", points: 30 },
   { id: 469, question: "Finansal spekülatörlerin piyasalara katkısı nedir?", options: ["Likidite sağlar, risk dağıtır ve fiyat keşfini hızlandırır; aşırıya kaçtıklarında istikrarsızlığa da yol açabilirler", "Yalnızca zararlıdır", "Her zaman faydalıdır", "Spekülatörler piyasaları istikrara kavuşturur"], answer: "Likidite sağlar, risk dağıtır ve fiyat keşfini hızlandırır; aşırıya kaçtıklarında istikrarsızlığa da yol açabilirler", difficulty: "hard", points: 30 },
@@ -2100,7 +1918,7 @@ const ekonomiVeFinans1 = [
   { id: 471, question: "İktisatta 'güven' (confidence/trust) kavramı makroekonomik istikrar için neden kritiktir?", options: ["Tüketici ve yatırımcı güveni beklentileri yönlendirerek kendi kendini doğrulayan döngüler yaratabilir", "Güven ölçülemez", "Güven GSYİH ile ilgisizdir", "Yalnızca finansal sektörde önemlidir"], answer: "Tüketici ve yatırımcı güveni beklentileri yönlendirerek kendi kendini doğrulayan döngüler yaratabilir", difficulty: "hard", points: 30 },
   { id: 472, question: "Mülkiyet hakları teorisi (property rights theory) ekonomik verimliliği nasıl açıklar?", options: ["İyi tanımlanmış ve güvence altındaki mülkiyet hakları yatırım, yenilik ve etkili kaynak tahsisi sağlar", "Mülkiyet hakları büyümeyi engeller", "Kamusal mülkiyet her zaman daha verimlidir", "Hakların belirsizliği etkisizdir"], answer: "İyi tanımlanmış ve güvence altındaki mülkiyet hakları yatırım, yenilik ve etkili kaynak tahsisi sağlar", difficulty: "hard", points: 30 },
   { id: 473, question: "Finansal hesap (capital account) ile cari hesap (current account) arasındaki ödemeler dengesi ilişkisi nedir?", options: ["Cari açık finansal fazla ile finanse edilir; ikisi birlikte ödemeler dengesi sıfır olacak şekilde dengelenir", "İkisi birbirinden bağımsızdır", "Cari hesap daima sıfırdır", "Finansal hesap enflasyonu etkiler"], answer: "Cari açık finansal fazla ile finanse edilir; ikisi birlikte ödemeler dengesi sıfır olacak şekilde dengelenir", difficulty: "hard", points: 30 },
-  { id: 474, question: "Regülasyon teorisinde neden 'sandık içinde saatçi' (light-touch regulation) tartışmalı hale geldi?", options: ["2008 krizi öz-düzenlemenin sistemik riski önlemedeki sınırlarını ortaya koydu", "Hafif düzenleme her zaman başarılı", "Kriz düzenlemeden değil dışsal şoklardan kaynaklandı", "Hafif düzenleme Avrupa'da uygulanmadı"], answer: "2008 krizi öz-düzenlemenin sistemik riski önlemedeki sınırlarını ortaya koydu", difficulty: "hard", points: 30 },
+  { id: 474, question: "Finansal sektörde 'hafif dokunuşlu düzenleme' (light-touch regulation) yaklaşımı neden tartışmalı hale geldi?", options: ["2008 krizi öz-düzenlemenin sistemik riski önlemedeki sınırlarını ortaya koydu", "Hafif düzenleme her zaman başarılı", "Kriz düzenlemeden değil dışsal şoklardan kaynaklandı", "Hafif düzenleme Avrupa'da uygulanmadı"], answer: "2008 krizi öz-düzenlemenin sistemik riski önlemedeki sınırlarını ortaya koydu", difficulty: "hard", points: 30 },
   { id: 475, question: "Para miktarı teorisi (Quantity Theory of Money - MV=PQ) neden basit ama eleştirilen bir çerçevedir?", options: ["V (dolaşım hızı) sabit varsayımı gerçek dışı; V değişince para arzı artışı her zaman enflasyona yol açmaz", "Teori her durumda geçerlidir", "V sabit olduğu kanıtlanmıştır", "Teori yalnızca deflasyon için geçerlidir"], answer: "V (dolaşım hızı) sabit varsayımı gerçek dışı; V değişince para arzı artışı her zaman enflasyona yol açmaz", difficulty: "hard", points: 30 },
   { id: 476, question: "Kurumsal ekonomide yolbağımlılık (path dependency) neden politika reformlarını güçleştirir?", options: ["Geçmiş kararlar mevcut kurumları ve teşvikleri şekillendirir; optimal olmasa bile değişim maliyeti yüksektir", "Kurumlar her zaman değişebilir", "Geçmiş kararlar geleceği etkilemez", "Reformlar her zaman mümkündür"], answer: "Geçmiş kararlar mevcut kurumları ve teşvikleri şekillendirir; optimal olmasa bile değişim maliyeti yüksektir", difficulty: "hard", points: 30 },
   { id: 477, question: "Açık inovasyon (open innovation) modeli geleneksel Ar-Ge anlayışından nasıl farklıdır?", options: ["Bilgi içeride ve dışarıdan akabilir; dış lisanslar, ortak çalışmalar ve ekosistem inovasyonu ön plandadır", "Yalnızca şirket içi Ar-Ge yapılır", "Fikri mülkiyet paylaşılmaz", "Tedarikçiler süreçe dahil edilmez"], answer: "Bilgi içeride ve dışarıdan akabilir; dış lisanslar, ortak çalışmalar ve ekosistem inovasyonu ön plandadır", difficulty: "hard", points: 30 },
@@ -2122,10 +1940,10 @@ const ekonomiVeFinans1 = [
   { id: 493, question: "Enerji ekonomisinde 'Jevons paradoksu' nedir?", options: ["Enerji verimliliğindeki artış birim maliyeti düşürür; bu tüketimi artırabilir ve toplam enerji kullanımı azalmayabilir", "Verimlilik her zaman enerji tasarrufu sağlar", "Enerji fiyatı arz-talep dengesiyle belirlenir", "Yenilenebilir enerji sorunu çözer"], answer: "Enerji verimliliğindeki artış birim maliyeti düşürür; bu tüketimi artırabilir ve toplam enerji kullanımı azalmayabilir", difficulty: "hard", points: 30 },
   { id: 494, question: "Enflasyon hedeflemesi (inflation targeting) para politikası rejiminin temel avantajı nedir?", options: ["Şeffaf, güvenilir bir çıpa sağlar; beklentileri yönlendirir ve merkez bankasının hesap verebilirliğini artırır", "Enflasyonu her zaman sıfır tutar", "Para politikasına ihtiyaç kalmaz", "Sadece küçük ülkeler için geçerlidir"], answer: "Şeffaf, güvenilir bir çıpa sağlar; beklentileri yönlendirir ve merkez bankasının hesap verebilirliğini artırır", difficulty: "hard", points: 30 },
   { id: 495, question: "Yaratıcı yıkım (creative destruction) teorisi ekonomik ilerlemeyi nasıl açıklar?", options: ["Schumpeter'e göre yeni teknoloji ve firmalar mevcut yapıyı yıkarken yenilik ve büyüme sağlar", "Yıkım her zaman zararlıdır", "Mevcut firmalar en verimlidir", "Yenilik olmadan da büyüme mümkündür"], answer: "Schumpeter'e göre yeni teknoloji ve firmalar mevcut yapıyı yıkarken yenilik ve büyüme sağlar", difficulty: "hard", points: 30 },
-  { id: 496, question: "Gelir elastikiyeti talebinin negatif olduğu mallar hangi kategoridedir?", options: ["Düşük kaliteli (Giffen/inferior) mallar; gelir artınca bu malların tüketimi azalır", "Lüks mallar", "Normal mallar", "Zorunlu mallar"], answer: "Düşük kaliteli (Giffen/inferior) mallar; gelir artınca bu malların tüketimi azalır", difficulty: "hard", points: 30 },
+  { id: 496, question: "Talebinin gelir esnekliği negatif olan mallar hangi kategoridedir?", options: ["Düşük (inferior) mallar","Lüks mallar","Normal mallar","Zorunlu mallar"], answer: "Düşük (inferior) mallar", difficulty: "hard", points: 30 },
   { id: 497, question: "İktisatta yanlılıkların (biases) kamu politikasına uyarlandığı 'nudge' yaklaşımı nedir?", options: ["Davranış mimarisi kurarak insanları zorunlu kılmadan daha iyi kararlara yönlendirme; Thaler ve Sunstein", "Vergi yoluyla davranış değiştirme", "Zorunlu kural koyma", "Eğitim programları"], answer: "Davranış mimarisi kurarak insanları zorunlu kılmadan daha iyi kararlara yönlendirme; Thaler ve Sunstein", difficulty: "hard", points: 30 },
   { id: 498, question: "Doğal tekel (natural monopoly) için en uygun düzenleme neden zorlu?", options: ["Marjinal maliyet fiyatlaması zararla çalışmayı gerektirir; ortalama maliyet fiyatlaması etkinliği zedeler", "Tekel serbest bırakılmalı", "Rekabet yarışması yeterli", "Kamulaştırma tek çözüm"], answer: "Marjinal maliyet fiyatlaması zararla çalışmayı gerektirir; ortalama maliyet fiyatlaması etkinliği zedeler", difficulty: "hard", points: 30 },
-  { id: 499, question: "Borç kapısı diplomasisi (debt-trap diplomacy) kavramı hangi bağlamda kullanılmaktadır?", options: ["Çin'in altyapı kredilerinin strategik varlıkların kontrolüne yol açıp açmadığına dair tartışma", "IMF'nin programları", "Dünya Bankası kredileri", "Avrupa Birliği fonları"], answer: "Çin'in altyapı kredilerinin strategik varlıkların kontrolüne yol açıp açmadığına dair tartışma", difficulty: "hard", points: 30 },
+  { id: 499, question: "Borç tuzağı diplomasisi (debt-trap diplomacy) kavramı hangi bağlamda kullanılmaktadır?", options: ["Çin'in altyapı kredilerinin stratejik varlıkların kontrolüne yol açıp açmadığına dair tartışma","IMF'nin programları","Dünya Bankası kredileri","Avrupa Birliği fonları"], answer: "Çin'in altyapı kredilerinin stratejik varlıkların kontrolüne yol açıp açmadığına dair tartışma", difficulty: "hard", points: 30 },
   { id: 500, question: "Ekonomi tarihinde en kapsamlı çalışmalardan 'Why Nations Fail' kitabının temel argümanı nedir?", options: ["Acemoglu ve Robinson'a göre müreffeh ülkelerin kapsayıcı siyasi ve ekonomik kurumları; sömürücü kurumlar sefalet üretir", "Coğrafya tek belirleyicidir", "Kültür en önemli faktördür", "Serbest piyasa her zaman zenginlik getirir"], answer: "Acemoglu ve Robinson'a göre müreffeh ülkelerin kapsayıcı siyasi ve ekonomik kurumları; sömürücü kurumlar sefalet üretir", difficulty: "hard", points: 30 },
 ];
 

@@ -177,9 +177,9 @@ const cumhuriyetTarihi1 = [
   },
   {
     id: 23,
-    question: "Toplumsal alanda sınıfsal ayrıcalık belirten unvanları kaldıran resmi kanun hangisidir?",
-    options: ["Soyadı Kanunu", "Kılık Kıyafet Kanunu", "Şapka İktisası Kanunu", "Kabotaj Kanunu"],
-    answer: "Soyadı Kanunu",
+    question: "1934'te 'Ağa, Hacı, Efendi, Bey, Paşa' gibi ayrıcalık belirten hitapları kaldıran düzenleme hangisidir?",
+    options: ["Lakap ve Unvanların Kaldırılması Kanunu","Şapka İktisası Kanunu","Kabotaj Kanunu","Tevhid-i Tedrisat Kanunu"],
+    answer: "Lakap ve Unvanların Kaldırılması Kanunu",
     difficulty: "medium",
     points: 20
   },
@@ -249,7 +249,7 @@ const cumhuriyetTarihi1 = [
   },
   {
     id: 32,
-    question: "Cumhuriyet tarihinin ilk anayasası hangi yılda kabul edilmiştir?",
+    question: "TBMM'nin kabul ettiği ilk anayasa olan Teşkilat-ı Esasiye hangi yılda çıkarılmıştır?",
     options: ["1921", "1924", "1961", "1982"],
     answer: "1921",
     difficulty: "medium",
@@ -289,24 +289,16 @@ const cumhuriyetTarihi1 = [
   },
   {
     id: 37,
-    question: "Kurtuluş Savaşı'nın askeri başarılarının taçlandırıldığı, Türkiye sınırlarını Doğu'da ve Güney'de kesinleştiren büyük uluslararası barış görüşmesi nerede yapılmıştır?",
+    question: "Kurtuluş Savaşı'nın ardından yeni Türk devletinin bağımsızlığını tescilleyen barış görüşmeleri hangi şehirde yapılmıştır?",
     options: ["Lozan", "Paris", "Londra", "Moskova"],
     answer: "Lozan",
     difficulty: "easy",
     points: 10
   },
   {
-    id: 38,
-    question: "Cumhuriyetin ilk yıllarında köylünün üzerindeki ağır ekonomik yükü kaldırmak amacıyla son verilen Osmanlı vergisi hangisidir?",
-    options: ["Aşar Vergisi", "Cizye Vergisi", "Haraç Vergisi", "Anam Vergisi"],
-    answer: "Aşar Vergisi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 39,
     question: "Mustafa Kemal'in 'Gençliğe Hitabe' ile biten, 1919-1927 yılları arasındaki tarihi olayları bizzat anlattığı dev eseri hangisidir?",
-    options: ["Nutuk", "Söylev", "Geometri", "Anafartalar Hatıraları"],
+    options: ["Nutuk","Medeni Bilgiler","Geometri","Anafartalar Hatıraları"],
     answer: "Nutuk",
     difficulty: "hard",
     points: 30
@@ -401,7 +393,7 @@ const cumhuriyetTarihi1 = [
   },
   {
     id: 51,
-    question: "Cumhuriyetin ilk yıllarında tarımsal kalkınmayı desteklemek amacıyla kurulan ve köylüye kredi sağlayan banka hangisidir?",
+    question: "Kökeni Midhat Paşa'nın Memleket Sandıkları'na dayanan ve Cumhuriyetin ilk yıllarında köylüye kredi sağlayan banka hangisidir?",
     options: ["Ziraat Bankası", "Türkiye İş Bankası", "Merkez Bankası", "Sümerbank"],
     answer: "Ziraat Bankası",
     difficulty: "easy",
@@ -601,7 +593,7 @@ const cumhuriyetTarihi1 = [
   },
   {
     id: 76,
-    question: "Milli Mücadele sırasında, Batı Cephesi'ndeki başarıların ardından TBMM hükümetini tanıyan ve Anadolu'dan çekilen ilk İtilaf Devleti hangisidir?",
+    question: "Sakarya Zaferi'nin ardından Ankara Antlaşması'nı imzalayarak TBMM hükümetini resmen tanıyan ilk İtilaf Devleti hangisidir?",
     options: ["Fransa", "İtalya", "İngiltere", "Yunanistan"],
     answer: "Fransa",
     difficulty: "medium",
@@ -609,7 +601,7 @@ const cumhuriyetTarihi1 = [
   },
   {
     id: 77,
-    question: "Türkiye'nin ilk yerli uçağını üreten ve Yeşilköy'de ilk sivil havacılık okulunu açan efsanevi girişimci kimdir?",
+    question: "1924'te kendi yaptığı ilk Türk uçağını uçuran ve 1932'de Türkiye'nin ilk sivil havacılık okulunu açan havacı kimdir?",
     options: ["Vecihi Hürkuş", "Nuri Demirağ", "Şakir Zümre", "Sabiha Gökçen"],
     answer: "Vecihi Hürkuş",
     difficulty: "hard",
@@ -705,7 +697,7 @@ const cumhuriyetTarihi1 = [
   },
   {
     id: 89,
-    question: "Atatürk'ün I. İnönü Zaferi'nden sonra telgraf çekerek 'Siz orada yalnız düşmanı değil, milletin makus talihini de yendiniz' dediği komutan kimdir?",
+    question: "Atatürk'ün II. İnönü Zaferi'nden sonra telgraf çekerek 'Siz orada yalnız düşmanı değil, milletin makus talihini de yendiniz' dediği komutan kimdir?",
     options: ["İsmet İnönü", "Fevzi Çakmak", "Kazım Karabekir", "Ali Fuat Cebesoy"],
     answer: "İsmet İnönü",
     difficulty: "hard",
@@ -720,28 +712,12 @@ const cumhuriyetTarihi1 = [
     points: 10
   },
   {
-    id: 91,
-    question: "Milli Mücadele'de kazanılan Sakarya Meydan Muharebesi'nin ardından, itilaf devletlerinin teklif ettiği ancak TBMM'nin bağımsızlığa aykırı bulup reddettiği mütareke önerisi hangisidir?",
-    options: ["Paris Mukavelesi", "Londra Esasları", "Sevr Revizyonu", "Mudanya Ateşkesi"],
-    answer: "Paris Mukavelesi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 92,
     question: "Lozan Barış Konferansı'na gitmeden önce, Osmanlı hükümetinin de çağrılmasını engellemek ve TBMM'yi tek meşru güç yapmak amacıyla kaldırılan kurum hangisidir?",
     options: ["Saltanat", "Halifelik", "Sadrazamlık", "Şeyhülislamlık"],
     answer: "Saltanat",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 93,
-    question: "Atatürk'ün 'Siyasi bağımsızlık ekonomik bağımsızlıkla taçlandırılmalıdır' sözü doğrultusunda açılan ve yerli üretimi destekleyen ilk büyük sanayi hamlesi hangisidir?",
-    options: ["Karabük Demir Çelik Fabrikası", "Keban Barajı", "Feshane", "Paşabahçe Şişe Cam"],
-    answer: "Karabük Demir Çelik Fabrikası",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 94,
@@ -760,16 +736,8 @@ const cumhuriyetTarihi1 = [
     points: 30
   },
   {
-    id: 96,
-    question: "Atatürk İlkeleri'nden hangisi toplumun çağdaşlaşmasını, köhneleşmiş kurumların yerine modern kurumların getirilmesini zorunlu kılar?",
-    options: ["İnkılapçılık", "Halkçılık", "Milliyetçilik", "Devletçilik"],
-    answer: "İnkılapçılık",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 97,
-    question: "Cumhuriyetin ilanından önce, devlet başkanlığı ve hükümet bunalımını çözmek amacıyla yürürlüğe konan sistem hangisidir?",
+    question: "Cumhuriyetin ilanından önce TBMM'de uygulanan, bakanların meclis tarafından tek tek seçildiği yönetim sistemi hangisidir?",
     options: ["Meclis Hükümeti Sistemi", "Kabine Sistemi", "Başkanlık Sistemi", "Mutlakiyet"],
     answer: "Meclis Hükümeti Sistemi",
     difficulty: "medium",
@@ -808,14 +776,6 @@ const cumhuriyetTarihi1 = [
     points: 10
   },
   {
-    id: 102,
-    question: "Cumhuriyet döneminde, uluslararası ölçü birimlerine uyum sağlamak amacıyla okka ve dirhem yerine kilo, arşın yerine metre hangi yıl kabul edilmiştir?",
-    options: ["1931", "1923", "1926", "1935"],
-    answer: "1931",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 103,
     question: "Cumhuriyetin ilk yıllarında tarımsal üretimi artırmak ve köylüyü rahatlatmak amacıyla 1925 yılında kaldırılan vergi hangisidir?",
     options: ["Aşar Vergisi", "Ağnam Vergisi", "Haraç", "Cizye"],
@@ -841,7 +801,7 @@ const cumhuriyetTarihi1 = [
   },
   {
     id: 106,
-    question: "Cumhuriyet döneminde, Türk parasının değerini korumak ve yerli sanayiyi desteklemek amacıyla 1929 yılında çıkarılan kanun hangisidir?",
+    question: "1929'da yürürlüğe giren ve ithalat vergilerini yükselterek yerli sanayiyi korumayı amaçlayan düzenleme hangisidir?",
     options: ["Koruyucu Gümrük Kanunu", "Teşvik-i Sanayi Kanunu", "Kabotaj Kanunu", "Men-i Müskirat Kanunu"],
     answer: "Koruyucu Gümrük Kanunu",
     difficulty: "medium",
@@ -1000,14 +960,6 @@ const cumhuriyetTarihi1 = [
     points: 30
   },
   {
-    id: 126,
-    question: "Atatürk İlkeleri'nden hangisi toplumun çağdaş medeniyetler seviyesine ulaşması için sürekli yenilenmeyi ve gelişimi temel ilke edinir?",
-    options: ["İnkılapçılık", "Cumhuriyetçilik", "Devletçilik", "Halkçılık"],
-    answer: "İnkılapçılık",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 127,
     question: "Milli Mücadele'nin ilk haklılığını ortaya koyan, Batı Anadolu'daki Yunan iddialarının asılsız olduğunu belirten ilk uluslararası rapor hangisidir?",
     options: ["Amiral Bristol Raporu", "General Harbourd Raporu", "Milne Hattı Raporu", "Sandler Raporu"],
@@ -1049,7 +1001,7 @@ const cumhuriyetTarihi1 = [
   },
   {
     id: 132,
-    question: "Türkiye Cumhuriyeti'nin ilk kadın süvari birliği üyesi, Kurtuluş Savaşı'nda cephede aktif rol alan efsanevi kadın kahraman kimdir?",
+    question: "Kurtuluş Savaşı'nda müfreze komutanlığı yapan ve üsteğmen rütbesine yükselen efsanevi kadın kahraman kimdir?",
     options: ["Kara Fatma", "Nene Hatun", "Şerife Bacı", "Gördesli Makbule"],
     answer: "Kara Fatma",
     difficulty: "easy",
@@ -1096,14 +1048,6 @@ const cumhuriyetTarihi1 = [
     points: 30
   },
   {
-    id: 138,
-    question: "Cumhuriyet döneminde, dini yapıların siyasi ve toplumsal suistimalini engellemek amacıyla 1925'te kapatılan yapılar hangileridir?",
-    options: ["Tekke, Zaviye ve Türbeler", "Medreseler", "Azınlık Okulları", "Kiliseler"],
-    answer: "Tekke, Zaviye ve Türbeler",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 139,
     question: "Cumhuriyet tarihinde ilk muhalefet partisi olan Terakkiperver Cumhuriyet Fırkası'nın genel başkanlığını yürüten ünlü Kurtuluş Savaşı komutanı kimdir?",
     options: ["Kazım Karabekir", "Ali Fuat Cebesoy", "Rauf Orbay", "Refet Bele"],
@@ -1120,36 +1064,12 @@ const cumhuriyetTarihi1 = [
     points: 30
   },
   {
-    id: 141,
-    question: "Atatürk'ün Türk tarih tezini geliştirmek ve lise tarih kitaplarını hazırlamak amacıyla bizzat direktif verdiği kurumsal oluşum hangisidir?",
-    options: ["Türk Tarih Kurumu", "Türk Dil Kurumu", "Halkevleri", "Millet Mektepleri"],
-    answer: "Türk Tarih Kurumu",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 142,
     question: "Cumhuriyetin ilk yıllarında demir-çelik sanayisinin kalbi sayılan ve Karabük Demir Çelik Fabrikası'nın temellerinin atıldığı tarihi yıl hangisidir?",
     options: ["1937", "1923", "1933", "1939"],
     answer: "1937",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 143,
-    question: "1930 yılında Türkiye Cumhuriyeti'nin kendi mali bağımsızlığını tam ilan etmek amacıyla kurduğu, para basma yetkisine sahip kurum hangisidir?",
-    options: ["Türkiye Cumhuriyeti Merkez Bankası", "Türkiye İş Bankası", "Ziraat Bankası", "Sümerbank"],
-    answer: "Türkiye Cumhuriyeti Merkez Bankası",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 144,
-    question: "Atatürk İlkeleri'nden hangisi doğrudan ekonomik yatırımların devlet eliyle yapılmasını ve kalkınmanın hızlandırılmasını hedefler?",
-    options: ["Devletçilik", "Halkçılık", "İnkılapçılık", "Milliyetçilik"],
-    answer: "Devletçilik",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 145,
@@ -1168,14 +1088,6 @@ const cumhuriyetTarihi1 = [
     points: 30
   },
   {
-    id: 147,
-    question: "Cumhuriyet tarihinde çıkarılan ve her Türk vatandaşının kanun önünde eşitliğini pekiştiren, aile isim kargaşasını bitiren 1934 tarihli kanun hangisidir?",
-    options: ["Soyadı Kanunu", "Medeni Kanun", "Kılık Kıyafet Kanunu", "Teşkilat-ı Esasiye"],
-    answer: "Soyadı Kanunu",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 148,
     question: "Mustafa Kemal Atatürk'ün askeri kariyerinde 'Anafartalar Kahramanı' unvanını aldığı dünya savaşı cephesi hangisidir?",
     options: ["Çanakkale Cephesi", "Kafkas Cephesi", "Suriye Cephesi", "Trablusgarp Cephesi"],
@@ -1185,7 +1097,7 @@ const cumhuriyetTarihi1 = [
   },
   {
     id: 149,
-    question: "Milli Mücadele'de TBMM'ye karşı açılan Sevr Antlaşması'nı imzalamayı reddeden, İstanbul'daki Saltanat Şurası üyesi efsanevi topçu generali kimdir?",
+    question: "Saltanat Şurası'nda Sevr Antlaşması'nın imzalanmasına karşı çıkan topçu generali kimdir?",
     options: ["Topçu Feriki Rıza Paşa", "Rauf Orbay", "Ali Rıza Paşa", "Damat Ferit Paşa"],
     answer: "Topçu Feriki Rıza Paşa",
     difficulty: "hard",
@@ -1230,14 +1142,6 @@ const cumhuriyetTarihi1 = [
     answer: "Batı dünyasıyla ticari ve resmi ilişkileri kolaylaştırmak",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 155,
-    question: "Atatürk İlkeleri'nden hangisi, Türk milletinin kendi geleceğine kendisinin karar vermesini ve milli iradeyi esas alır?",
-    options: ["Cumhuriyetçilik", "Halkçılık", "Devletçilik", "İnkılapçılık"],
-    answer: "Cumhuriyetçilik",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 156,
@@ -1328,14 +1232,6 @@ const cumhuriyetTarihi1 = [
     points: 10
   },
   {
-    id: 167,
-    question: "Atatürk İlkeleri'nden hangisi, Türk devletinin sanayi, ekonomi ve altyapı yatırımlarında liderliği eline almasını ve planlı kalkınmayı öngörür?",
-    options: ["Devletçilik", "Halkçılık", "Cumhuriyetçilik", "İnkılapçılık"],
-    answer: "Devletçilik",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 168,
     question: "Kurtuluş Savaşı'nda cephane ve lojistik akışının kalbi olan İnebolu limanına, gösterdiği fedakarlıklardan dolayı TBMM tarafından ne verilmiştir?",
     options: ["İstiklal Madalyası", "Gazi Unvanı", "Şanlı Unvanı", "Kahraman Unvanı"],
@@ -1346,7 +1242,7 @@ const cumhuriyetTarihi1 = [
   {
     id: 169,
     question: "Atatürk'ün yurt gezilerinde kullandığı ve günümüzde Anıtkabir müzesinde sergilenen ünlü makam otomobillerinin markası hangisidir?",
-    options: ["Lincoln", "Cadillac", "Mercedes-Benz", "Rolls-Royce"],
+    options: ["Lincoln","Buick","Mercedes-Benz","Rolls-Royce"],
     answer: "Lincoln",
     difficulty: "hard",
     points: 30
@@ -1354,7 +1250,7 @@ const cumhuriyetTarihi1 = [
   {
     id: 170,
     question: "Milli Mücadele sırasında, 1. TBMM tarafından kabul edilen ve vatana ihanet edenlerin İstiklal Mahkemeleri'nde yargılanmasını sağlayan kanun hangisidir?",
-    options: ["Hıyanet-i Vataniye Kanunu", "Takrir-i Sükun Kanunu", "Firariler Kanunu", "Mnisab-ı Müzakere Kanunu"],
+    options: ["Hıyanet-i Vataniye Kanunu","Takrir-i Sükun Kanunu","Firariler Kanunu","Nisab-ı Müzakere Kanunu"],
     answer: "Hıyanet-i Vataniye Kanunu",
     difficulty: "medium",
     points: 20
@@ -1384,14 +1280,6 @@ const cumhuriyetTarihi1 = [
     points: 30
   },
   {
-    id: 174,
-    question: "Atatürk İlkeleri'nin anayasal güvence altına alınması ve anayasa metnine resmen eklenmesi hangi yılda gerçekleşmiştir?",
-    options: ["1937", "1924", "1928", "1934"],
-    answer: "1937",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 175,
     question: "Cumhuriyet döneminde güzel sanatlar alanında ressam, heykeltıraş ve mimar yetiştirmek amacıyla İstanbul'da açılan ve akademisyen kadrosu güçlendirilen kurum hangisidir?",
     options: ["Devlet Güzel Sanatlar Akademisi", "Gazi Eğitim Enstitüsü", "Darülbedayi", "Sanayi-i Nefise Mektebi"],
@@ -1402,18 +1290,10 @@ const cumhuriyetTarihi1 = [
   {
     id: 176,
     question: "1928 yılında kurulan ve harf devriminin ardından halka yeni alfabeyi öğretmek için adeta bir seferberlik başlatan okul organizasyonunun başöğretmeni kimdir?",
-    options: ["Mustafa Kemal Atatürk", "İsmet İnönü", "Rastihasf Gür", "Saffet Arıkan"],
+    options: ["Mustafa Kemal Atatürk","İsmet İnönü","Reşit Galip","Saffet Arıkan"],
     answer: "Mustafa Kemal Atatürk",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 177,
-    question: "Milli Mücadele'de Güney Cephesi'nde Fransız işgaline karşı halkın kendi imkanlarıyla başlattığı bölgesel direniş hareketine ne ad verilir?",
-    options: ["Kuvayi Milliye", "Düzenli Ordu", "Kuvayi Seyyare", "Milis Kuvvetleri"],
-    answer: "Kuvayi Milliye",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 178,
@@ -1432,14 +1312,6 @@ const cumhuriyetTarihi1 = [
     points: 30
   },
   {
-    id: 180,
-    question: "Cumhuriyetin ilk yıllarında sanayi tesislerinin metal ve hammadde ihtiyacını karşılamak amacıyla Karabük'te açılan dev fabrikanın adı nedir?",
-    options: ["Karabük Demir Çelik Fabrikası", "İskenderun Demir Çelik", "Ereğli Demir Çelik", "Sivas Demir Çelik"],
-    answer: "Karabük Demir Çelik Fabrikası",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 181,
     question: "Milli Mücadele sırasında, Mustafa Kemal'in sine-i millete dönerek sivil olarak katıldığı ilk resmi kongre hangisidir?",
     options: ["Erzurum Kongresi", "Sivas Kongresi", "Amasya Genelgesi", "Afyon Kongresi"],
@@ -1454,14 +1326,6 @@ const cumhuriyetTarihi1 = [
     answer: "Avrupalı devletlerin azınlıkları bahane ederek iç işlerimize karışmasını engellemek",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 183,
-    question: "Atatürk İlkeleri'nden hangisi, toplumsal hayatta her türlü sınıf, zümre ve aile ayrıcalığını reddederek tam bir sosyal adaleti ve eşitliği savunur?",
-    options: ["Halkçılık", "Devletçilik", "Milliyetçilik", "Cumhuriyetçilik"],
-    answer: "Halkçılık",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 184,
@@ -1498,7 +1362,7 @@ const cumhuriyetTarihi1 = [
   {
     id: 188,
     question: "Hatay'ın bağımsız bir devlet olmasının ardından kurulan Hatay Cumhuriyeti'nin ilk ve tek Cumhurbaşkanı kimdir?",
-    options: ["Tayfur Sökmen", "Abdurrahman Melek", "Abdulgani Türkmen", "Sökmen Bey"],
+    options: ["Tayfur Sökmen","Abdurrahman Melek","Abdulgani Türkmen","Celal Bayar"],
     answer: "Tayfur Sökmen",
     difficulty: "hard",
     points: 30
@@ -1568,30 +1432,6 @@ const cumhuriyetTarihi1 = [
     points: 20
   },
   {
-    id: 197,
-    question: "1924 yılında ilan edilen ve yeni Türk devletinin tam anlamıyla demokratik, laik ve çağdaş bir yapıya kavuşmasını sağlayan, cumhuriyet tarihinin en uzun süre yürürlükte kalan anayasası hangisidir?",
-    options: ["1924 Anayasası", "1921 Anayasası", "1961 Anayasası", "1982 Anayasası"],
-    answer: "1924 Anayasası",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 198,
-    question: "Atatürk İlkeleri'nden hangisi, din ve vicdan hürriyetini savunarak devletin tüm inançlara eşit mesafede durmasını zorunlu kılar?",
-    options: ["Laiklik", "Cumhuriyetçilik", "Halkçılık", "Milliyetçilik"],
-    answer: "Laiklik",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 199,
-    question: "Cumhuriyet döneminde, halkın okuma yazma öğrenmesini kolaylaştırmak amacıyla Latin harflerine geçişi sağlayan Harf Devrimi hangi yıl yapılmıştır?",
-    options: ["1928", "1923", "1926", "1934"],
-    answer: "1928",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 200,
     question: "Mustafa Kemal Atatürk'ün cumhuriyetin 10. yılı kutlamalarında Ankara Hipodromu'nda bizzat okuduğu ve 'Ne mutlu Türk'üm diyene!' sözüyle biten tarihi konuşmanın adı nedir?",
     options: ["Onuncu Yıl Nutku", "Gençliğe Hitabe", "Bursa Nutku", "Söylev"],
@@ -1602,8 +1442,8 @@ const cumhuriyetTarihi1 = [
   {
     id: 201,
     question: "Atatürk'ün 'Yurtta sulh, cihanda sulh' ilkesi doğrultusunda, yaklaşan II. Dünya Savaşı tehdidine karşı Batı sınırlarını güvenceye almak için 1934'te kurulan pakt hangisidir?",
-    options: ["Balkan Antanti", "Sadabat Paktı", "Bağdat Paktı", "Locarno Antlaşması"],
-    answer: "Balkan Antanti",
+    options: ["Balkan Antantı","Sadabat Paktı","Bağdat Paktı","Locarno Antlaşması"],
+    answer: "Balkan Antantı",
     difficulty: "easy",
     points: 10
   },
@@ -1646,14 +1486,6 @@ const cumhuriyetTarihi1 = [
     answer: "Londra Konferansı",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 207,
-    question: "TBMM hükümetinin varlığını ve haklı davasını uluslararası alanda ilk kez resmi bir konferansta dünyaya duyurduğu diplomatik gelişme hangisidir?",
-    options: ["Londra Konferansı", "Mudanya Mütarekesi", "Gümrü Görüşmeleri", "Moskova Anlaşması"],
-    answer: "Londra Konferansı",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 208,
@@ -1704,22 +1536,6 @@ const cumhuriyetTarihi1 = [
     points: 30
   },
   {
-    id: 214,
-    question: "Atatürk İlkeleri'nden hangisi, toplumsal sınıflaşmayı reddederek kanun önünde mutlak eşitliği ve halkın refahını devletin ana görevi kabul eder?",
-    options: ["Halkçılık", "Devletçilik", "Milliyetçilik", "Cumhuriyetçilik"],
-    answer: "Halkçılık",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 215,
-    question: "Cumhuriyet döneminde, modern tarım yöntemlerini halka öğretmek amacıyla kurulan Atatürk Orman Çiftliği'nde üretilen ürünlerin halka ulaştırılması için açılan ilk satış mağazaları zincirinin adı nedir?",
-    options: ["AOÇ Satış Mağazaları", "Gima", "Migros", "Sümerbank Mağazası"],
-    answer: "AOÇ Satış Mağazaları",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 216,
     question: "Atatürk'ün manevi kızı olan, Türk Tarih Kurumu asbaşkanlığı yapmış ve Türkiye'de kadın haklarının gelişimine bilimsel tezleriyle yön vermiş ünlü tarih profesörü kimdir?",
     options: ["Afet İnan", "Sabiha Gökçen", "Muazzez İlmiye Çığ", "Behice Boran"],
@@ -1752,14 +1568,6 @@ const cumhuriyetTarihi1 = [
     points: 30
   },
   {
-    id: 220,
-    question: "Lozan Barış Antlaşması'na göre, Türkiye ile Yunanistan arasındaki Meriç Nehri sınır kabul edilerek hangi kasaba Türkiye'ye savaş tazminatı olarak bırakılmıştır?",
-    options: ["Karaağaç", "Dedeağaç", "Gümülcine", "Kavala"],
-    answer: "Karaağaç",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 221,
     question: "Cumhuriyet döneminde, milli paranın istikrarını korumak ve kağıt para basma tekelini elinde bulundurmak amacıyla 1930'da kurulan Merkez Bankası'nın ilk başkanı kimdir?",
     options: ["Selahattin Çam", "Celal Bayar", "Şükrü Saracoğlu", "Adnan Menderes"],
@@ -1769,19 +1577,11 @@ const cumhuriyetTarihi1 = [
   },
   {
     id: 222,
-    question: "Atatürk döneminde, Türkiye'nin ilk yerli silah ve mühimmat fabrikasını İstanbul Haliç'te kuran, ancak daha sonra fabrikasındaki şüpheli bir patlamayla hayatını kaybeden efsanevi savunma sanayi öncüsü kimdir?",
+    question: "İstanbul Sütlüce'de silah ve mühimmat fabrikası kuran ve 1949'da fabrikasındaki patlamada hayatını kaybeden sanayici kimdir?",
     options: ["Nuri Killigil", "Vecihi Hürkuş", "Nuri Demirağ", "Şakir Zümre"],
     answer: "Nuri Killigil",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 223,
-    question: "Atatürk'ün vefatının ardından, TBMM tarafından oybirliği ile seçilen Türkiye Cumhuriyeti'nin ikinci Cumhurbaşkanı kimdir?",
-    options: ["İsmet İnönü", "Celal Bayar", "Fevzi Çakmak", "Kazım Karabekir"],
-    answer: "İsmet İnönü",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 224,
@@ -1800,14 +1600,6 @@ const cumhuriyetTarihi1 = [
     points: 30
   },
   {
-    id: 226,
-    question: "Atatürk İlkeleri'nden hangisi, akılcılık ve bilimselliği rehber edinerek toplumun bağnazlıktan uzaklaşmasını ve vicdan hürriyetini hedefler?",
-    options: ["Laiklik", "Milliyetçilik", "Devletçilik", "Cumhuriyetçilik"],
-    answer: "Laiklik",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 227,
     question: "Milli Mücadele sırasında, Sivas Kongresi'nin ardından Anadolu'daki direnişi kırmak isteyen Damat Ferit hükümetinin Elazığ Valisi Ali Galip vasıtasıyla düzenlediği engelleme girişimine ne ad verilir?",
     options: ["Ali Galip Olayı", "Anzavur İsyanı", "Çerkez Ethem İsyanı", "Bolaman Olayı"],
@@ -1822,22 +1614,6 @@ const cumhuriyetTarihi1 = [
     answer: "Mehmet Ali Kâğıtçı",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 229,
-    question: "Cumhuriyet döneminde, Osmanlı'dan kalan kapitülasyonların ve yabancı tekellerin denizlerdeki etkisini tamamen bitiren yasal düzenleme hangisidir?",
-    options: ["Kabotaj Kanunu", "Teşvik-i Sanayi Kanunu", "Gümrük Kanunu", "İktisat Kanunu"],
-    answer: "Kabotaj Kanunu",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 230,
-    question: "Atatürk'ün 'Siyasi bağımsızlık ekonomik bağımsızlıkla perçinlenmelidir' ilkesine bağlı olarak, Türk karasularında gemi işletme hakkını Türk tüccarlara veren Kabotaj Kanunu hangi yıl yürürlüğe girmiştir?",
-    options: ["1926", "1923", "1930", "1934"],
-    answer: "1926",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 231,
@@ -1856,14 +1632,6 @@ const cumhuriyetTarihi1 = [
     points: 10
   },
   {
-    id: 233,
-    question: "Milli Mücadele'de batı cephesinde Sakarya Nehri'nin doğusuna çekilen Türk ordusunun eksiklerini tamamlamak için Mustafa Kemal'in yayımladığı emirler hangileridir?",
-    options: ["Tekalif-i Milliye Emirleri", "Teşkilat-ı Esasiye", "Takrir-i Sükun", "Kanunname"],
-    answer: "Tekalif-i Milliye Emirleri",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 234,
     question: "Mustafa Kemal'in Sakarya Savaşı öncesinde Başkomutanlık yetkisine dayanarak yayımladığı Tekalif-i Milliye Emirleri'nin uygulanmasını denetleyen özel mahkemeler hangileridir?",
     options: ["İstiklal Mahkemeleri", "Nizamiye Mahkemeleri", "Sıkıyönetim Mahkemeleri", "Askeri Yargıtay"],
@@ -1878,14 +1646,6 @@ const cumhuriyetTarihi1 = [
     answer: "Türkiye Büyük Millet Meclisi",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 236,
-    question: "Atatürk İlkeleri'nden hangisi, devletin sanayi, altyapı ve teknoloji hamlelerinde özel sektörün yetersiz kaldığı noktalarda yatırımları bizzat üstlenmesini savunur?",
-    options: ["Devletçilik", "Halkçılık", "İnkılapçılık", "Milliyetçilik"],
-    answer: "Devletçilik",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 237,
@@ -1904,28 +1664,12 @@ const cumhuriyetTarihi1 = [
     points: 10
   },
   {
-    id: 239,
-    question: "Kurtuluş Savaşı'nda, doğu cephesinde kazandığı zaferlerle Ermenileri masaya oturtan ve yeni Türk devletinin ilk resmi antlaşmasını imzalayan efsanevi komutan kimdir?",
-    options: ["Kazım Karabekir", "İsmet İnönü", "Fevzi Çakmak", "Ali Fuat Cebesoy"],
-    answer: "Kazım Karabekir",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 240,
     question: "Milli Mücadele döneminde, Doğu Anadolu'da Ermenilere karşı büyük başarı kazanan Kazım Karabekir komutasındaki Osmanlı'dan kalan düzenli ordu birliğinin adı nedir?",
     options: ["15. Kolordu", "Yıldırım Orduları", "Hareket Ordusu", "Yeşil Ordu"],
     answer: "15. Kolordu",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 241,
-    question: "Milli Mücadele devam ederken, TBMM'nin varlığını ve Türk milletinin bağımsızlık andını tanıyan ilk Müslüman devlet hangisidir?",
-    options: ["Afganistan", "İran", "Irak", "Mısır"],
-    answer: "Afganistan",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 242,
@@ -1945,9 +1689,9 @@ const cumhuriyetTarihi1 = [
   },
   {
     id: 244,
-    question: "Cumhuriyetin ilk yıllarında, ülkede metal sanayisinin ve ağır sanayinin temelini atmak amacıyla Karabük Demir Çelik Fabrikası'nın açılışı hangi yılda yapılmıştır?",
+    question: "Temeli 1937'de atılan Karabük Demir Çelik Fabrikası hangi yılda işletmeye açılmıştır?",
     options: ["1937", "1923", "1933", "1939"],
-    answer: "1937",
+    answer: "1939",
     difficulty: "easy",
     points: 10
   },
@@ -1968,22 +1712,6 @@ const cumhuriyetTarihi1 = [
     points: 30
   },
   {
-    id: 247,
-    question: "Atatürk İlkeleri'nden hangisi, toplumsal hayatın her alanında sürekli modernleşmeyi, durağanlığı reddetmeyi ve çağdaş uygarlığı yakalamayı emreder?",
-    options: ["İnkılapçılık", "Halkçılık", "Devletçilik", "Cumhuriyetçilik"],
-    answer: "İnkılapçılık",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 248,
-    question: "Mustafa Kemal Atatürk'ün cumhuriyetin onuncu yılı kutlamalarında bizzat okuduğu, cumhuriyet tarihinin en önemli hitabelerinden biri kabul edilen konuşmanın adı nedir?",
-    options: ["Onuncu Yıl Nutku", "Gençliğe Hitabe", "Bursa Nutku", "Söylev"],
-    answer: "Onuncu Yıl Nutku",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 249,
     question: "Cumhuriyet döneminde, kadınların milletvekili seçme ve seçilme hakkını tam olarak kazandığı tarihi yıl hangisidir?",
     options: ["1934", "1926", "1930", "1933"],
@@ -1993,7 +1721,7 @@ const cumhuriyetTarihi1 = [
   },
   {
     id: 250,
-    question: "1935 yılında yapılan genel seçimlerde TBMM'ye girerek cumhuriyet tarihinin ilk kadın milletvekilleri olma unvanını kazanan kadın sayısı kaçtır?",
+    question: "1935 genel seçimleri ve ardından yapılan ara seçimle V. dönem TBMM'ye giren toplam kadın milletvekili sayısı kaçtır?",
     options: ["18", "12", "24", "5"],
     answer: "18",
     difficulty: "medium",
@@ -2006,22 +1734,6 @@ const cumhuriyetTarihi1 = [
     answer: "Ali Fethi Okyar",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 252,
-    question: "Milli Mücadele'de işgalci güçlere karşı Anadolu'nun haklı sesini duyurmak amacıyla Mustafa Kemal'in talimatıyla Ankara'da çıkarılan yarı resmi gazete hangisidir?",
-    options: ["Hakimiyet-i Milliye", "İrade-i Milliye", "Takvim-i Vekayi", "Tercüman-ı Ahval"],
-    answer: "Hakimiyet-i Milliye",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 253,
-    question: "Atatürk'ün Türk gençliğine armağan ettiği, her yıl 19 Mayıs günü kutlanan resmi bayramın adı nedir?",
-    options: ["Atatürk'ü Anma, Gençlik ve Spor Bayramı", "Ulusal Egemenlik Bayramı", "Cumhuriyet Bayramı", "Zafer Bayramı"],
-    answer: "Atatürk'ü Anma, Gençlik ve Spor Bayramı",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 254,
@@ -2040,28 +1752,12 @@ const cumhuriyetTarihi1 = [
     points: 30
   },
   {
-    id: 256,
-    question: "Atatürk İlkeleri'nden hangisi, Türk devletinin ve toplumunun çağdaşlaşmasını, eskiyen kurumların yerine modern kurumların getirilmesini savunur?",
-    options: ["İnkılapçılık", "Milliyetçilik", "Devletçilik", "Laiklik"],
-    answer: "İnkılapçılık",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 257,
     question: "Milli Mücadele döneminde, Erzurum ve Sivas Kongrelerinde seçilen ve TBMM açılana kadar Anadolu'daki direnişi bir hükümet gibi yöneten kurulun adı nedir?",
     options: ["Temsil Heyeti", "Felah-ı Vatan Grubu", "Kuvayi Milliye Konseyi", "Saltanat Şurası"],
     answer: "Temsil Heyeti",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 258,
-    question: "1924 yılında kabul edilen Tevhid-i Tedrisat Kanunu ile Türkiye sınırları içindeki tüm eğitim ve öğretim kurumları hangi devlet kurumuna bağlanmıştır?",
-    options: ["Maarif Vekaleti", "Diyanet İşleri Başkanlığı", "Vakıflar Genel Müdürlüğü", "Başvekalet"],
-    answer: "Maarif Vekaleti",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 259,
@@ -2080,54 +1776,6 @@ const cumhuriyetTarihi1 = [
     points: 30
   },
   {
-    id: 261,
-    question: "Atatürk İlkeleri'nden hangisi, devlet sınırları içinde yaşayan herkesi etnik kökeni ne olursa olsun eşit kabul eden ve milli birliği savunan ilkedir?",
-    options: ["Milliyetçilik", "Halkçılık", "Devletçilik", "Cumhuriyetçilik"],
-    answer: "Milliyetçilik",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 262,
-    question: "Cumhuriyet döneminde, yargı sistemini laikleştirmek ve modernleştirmek amacıyla 1926 yılında yürürlüğe giren Türk Kanunu Medenisi hangi ülkeden alınmıştır?",
-    options: ["İsviçre", "Almanya", "İtalya", "Fransa"],
-    answer: "İsviçre",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 263,
-    question: "Atatürk döneminde denizcilik sektörünü millileştiren ve Türk karasularında yük ve yolcu taşıma hakkını yalnızca Türk gemilerine veren kanun hangisidir?",
-    options: ["Kabotaj Kanunu", "Teşvik-i Sanayi Kanunu", "Deniz Ticaret Kanunu", "Gümrük Kanunu"],
-    answer: "Kabotaj Kanunu",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 264,
-    question: "Mustafa Kemal Atatürk'ün cumhuriyetin 10. yılı kutlamalarında bizzat okuduğu, Türk milletine övgüler yağdıran tarihi hitabenin adı nedir?",
-    options: ["Onuncu Yıl Nutku", "Gençliğe Hitabe", "Bursa Nutku", "Balıkesir Hutbesi"],
-    answer: "Onuncu Yıl Nutku",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 265,
-    question: "Cumhuriyet döneminde, toplumsal hayattaki lakap ve unvanların yarattığı kargaşayı bitirmek amacıyla 1934'te çıkarılan kanun hangisidir?",
-    options: ["Soyadı Kanunu", "Kılık Kıyafet Kanunu", "Şapka Kanunu", "Unvan ve Lakapların Kaldırılması Kanunu"],
-    answer: "Soyadı Kanunu",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 266,
-    question: "Türkiye Büyük Millet Meclisi'nin açılış tarihi olan 23 Nisan günü, her yıl ülkemizde hangi resmi bayram olarak kutlanır?",
-    options: ["Ulusal Egemenlik ve Çocuk Bayramı", "Cumhuriyet Bayramı", "Zafer Bayramı", "Gençlik ve Spor Bayramı"],
-    answer: "Ulusal Egemenlik ve Çocuk Bayramı",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 267,
     question: "1921 yılında imzalanan Ankara Antlaşması ile Fransa Hatay hariç Suriye'den çekilmiştir. Bu antlaşmanın Milli Mücadele açısından en önemli sonucu hangisidir?",
     options: ["Güney Cephesi'nin kapanması ve buradaki güçlerin Batı Cephesi'ne kaydırılması", "Doğu sınırımızın kesinleşmesi", "Kapitülasyonların tamamen kalkması", "İstanbul'un işgalden kurtulması"],
@@ -2144,36 +1792,12 @@ const cumhuriyetTarihi1 = [
     points: 20
   },
   {
-    id: 269,
-    question: "Mustafa Kemal Atatürk'ün ebedi istirahatgahı olan ve Ankara'da bulunan anıt mezar yapısının adı nedir?",
-    options: ["Anıtkabir", "Etnografya Müzesi", "Çankaya Köşkü", "Galata Kulesi"],
-    answer: "Anıtkabir",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 270,
-    question: "Cumhuriyet döneminde, din ve devlet işlerinin ayrılmasını pekiştirmek amacıyla 1925 yılında kapatılan ve toplumsal ayrıcalık odağı haline gelen yapılar hangileridir?",
-    options: ["Tekke, Zaviye ve Türbeler", "Medreseler", "Azınlık Okulları", "Kiliseler"],
-    answer: "Tekke, Zaviye ve Türbeler",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 271,
     question: "1936 yılında imzalanan Montrö Boğazlar Sözleşmesi ile Boğazlar üzerindeki uluslararası komisyon kaldırılarak tüm yetki kime devredilmiştir?",
     options: ["Türkiye Cumhuriyeti", "Milletler Cemiyeti", "Birleşmiş Milletler", "Karadeniz Ekonomik Konseyi"],
     answer: "Türkiye Cumhuriyeti",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 272,
-    question: "Atatürk İlkeleri'nden hangisi, din ve vicdan hürriyetini savunarak devletin tüm inançlara tarafsız kalmasını zorunlu kılar?",
-    options: ["Laiklik", "Devletçilik", "Halkçılık", "Cumhuriyetçilik"],
-    answer: "Laiklik",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 273,
@@ -2184,42 +1808,10 @@ const cumhuriyetTarihi1 = [
     points: 20
   },
   {
-    id: 274,
-    question: "Atatürk'ün 'Benim şahsi meselemdir' dediği ve yoğun diplomatik çabalar sonucunda 1939 yılında Türkiye Cumhuriyeti topraklarına katılan vilayetimiz hangisidir?",
-    options: ["Hatay", "Musul", "Batum", "Kars"],
-    answer: "Hatay",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 275,
     question: "Türkiye Cumhuriyeti'nin ilk Cumhurbaşkanı olan lider kimdir?",
     options: ["Mustafa Kemal Atatürk", "İsmet İnönü", "Celal Bayar", "Fevzi Çakmak"],
     answer: "Mustafa Kemal Atatürk",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 276,
-    question: "Cumhuriyet döneminde, halkın okuma ve yazma öğrenmesini kolaylaştırmak amacıyla Arap harfleri yerine Latin kökenli yeni Türk harflerinin kabul edildiği yıl hangisidir?",
-    options: ["1928", "1923", "1926", "1934"],
-    answer: "1928",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 277,
-    question: "Cumhuriyet tarihinde 1934 yılında kabul edilen ve tüm Atatürk İlkeleri'nin anayasaya resmen dahil edildiği yıl hangisidir?",
-    options: ["1937", "1924", "1930", "1945"],
-    answer: "1937",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 278,
-    question: "Mustafa Kemal Atatürk'ün Kurtuluş Savaşı'ndaki tarihi olayları anlattığı, Gençliğe Hitabe ile sona eren en ünlü edebi ve tarihi eseri hangisidir?",
-    options: ["Nutuk", "Söylev", "Geometri", "Anafartalar Hatıraları"],
-    answer: "Nutuk",
     difficulty: "easy",
     points: 10
   },
@@ -2232,76 +1824,12 @@ const cumhuriyetTarihi1 = [
     points: 20
   },
   {
-    id: 280,
-    question: "Milli Mücadele sürerken eğitim politikalarını belirlemek ve cehaletle savaş planları yapmak amacıyla 1921'de Ankara'da toplanan kongre hangisidir?",
-    options: ["Maarif Kongresi", "İktisat Kongresi", "Eğitim Kurultayı", "Ankara Şurası"],
-    answer: "Maarif Kongresi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 281,
-    question: "Atatürk İlkeleri'nden hangisi, kanun önünde herkesin eşitliğini savunarak hiçbir zümre veya aileye ayrıcalık tanınmamasını emreder?",
-    options: ["Halkçılık", "Devletçilik", "Milliyetçilik", "Cumhuriyetçilik"],
-    answer: "Halkçılık",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 282,
-    question: "Cumhuriyetin ilk yıllarında ekonomi ve sanayi hamlelerini belirlemek, tam bağımsız bir milli ekonomi kurmak amacıyla 1923'te toplanan kongre hangisidir?",
-    options: ["İzmir İktisat Kongresi", "Sivas Kongresi", "Ankara Sanayi Şurası", "Kalkınma Kongresi"],
-    answer: "İzmir İktisat Kongresi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 284,
-    question: "Türkiye Cumhuriyeti'nin ikinci Cumhurbaşkanı olan ve Lozan'da Türk delegasyonuna başkanlık eden devlet adamı kimdir?",
-    options: ["İsmet İnönü", "Celal Bayar", "Fevzi Çakmak", "Kazım Karabekir"],
-    answer: "İsmet İnönü",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 285,
-    question: "Atatürk'ün Türk tarihini hanedan tarihinden çıkarıp bilimsel temellere oturtmak amacıyla 1931'de kurdurduğu kurumun adı nedir?",
-    options: ["Türk Tarih Kurumu", "Türk Dil Kurumu", "Enderun Enstitüsü", "Darülfünun"],
-    answer: "Türk Tarih Kurumu",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 286,
-    question: "Cumhuriyet tarihinin ilk muhalefet partisi olma özelliğini taşıyan ve Kazım Karabekir başkanlığında kurulan siyasi parti hangisidir?",
-    options: ["Terakkiperver Cumhuriyet Fırkası", "Serbest Cumhuriyet Fırkası", "Demokrat Parti", "Adalet Partisi"],
-    answer: "Terakkiperver Cumhuriyet Fırkası",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 287,
-    question: "Yeni Türk devletinin tam bağımsızlığını uluslararası alanda tescilleyen, Sevr'i geçersiz kılan tarihi barış antlaşması hangisidir?",
-    options: ["Lozan Barış Antlaşması", "Mudanya Mütarekesi", "Mondros Ateşkesi", "Gümrü Antlaşması"],
-    answer: "Lozan Barış Antlaşması",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 288,
     question: "Milli Mücadele devam ederken, TBMM'ye karşı çıkarılan isyanları bastırmak ve düzeni sağlamak amacıyla çıkarılan olağanüstü kanun hangisidir?",
     options: ["Hıyanet-i Vataniye Kanunu", "Takrir-i Sükun Kanunu", "Firariler Kanunu", "Teşkilat-ı Esasiye"],
     answer: "Hıyanet-i Vataniye Kanunu",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 289,
-    question: "Atatürk'ün Kurtuluş Savaşı dönemindeki askeri başarılarından dolayı TBMM tarafından hak ettiği en yüksek rütbe hangisidir?",
-    options: ["Mareşal", "Orgeneral", "Korgeneral", "Tümgeneral"],
-    answer: "Mareşal",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 290,
@@ -2312,66 +1840,10 @@ const cumhuriyetTarihi1 = [
     points: 10
   },
   {
-    id: 291,
-    question: "Cumhuriyet döneminde köylerdeki eğitim, üretim ve kalkınma hamlesini başlatmak amacıyla 1940'ta açılan efsanevi okulların adı nedir?",
-    options: ["Köy Enstitüleri", "Millet Mektepleri", "Halkevleri", "Rüştiyeler"],
-    answer: "Köy Enstitüleri",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 292,
-    question: "1921 tarihli cumhuriyetin ilk anayasası olan Teşkilat-ı Esasiye'ye 'Türkiye devletinin hükümet şekli Cumhuriyettir' maddesi hangi yıl eklenmiştir?",
-    options: ["1923", "1921", "1924", "1928"],
-    answer: "1923",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 293,
     question: "Her yıl 29 Ekim günü tüm yurtta ve dış temsilciliklerde büyük bir coşkuyla kutlanan en büyük milli bayramımız hangisidir?",
     options: ["Cumhuriyet Bayramı", "Zafer Bayramı", "Ulusal Egemenlik Bayramı", "Gençlik ve Spor Bayramı"],
     answer: "Cumhuriyet Bayramı",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 294,
-    question: "Atatürk İlkeleri'nden hangisi, özel sektörün sermaye ve tecrübe yetersizliği nedeniyle yapamadığı dev sanayi yatırımlarının bizzat devlet eliyle yapılmasını savunur?",
-    options: ["Devletçilik", "Halkçılık", "İnkılapçılık", "Milliyetçilik"],
-    answer: "Devletçilik",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 295,
-    question: "Milli Mücadele'de Batı Cephesi Komutanı olarak İnönü Savaşları'nı kazanan, Atatürk'ün telgraf çekerek 'Siz orada yalnız düşmanı değil, milletin makus talihini de yendiniz' dediği komutan kimdir?",
-    options: ["İsmet İnönü", "Fevzi Çakmak", "Kazım Karabekir", "Ali Fuat Cebesoy"],
-    answer: "İsmet İnönü",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 296,
-    question: "Mustafa Kemal Atatürk'ün hayata gözlerini yumduğu, ebediyete intikal ettiği resmi yıl hangisidir?",
-    options: ["1938", "1923", "1934", "1940"],
-    answer: "1938",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 297,
-    question: "Kurtuluş Savaşı devam ederken Ankara hükümetinin gücünü ve hukuki varlığını uluslararası alanda tanıyan ilk büyük Batılı Avrupa devleti hangisidir?",
-    options: ["Fransa", "Sovyet Rusya", "İngiltere", "İtalya"],
-    answer: "Fransa",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 298,
-    question: "Mustafa Kemal Atatürk'ün 'En büyük eserim' diyerek Türk gençliğine korumak üzere emanet ettiği en yüce olgu hangisidir?",
-    options: ["Türkiye Cumhuriyeti", "Nutuk", "Türk Dil Kurumu", "Geometri Kitabı"],
-    answer: "Türkiye Cumhuriyeti",
     difficulty: "easy",
     points: 10
   },
@@ -2383,18 +1855,9 @@ const cumhuriyetTarihi1 = [
     difficulty: "medium",
     points: 20
   },
-  {
-    id: 300,
-    question: "Türkiye'de çok partili siyasi hayata geçişin simgesi olan ve 1946'da kurulan muhalefet partisinin adı nedir?",
-    options: ["Demokrat Parti", "Cumhuriyet Halk Partisi", "Millet Partisi", "Hürriyet Partisi"],
-    answer: "Demokrat Parti",
-    difficulty: "medium",
-    points: 20
-  },
 
   // ── EK SORULAR 301-500 ──────────────────────────────────────────────
   {id:301,question:"Türkiye Büyük Millet Meclisi hangi tarihte açılmıştır?",options:["19 Mayıs 1919","23 Nisan 1920","29 Ekim 1923","1 Kasım 1922"],answer:"23 Nisan 1920",difficulty:"easy",points:10},
-  {id:302,question:"TBMM'nin açıldığı şehir neresidir?",options:["İstanbul","Sivas","Erzurum","Ankara"],answer:"Ankara",difficulty:"easy",points:10},
   {id:303,question:"Mustafa Kemal'in Samsun'a çıkış tarihi nedir?",options:["30 Ağustos 1919","19 Mayıs 1919","23 Nisan 1920","10 Temmuz 1919"],answer:"19 Mayıs 1919",difficulty:"easy",points:10},
   {id:304,question:"Amasya Genelgesi hangi tarihte yayımlanmıştır?",options:["19 Mayıs 1919","22 Haziran 1919","7 Ağustos 1919","23 Nisan 1920"],answer:"22 Haziran 1919",difficulty:"medium",points:20},
   {id:305,question:"Amasya Genelgesi'nin önemi nedir?",options:["Savaşın başlangıcı","Milli mücadelenin ilk belgesi ve halkın kendi kaderini belirleme ilanı","Ankara'nın başkent seçimi","Hilafet kaldırılması"],answer:"Milli mücadelenin ilk belgesi ve halkın kendi kaderini belirleme ilanı",difficulty:"medium",points:20},
@@ -2405,8 +1868,6 @@ const cumhuriyetTarihi1 = [
   {id:310,question:"Misakımillî'yi hangi meclis kabul etmiştir?",options:["TBMM","İstanbul Mebusan Meclisi","Sivas Kongresi","Erzurum Kongresi"],answer:"İstanbul Mebusan Meclisi",difficulty:"medium",points:20},
   {id:311,question:"İstanbul'un İtilaf devletleri tarafından resmen işgal edildiği tarih nedir?",options:["3 Kasım 1918","16 Mart 1920","28 Ocak 1920","11 Mayıs 1919"],answer:"16 Mart 1920",difficulty:"medium",points:20},
   {id:312,question:"Yunan kuvvetlerinin İzmir'e çıktığı tarih nedir?",options:["30 Ekim 1918","15 Mayıs 1919","28 Ocak 1920","23 Nisan 1920"],answer:"15 Mayıs 1919",difficulty:"easy",points:10},
-  {id:313,question:"Kurtuluş Savaşı'nda Batı Cephesi komutanlığına getirilen isim kimdir?",options:["Kâzım Karabekir","Ali Fuat Cebesoy","İsmet İnönü","Fevzi Çakmak"],answer:"İsmet İnönü",difficulty:"medium",points:20},
-  {id:314,question:"Doğu Cephesi Komutanı olarak Kars'ı Ermenistan'dan alan komutan kimdir?",options:["Ali Fuat Cebesoy","İsmet İnönü","Kâzım Karabekir","Refet Bele"],answer:"Kâzım Karabekir",difficulty:"medium",points:20},
   {id:315,question:"Gümrü Antlaşması hangi ülkeyle imzalanmıştır?",options:["Ermenistan","Gürcistan","Yunanistan","Sovyetler Birliği"],answer:"Ermenistan",difficulty:"medium",points:20},
   {id:316,question:"Gümrü Antlaşması hangi yılda imzalanmıştır?",options:["1919","1920","1921","1922"],answer:"1920",difficulty:"medium",points:20},
   {id:317,question:"Ankara Antlaşması hangi ülkeyle imzalanarak Güney sınırı belirlendi?",options:["İngiltere","Fransa","İtalya","Yunanistan"],answer:"Fransa",difficulty:"medium",points:20},
@@ -2414,8 +1875,7 @@ const cumhuriyetTarihi1 = [
   {id:319,question:"I. İnönü Muharebesi hangi yılda kazanılmıştır?",options:["1920","1921","1922","1923"],answer:"1921",difficulty:"easy",points:10},
   {id:320,question:"II. İnönü Muharebesi hangi yılda kazanılmıştır?",options:["Mart 1921","Nisan 1921","Temmuz 1921","Eylül 1921"],answer:"Nisan 1921",difficulty:"medium",points:20},
   {id:321,question:"Sakarya Meydan Muharebesi hangi tarihlerde yaşandı?",options:["Ağustos-Eylül 1921","Mayıs-Haziran 1921","Temmuz-Ağustos 1921","Ekim-Kasım 1921"],answer:"Ağustos-Eylül 1921",difficulty:"medium",points:20},
-  {id:322,question:"Sakarya Muharebesi sonrasında Mustafa Kemal'e hangi unvan verilmiştir?",options:["Gazi","Müşir","Başkomutan","Atatürk"],answer:"Gazi",difficulty:"easy",points:10},
-  {id:323,question:"Sakarya Muharebesi sırasında Mustafa Kemal'in Başkomutanlık yetkisini TBMM'den kaç günlüğüne aldığı?",options:["30 gün","45 gün","Süresiz","60 gün"],answer:"Süresiz",difficulty:"hard",points:30},
+  {id:323,question:"Mustafa Kemal'e 5 Ağustos 1921 tarihli kanunla Başkomutanlık yetkisi ilk olarak ne kadar süreyle verilmiştir?",options:["3 ay","1 ay","6 ay","1 yıl"],answer:"3 ay",difficulty:"hard",points:30},
   {id:324,question:"Büyük Taarruz hangi tarihte başlamıştır?",options:["26 Ağustos 1922","30 Ağustos 1922","9 Eylül 1922","18 Eylül 1922"],answer:"26 Ağustos 1922",difficulty:"medium",points:20},
   {id:325,question:"Başkomutan Meydan Muharebesi hangi tarihte kazanılmıştır?",options:["26 Ağustos 1922","30 Ağustos 1922","9 Eylül 1922","11 Ekim 1922"],answer:"30 Ağustos 1922",difficulty:"medium",points:20},
   {id:326,question:"İzmir'in geri alındığı tarih nedir?",options:["30 Ağustos 1922","9 Eylül 1922","11 Ekim 1922","1 Kasım 1922"],answer:"9 Eylül 1922",difficulty:"easy",points:10},
@@ -2425,7 +1885,6 @@ const cumhuriyetTarihi1 = [
   {id:330,question:"Lozan Antlaşması'nda Türk heyetine başkanlık eden isim kimdir?",options:["Mustafa Kemal","Rauf Orbay","İsmet Paşa","Ali Fuat Paşa"],answer:"İsmet Paşa",difficulty:"easy",points:10},
   {id:331,question:"Lozan Antlaşması Türkiye'ye hangi adaları bırakmıştır?",options:["Ege adaları","Onikiadalar","İmroz ve Bozcaada","Kıbrıs"],answer:"İmroz ve Bozcaada",difficulty:"medium",points:20},
   {id:332,question:"Lozan Antlaşması'nda boğazlar için nasıl bir statü belirlenmiştir?",options:["Tamamen Türkiye'nin","Uluslararası komisyon yönetiminde","Savaş gemilerine kapalı","Rusya kontrolünde"],answer:"Uluslararası komisyon yönetiminde",difficulty:"medium",points:20},
-  {id:333,question:"Boğazların tam anlamıyla Türkiye'ye bırakıldığı antlaşma hangisidir?",options:["Lozan","Montrö","Ankara","Paris"],answer:"Montrö",difficulty:"medium",points:20},
   {id:334,question:"Montrö Boğazlar Sözleşmesi hangi yılda imzalanmıştır?",options:["1933","1936","1939","1945"],answer:"1936",difficulty:"medium",points:20},
   {id:335,question:"Türkiye'nin Milletler Cemiyeti'ne katıldığı yıl nedir?",options:["1923","1928","1932","1945"],answer:"1932",difficulty:"medium",points:20},
   {id:336,question:"Balkan Antantı hangi yılda kurulmuştur?",options:["1930","1932","1934","1936"],answer:"1934",difficulty:"medium",points:20},
@@ -2433,19 +1892,19 @@ const cumhuriyetTarihi1 = [
   {id:338,question:"Sadabat Paktı'nı imzalayan ülkeler hangileridir?",options:["Türkiye-İran-Irak-Afganistan","Türkiye-Suriye-İran-Irak","Türkiye-Balkan devletleri","Türkiye-Sovyetler-İran"],answer:"Türkiye-İran-Irak-Afganistan",difficulty:"medium",points:20},
   {id:339,question:"Hatay'ın Türkiye'ye katıldığı yıl nedir?",options:["1936","1937","1939","1940"],answer:"1939",difficulty:"easy",points:10},
   {id:340,question:"Hatay'ın Türkiye'ye katılmasında hangi antlaşma belirleyici olmuştur?",options:["Lozan","Ankara Antlaşması 1939","Montrö","Sadabat"],answer:"Ankara Antlaşması 1939",difficulty:"medium",points:20},
-  {id:341,question:"Türkiye II. Dünya Savaşı'na girmiş midir?",options:["Evet, Müttefikler yanında","Evet, Mihver yanında","Hayır, tarafsız kaldı","Kısmen"],answer:"Hayır, tarafsız kaldı",difficulty:"easy",points:10},
+  {id:341,question:"Türkiye, II. Dünya Savaşı'nda Almanya ve Japonya'ya sembolik olarak hangi yıl savaş ilan etmiştir?",options:["1945","1939","1941","1943"],answer:"1945",difficulty:"easy",points:10},
   {id:342,question:"İkinci Dünya Savaşı yıllarında Türkiye'nin uyguladığı ekonomik tedbir nedir?",options:["Kamulaştırma","Varlık Vergisi","Toprak Reformu","Beş Yıllık Kalkınma Planı"],answer:"Varlık Vergisi",difficulty:"easy",points:10},
   {id:343,question:"Varlık Vergisi hangi yılda uygulanmıştır?",options:["1940","1942","1944","1946"],answer:"1942",difficulty:"medium",points:20},
   {id:344,question:"Türkiye BM'ye hangi yılda katılmıştır?",options:["1944","1945","1946","1947"],answer:"1945",difficulty:"easy",points:10},
-  {id:345,question:"Türkiye'de çok partili sisteme geçişi simgeleyen ilk serbest seçim hangi yılda yapılmıştır?",options:["1945","1946","1948","1950"],answer:"1946",difficulty:"medium",points:20},
+  {id:345,question:"Türkiye'de Demokrat Parti'nin de katıldığı ilk çok partili genel seçim hangi yılda yapılmıştır?",options:["1945","1946","1948","1950"],answer:"1946",difficulty:"medium",points:20},
   {id:346,question:"1950 seçimlerini kazanarak iktidara gelen Demokrat Parti'nin lideri kimdir?",options:["Celal Bayar","Adnan Menderes","Refik Şevket İnce","Fuat Köprülü"],answer:"Celal Bayar",difficulty:"easy",points:10},
   {id:347,question:"Demokrat Parti'nin başbakanı kimdir?",options:["Celal Bayar","Fuat Köprülü","Adnan Menderes","Refik Şevket İnce"],answer:"Adnan Menderes",difficulty:"easy",points:10},
   {id:348,question:"Türkiye NATO'ya hangi yılda katılmıştır?",options:["1949","1950","1952","1955"],answer:"1952",difficulty:"easy",points:10},
-  {id:349,question:"Kore Savaşı'na Türkiye kaç asker göndermiştir (yaklaşık)?",options:["2.000","5.000","15.000","25.000"],answer:"15.000",difficulty:"hard",points:30},
+  {id:349,question:"Türkiye'nin 1950'de Kore Savaşı'na gönderdiği ilk tugay yaklaşık kaç kişiden oluşuyordu?",options:["2.000","5.000","15.000","25.000"],answer:"5.000",difficulty:"hard",points:30},
   {id:350,question:"1955 İstanbul Pogromu hangi tarihte yaşanmıştır?",options:["6-7 Eylül 1955","5-6 Mayıs 1955","3-4 Ekim 1955","1-2 Kasım 1955"],answer:"6-7 Eylül 1955",difficulty:"medium",points:20},
   {id:351,question:"27 Mayıs 1960 askeri müdahalesinin ardından kurulan geçici yönetim organının adı nedir?",options:["Milli Birlik Komitesi","Milli Güvenlik Kurulu","Silahlı Kuvvetler Konseyi","Devrim Konseyi"],answer:"Milli Birlik Komitesi",difficulty:"medium",points:20},
   {id:352,question:"1961 Anayasası hangi organ tarafından hazırlanmıştır?",options:["TBMM","Kurucu Meclis","Danışma Meclisi","Milli Güvenlik Kurulu"],answer:"Kurucu Meclis",difficulty:"medium",points:20},
-  {id:353,question:"Adnan Menderes idam edildiği tarih nedir?",options:["16 Eylül 1960","16 Eylül 1961","27 Mayıs 1961","17 Temmuz 1961"],answer:"16 Eylül 1961",difficulty:"medium",points:20},
+  {id:353,question:"Adnan Menderes hangi tarihte idam edilmiştir?",options:["17 Eylül 1961","17 Eylül 1960","27 Mayıs 1961","17 Temmuz 1961"],answer:"17 Eylül 1961",difficulty:"medium",points:20},
   {id:354,question:"Türkiye'de 12 Mart 1971 askeri müdahalesi 'muhtıra' biçiminde gerçekleşmiştir; dönemin başbakanı kimdi?",options:["Süleyman Demirel","İsmet İnönü","Bülent Ecevit","Nihat Erim"],answer:"Süleyman Demirel",difficulty:"medium",points:20},
   {id:355,question:"Kıbrıs Barış Harekâtı hangi tarihte başlamıştır?",options:["15 Temmuz 1974","20 Temmuz 1974","14 Ağustos 1974","16 Ağustos 1974"],answer:"20 Temmuz 1974",difficulty:"easy",points:10},
   {id:356,question:"Kıbrıs Barış Harekâtı dönemindeki Türkiye Başbakanı kimdir?",options:["Süleyman Demirel","Nihat Erim","Bülent Ecevit","Alparslan Türkeş"],answer:"Bülent Ecevit",difficulty:"easy",points:10},
@@ -2477,13 +1936,11 @@ const cumhuriyetTarihi1 = [
   {id:382,question:"Türkiye'de 2001 ekonomik krizi en çok hangi alanda hissedildi?",options:["Sanayi","Bankacılık ve döviz","Tarım","Enerji"],answer:"Bankacılık ve döviz",difficulty:"medium",points:20},
   {id:383,question:"2001 krizinin ardından uygulamaya konulan ekonomik programın mimarı kimdir?",options:["Ali Babacan","Kemal Derviş","Mehmet Şimşek","Erdoğan"],answer:"Kemal Derviş",difficulty:"medium",points:20},
   {id:384,question:"Türkiye'de YTL (Yeni Türk Lirası) hangi yılda tedavüle girmiştir?",options:["2003","2004","2005","2006"],answer:"2005",difficulty:"easy",points:10},
-  {id:385,question:"Türkiye'de ilk sivil anayasa referandumu hangi yılda yapılmıştır?",options:["2007","2008","2010","2012"],answer:"2010",difficulty:"medium",points:20},
   {id:386,question:"Gezi Parkı protestoları hangi yılda başlamıştır?",options:["2011","2012","2013","2014"],answer:"2013",difficulty:"easy",points:10},
   {id:387,question:"17-25 Aralık 2013 yolsuzluk soruşturmaları hangi hükümet döneminde yaşandı?",options:["Gül hükümeti","Erdoğan hükümeti (AKP 3. dönem)","Davutoğlu hükümeti","Yıldırım hükümeti"],answer:"Erdoğan hükümeti (AKP 3. dönem)",difficulty:"medium",points:20},
   {id:388,question:"Recep Tayyip Erdoğan cumhurbaşkanı seçildiği yıl hangisidir?",options:["2012","2013","2014","2015"],answer:"2014",difficulty:"easy",points:10},
   {id:389,question:"Erdoğan cumhurbaşkanı olduğunda başbakanlık görevine kim getirildi?",options:["Ali Babacan","Abdullah Gül","Ahmet Davutoğlu","Binali Yıldırım"],answer:"Ahmet Davutoğlu",difficulty:"easy",points:10},
   {id:390,question:"Türkiye'de başkanlık sistemine geçişi içeren anayasa değişikliği hangi yılda referanduma sunuldu?",options:["2015","2016","2017","2018"],answer:"2017",difficulty:"easy",points:10},
-  {id:391,question:"15 Temmuz 2016 darbe girişiminin ardından ilan edilen olağanüstü hal ne kadar sürdü?",options:["3 ay","6 ay","1 yıl","2 yıldan fazla"],answer:"2 yıldan fazla",difficulty:"medium",points:20},
   {id:392,question:"15 Temmuz 2016 darbe girişiminden Türk hükümeti kimi sorumlu tutmaktadır?",options:["PKK","DHKP-C","Gülen hareketi (FETÖ)","Dış güçler"],answer:"Gülen hareketi (FETÖ)",difficulty:"easy",points:10},
   {id:393,question:"Cumhurbaşkanlığı Hükümet Sistemi'nin resmen başladığı yıl hangisidir?",options:["2017","2018","2019","2020"],answer:"2018",difficulty:"easy",points:10},
   {id:394,question:"Türkiye'nin DEAŞ'a karşı Suriye'de başlattığı ilk harekâtın adı nedir?",options:["Zeytin Dalı","Fırat Kalkanı","Barış Pınarı","Bahar Kalkanı"],answer:"Fırat Kalkanı",difficulty:"easy",points:10},
@@ -2492,7 +1949,7 @@ const cumhuriyetTarihi1 = [
   {id:397,question:"Barış Pınarı Harekâtı hangi yılda başlatılmıştır?",options:["2017","2018","2019","2020"],answer:"2019",difficulty:"easy",points:10},
   {id:398,question:"Türkiye'nin S-400 alımı hangi ülkeden yapılmıştır?",options:["Fransa","Almanya","ABD","Rusya"],answer:"Rusya",difficulty:"easy",points:10},
   {id:399,question:"S-400 alımı nedeniyle Türkiye hangi Amerikan programından çıkarılmıştır?",options:["F-35","F-16","Apache","Patriot"],answer:"F-35",difficulty:"easy",points:10},
-  {id:400,question:"Türkiye'de 2023 seçimlerinde cumhurbaşkanlığı ikinci tura kalmış; ikinci turda hangi aday seçilmiştir?",options:["Kılıçdaroğlu","Erdoğan","Oğan","Aksener"],answer:"Erdoğan",difficulty:"easy",points:10},
+  {id:400,question:"Türkiye'de 2023 seçimlerinde cumhurbaşkanlığı ikinci tura kalmış; ikinci turda hangi aday seçilmiştir?",options:["Kılıçdaroğlu","Erdoğan","Oğan","Muharrem İnce"],answer:"Erdoğan",difficulty:"easy",points:10},
   {id:401,question:"Türk Lirası'nda altı sıfır atılarak YTL'ye geçildiğinde 1 YTL kaç TL'ye eşitti?",options:["100.000","500.000","1.000.000","10.000.000"],answer:"1.000.000",difficulty:"medium",points:20},
   {id:402,question:"Türkiye'de GAP (Güneydoğu Anadolu Projesi)'nin temel amacı nedir?",options:["Turizm","Enerji ve sulama / bölgesel kalkınma","Savunma","Ulaşım"],answer:"Enerji ve sulama / bölgesel kalkınma",difficulty:"easy",points:10},
   {id:403,question:"Atatürk Barajı hangi nehir üzerinde inşa edilmiştir?",options:["Kızılırmak","Dicle","Fırat","Sakarya"],answer:"Fırat",difficulty:"easy",points:10},
@@ -2503,14 +1960,12 @@ const cumhuriyetTarihi1 = [
   {id:408,question:"Türkiye'de ilk internet bağlantısı hangi yılda gerçekleştirilmiştir?",options:["1991","1993","1995","1997"],answer:"1993",difficulty:"medium",points:20},
   {id:409,question:"Türkiye'de GSM (mobil telefon) hizmetleri hangi yılda başlamıştır?",options:["1993","1994","1995","1996"],answer:"1994",difficulty:"medium",points:20},
   {id:410,question:"Türkiye'de İstanbul'un 2010 Avrupa Kültür Başkenti seçilmesi hangi öneme sahiptir?",options:["İlk Avrupa unvanı","Türkiye'nin AB üyeliğinin onayı","Kültür turizmine katkı","NATO üyeliği"],answer:"Kültür turizmine katkı",difficulty:"easy",points:10},
-  {id:411,question:"Türkiye'nin en uzun köprüsü olan Osmangazi Köprüsü hangi körfez üzerindedir?",options:["İzmit","İstanbul","Çanakkale","İzmir"],answer:"İzmit",difficulty:"easy",points:10},
+  {id:411,question:"2016'da açılan Osmangazi Köprüsü hangi körfez üzerindedir?",options:["İzmit","İstanbul","Çanakkale","İzmir"],answer:"İzmit",difficulty:"easy",points:10},
   {id:412,question:"1915 Çanakkale Köprüsü hangi yılda açılmıştır?",options:["2020","2021","2022","2023"],answer:"2022",difficulty:"easy",points:10},
   {id:413,question:"Türkiye'nin en yüksek dağı olan Ağrı Dağı'nın yüksekliği kaç metredir?",options:["4.958","5.137","5.423","4.800"],answer:"5.137",difficulty:"medium",points:20},
-  {id:414,question:"Türkiye'de 'Kurtuluş Savaşı' döneminde İstanbul hükümetinin kurduğu kuvvetlere ne denir?",options:["Kuvay-ı Milliye","Kuvay-ı İnzibatiye","Müdafaa-i Milliye","Hilafet Ordusu"],answer:"Kuvay-ı İnzibatiye",difficulty:"hard",points:30},
-  {id:415,question:"Türkiye'de 'Toprak Reformu' tartışması en çok hangi dönemde gündeme gelmiştir?",options:["1923-1930","1940'lar","1960'lar","1980'ler"],answer:"1940'lar",difficulty:"medium",points:20},
-  {id:416,question:"Türkiye'de 1954'te kurulan ilk özel bankanın adı nedir?",options:["Yapı Kredi","Garanti Bankası","Akbank","Pamukbank"],answer:"Yapı Kredi",difficulty:"hard",points:30},
+  {id:414,question:"Kurtuluş Savaşı döneminde İstanbul hükümetinin Kuva-yı Milliye'ye karşı kurduğu birliklere ne denir?",options:["Kuvay-ı Milliye","Kuvay-ı İnzibatiye","Müdafaa-i Milliye","Hareket Ordusu"],answer:"Kuvay-ı İnzibatiye",difficulty:"hard",points:30},
+  {id:416,question:"1944'te Kâzım Taşkent'in öncülüğünde kurulan özel bankanın adı nedir?",options:["Yapı Kredi","Garanti Bankası","Akbank","Pamukbank"],answer:"Yapı Kredi",difficulty:"hard",points:30},
   {id:417,question:"Türkiye'de 1950'lerdeki Marshall Planı yardımlarının en çok hangi sektörü geliştirdiği kabul edilir?",options:["Sanayi","Tarım ve altyapı","Savunma","Enerji"],answer:"Tarım ve altyapı",difficulty:"medium",points:20},
-  {id:418,question:"Türkiye'de ilk otomotiv fabrikası hangi yılda kurulmuştur?",options:["1955","1958","1961","1965"],answer:"1961",difficulty:"hard",points:30},
   {id:419,question:"Türkiye'nin ilk milli otomobili Devrim hangi yılda üretilmiştir?",options:["1956","1961","1963","1968"],answer:"1961",difficulty:"medium",points:20},
   {id:420,question:"Türkiye'de OYAK (Ordu Yardımlaşma Kurumu) hangi yılda kurulmuştur?",options:["1955","1957","1961","1965"],answer:"1961",difficulty:"medium",points:20},
   {id:421,question:"Türk Hava Yolları (THY) hangi yılda kurulmuştur?",options:["1926","1933","1938","1945"],answer:"1933",difficulty:"medium",points:20},
@@ -2522,22 +1977,19 @@ const cumhuriyetTarihi1 = [
   {id:427,question:"1982 Anayasası ile Senato kaldırılmış mıdır?",options:["Evet","Hayır, güçlendirildi","Yarı kaldırıldı","İsim değiştirildi"],answer:"Evet",difficulty:"easy",points:10},
   {id:428,question:"Türkiye'de 'Yükseköğretim Kurumu' (YÖK) hangi yılda kurulmuştur?",options:["1974","1978","1981","1984"],answer:"1981",difficulty:"medium",points:20},
   {id:429,question:"Türkiye'de ÖSYM (Ölçme Seçme ve Yerleştirme Merkezi) hangi yılda kurulmuştur?",options:["1972","1974","1977","1981"],answer:"1974",difficulty:"hard",points:30},
-  {id:430,question:"Türkiye'de üniversite giriş sınavları (ÜSS/LYS) sistematik uygulanmaya hangi dönemde başlandı?",options:["1960'lar","1970'ler","1980'ler","1990'lar"],answer:"1970'ler",difficulty:"medium",points:20},
   {id:431,question:"Türkiye'de 1980 sonrası serbest piyasa politikalarının temel unsurları nelerdir?",options:["İhracat teşviki, dışa açılma, özelleştirme","Devletçilik ve kamulaştırma","Tarım reformu","Sanayi koruması"],answer:"İhracat teşviki, dışa açılma, özelleştirme",difficulty:"medium",points:20},
   {id:432,question:"Türkiye'nin 1994 ekonomik krizinin temel nedeni nedir?",options:["Dış borç krizi","Yüksek enflasyon ve bütçe açığı / TL değer kaybı","Petrol şoku","Bankacılık çöküşü"],answer:"Yüksek enflasyon ve bütçe açığı / TL değer kaybı",difficulty:"medium",points:20},
-  {id:433,question:"Türkiye'de enflasyon tarihinin zirvesine hangi yıllarda ulaşıldı?",options:["1980-1981","1993-1994","1997-1998","2021-2022"],answer:"1997-1998",difficulty:"medium",points:20},
-  {id:434,question:"Türkiye'de Şangay İşbirliği Örgütü'ne gözlemci üye olduğu yıl nedir?",options:["2010","2012","2013","2015"],answer:"2013",difficulty:"hard",points:30},
+  {id:434,question:"Türkiye, Şangay İşbirliği Örgütü ile 'diyalog ortaklığı' anlaşmasını hangi yılda imzalamıştır?",options:["2010","2012","2013","2015"],answer:"2013",difficulty:"hard",points:30},
   {id:435,question:"Türkiye ile Yunanistan arasındaki 'Kardak Krizi' hangi yılda yaşandı?",options:["1994","1995","1996","1997"],answer:"1996",difficulty:"medium",points:20},
   {id:436,question:"Türkiye ile Yunanistan arasındaki depremi izleyen 'deprem diplomasisi' hangi yılda olumlu bir süreç başlattı?",options:["1996","1998","1999","2000"],answer:"1999",difficulty:"medium",points:20},
   {id:437,question:"Türkiye'nin Suriye politikasında 'sıfır sorun' doktrinini kim oluşturdu?",options:["Ali Babacan","Abdullah Gül","Ahmet Davutoğlu","Mevlüt Çavuşoğlu"],answer:"Ahmet Davutoğlu",difficulty:"easy",points:10},
   {id:438,question:"Türkiye ile İsrail arasındaki gerginliğin tırmandığı 'Mavi Marmara' olayı hangi yılda yaşandı?",options:["2008","2009","2010","2011"],answer:"2010",difficulty:"easy",points:10},
   {id:439,question:"Türkiye hangi yılda G20'ye katıldı?",options:["1999","2001","2003","2005"],answer:"1999",difficulty:"medium",points:20},
   {id:440,question:"Türkiye'nin 2015'te G20 dönem başkanlığını yaptığı şehir neresidir?",options:["İstanbul","Ankara","Antalya","İzmir"],answer:"Antalya",difficulty:"medium",points:20},
-  {id:441,question:"Türkiye'nin tarihinde en çok milletvekili olan meclisi hangi yıla aittir?",options:["1954","1965","1977","2002"],answer:"1954",difficulty:"hard",points:30},
   {id:442,question:"Türkiye Cumhuriyeti'nin ilk kadın bakanı kimdir?",options:["Türkan Akyol","Nermin Abadan","Satı Çırpan","Türkan Saylan"],answer:"Türkan Akyol",difficulty:"medium",points:20},
   {id:443,question:"Türkiye'nin ilk kadın başbakanı kimdir?",options:["Türkan Akyol","Güldal Okuducu","Tansu Çiller","Sibel Can"],answer:"Tansu Çiller",difficulty:"easy",points:10},
   {id:444,question:"Tansu Çiller hangi yılda başbakanlığa gelmiştir?",options:["1991","1993","1995","1997"],answer:"1993",difficulty:"easy",points:10},
-  {id:445,question:"Türkiye'de 1995 Anayasa değişikliğiyle düşürülen seçmen yaşı kaçtır?",options:["18'den 17'ye","21'den 18'e","18'den 16'ya","25'ten 21'e"],answer:"21'den 18'e",difficulty:"medium",points:20},
+  {id:445,question:"1995 Anayasa değişikliğiyle Türkiye'de seçmen yaşı nasıl değiştirilmiştir?",options:["20'den 18'e indirildi","18'den 16'ya indirildi","25'ten 21'e indirildi","18'den 21'e çıkarıldı"],answer:"20'den 18'e indirildi",difficulty:"medium",points:20},
   {id:446,question:"Türkiye'de seçim barajı yüzde kaçtır?",options:["%5","%7","%10","%15"],answer:"%7",difficulty:"easy",points:10},
   {id:447,question:"Türkiye'de %10 seçim barajı hangi yılda %7'ye indirilmiştir?",options:["2020","2021","2022","2023"],answer:"2022",difficulty:"medium",points:20},
   {id:448,question:"Türkiye Cumhuriyeti'nde Cumhurbaşkanlığı görev süresi 7 yıldan kaç yıla indirilmiştir?",options:["4","5","6","7"],answer:"5",difficulty:"easy",points:10},
@@ -2547,48 +1999,32 @@ const cumhuriyetTarihi1 = [
   {id:452,question:"Mustafa Kemal Samsun'a hangi görevle gitmiştir?",options:["Ordu Müfettişi","Vali","Komutan","Özel temsilci"],answer:"Ordu Müfettişi",difficulty:"medium",points:20},
   {id:453,question:"Kurtuluş Savaşı'nda 'Düzenli Ordu' fikrinin öncüsü olan isim kimdir?",options:["Kâzım Karabekir","İsmet İnönü","Mustafa Kemal","Fevzi Çakmak"],answer:"Mustafa Kemal",difficulty:"medium",points:20},
   {id:454,question:"Kurtuluş Savaşı'nda Kuvay-ı Milliye'nin düzenli orduya dönüştürülmesi hangi dönemde tamamlandı?",options:["1919 sonu","1920 başı","1920 sonu","1921 başı"],answer:"1920 sonu",difficulty:"medium",points:20},
-  {id:455,question:"Türkiye Cumhuriyeti'nin kuruluşunda en etkin siyasi örgüt olan 'Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti' daha sonra hangi partiye dönüşmüştür?",options:["Halk Fırkası","Cumhuriyet Halk Partisi","Terakkiperver Cumhuriyet Fırkası","Serbest Cumhuriyet Fırkası"],answer:"Halk Fırkası",difficulty:"medium",points:20},
+  {id:455,question:"Türkiye Cumhuriyeti'nin kuruluşunda en etkin siyasi örgüt olan 'Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti' daha sonra hangi partiye dönüşmüştür?",options:["Halk Fırkası","Demokrat Parti","Terakkiperver Cumhuriyet Fırkası","Serbest Cumhuriyet Fırkası"],answer:"Halk Fırkası",difficulty:"medium",points:20},
   {id:456,question:"Cumhuriyet Halk Fırkası hangi yılda kurulmuştur?",options:["1921","1923","1924","1925"],answer:"1923",difficulty:"easy",points:10},
   {id:457,question:"Türkiye'de kurulan ilk muhalefet partisi olan Terakkiperver Cumhuriyet Fırkası hangi yılda kapatılmıştır?",options:["1924","1925","1926","1927"],answer:"1925",difficulty:"medium",points:20},
-  {id:458,question:"Serbest Cumhuriyet Fırkası'nı kim kurmuştur?",options:["Rauf Orbay","Ali Fethi Okyar","Kâzım Karabekir","Adnan Adıvar"],answer:"Ali Fethi Okyar",difficulty:"medium",points:20},
   {id:459,question:"Serbest Cumhuriyet Fırkası hangi yılda kurulmuştur ve ne zaman kapanmıştır?",options:["1929 kuruldu-1930 kapandı","1930 kuruldu-1930 kapandı","1928 kuruldu-1929 kapandı","1931 kuruldu-1932 kapandı"],answer:"1930 kuruldu-1930 kapandı",difficulty:"medium",points:20},
   {id:460,question:"Türk-Yunan nüfus mübadelesi hangi antlaşmayla düzenlenmiştir?",options:["Lozan","Sevr","Mondros","Ankara"],answer:"Lozan",difficulty:"easy",points:10},
   {id:461,question:"Türk-Yunan nüfus mübadelesinde Türkiye'den yaklaşık kaç Rum göç etmiştir?",options:["500.000","1,2 milyon","400.000","2 milyon"],answer:"1,2 milyon",difficulty:"medium",points:20},
   {id:462,question:"Türk-Yunan nüfus mübadelesinde Yunanistan'dan kaç Müslüman Türkiye'ye gelmiştir?",options:["300.000","500.000","1 milyon","1,5 milyon"],answer:"500.000",difficulty:"medium",points:20},
   {id:463,question:"Cumhuriyetin ilanı sırasında Türkiye'nin başkenti neredeydi?",options:["İstanbul","İzmir","Bursa","Ankara"],answer:"Ankara",difficulty:"easy",points:10},
   {id:464,question:"Ankara'nın resmen başkent olduğu tarih nedir?",options:["23 Nisan 1920","13 Ekim 1923","29 Ekim 1923","1 Kasım 1922"],answer:"13 Ekim 1923",difficulty:"medium",points:20},
-  {id:465,question:"Cumhurbaşkanı seçilen Mustafa Kemal'in ardından başbakanlığa kim getirilmiştir?",options:["İsmet İnönü","Fevzi Çakmak","Ali Fethi Okyar","Kâzım Karabekir"],answer:"İsmet İnönü",difficulty:"easy",points:10},
-  {id:466,question:"Türkiye'de halifeliğin kaldırıldığı 3 Mart 1924'te hangi diğer kurumlar da lağvedilmiştir?",options:["Yalnızca hilafet","Hilafet, Şeyhülislamlık ve şer'iye mahkemeleri","Hilafet ve tekke","Hilafet ve saltanat"],answer:"Hilafet, Şeyhülislamlık ve şer'iye mahkemeleri",difficulty:"medium",points:20},
   {id:467,question:"Türkiye'de tekke ve zaviyelerin kapatıldığı yıl nedir?",options:["1924","1925","1926","1928"],answer:"1925",difficulty:"easy",points:10},
-  {id:468,question:"Tekke ve zaviyelerin kapatılmasıyla birlikte aynı yıl kaldırılan kurum nedir?",options:["Vakıflar","Tarikatlar ve türbeler de dahil meşihatlar","Medreseler","Camiler"],answer:"Tarikatlar ve türbeler de dahil meşihatlar",difficulty:"medium",points:20},
   {id:469,question:"Türkiye'de medreseler hangi yılda kapatılmıştır?",options:["1924","1925","1926","1928"],answer:"1924",difficulty:"easy",points:10},
   {id:470,question:"Tevhid-i Tedrisat Kanunu ne anlama gelir?",options:["Tarih öğretimi","Tüm eğitimin devlet tekeline alınması","Yabancı dil eğitimi","Din eğitimi"],answer:"Tüm eğitimin devlet tekeline alınması",difficulty:"easy",points:10},
-  {id:471,question:"Türkiye'de miladi takvime geçildiği yıl nedir?",options:["1924","1925","1926","1927"],answer:"1925",difficulty:"medium",points:20},
-  {id:472,question:"Türkiye'de Uluslararası Saat sistemine hangi yılda geçilmiştir?",options:["1925","1926","1927","1928"],answer:"1926",difficulty:"hard",points:30},
   {id:473,question:"Türkiye'de Türk Medeni Kanunu hangi yılda yürürlüğe girmiştir?",options:["1924","1925","1926","1927"],answer:"1926",difficulty:"easy",points:10},
-  {id:474,question:"Türk Medeni Kanunu hangi ülkenin kanunundan uyarlanmıştır?",options:["Fransa","İsviçre","Almanya","İtalya"],answer:"İsviçre",difficulty:"easy",points:10},
-  {id:475,question:"Türkiye'de harf inkılabı hangi yılda gerçekleştirilmiştir?",options:["1927","1928","1929","1930"],answer:"1928",difficulty:"easy",points:10},
   {id:476,question:"Türkiye'de Latin alfabesine geçiş kararı hangi tarihte TBMM'de kabul edilmiştir?",options:["1 Kasım 1928","3 Kasım 1928","15 Kasım 1928","1 Ocak 1929"],answer:"1 Kasım 1928",difficulty:"medium",points:20},
-  {id:477,question:"Türkiye'de soyadı kanunu hangi yılda yürürlüğe girmiştir?",options:["1932","1933","1934","1935"],answer:"1934",difficulty:"easy",points:10},
-  {id:478,question:"Atatürk'e 'Atatürk' soyadını hangi kurum vermiştir?",options:["Cumhurbaşkanlığı","TBMM","Bakanlar Kurulu","Halk"],answer:"TBMM",difficulty:"easy",points:10},
-  {id:479,question:"Türkiye'de kadınlara milletvekili seçme ve seçilme hakkı hangi yılda tanınmıştır?",options:["1930","1932","1934","1938"],answer:"1934",difficulty:"easy",points:10},
-  {id:480,question:"Türkiye'de kadınlara belediye seçimlerinde oy kullanma hakkı ne zaman verilmiştir?",options:["1928","1930","1932","1934"],answer:"1930",difficulty:"medium",points:20},
+  {id:477,question:"Türkiye'de Soyadı Kanunu hangi yılda kabul edilmiştir?",options:["1932","1933","1934","1935"],answer:"1934",difficulty:"easy",points:10},
   {id:481,question:"Türkiye'de ilk kadın milletvekilleri hangi yılda meclise girmiştir?",options:["1933","1934","1935","1936"],answer:"1935",difficulty:"easy",points:10},
-  {id:482,question:"1935 seçimlerinde meclise giren kadın milletvekili sayısı kaçtır?",options:["8","12","18","22"],answer:"18",difficulty:"hard",points:30},
   {id:483,question:"Türkiye'de Diyanet İşleri Başkanlığı hangi yılda kurulmuştur?",options:["1923","1924","1925","1928"],answer:"1924",difficulty:"medium",points:20},
-  {id:484,question:"Türkiye'de ölçü birliği reformu (metre sistemi) hangi yılda yapılmıştır?",options:["1928","1930","1931","1933"],answer:"1931",difficulty:"hard",points:30},
-  {id:485,question:"Türkiye'de parmak izi kayıt sistemi ilk hangi dönemde uygulanmaya başlandı?",options:["1920'ler","1930'lar","1940'lar","1950'ler"],answer:"1930'lar",difficulty:"hard",points:30},
   {id:486,question:"Türk Tarih Kurumu hangi yılda kurulmuştur?",options:["1930","1931","1932","1933"],answer:"1931",difficulty:"medium",points:20},
   {id:487,question:"Türk Dil Kurumu hangi yılda kurulmuştur?",options:["1930","1931","1932","1934"],answer:"1932",difficulty:"easy",points:10},
   {id:488,question:"Türk Dil Kurumu'nun temel amacı nedir?",options:["Yabancı dil öğretimi","Türkçeyi yabancı etkilerden arındırmak ve geliştirmek","İngilizce eğitimi","Ansiklopedi hazırlamak"],answer:"Türkçeyi yabancı etkilerden arındırmak ve geliştirmek",difficulty:"easy",points:10},
-  {id:489,question:"Türkiye'de köy enstitüleri hangi yılda açılmıştır?",options:["1938","1940","1942","1944"],answer:"1940",difficulty:"easy",points:10},
   {id:490,question:"Köy Enstitüleri hangi yılda kapatılmıştır?",options:["1950","1953","1954","1955"],answer:"1954",difficulty:"medium",points:20},
   {id:491,question:"Türkiye'de devletçilik ilkesinin uygulandığı Birinci Beş Yıllık Sanayi Planı hangi yılda başlatılmıştır?",options:["1929","1931","1934","1936"],answer:"1934",difficulty:"medium",points:20},
   {id:492,question:"Sümerbank hangi yılda kurulmuştur?",options:["1930","1933","1935","1938"],answer:"1933",difficulty:"medium",points:20},
   {id:493,question:"Etibank hangi yılda kurulmuştur?",options:["1933","1935","1937","1940"],answer:"1935",difficulty:"medium",points:20},
   {id:494,question:"Türkiye Cumhuriyeti Merkez Bankası hangi yılda kurulmuştur?",options:["1923","1926","1930","1933"],answer:"1930",difficulty:"medium",points:20},
   {id:495,question:"Türkiye'de ilk devlet planlama örgütü olan DPT (Devlet Planlama Teşkilatı) hangi yılda kurulmuştur?",options:["1955","1958","1960","1963"],answer:"1960",difficulty:"medium",points:20},
-  {id:496,question:"Türkiye'de Kurtuluş Savaşı döneminde İstanbul ile TBMM hükümeti arasındaki savaşı kim yönetmiştir?",options:["Kuvay-ı İnzibatiye","Yunan kuvvetleri","İtilaf devletleri","Ermenistan ordusu"],answer:"Kuvay-ı İnzibatiye",difficulty:"hard",points:30},
   {id:497,question:"Türkiye'de 'Halkevleri' hangi yılda kurulmuştur?",options:["1929","1931","1932","1934"],answer:"1932",difficulty:"medium",points:20},
   {id:498,question:"Halkevlerinin temel amacı nedir?",options:["Askeri eğitim","Atatürk reformlarını halka yaymak ve kültürel gelişimi sağlamak","Dini eğitim","Tarım reformu"],answer:"Atatürk reformlarını halka yaymak ve kültürel gelişimi sağlamak",difficulty:"easy",points:10},
   {id:499,question:"Türkiye'de çok partili seçimlerde 1950'de iktidar olan CHP kaç yıl iktidarda kalmıştı?",options:["20","25","27","33"],answer:"27",difficulty:"medium",points:20},
@@ -2596,21 +2032,17 @@ const cumhuriyetTarihi1 = [
   {id:501,question:"Türkiye'de İkinci Dünya Savaşı döneminde uygulanan 'çiftçiyi topraklandırma' girişimi hangi yılda yaşandı?",options:["1940","1943","1945","1947"],answer:"1945",difficulty:"hard",points:30},
   {id:502,question:"Truman Doktrini kapsamında Türkiye'ye verilen yardım hangi yılda başlamıştır?",options:["1945","1947","1949","1950"],answer:"1947",difficulty:"medium",points:20},
   {id:503,question:"Türkiye'nin Marshall Planı kapsamında yardım almaya başladığı yıl nedir?",options:["1947","1948","1949","1951"],answer:"1948",difficulty:"medium",points:20},
-  {id:504,question:"Türkiye'de çok partili hayata geçişin simgesi olarak kabul edilen 1950 seçimlerinde DP kaç sandalye kazandı?",options:["350","408","416","480"],answer:"416",difficulty:"hard",points:30},
   {id:505,question:"Demokrat Parti döneminde (1950-60) Türkiye ekonomisinin en belirgin özelliği nedir?",options:["Devletçilik","Yoğun dış borçlanma ve tarıma dayalı büyüme","Sanayileşme","Tarım reformu"],answer:"Yoğun dış borçlanma ve tarıma dayalı büyüme",difficulty:"medium",points:20},
-  {id:506,question:"Türkiye'nin NATO'ya alınması için kritik olan Kore'ye asker gönderme kararı kim tarafından verildi?",options:["İnönü","Bayar","Menderes","Erdoğan"],answer:"Bayar",difficulty:"medium",points:20},
   {id:507,question:"27 Mayıs 1960 askeri müdahalesinin gerekçesi olarak öne sürülen neden nedir?",options:["Ekonomik kriz","Anayasanın çiğnenmesi ve muhalefete baskı","PKK olayları","Dış tehdit"],answer:"Anayasanın çiğnenmesi ve muhalefete baskı",difficulty:"medium",points:20},
   {id:508,question:"27 Mayıs 1960 sonrası kurulan Milli Birlik Komitesi'nin başkanı kimdir?",options:["Cevdet Sunay","Kenan Evren","Cemal Gürsel","Fahri Korutürk"],answer:"Cemal Gürsel",difficulty:"medium",points:20},
   {id:509,question:"Türkiye'de Adalet Partisi hangi yılda kurulmuş ve kimin tarafından yönetilmiştir?",options:["1961 – Ragıp Gümüşpala ve ardından Süleyman Demirel","1963 – Süleyman Demirel","1960 – Celal Bayar","1962 – İhsan Sabri Çağlayangil"],answer:"1961 – Ragıp Gümüşpala ve ardından Süleyman Demirel",difficulty:"medium",points:20},
   {id:510,question:"Türkiye'de 1965 seçimlerini hangi parti kazandı?",options:["CHP","AP","MP","MHP"],answer:"AP",difficulty:"easy",points:10},
   {id:511,question:"12 Mart 1971 muhtırasının ardından kurulan hükümetin başbakanı kimdir?",options:["Süleyman Demirel","Nihat Erim","Ferit Melen","Naim Talu"],answer:"Nihat Erim",difficulty:"medium",points:20},
   {id:512,question:"Türkiye'de 1973 seçimlerini hangi parti kazanmıştır?",options:["AP","CHP","MHP","MSP"],answer:"CHP",difficulty:"easy",points:10},
-  {id:513,question:"CHP'nin 1973 seçimlerine giren sloganı neydi?",options:["Türkiye önce","Ak günlere","Ortanın solu","Güçlü Türkiye"],answer:"Ortanın solu",difficulty:"medium",points:20},
   {id:514,question:"Milliyetçi Hareket Partisi'nin (MHP) kurucusu kimdir?",options:["Alparslan Türkeş","Rauf Denktaş","Necmettin Erbakan","Tansu Çiller"],answer:"Alparslan Türkeş",difficulty:"easy",points:10},
   {id:515,question:"Milli Selamet Partisi'nin kurucusu kimdir?",options:["Alparslan Türkeş","Necmettin Erbakan","Süleyman Demirel","Turgut Özal"],answer:"Necmettin Erbakan",difficulty:"easy",points:10},
   {id:516,question:"Türkiye'de 1977 seçimlerinde tarihî oy oranına ulaşan parti ve yüzdesi nedir?",options:["AP %46","CHP %41,4","MHP %30","MSP %20"],answer:"CHP %41,4",difficulty:"hard",points:30},
   {id:517,question:"1 Mayıs 1977 Taksim olaylarında kaç kişi hayatını kaybetmiştir?",options:["15","34","47","58"],answer:"34",difficulty:"hard",points:30},
-  {id:518,question:"Türkiye'de 1970'lerin sonuna damgasını vuran siyasi şiddet ortamına ne denir?",options:["Çatışma dönemi","Kargaşa dönemi","Anarşi ve terör ortamı","İçsavaş"],answer:"Anarşi ve terör ortamı",difficulty:"easy",points:10},
   {id:519,question:"12 Eylül 1980 askeri müdahalesinin ardından kurulan geçici hükümetin başbakanı kimdir?",options:["Kenan Evren","Bülent Ulusu","Turgut Sunalp","Necdet Üruğ"],answer:"Bülent Ulusu",difficulty:"medium",points:20},
   {id:520,question:"12 Eylül 1980 müdahalesi sonrasında tüm siyasi partiler ne oldu?",options:["Seçim ertelendi","Tüm partiler kapatıldı ve liderler siyasetten men edildi","Yalnızca sol partiler kapatıldı","Yalnızca muhalefet kapandı"],answer:"Tüm partiler kapatıldı ve liderler siyasetten men edildi",difficulty:"easy",points:10},
   {id:521,question:"ANAP (Anavatan Partisi) hangi yılda kurulmuştur?",options:["1981","1982","1983","1984"],answer:"1983",difficulty:"easy",points:10},
@@ -2625,13 +2057,12 @@ const cumhuriyetTarihi1 = [
   {id:530,question:"Türkiye'de 2001 mali krizinin tetikleyicisi olan cumhurbaşkanı-başbakan tartışması kimleri kapsamaktadır?",options:["Demirel-Erbakan","Sezer-Ecevit","Evren-Özal","Gül-Erdoğan"],answer:"Sezer-Ecevit",difficulty:"medium",points:20},
   {id:531,question:"AKP'nin kuruluşundaki kurucu üyeler arasında hangi isim yer almaz?",options:["Abdullah Gül","Bülent Arınç","Necmettin Erbakan","Cemil Çiçek"],answer:"Necmettin Erbakan",difficulty:"medium",points:20},
   {id:532,question:"Erdoğan, 2002 seçimlerinde partisinden aday olamadı; peki hangi seçim çevresinden milletvekili oldu?",options:["İstanbul","Siirt (seçim yenilemesi)","Ankara","İzmir"],answer:"Siirt (seçim yenilemesi)",difficulty:"hard",points:30},
-  {id:533,question:"Türkiye'de 2007 seçimlerinde cumhurbaşkanlığı krizi neye yol açtı?",options:["Erken seçim","Koalisyon hükümeti","Askeri müdahale","Anayasa değişikliği"],answer:"Erken seçim",difficulty:"medium",points:20},
+  {id:533,question:"Türkiye'de 2007 seçimlerinde cumhurbaşkanlığı krizi neye yol açtı?",options:["Erken seçim","Koalisyon hükümeti","Askeri müdahale","Olağanüstü hal"],answer:"Erken seçim",difficulty:"medium",points:20},
   {id:534,question:"Abdullah Gül cumhurbaşkanlığına hangi yılda seçilmiştir?",options:["2005","2006","2007","2008"],answer:"2007",difficulty:"easy",points:10},
   {id:535,question:"Türkiye'de 2007 anayasa değişikliğiyle cumhurbaşkanını kim seçmeye başlamıştır?",options:["TBMM","Halk doğrudan","Bakanlar Kurulu","Yargıtay"],answer:"Halk doğrudan",difficulty:"easy",points:10},
   {id:536,question:"Türkiye'de 'Ergenekon' davası hangi yılda başlamıştır?",options:["2006","2007","2008","2009"],answer:"2008",difficulty:"medium",points:20},
   {id:537,question:"Türkiye'de 'Balyoz' davası neyle ilgilidir?",options:["Ekonomi suçları","Askeri darbe planı iddiaları","Siyasi suikast","Terör örgütü"],answer:"Askeri darbe planı iddiaları",difficulty:"medium",points:20},
   {id:538,question:"Türkiye-Ermenistan protokolleri hangi yılda imzalanmıştır?",options:["2007","2008","2009","2010"],answer:"2009",difficulty:"medium",points:20},
-  {id:539,question:"Türkiye-Ermenistan protokolleri neden yürürlüğe giremedi?",options:["Türkiye iptal etti","Ermenistan onaylamadı","TBMM reddetti","Her iki ülke de iptal etti"],answer:"Her iki ülke de iptal etti",difficulty:"hard",points:30},
   {id:540,question:"Türkiye'nin Suriye ile vizesiz pasaport uygulamasına başladığı yıl nedir?",options:["2007","2008","2009","2011"],answer:"2009",difficulty:"hard",points:30},
   {id:541,question:"Suriye İç Savaşı'nın başlamasıyla Türkiye-Suriye ilişkileri nasıl etkilendi?",options:["Güçlendi","Kopma noktasına geldi","Değişmedi","Tarafsız kaldı"],answer:"Kopma noktasına geldi",difficulty:"easy",points:10},
   {id:542,question:"Türkiye'ye sığınan Suriyeli mülteci sayısı yaklaşık kaçtır (2023 itibarıyla)?",options:["1 milyon","2 milyon","3,5 milyon","5 milyon"],answer:"3,5 milyon",difficulty:"easy",points:10},
@@ -2641,32 +2072,26 @@ const cumhuriyetTarihi1 = [
   {id:546,question:"Türkiye'de 'Barış Süreci' (çözüm süreci) hangi yıllar arasında yürütüldü?",options:["2010-2014","2012-2015","2013-2015","2014-2016"],answer:"2013-2015",difficulty:"medium",points:20},
   {id:547,question:"Türkiye'de Suruç saldırısı hangi tarihte gerçekleşmiştir?",options:["Temmuz 2014","Ocak 2015","Temmuz 2015","Ekim 2015"],answer:"Temmuz 2015",difficulty:"medium",points:20},
   {id:548,question:"Türkiye'de Ankara Garı bombalaması hangi yılda yaşandı?",options:["2014","2015","2016","2017"],answer:"2015",difficulty:"easy",points:10},
-  {id:549,question:"Türkiye'de 2016 darbe girişimi hangi tarihin sabahında fark edildi?",options:["14 Temmuz","15 Temmuz","16 Temmuz","17 Temmuz"],answer:"15 Temmuz",difficulty:"easy",points:10},
-  {id:550,question:"15 Temmuz 2016 gecesi halka anons yaparak darbeye karşı çıkılması çağrısı kanalıyla yapıldı?",options:["Devlet kanalları","CNN Türk","Akıllı telefon uygulaması","Camiler üzerinden ezan ve hoparlör"],answer:"Camiler üzerinden ezan ve hoparlör",difficulty:"medium",points:20},
+  {id:550,question:"15 Temmuz 2016 gecesi Erdoğan, görüntülü telefon bağlantısıyla hangi kanalda halkı meydanlara çağırmıştır?",options:["CNN Türk","TRT 1","Star TV","Show TV"],answer:"CNN Türk",difficulty:"medium",points:20},
   {id:551,question:"15 Temmuz darbe girişiminde kaç vatandaş hayatını kaybetmiştir?",options:["150","200","251","300"],answer:"251",difficulty:"medium",points:20},
   {id:552,question:"OHAL (Olağanüstü Hal) 15 Temmuz sonrası kaç ay sürmüştür?",options:["12","18","24","28"],answer:"24",difficulty:"medium",points:20},
   {id:553,question:"Türkiye'de cumhurbaşkanlığı hükümet sistemine geçişle birlikte Başbakanlık ne oldu?",options:["Güçlendirildi","Kaldırıldı","İsmi değiştirildi","İki kola bölündü"],answer:"Kaldırıldı",difficulty:"easy",points:10},
   {id:554,question:"Türkiye'nin 100. kuruluş yıl dönümü kutlamaları hangi yılda yapılmıştır?",options:["2022","2023","2024","2025"],answer:"2023",difficulty:"easy",points:10},
-  {id:555,question:"Türkiye Cumhuriyeti'nin 100. yılı kutlamalarında açıklanan en büyük altyapı projesi hangisidir?",options:["İstanbul Havalimanı","Kanal İstanbul","Nükleer santral","Marmara Tüneli"],answer:"Kanal İstanbul",difficulty:"medium",points:20},
   {id:556,question:"Türkiye'de 2023 depreminin merkezi neresidir?",options:["Hatay","Kahramanmaraş","Gaziantep","Adıyaman"],answer:"Kahramanmaraş",difficulty:"easy",points:10},
-  {id:557,question:"6 Şubat 2023 depremleri kaç büyüklüğündeydi?",options:["6,8","7,4","7,8","8,1"],answer:"7,8",difficulty:"easy",points:10},
+  {id:557,question:"6 Şubat 2023'te meydana gelen ilk ve en büyük depremin büyüklüğü kaçtı?",options:["6,8","7,4","7,8","8,1"],answer:"7,8",difficulty:"easy",points:10},
   {id:558,question:"6 Şubat 2023 depreminde kaç il etkilenmiştir?",options:["5","8","11","14"],answer:"11",difficulty:"easy",points:10},
   {id:559,question:"Türkiye'de 2023 seçimlerinde muhalefet adayı kimdir?",options:["Ekrem İmamoğlu","Mansur Yavaş","Kemal Kılıçdaroğlu","Muharrem İnce"],answer:"Kemal Kılıçdaroğlu",difficulty:"easy",points:10},
   {id:560,question:"Türkiye'nin uzaya gönderdiği ilk astronotun adı nedir?",options:["Alper Gezeravcı","Cengiz Aydın","Mert Demir","Kemal Yıldız"],answer:"Alper Gezeravcı",difficulty:"easy",points:10},
   {id:561,question:"Türkiye'nin TEKNOFEST havacılık festivali hangi yılda başlamıştır?",options:["2016","2017","2018","2019"],answer:"2018",difficulty:"medium",points:20},
-  {id:562,question:"Türkiye'nin milli muharip uçağı KAAN'ın ilk uçuşu hangi yılda gerçekleşmiştir?",options:["2021","2022","2023","2024"],answer:"2023",difficulty:"easy",points:10},
+  {id:562,question:"Türkiye'nin milli muharip uçağı KAAN'ın ilk uçuşu hangi yılda gerçekleşmiştir?",options:["2021","2022","2023","2024"],answer:"2024",difficulty:"easy",points:10},
   {id:563,question:"Türkiye'nin milli silahlı insansız hava aracı BAYRAKTAR TB2'yi geliştiren şirket nedir?",options:["Türk Havacılık ve Uzay Sanayii","ROKETSAN","Baykar Savunma","ASELSAN"],answer:"Baykar Savunma",difficulty:"easy",points:10},
   {id:564,question:"Türkiye'nin savunma sanayiindeki yerlilik oranı 2023 itibarıyla yaklaşık kaçtır?",options:["%40","%60","%75","%80"],answer:"%80",difficulty:"medium",points:20},
-  {id:565,question:"Türkiye'de Cumhuriyet tarihi boyunca en uzun süre görev yapan cumhurbaşkanı kimdir?",options:["İnönü","Atatürk","Erdoğan","Demirel"],answer:"İnönü",difficulty:"medium",points:20},
+  {id:565,question:"Türkiye'de Cumhuriyet tarihi boyunca en uzun süre görev yapan cumhurbaşkanı kimdir?",options:["İnönü","Atatürk","Erdoğan","Demirel"],answer:"Atatürk",difficulty:"medium",points:20},
   {id:566,question:"İsmet İnönü cumhurbaşkanlığını kaç yıl sürdürmüştür?",options:["9","11","12","14"],answer:"12",difficulty:"medium",points:20},
   {id:567,question:"Türkiye Cumhuriyeti'nin 3. cumhurbaşkanı kimdir?",options:["Celal Bayar","İsmet İnönü","Cemal Gürsel","Cevdet Sunay"],answer:"Celal Bayar",difficulty:"easy",points:10},
   {id:568,question:"Türkiye Cumhuriyeti'nin 4. cumhurbaşkanı kimdir?",options:["Cevdet Sunay","Fahri Korutürk","Cemal Gürsel","Kenan Evren"],answer:"Cemal Gürsel",difficulty:"medium",points:20},
-  {id:569,question:"Türkiye'nin ilk sivil cumhurbaşkanı olarak seçilen kişi kimdir?",options:["Turgut Özal","Süleyman Demirel","Abdullah Gül","Ahmet Necdet Sezer"],answer:"Turgut Özal",difficulty:"medium",points:20},
+  {id:569,question:"Kenan Evren'in ardından 1989'da cumhurbaşkanı seçilen isim kimdir?",options:["Turgut Özal","Süleyman Demirel","Abdullah Gül","Ahmet Necdet Sezer"],answer:"Turgut Özal",difficulty:"medium",points:20},
   {id:570,question:"Ahmet Necdet Sezer cumhurbaşkanlığına hangi yılda seçilmiştir?",options:["1998","2000","2002","2004"],answer:"2000",difficulty:"medium",points:20},
-  {id:571,question:"Türkiye'de en fazla genel seçim kazanan parti hangisidir?",options:["CHP","AP","AKP","DP"],answer:"CHP",difficulty:"medium",points:20},
-  {id:572,question:"Türkiye'de seçimlerde kullanılan tercihli temsil sistemi 1961 anayasasıyla birlikte hangi sisteme dönüşmüştür?",options:["Çoğunluk sistemi","D'Hondt yöntemiyle orantılı temsil","Tek turlu çoğunluk","İki turlu çoğunluk"],answer:"D'Hondt yöntemiyle orantılı temsil",difficulty:"hard",points:30},
-  {id:573,question:"Türkiye'de seçim sistemi 2022'de nasıl değiştirildi?",options:["Baraj %10'dan %7'ye indirildi","Çoğunluk sistemine geçildi","Seçmen yaşı düşürüldü","Oy kullanma zorunluluğu getirildi"],answer:"Baraj %10'dan %7'ye indirildi",difficulty:"medium",points:20},
-  {id:574,question:"Türkiye'de HDTM (Halk Demokrasi Tarihsel Mirası) geleneğini temsil eden BDP ve ardından HDP ne zaman kuruldu?",options:["BDP 2008, HDP 2012","BDP 2007, HDP 2010","BDP 2009, HDP 2012","BDP 2010, HDP 2013"],answer:"BDP 2008, HDP 2012",difficulty:"hard",points:30},
   {id:575,question:"Türkiye'de 2019 İstanbul Büyükşehir Belediye Başkanlığı seçimi kim tarafından kazanılmıştır?",options:["Binali Yıldırım","Ekrem İmamoğlu","Mansur Yavaş","Kemal Kılıçdaroğlu"],answer:"Ekrem İmamoğlu",difficulty:"easy",points:10},
   {id:576,question:"İstanbul 2019 seçimlerinin iptali ve yenilenmesinin ardından İmamoğlu oyu nasıl değişti?",options:["Düştü","Artarak yaklaşık %54'e çıktı","Aynı kaldı","Azaldı"],answer:"Artarak yaklaşık %54'e çıktı",difficulty:"medium",points:20},
   {id:577,question:"Türkiye'de 2019 yerel seçimlerinde CHP'nin kazandığı en önemli şehirler hangileridir?",options:["İstanbul-Ankara","İstanbul-İzmir","Ankara-İzmir","İstanbul-Ankara-İzmir"],answer:"İstanbul-Ankara-İzmir",difficulty:"easy",points:10},
@@ -2674,41 +2099,33 @@ const cumhuriyetTarihi1 = [
   {id:579,question:"Türkiye-Rusya uçak krizi sona erdiğinde hangi düzeyde normalleşme gerçekleşti?",options:["Özür ve ilişkilerin tamamen normalleşmesi","Kısmi normalleşme","İlişkiler kesildi","Savaş ilan edildi"],answer:"Özür ve ilişkilerin tamamen normalleşmesi",difficulty:"medium",points:20},
   {id:580,question:"Türkiye'nin Ukrayna-Rusya savaşında arabuluculuk rolüyle imzalatmaya yardım ettiği anlaşma hangisidir?",options:["Barış anlaşması","Tahıl Koridoru Anlaşması","Ateşkes","Toprak devri"],answer:"Tahıl Koridoru Anlaşması",difficulty:"easy",points:10},
   {id:581,question:"Tahıl Koridoru Anlaşması hangi yılda imzalanmıştır?",options:["2021","2022","2023","2024"],answer:"2022",difficulty:"easy",points:10},
-  {id:582,question:"Türkiye'nin İsveç ve Finlandiya'nın NATO üyeliğine onay verdiği yıl hangisidir?",options:["2022","2023","2024","2025"],answer:"2023",difficulty:"medium",points:20},
+  {id:582,question:"Türkiye, Finlandiya'nın NATO üyeliğini hangi yılda onaylamıştır?",options:["2022","2023","2024","2025"],answer:"2023",difficulty:"medium",points:20},
   {id:583,question:"Türkiye'nin İsveç'in NATO üyeliğini onaylamasında İsveç'ten talep ettiği nedir?",options:["Para yardımı","PKK ile bağlantılı kişilerin iadesi ve terörle mücadele adımları","Silah satışı","Ticaret anlaşması"],answer:"PKK ile bağlantılı kişilerin iadesi ve terörle mücadele adımları",difficulty:"medium",points:20},
   {id:584,question:"Türkiye'nin 2023 seçim ikinci turunda Erdoğan yüzde kaç oy almıştır?",options:["%50,6","%52,1","%53,4","%55,2"],answer:"%52,1",difficulty:"hard",points:30},
   {id:585,question:"Türkiye'de 2024 yerel seçimlerini ağırlıklı olarak hangi parti kazandı?",options:["AKP","CHP","MHP","DEM Parti"],answer:"CHP",difficulty:"easy",points:10},
-  {id:586,question:"Atatürk'ün 1938'de vefat ettiğinde cumhurbaşkanlığına kim seçilmiştir?",options:["Fevzi Çakmak","İsmet İnönü","Celal Bayar","Kâzım Karabekir"],answer:"İsmet İnönü",difficulty:"easy",points:10},
-  {id:587,question:"İsmet İnönü cumhurbaşkanlığı görevini bıraktığı dönemde başbakan kimdir?",options:["Adnan Menderes","Celal Bayar","Fuat Köprülü","Refik Şevket İnce"],answer:"Adnan Menderes",difficulty:"medium",points:20},
   {id:588,question:"Demokrat Parti 1950-60 döneminde en tartışmalı kararlarından biri olarak bilinen 'matbuat kanunu' değişikliği neyi içeriyordu?",options:["Gazete kapatma","Basın özgürlüğünü kısıtlayan hükümler","Yabancı basın yasağı","Sansür kurulu"],answer:"Basın özgürlüğünü kısıtlayan hükümler",difficulty:"medium",points:20},
-  {id:589,question:"1960 darbesinin ardından yargılanan Demokrat Parti liderlerinden hangisi beraat etmiştir?",options:["Adnan Menderes","Fatin Rüştü Zorlu","Celal Bayar (idam cezası yaşı nedeniyle cezaevinde)","Hasan Polatkan"],answer:"Celal Bayar (idam cezası yaşı nedeniyle cezaevinde)",difficulty:"hard",points:30},
+  {id:589,question:"Yassıada'da idama mahkûm edilen, ancak yaşı nedeniyle cezası müebbet hapse çevrilen Demokrat Parti lideri kimdir?",options:["Adnan Menderes","Fatin Rüştü Zorlu","Celal Bayar","Hasan Polatkan"],answer:"Celal Bayar",difficulty:"hard",points:30},
   {id:590,question:"1961 seçimlerini hangi parti kazandı?",options:["CHP","AP","CKMP","YTP"],answer:"CHP",difficulty:"medium",points:20},
-  {id:591,question:"Türkiye'de 1963-71 arasındaki koalisyon hükümetleri döneminde başbakan olmayan isim kimdir?",options:["İsmet İnönü","Suat Hayri Ürgüplü","Süleyman Demirel","Nihat Erim"],answer:"Nihat Erim",difficulty:"medium",points:20},
   {id:592,question:"Türkiye'de 1971 muhtırasının ardından uygulamaya konulan sıkıyönetim kaç ilde ilan edildi?",options:["4","7","11","14"],answer:"11",difficulty:"hard",points:30},
   {id:593,question:"Türkiye'nin 1974'te Kıbrıs'a müdahalesinin ikinci fazı hangi tarihte gerçekleşti?",options:["20 Temmuz 1974","14 Ağustos 1974","16 Ağustos 1974","1 Eylül 1974"],answer:"14 Ağustos 1974",difficulty:"hard",points:30},
   {id:594,question:"Kıbrıs'ın kuzeyinde oluşan tampon bölgeye BM'nin gönderdiği gücün adı nedir?",options:["UNFICYP","UNIFIL","UNTSO","MONUSCO"],answer:"UNFICYP",difficulty:"hard",points:30},
   {id:595,question:"Türkiye'de 'Bozkurtlar' veya 'Ülkücüler' hangi partinin gençlik koludur?",options:["CHP","AKP","MHP","BBP"],answer:"MHP",difficulty:"easy",points:10},
   {id:596,question:"Türkiye'de 1978 Maraş olaylarında kaç kişi hayatını kaybetmiştir?",options:["50","80","111","150"],answer:"111",difficulty:"hard",points:30},
   {id:597,question:"Türkiye'de Çorum olayları hangi yılda yaşandı?",options:["1978","1979","1980","1981"],answer:"1980",difficulty:"medium",points:20},
-  {id:598,question:"Türkiye'de solcu gazeteci Abdi İpekçi hangi yılda öldürülmüştür?",options:["1977","1978","1979","1980"],answer:"1979",difficulty:"medium",points:20},
+  {id:598,question:"Milliyet gazetesi genel yayın yönetmeni Abdi İpekçi hangi yılda öldürülmüştür?",options:["1977","1978","1979","1980"],answer:"1979",difficulty:"medium",points:20},
   {id:599,question:"Türkiye'de Cumhurbaşkanı Turgut Özal hangi yılda hayatını kaybetmiştir?",options:["1991","1992","1993","1994"],answer:"1993",difficulty:"easy",points:10},
   {id:600,question:"Turgut Özal'ın ölüm sebebine ilişkin tartışmalar hâlâ devam etmektedir; resmi neden nedir?",options:["Suikast","Kalp yetmezliği","Kaza","Zehirlenme"],answer:"Kalp yetmezliği",difficulty:"medium",points:20},
   {id:601,question:"Türkiye'de 1996'da susurluk skandalı neleri gün yüzüne çıkardı?",options:["Ekonomik yolsuzluklar","Devlet-siyaset-organize suç üçgenini","Silah kaçakçılığı","Yabancı istihbarat"],answer:"Devlet-siyaset-organize suç üçgenini",difficulty:"medium",points:20},
   {id:602,question:"Susurluk kazasının temel figürü olan eski Emniyet Müdür Yardımcısı kimdir?",options:["Hüseyin Kocadağ","Ahmet Demir","Sedat Bucak","Mehmet Ağar"],answer:"Hüseyin Kocadağ",difficulty:"hard",points:30},
   {id:603,question:"Türkiye'de 'Aydınlık için Bir Dakika Karanlık' eylemi hangi olayın protestosuydu?",options:["1999 depremi","Susurluk skandalı","28 Şubat müdahalesi","Ankara bombalaması"],answer:"Susurluk skandalı",difficulty:"medium",points:20},
   {id:604,question:"Türkiye'de Habur Sınır Kapısı'nda PKK militanlarının teslim olduğu tartışmalı süreç hangi yılda yaşandı?",options:["2008","2009","2010","2011"],answer:"2009",difficulty:"medium",points:20},
-  {id:605,question:"Türkiye'de ilk kez 'Kürt meselesi' açıkça kabul eden resmi söylemi hangi parti benimsedi?",options:["MHP","CHP","AKP","HDP"],answer:"AKP",difficulty:"medium",points:20},
-  {id:606,question:"Türkiye'de 2016 darbe girişiminin ardından kaç kişi gözaltına alınmıştır (ilk hafta)?",options:["5.000","10.000","18.000","30.000"],answer:"18.000",difficulty:"hard",points:30},
-  {id:607,question:"15 Temmuz sonrası kaç kamu görevlisi olağanüstü hal KHK'larıyla görevden uzaklaştırılmıştır?",options:["50.000","100.000","150.000","200.000"],answer:"150.000",difficulty:"medium",points:20},
   {id:608,question:"Türkiye'nin dünyada en fazla gazetecinin tutuklu olduğu ülkeler arasında gösterildiği dönem hangisidir?",options:["1980'ler","1990'lar","2000'ler","2016-2018"],answer:"2016-2018",difficulty:"medium",points:20},
   {id:609,question:"Türkiye'de 'Cumhurbaşkanlığı İletişim Başkanlığı' hangi yılda kurulmuştur?",options:["2014","2016","2018","2019"],answer:"2018",difficulty:"hard",points:30},
-  {id:610,question:"Türkiye'nin 2023 genel seçiminde TBMM'de kaç parti temsil edilmektedir?",options:["3","4","5","6"],answer:"5",difficulty:"medium",points:20},
-  {id:611,question:"Türkiye Cumhuriyeti'nde şimdiye kadar kaç anayasa yapılmıştır?",options:["2","3","4","5"],answer:"3",difficulty:"easy",points:10},
+  {id:611,question:"1923'te Cumhuriyet'in ilanından sonra Türkiye'de kaç anayasa yapılmıştır?",options:["2","3","4","5"],answer:"3",difficulty:"easy",points:10},
   {id:612,question:"Türkiye'nin üç anayasası sırasıyla hangi yıllara aittir?",options:["1921-1924-1961","1924-1961-1982","1923-1960-1982","1921-1960-1982"],answer:"1924-1961-1982",difficulty:"medium",points:20},
   {id:613,question:"Türkiye'de 1921 Teşkilat-ı Esasiye Kanunu hangi meclisi tarafından kabul edilmiştir?",options:["İstanbul Mebusan Meclisi","TBMM","Sivas Kongresi","Erzurum Kongresi"],answer:"TBMM",difficulty:"medium",points:20},
   {id:614,question:"Türkiye Cumhuriyeti'nin ilk anayasası hangi yılda yürürlüğe girmiştir?",options:["1923","1924","1925","1928"],answer:"1924",difficulty:"easy",points:10},
   {id:615,question:"1924 Anayasası kaç yıl yürürlükte kalmıştır?",options:["28","35","37","42"],answer:"37",difficulty:"medium",points:20},
-  {id:616,question:"Türkiye'de laiklik ilkesi anayasaya hangi yılda girmiştir?",options:["1924","1928","1934","1937"],answer:"1937",difficulty:"medium",points:20},
   {id:617,question:"Türkiye'de altı ok olarak bilinen CHP'nin temel ilkeleri nelerdir?",options:["Cumhuriyetçilik-Milliyetçilik-Halkçılık-Devletçilik-Laiklik-İnkılapçılık","Cumhuriyetçilik-Devletçilik-Laiklik-Milliyetçilik-Sosyalizm-Reformculuk","Laiklik-Milliyetçilik-Ekonomizm-Sosyalizm-Cumhuriyetçilik-Halkçılık","Atatürkçülük-Laiklik-Milliyetçilik-Halkçılık-Reformculuk-Devletçilik"],answer:"Cumhuriyetçilik-Milliyetçilik-Halkçılık-Devletçilik-Laiklik-İnkılapçılık",difficulty:"medium",points:20},
   {id:618,question:"Türkiye'de 'Millet Mektepleri' hangi dönemde açılmıştır?",options:["1924","1928","1930","1932"],answer:"1928",difficulty:"medium",points:20},
   {id:619,question:"Millet Mektepleri'nin amacı nedir?",options:["Üniversite eğitimi","Latin alfabesini öğretmek ve okuma-yazmayı yaygınlaştırmak","Askeri eğitim","Dini eğitim"],answer:"Latin alfabesini öğretmek ve okuma-yazmayı yaygınlaştırmak",difficulty:"easy",points:10},
@@ -2716,52 +2133,39 @@ const cumhuriyetTarihi1 = [
   {id:621,question:"Nutuk (Söylev) kaç saatlik konuşmadan oluşmaktadır?",options:["12","24","36","72"],answer:"36",difficulty:"hard",points:30},
   {id:622,question:"Türkiye'de Atatürk'ün ölüm yıldönümü olan 10 Kasım saati saat kaçta anılır?",options:["08:05","09:05","09:30","10:00"],answer:"09:05",difficulty:"easy",points:10},
   {id:623,question:"Atatürk'ün cenazesi Ankara'ya hangi yılda taşınmıştır?",options:["1938","1944","1953","1960"],answer:"1953",difficulty:"easy",points:10},
-  {id:624,question:"Anıtkabir hangi yılda açılmıştır?",options:["1944","1948","1953","1955"],answer:"1953",difficulty:"easy",points:10},
   {id:625,question:"Türkiye'de ilk genel nüfus sayımına göre (1927) Türkiye'nin nüfusu kaçtır?",options:["8 milyon","11 milyon","13 milyon","15 milyon"],answer:"13 milyon",difficulty:"medium",points:20},
   {id:626,question:"Türkiye'de nüfusun 50 milyona ulaştığı tahmini yıl hangisidir?",options:["1975","1980","1985","1990"],answer:"1985",difficulty:"medium",points:20},
   {id:627,question:"Türkiye'nin 2023 nüfusu yaklaşık kaçtır?",options:["75 milyon","82 milyon","85 milyon","90 milyon"],answer:"85 milyon",difficulty:"easy",points:10},
-  {id:628,question:"Türkiye'de köyden kente göçün en hızlandığı dönem hangisidir?",options:["1940'lar","1950'ler","1960-80 arası","1990'lar"],answer:"1960-80 arası",difficulty:"medium",points:20},
-  {id:629,question:"Türkiye'den Almanya'ya işçi göçünün başladığı yıl nedir?",options:["1956","1961","1964","1968"],answer:"1961",difficulty:"easy",points:10},
   {id:630,question:"Türkiye-Almanya işçi anlaşması (ikili işgücü anlaşması) hangi yılda imzalanmıştır?",options:["1959","1960","1961","1963"],answer:"1961",difficulty:"medium",points:20},
-  {id:631,question:"Türkiye'de 1971 sonrasında kurulan hükümetlerin ortak özelliği nedir?",options:["Uzun ömürlü","Koalisyon hükümetleri","Askeri destekli technocrat hükümetler","Tek partili"],answer:"Askeri destekli technocrat hükümetler",difficulty:"medium",points:20},
+  {id:631,question:"Türkiye'de 1971 sonrasında kurulan hükümetlerin ortak özelliği nedir?",options:["Uzun ömürlü","Koalisyon hükümetleri","Asker destekli, partiler üstü teknokrat hükümetler","Tek partili"],answer:"Asker destekli, partiler üstü teknokrat hükümetler",difficulty:"medium",points:20},
   {id:632,question:"Türkiye'de 1970'lerdeki milliyetçi hareketin simgesi olan 'Bozkurt' işaretinin anlamı nedir?",options:["Güç","Kurt başı işareti - Türk ülkücülüğün sembolü","Zafer","Direniş"],answer:"Kurt başı işareti - Türk ülkücülüğün sembolü",difficulty:"easy",points:10},
   {id:633,question:"Türkiye'de ASELSAN hangi yılda kurulmuştur?",options:["1968","1970","1975","1977"],answer:"1975",difficulty:"medium",points:20},
   {id:634,question:"Türkiye'de TÜBITAK hangi yılda kurulmuştur?",options:["1960","1963","1965","1968"],answer:"1963",difficulty:"medium",points:20},
-  {id:635,question:"Türkiye'de TAI (Türk Havacılık ve Uzay Sanayii) hangi yılda kurulmuştur?",options:["1973","1977","1981","1984"],answer:"1984",difficulty:"medium",points:20},
   {id:636,question:"Türkiye'nin 1970'lerde ekonomik darboğaza girmesine neden olan 1973-74 petrol krizinin etkisi nasıl oldu?",options:["Hızla atlatıldı","Cari açık artışı ve döviz krizi yarattı","Türkiye'yi etkilemedi","Ekonomik büyüme sağladı"],answer:"Cari açık artışı ve döviz krizi yarattı",difficulty:"medium",points:20},
   {id:637,question:"Türkiye'de 1980 öncesinde uygulamaya konulan 24 Ocak Kararlarını kim hazırladı?",options:["Bülent Ecevit","Süleyman Demirel","Turgut Özal","Nihat Erim"],answer:"Turgut Özal",difficulty:"easy",points:10},
-  {id:638,question:"Türkiye'de ÖSYS (Öğrenci Seçme ve Yerleştirme Sınavı) kaç yıldan beri uygulanmaktadır?",options:["1974'ten bu yana","1981'den bu yana","1987'den bu yana","1992'den bu yana"],answer:"1981'den bu yana",difficulty:"hard",points:30},
-  {id:639,question:"Türkiye'de 1990'larda Güneydoğu'da süregelen PKK çatışmasında kaç kişi hayatını kaybetmiştir?",options:["5.000","15.000","30.000'den fazla","50.000"],answer:"30.000'den fazla",difficulty:"medium",points:20},
-  {id:640,question:"Türkiye'nin INTERPOL üyelik yılı nedir?",options:["1949","1955","1958","1963"],answer:"1955",difficulty:"hard",points:30},
   {id:641,question:"Türkiye'de 1982 Anayasası referandumunda oy kullanma zorunlu muydu?",options:["Evet","Hayır","Yalnızca kentlerde","Yalnızca askeri kişiler için"],answer:"Evet",difficulty:"medium",points:20},
   {id:642,question:"1982 Anayasası referandumunda 'Evet' oyu yüzde kaç çıktı?",options:["%70","%82","%91","%95"],answer:"%91",difficulty:"hard",points:30},
   {id:643,question:"Türkiye'de Anayasa Mahkemesi hangi yılda kurulmuştur?",options:["1961","1962","1963","1965"],answer:"1962",difficulty:"medium",points:20},
   {id:644,question:"Türkiye'de Danıştay hangi yılda kurulmuştur?",options:["1868","1923","1940","1961"],answer:"1868",difficulty:"hard",points:30},
   {id:645,question:"Türkiye'de Sayıştay hangi yılda kurulmuştur?",options:["1862","1923","1945","1961"],answer:"1862",difficulty:"hard",points:30},
   {id:646,question:"Türkiye Cumhuriyeti'nin ilk başbakanı olan İsmet İnönü'nün kaç kez başbakanlık yaptığı?",options:["2","3","4","5"],answer:"3",difficulty:"medium",points:20},
-  {id:647,question:"Türkiye'de 'Millî Eğitim Şûrası' hangi yıllarda toplanmaktadır?",options:["Her yıl","Her iki yılda bir","Her 4-5 yılda bir","Her 10 yılda bir"],answer:"Her 4-5 yılda bir",difficulty:"hard",points:30},
   {id:648,question:"Türkiye'de zorunlu eğitim süresi en son kaç yıla çıkarılmıştır?",options:["8","10","12","14"],answer:"12",difficulty:"easy",points:10},
   {id:649,question:"Türkiye'de okul öncesi eğitimin yaygınlaşmasını hedefleyen politikalar özellikle hangi dönemde güçlendi?",options:["1980'ler","1990'lar","2000'ler","2010'lar"],answer:"2010'lar",difficulty:"medium",points:20},
-  {id:650,question:"Türkiye'nin ilk üniversitesi olarak kabul edilen İstanbul Üniversitesi hangi yılda kurulmuştur?",options:["1453","1900","1933","1946"],answer:"1933",difficulty:"medium",points:20},
+  {id:650,question:"Darülfünun'un kapatılmasıyla İstanbul Üniversitesi bu adla hangi yılda açılmıştır?",options:["1453","1900","1933","1946"],answer:"1933",difficulty:"medium",points:20},
   {id:651,question:"Türkiye'de ODTÜ (Orta Doğu Teknik Üniversitesi) hangi yılda kurulmuştur?",options:["1952","1956","1960","1963"],answer:"1956",difficulty:"medium",points:20},
   {id:652,question:"Türkiye'de Bilkent Üniversitesi hangi yılda kurularak ilk özel üniversite unvanı kazandı?",options:["1982","1984","1986","1988"],answer:"1984",difficulty:"medium",points:20},
   {id:653,question:"Türkiye'de üniversite sayısı 2023 itibarıyla yaklaşık kaçtır?",options:["100","150","200","210"],answer:"210",difficulty:"medium",points:20},
-  {id:654,question:"Türkiye'nin cumhuriyet döneminde kaleme alınan en kapsamlı tarih yorumu eseri hangisidir?",options:["Nutuk","Türk Tarihinin Ana Hatları","Türk Tarihi","Osmanlı Tarihi"],answer:"Türk Tarihinin Ana Hatları",difficulty:"hard",points:30},
-  {id:655,question:"Türkiye'de millî marş 'İstiklâl Marşı'nın şairi kimdir?",options:["Nazım Hikmet","Yahya Kemal","Tevfik Fikret","Mehmet Akif Ersoy"],answer:"Mehmet Akif Ersoy",difficulty:"easy",points:10},
   {id:656,question:"İstiklâl Marşı hangi yılda TBMM tarafından kabul edilmiştir?",options:["1920","1921","1923","1924"],answer:"1921",difficulty:"easy",points:10},
   {id:657,question:"Türkiye'de Kurtuluş Savaşı'nın kazanılmasında mali destek sağlayan Sovyetler Birliği ne zaman ve ne kadar yardım etti?",options:["1920 - 5 milyon altın ruble","1921 - 10 milyon altın ruble","1922 - 3 milyon ruble","1920 - 2 milyon altın ruble"],answer:"1921 - 10 milyon altın ruble",difficulty:"hard",points:30},
   {id:658,question:"Türkiye ile Sovyetler Birliği arasında imzalanan Kars Antlaşması hangi yılda yapılmıştır?",options:["1920","1921","1922","1923"],answer:"1921",difficulty:"medium",points:20},
   {id:659,question:"Kars Antlaşması'nın önemi nedir?",options:["İlk barış antlaşması","Türkiye'nin Kafkasya sınırlarını belirlemesi","NATO üyeliği","Sovyet yardımı"],answer:"Türkiye'nin Kafkasya sınırlarını belirlemesi",difficulty:"medium",points:20},
-  {id:660,question:"Türkiye'nin BM Güvenlik Konseyi'nde geçici üyelik yaptığı yıllar arasında hangisi yer almaz?",options:["1951-52","1961","2009-10","2015-16"],answer:"1961",difficulty:"hard",points:30},
-  {id:661,question:"Türkiye'de Doğu ve Güneydoğu Anadolu'ya yapılan yatırımları artırmayı hedefleyen 'Doğu Eylem Planı' hangi dönemde uygulandı?",options:["1990'lar","2000'ler","2010'lar","2020'ler"],answer:"2000'ler",difficulty:"medium",points:20},
+  {id:660,question:"Türkiye'nin BM Güvenlik Konseyi'nde geçici üyelik yaptığı yıllar arasında hangisi yer almaz?",options:["1951-52","1961","2009-10","2015-16"],answer:"2015-16",difficulty:"hard",points:30},
   {id:662,question:"Türkiye Cumhuriyeti'nde 'Vakıflar Kanunu' kapsamında mülkiyet hakkı azınlık vakıflarına iade süreci hangi yıl başladı?",options:["2000","2005","2008","2011"],answer:"2008",difficulty:"hard",points:30},
   {id:663,question:"Türkiye'de Rum Ortodoks Heybeliada Ruhban Okulu hangi yılda kapatılmıştır?",options:["1961","1971","1975","1980"],answer:"1971",difficulty:"medium",points:20},
-  {id:664,question:"Türkiye'de Diyanet İşleri Başkanlığı'nın bütçesi son yıllarda neden tartışma konusu olmaktadır?",options:["Giderek artan ve büyük bakanlıklara yaklaşan bütçesi","Azalan bütçesi","Yabancı din eğitimi","Laiklik ilkesiyle çelişen faaliyetler"],answer:"Giderek artan ve büyük bakanlıklara yaklaşan bütçesi",difficulty:"medium",points:20},
   {id:665,question:"Türkiye'de camii sayısı 2023 itibarıyla yaklaşık kaçtır?",options:["50.000","70.000","90.000","100.000"],answer:"90.000",difficulty:"hard",points:30},
-  {id:666,question:"Türkiye'de imam hatip okullarının ilk kez açıldığı yıl nedir?",options:["1924","1949","1951","1960"],answer:"1951",difficulty:"medium",points:20},
-  {id:667,question:"İmam hatip okulları hangi dönemde kapatılmış, hangi dönemde yeniden açılmıştır?",options:["1925'te kapatıldı - 1950'de açıldı","1925 kapatma - 1946 açılma","Hiç kapatılmadı","1980'de kapatıldı - 1983'te açıldı"],answer:"1925'te kapatıldı - 1950'de açıldı",difficulty:"medium",points:20},
+  {id:666,question:"1930'da kapanan imam hatip okulları hangi yılda yeniden açılmıştır?",options:["1924","1949","1951","1960"],answer:"1951",difficulty:"medium",points:20},
   {id:668,question:"Türkiye'de köy enstitülerini açan dönemin Milli Eğitim Bakanı kimdir?",options:["Hasan Âli Yücel","İsmail Hakkı Tonguç","Şükrü Saraçoğlu","Falih Rıfkı Atay"],answer:"Hasan Âli Yücel",difficulty:"medium",points:20},
-  {id:669,question:"Türkiye'de ilk konservatuar hangi yılda kurulmuştur?",options:["1926","1930","1936","1940"],answer:"1936",difficulty:"hard",points:30},
+  {id:669,question:"Ankara Devlet Konservatuvarı hangi yılda kurulmuştur?",options:["1926","1930","1936","1940"],answer:"1936",difficulty:"hard",points:30},
   {id:670,question:"Türkiye'de Devlet Tiyatroları hangi yılda kurulmuştur?",options:["1930","1936","1940","1949"],answer:"1949",difficulty:"hard",points:30},
   {id:671,question:"Türkiye'de ilk sinema salonu hangi yılda açılmıştır?",options:["1896","1908","1914","1920"],answer:"1908",difficulty:"hard",points:30},
   {id:672,question:"Türkiye'de Yeşilçam sinemasının altın çağı hangi dönemde yaşandı?",options:["1940'lar","1950-70'ler","1980'ler","1990'lar"],answer:"1950-70'ler",difficulty:"easy",points:10},
@@ -2769,30 +2173,20 @@ const cumhuriyetTarihi1 = [
   {id:674,question:"Türkiye Cumhuriyeti'nde Nobel ödülü alan ilk edebiyatçı kimdir?",options:["Yaşar Kemal","Orhan Pamuk","Aziz Nesin","Nazım Hikmet"],answer:"Orhan Pamuk",difficulty:"easy",points:10},
   {id:675,question:"Orhan Pamuk Nobel Edebiyat Ödülü'nü hangi yılda aldı?",options:["2004","2006","2008","2010"],answer:"2006",difficulty:"easy",points:10},
   {id:676,question:"Türkiye'de Nazım Hikmet hangi gerekçeyle uzun yıllar hapis yatmış ve sonunda yurt dışına çıkmıştır?",options:["Anarşizm","Komünist faaliyetleri","Dini suç","Casusluk"],answer:"Komünist faaliyetleri",difficulty:"easy",points:10},
-  {id:677,question:"Türkiye Cumhuriyeti'nde kadınların çarşaf veya peçe giymesini kısıtlayan yasa hangi yılda çıkarılmıştır?",options:["1923","1925","1934","1938"],answer:"1925",difficulty:"medium",points:20},
   {id:678,question:"Türkiye'de başörtüsü yasağı üniversitelerde hangi dönemde en katı biçimde uygulandı?",options:["1970'ler","1980'ler","1990'lar-2000'ler","2010'lar"],answer:"1990'lar-2000'ler",difficulty:"easy",points:10},
-  {id:679,question:"Türkiye'de üniversitelerde başörtüsü yasağı fiilen hangi yılda sona erdi?",options:["2008","2010","2012","2013"],answer:"2013",difficulty:"medium",points:20},
+  {id:679,question:"Türkiye'de üniversitelerde başörtüsü yasağı fiilen hangi yılda sona erdi?",options:["2008","2010","2012","2013"],answer:"2010",difficulty:"medium",points:20},
   {id:680,question:"Türkiye'de devlet memurluğunda başörtüsü hangi yılda serbest bırakıldı?",options:["2010","2011","2012","2013"],answer:"2013",difficulty:"medium",points:20},
-  {id:681,question:"Türkiye'de ilk kez ordu mensubu kadın subaylar hangi yılda göreve başladı?",options:["1990","1995","2001","2005"],answer:"2001",difficulty:"hard",points:30},
-  {id:682,question:"Türkiye'nin ilk kadın general rütbesine yükselen subayı hangi dalda görev yapmaktadır?",options:["Hava Kuvvetleri","Kara Kuvvetleri","Deniz Kuvvetleri","Jandarma"],answer:"Hava Kuvvetleri",difficulty:"hard",points:30},
+  {id:682,question:"Türkiye'nin ilk kadın generali olan Özlem Yılmaz hangi kuvvette görev yapmaktadır?",options:["Hava Kuvvetleri","Kara Kuvvetleri","Deniz Kuvvetleri","Jandarma"],answer:"Jandarma",difficulty:"hard",points:30},
   {id:683,question:"Türkiye'de askeri vesayetin sivil siyaset üzerindeki etkisinin simgesi olarak bilinen kurum hangisidir?",options:["TBMM","MGK","Cumhurbaşkanlığı","Anayasa Mahkemesi"],answer:"MGK",difficulty:"easy",points:10},
-  {id:684,question:"Türkiye'de MGK kararlarının 'bağlayıcı' olmaktan çıkarılarak 'tavsiye' niteliğine dönüştürüldüğü reform hangi yılda gerçekleşti?",options:["1999","2001","2003","2005"],answer:"2003",difficulty:"hard",points:30},
-  {id:685,question:"Türkiye'de İstanbul'un Avrupa yakasında en büyük mahalleyi oluşturan bölge hangisidir?",options:["Kadıköy","Bağcılar","Beşiktaş","Bakırköy"],answer:"Bağcılar",difficulty:"hard",points:30},
-  {id:686,question:"Türkiye'de 2013 İstanbul Büyükşehir sınırları genişletilerek kaç ilçe dahil edildi?",options:["25","39","48","52"],answer:"39",difficulty:"hard",points:30},
-  {id:687,question:"Türkiye'nin en kalabalık şehri İstanbul'un nüfusu 2023 itibarıyla yaklaşık kaçtır?",options:["12 milyon","15 milyon","16 milyon","18 milyon"],answer:"16 milyon",difficulty:"easy",points:10},
-  {id:688,question:"Türkiye'de cumhuriyet döneminde özel mülkiyet tescil sistemi hangi yılda modernleştirilmiştir?",options:["1925","1926","1928","1934"],answer:"1926",difficulty:"hard",points:30},
-  {id:689,question:"Türkiye'de Vakıflar Genel Müdürlüğü hangi yılda kurulmuştur?",options:["1923","1924","1935","1940"],answer:"1935",difficulty:"hard",points:30},
+  {id:687,question:"Türkiye'nin en kalabalık şehri İstanbul'un nüfusu 2023 itibarıyla yaklaşık kaçtır?",options:["12 milyon","10 milyon","16 milyon","18 milyon"],answer:"16 milyon",difficulty:"easy",points:10},
+  {id:689,question:"Türkiye'de Vakıflar Genel Müdürlüğü hangi yılda kurulmuştur?",options:["1923","1924","1935","1940"],answer:"1924",difficulty:"hard",points:30},
   {id:690,question:"Türkiye'de ilk Beş Yıllık Kalkınma Planı hangi dönem ve hangi kurum tarafından hazırlandı?",options:["Atatürk dönemi - Ekonomi Bakanlığı","1961 sonrası - DPT","1950 - DP hükümeti","1972 - Planlama Dairesi"],answer:"1961 sonrası - DPT",difficulty:"medium",points:20},
-  {id:691,question:"Türkiye'de Anayasa Mahkemesi'nin bir partiyi kapatabileceği kural hangi eşiğe dayanmaktadır?",options:["Salt çoğunluk","3/5 oranı (nitelikli çoğunluk)","Oybirliği","2/3 çoğunluk"],answer:"3/5 oranı (nitelikli çoğunluk)",difficulty:"hard",points:30},
-  {id:692,question:"Türkiye'de koalisyon dönemlerinde en çok partinin bir arada yönettiği hükümet hangi yılda kurulmuştur?",options:["1974","1977","1991","1995"],answer:"1991",difficulty:"hard",points:30},
-  {id:693,question:"Türkiye'de 1990'larda DYP-SHP/CHP koalisyon hükümetinin başbakanı kimdir?",options:["Mesut Yılmaz","Süleyman Demirel","Tansu Çiller","Bülent Ecevit"],answer:"Tansu Çiller",difficulty:"medium",points:20},
-  {id:694,question:"Türkiye'nin AB üyelik müzakerelerinin fiilen dondurulduğu yıl nedir?",options:["2010","2012","2016","2018"],answer:"2016",difficulty:"medium",points:20},
+  {id:691,question:"Anayasa Mahkemesi'nin bir siyasi partiyi kapatabilmesi için toplantıya katılan üyelerin hangi oranda oyu gerekir?",options:["Salt çoğunluk","3/5 oranı (nitelikli çoğunluk)","Oybirliği","2/3 çoğunluk"],answer:"2/3 çoğunluk",difficulty:"hard",points:30},
+  {id:693,question:"Türkiye'de 1990'larda DYP-SHP/CHP koalisyon hükümetinin başbakanı kimdir?",options:["Mesut Yılmaz","Necmettin Erbakan","Tansu Çiller","Bülent Ecevit"],answer:"Tansu Çiller",difficulty:"medium",points:20},
   {id:695,question:"Türkiye ile Yunanistan arasındaki son önemli gerginlik konularından biri olan 'Doğu Akdeniz'deki deniz yetki alanları' meselesi hangi yıllarda en fazla tırmandı?",options:["2009-2010","2014-2016","2019-2020","2021-2022"],answer:"2019-2020",difficulty:"medium",points:20},
-  {id:696,question:"Türkiye cumhuriyet tarihinde en uzun süre görev yapan başbakan kimdir?",options:["İsmet İnönü","Adnan Menderes","Süleyman Demirel","Recep Tayyip Erdoğan"],answer:"Recep Tayyip Erdoğan",difficulty:"easy",points:10},
-  {id:697,question:"Cumhuriyet döneminde Türkiye'nin toplam nüfus artışı nasıl bir seyir izlemiştir?",options:["13 milyondan 85 milyona (x6,5 artış)","8 milyondan 85 milyona","13 milyondan 70 milyona","5 milyondan 85 milyona"],answer:"13 milyondan 85 milyona (x6,5 artış)",difficulty:"medium",points:20},
+  {id:696,question:"Türkiye Cumhuriyeti tarihinde toplamda en uzun süre başbakanlık yapan kişi kimdir?",options:["İsmet İnönü","Adnan Menderes","Süleyman Demirel","Recep Tayyip Erdoğan"],answer:"İsmet İnönü",difficulty:"easy",points:10},
   {id:698,question:"Türkiye'de kentsel nüfusun ilk kez kırsal nüfusu geçtiği yıl nedir?",options:["1975","1980","1985","1990"],answer:"1985",difficulty:"medium",points:20},
-  {id:699,question:"Türkiye Cumhuriyeti'nin kuruluşundan bu yana kaç cumhurbaşkanı görev yapmıştır (2024 itibarıyla)?",options:["10","11","12","13"],answer:"13",difficulty:"medium",points:20},
-  {id:700,question:"Türkiye'nin 100. kuruluş yılında başlatılan 'Türkiye Yüzyılı' vizyonunun temel hedefleri arasında hangisi öne çıkar?",options:["Yalnızca ekonomik kalkınma","Savunma sanayii, teknoloji ve küresel etki artışı","Sadece nüfus artışı","Yalnızca turizm"],answer:"Savunma sanayii, teknoloji ve küresel etki artışı",difficulty:"medium",points:20}
+  {id:699,question:"Türkiye Cumhuriyeti'nin kuruluşundan bu yana kaç cumhurbaşkanı görev yapmıştır (2024 itibarıyla)?",options:["10","11","12","13"],answer:"12",difficulty:"medium",points:20},
 ];
 
 export default cumhuriyetTarihi1;
