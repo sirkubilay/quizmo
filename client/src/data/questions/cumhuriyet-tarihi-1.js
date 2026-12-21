@@ -1448,14 +1448,6 @@ const cumhuriyetTarihi1 = [
     points: 10
   },
   {
-    id: 202,
-    question: "Türkiye'nin İtalya'nın Doğu ve Akdeniz'deki yayılmacı politikasına karşı, Doğu sınırlarını güvence altına almak amacıyla 1937'de imzaladığı pakt hangisidir?",
-    options: ["Sadabat Paktı", "Balkan Antantı", "Kellogg-Briand Paktı", "Kuzey Atlantik Paktı"],
-    answer: "Sadabat Paktı",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 203,
     question: "Atatürk'ün teşvikiyle yazılan, Türk opera tarihinin ilk yerli operası olma özelliğini taşıyan ve 1934'te Ankara'da sahnelenen ünlü eser hangisidir?",
     options: ["Özsoy Operası", "Taş Bebek", "Lüküs Hayat", "Arşın Mal Alan"],
@@ -2088,7 +2080,6 @@ const cumhuriyetTarihi1 = [
   {id:564,question:"Türkiye'nin savunma sanayiindeki yerlilik oranı 2023 itibarıyla yaklaşık kaçtır?",options:["%40","%60","%75","%80"],answer:"%80",difficulty:"medium",points:20},
   {id:565,question:"Türkiye'de Cumhuriyet tarihi boyunca en uzun süre görev yapan cumhurbaşkanı kimdir?",options:["İnönü","Atatürk","Erdoğan","Demirel"],answer:"Atatürk",difficulty:"medium",points:20},
   {id:566,question:"İsmet İnönü cumhurbaşkanlığını kaç yıl sürdürmüştür?",options:["9","11","12","14"],answer:"12",difficulty:"medium",points:20},
-  {id:567,question:"Türkiye Cumhuriyeti'nin 3. cumhurbaşkanı kimdir?",options:["Celal Bayar","İsmet İnönü","Cemal Gürsel","Cevdet Sunay"],answer:"Celal Bayar",difficulty:"easy",points:10},
   {id:568,question:"Türkiye Cumhuriyeti'nin 4. cumhurbaşkanı kimdir?",options:["Cevdet Sunay","Fahri Korutürk","Cemal Gürsel","Kenan Evren"],answer:"Cemal Gürsel",difficulty:"medium",points:20},
   {id:569,question:"Kenan Evren'in ardından 1989'da cumhurbaşkanı seçilen isim kimdir?",options:["Turgut Özal","Süleyman Demirel","Abdullah Gül","Ahmet Necdet Sezer"],answer:"Turgut Özal",difficulty:"medium",points:20},
   {id:570,question:"Ahmet Necdet Sezer cumhurbaşkanlığına hangi yılda seçilmiştir?",options:["1998","2000","2002","2004"],answer:"2000",difficulty:"medium",points:20},
@@ -2164,7 +2155,6 @@ const cumhuriyetTarihi1 = [
   {id:663,question:"Türkiye'de Rum Ortodoks Heybeliada Ruhban Okulu hangi yılda kapatılmıştır?",options:["1961","1971","1975","1980"],answer:"1971",difficulty:"medium",points:20},
   {id:665,question:"Türkiye'de camii sayısı 2023 itibarıyla yaklaşık kaçtır?",options:["50.000","70.000","90.000","100.000"],answer:"90.000",difficulty:"hard",points:30},
   {id:666,question:"1930'da kapanan imam hatip okulları hangi yılda yeniden açılmıştır?",options:["1924","1949","1951","1960"],answer:"1951",difficulty:"medium",points:20},
-  {id:668,question:"Türkiye'de köy enstitülerini açan dönemin Milli Eğitim Bakanı kimdir?",options:["Hasan Âli Yücel","İsmail Hakkı Tonguç","Şükrü Saraçoğlu","Falih Rıfkı Atay"],answer:"Hasan Âli Yücel",difficulty:"medium",points:20},
   {id:669,question:"Ankara Devlet Konservatuvarı hangi yılda kurulmuştur?",options:["1926","1930","1936","1940"],answer:"1936",difficulty:"hard",points:30},
   {id:670,question:"Türkiye'de Devlet Tiyatroları hangi yılda kurulmuştur?",options:["1930","1936","1940","1949"],answer:"1949",difficulty:"hard",points:30},
   {id:671,question:"Türkiye'de ilk sinema salonu hangi yılda açılmıştır?",options:["1896","1908","1914","1920"],answer:"1908",difficulty:"hard",points:30},

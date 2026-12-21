@@ -1524,6 +1524,22 @@ const mimariYapilar1 = [
   { id: 496, question: "İstanbul Boğazı'nın iki yakasını bağlayan Yavuz Sultan Selim Köprüsü (3. Köprü) hangi yıl açılmıştır?", options: ["2010", "2013", "2016", "2019"], answer: "2016", difficulty: "hard", points: 30 },
   { id: 498, question: "Mies van der Rohe'nin Farnsworth Evi neden mimarlık tarihinin simgesel yapılarından biridir?", options: ["İlk prefabrik çelik ev", "Çelik ve camın neredeyse saf bir geometrik birlikteliği; 'evrensel mekan' ilkesinin mükemmel ifadesi", "İlk enerji verimli konut", "Art Deco döneminin doruk noktası"], answer: "Çelik ve camın neredeyse saf bir geometrik birlikteliği; 'evrensel mekan' ilkesinin mükemmel ifadesi", difficulty: "hard", points: 30 },
   { id: 499, question: "Türkiye'deki Pamukkale'nin (Hierapolis) önemi hem doğal hem mimari açıdan nedir?", options: ["Sadece doğal kalsit travertenleri", "Antik Hierapolis kenti kalıntıları (tiyatro, nekropol, apoditerium) ve UNESCO listesindeki kalsit teras havuzları; antik sağlık ve dini kompleksi", "Selçuklu döneminin en büyük kaplıca yerleşimi", "Osmanlı döneminin dini merkezi"], answer: "Antik Hierapolis kenti kalıntıları (tiyatro, nekropol, apoditerium) ve UNESCO listesindeki kalsit teras havuzları; antik sağlık ve dini kompleksi", difficulty: "hard", points: 30 },
+  {
+    id: 216,
+    question: "ABD'nin New York eyaletinde bulunan ve 1886 yılında Fransa'nın hediyesi olarak açılan, özgürlüğü simgeleyen dev heykel hangisidir?",
+    options: ["Özgürlük Heykeli", "Lincoln Anıtı", "Washington Anıtı", "Mt. Rushmore"],
+    answer: "Özgürlük Heykeli",
+    difficulty: "easy",
+    points: 10
+  },
+  {
+    id: 241,
+    question: "Venedik'te bulunan, Bizans ve Venedik mimarisini harmanlayan, altın mozaikleriyle ünlü katedral hangisidir?",
+    options: ["Aziz Markos Bazilikası", "Aziz Pietro Katedrali", "Santa Maria della Salute", "Frari Kilisesi"],
+    answer: "Aziz Markos Bazilikası",
+    difficulty: "medium",
+    points: 20
+  },
 ];
 
 export default mimariYapilar1;

@@ -1945,6 +1945,14 @@ const ekonomiVeFinans1 = [
   { id: 498, question: "Doğal tekel (natural monopoly) için en uygun düzenleme neden zorlu?", options: ["Marjinal maliyet fiyatlaması zararla çalışmayı gerektirir; ortalama maliyet fiyatlaması etkinliği zedeler", "Tekel serbest bırakılmalı", "Rekabet yarışması yeterli", "Kamulaştırma tek çözüm"], answer: "Marjinal maliyet fiyatlaması zararla çalışmayı gerektirir; ortalama maliyet fiyatlaması etkinliği zedeler", difficulty: "hard", points: 30 },
   { id: 499, question: "Borç tuzağı diplomasisi (debt-trap diplomacy) kavramı hangi bağlamda kullanılmaktadır?", options: ["Çin'in altyapı kredilerinin stratejik varlıkların kontrolüne yol açıp açmadığına dair tartışma","IMF'nin programları","Dünya Bankası kredileri","Avrupa Birliği fonları"], answer: "Çin'in altyapı kredilerinin stratejik varlıkların kontrolüne yol açıp açmadığına dair tartışma", difficulty: "hard", points: 30 },
   { id: 500, question: "Ekonomi tarihinde en kapsamlı çalışmalardan 'Why Nations Fail' kitabının temel argümanı nedir?", options: ["Acemoglu ve Robinson'a göre müreffeh ülkelerin kapsayıcı siyasi ve ekonomik kurumları; sömürücü kurumlar sefalet üretir", "Coğrafya tek belirleyicidir", "Kültür en önemli faktördür", "Serbest piyasa her zaman zenginlik getirir"], answer: "Acemoglu ve Robinson'a göre müreffeh ülkelerin kapsayıcı siyasi ve ekonomik kurumları; sömürücü kurumlar sefalet üretir", difficulty: "hard", points: 30 },
+  {
+    id: 159,
+    question: "Ekonomide, fiyatlardaki yapay artışlar veya spekülatif balonlar sırasında, insanların rasyonel analizleri bir kenara bırakıp sürü psikolojisiyle piyasayı aşırı şişirmesini ifade eden, Alan Greenspan'in ünlü terimi hangisidir?",
+    options: ["Irrasyonel Coşku", "Siyah Kuğu", "Büyük Aptal Riski", "Ayı Tuzağı"],
+    answer: "Irrasyonel Coşku",
+    difficulty: "hard",
+    points: 30
+  },
 ];
 
 export default ekonomiVeFinans1;

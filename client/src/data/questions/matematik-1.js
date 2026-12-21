@@ -79,7 +79,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-7",
-    "question": "Bir açısının ölçüsü tam olarak 90 derece olan açılara ne ad verilir?",
+    "question": "Ölçüsü tam olarak 90 derece olan açılara ne ad verilir?",
     "options": [
       "Dik Açı",
       "Dar Açı",
@@ -183,7 +183,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-15",
-    "question": "Fibonacci dizisinde ardışık iki terimin birbirine oranlanmasıyla yaklaşilan ve doğada sıkça görülen estetik oran hangisidir?",
+    "question": "Fibonacci dizisinde ardışık iki terimin oranının yaklaştığı ünlü oran hangisidir?",
     "options": [
       "Altın Oran",
       "Pi Sayısı",
@@ -507,19 +507,6 @@ const matematik1 = [
     "points": 30
   },
   {
-    "id": "matematik-40",
-    "question": "Herhangi bir sayının sıfırıncı kuvveti her zaman kaça eşittir?",
-    "options": [
-      "1",
-      "0",
-      "Sayının kendisine",
-      "Sonsuza"
-    ],
-    "answer": "1",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "matematik-41",
     "question": "Bir açının ölçüsünü radyan cinsinden bulurken, 180 derecelik açı kaç radyana denk gelir?",
     "options": [
@@ -676,19 +663,6 @@ const matematik1 = [
     "points": 20
   },
   {
-    "id": "matematik-53",
-    "question": "Bir f(x) fonksiyonunun grafiğine çizilen teğetin x ekseniyle yaptığı pozitif yönlü açının tanjantı, o fonksiyonun o noktadaki hangi değerine eşittir?",
-    "options": [
-      "Türevi",
-      "İntegali",
-      "Limiti",
-      "Asemptotu"
-    ],
-    "answer": "Türevi",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "matematik-54",
     "question": "Tüm kenar uzunlukları birbirine eşit ve iç açılarının her biri 60 derece olan üçgen türüne ne ad verilir?",
     "options": [
@@ -773,7 +747,7 @@ const matematik1 = [
       "Gerçek Sayılar",
       "Karmaşık Sayılar",
       "Sanal Sayılar",
-      "Rasyonel Sayılar"
+      "Kuaterniyonlar"
     ],
     "answer": "Gerçek Sayılar",
     "difficulty": "easy",
@@ -1301,7 +1275,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-101",
-    "question": "Bir sayının kendisiyle iki kez çarpılması (yani küpünün alınması) üslü olarak nasıl gösterilir?",
+    "question": "Bir x sayısının küpü üslü olarak nasıl gösterilir?",
     "options": [
       "x³",
       "x²",
@@ -1376,19 +1350,6 @@ const matematik1 = [
     "answer": "Standart Sapma",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "matematik-107",
-    "question": "Noktalar kümesi olan dizek veya analitik düzlemde, koordinatları olan kesişim noktasına ne ad verilir?",
-    "options": [
-      "Orijin",
-      "Apsis",
-      "Ordinat",
-      "Kadrant"
-    ],
-    "answer": "Orijin",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "matematik-108",
@@ -1548,7 +1509,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-120",
-    "question": "Bir sayının sıfıra bölümü hariç, sıfırın herhangi bir sayıya bölümü kaça eşittir?",
+    "question": "Sıfırın, sıfırdan farklı herhangi bir sayıya bölümü kaça eşittir?",
     "options": [
       "0",
       "1",
@@ -1664,19 +1625,6 @@ const matematik1 = [
     "points": 20
   },
   {
-    "id": "matematik-129",
-    "question": "Kalkülüste, bir f(x) fonksiyonunun türevinin geometrik karşılığı aşağıdakilerden hangisidir?",
-    "options": [
-      "O noktadaki teğetinin eğimi",
-      "Altında kalan alan",
-      "Eksenleri kestiği yer",
-      "Büküm noktası"
-    ],
-    "answer": "O noktadaki teğetinin eğimi",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "matematik-130",
     "question": "Payı paydasından küçük olan rasyonel kesirlere ne ad verilir?",
     "options": [
@@ -1686,19 +1634,6 @@ const matematik1 = [
       "Ondalık Kesir"
     ],
     "answer": "Basit Kesir",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "matematik-131",
-    "question": "Geometride iç açılarının toplamı 360 derece olan en küçük kenarlı çokgen ailesi hangisidir?",
-    "options": [
-      "Dörtgen",
-      "Üçgen",
-      "Beşgen",
-      "Altıgen"
-    ],
-    "answer": "Dörtgen",
     "difficulty": "easy",
     "points": 10
   },
@@ -1768,19 +1703,6 @@ const matematik1 = [
     "points": 30
   },
   {
-    "id": "matematik-137",
-    "question": "Geometride bir dik açının ölçüsü kaç derecedir?",
-    "options": [
-      "90°",
-      "180°",
-      "45°",
-      "60°"
-    ],
-    "answer": "90°",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "matematik-138",
     "question": "Bir paranın arka arkaya 3 kez atılması deneyinde örnek uzayın eleman sayısı kaçtır?",
     "options": [
@@ -1792,19 +1714,6 @@ const matematik1 = [
     "answer": "8",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "matematik-139",
-    "question": "Kalkülüste, belirsiz formda olan bir limit işleminde 0/0 belirsizliğini çözmek için pay ve paydanın ayrı ayrı türevinin alınması esasına dayanan kural hangisidir?",
-    "options": [
-      "L'Hôpital Kuralı",
-      "Cramer Kuralı",
-      "Taylor Teoremi",
-      "Sandviç Teoremi"
-    ],
-    "answer": "L'Hôpital Kuralı",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "matematik-140",
@@ -1898,19 +1807,6 @@ const matematik1 = [
     "points": 30
   },
   {
-    "id": "matematik-147",
-    "question": "Negatif olmayan tam sayılar kümesine sıfır dahil edildiğinde bu kümenin genel adı ne olur?",
-    "options": [
-      "Doğal Sayılar",
-      "Sayma Sayıları",
-      "Rasyonel Sayılar",
-      "Asal Sayılar"
-    ],
-    "answer": "Doğal Sayılar",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "matematik-148",
     "question": "Bir veri grubundaki en büyük değer ile en küçük değer arasındaki farka ne ad verilir?",
     "options": [
@@ -1989,19 +1885,6 @@ const matematik1 = [
     "points": 30
   },
   {
-    "id": "matematik-154",
-    "question": "Ölçüsü tam olarak 180 derece olan açılara geometride ne ad verilir?",
-    "options": [
-      "Doğru Açı",
-      "Dik Açı",
-      "Dar Açı",
-      "Tam Açı"
-    ],
-    "answer": "Doğru Açı",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "matematik-155",
     "question": "Trigonometride cot(x) ifadesi aşağıdakilerden hangisine her zaman eşittir?",
     "options": [
@@ -2026,19 +1909,6 @@ const matematik1 = [
     "answer": "Verilerin ortalamadan ne kadar yayıldığını",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "matematik-157",
-    "question": "Kartezyen koordinat sisteminde yatay eksene verilen özel isim nedir?",
-    "options": [
-      "Apsis Ekseni",
-      "Ordinat Ekseni",
-      "Orijin",
-      "Kadrant Ekseni"
-    ],
-    "answer": "Apsis Ekseni",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "matematik-158",
@@ -2106,19 +1976,6 @@ const matematik1 = [
     "points": 20
   },
   {
-    "id": "matematik-163",
-    "question": "Permütasyon işlemi elemanların diziliş sırasını önemserken, sıra gözetmeksizin sadece gruplamayı esas alan matematiksel kavrama ne denir?",
-    "options": [
-      "Kombinasyon",
-      "Binom",
-      "Faktöriyel",
-      "Olasılık"
-    ],
-    "answer": "Kombinasyon",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "matematik-164",
     "question": "Karşılıklı iki kenarı birbirine paralel olan, diğer iki kenarı ise paralel olmayan dörtgen türüne ne ad verilir?",
     "options": [
@@ -2130,19 +1987,6 @@ const matematik1 = [
     "answer": "Yamuk",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "matematik-165",
-    "question": "Rasyonel sayılarda payın sıfır, paydanın sıfırdan farklı olduğu bir kesrin değeri kaça eşittir?",
-    "options": [
-      "0",
-      "1",
-      "Tanımsız",
-      "Belirsiz"
-    ],
-    "answer": "0",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "matematik-166",
@@ -2158,19 +2002,6 @@ const matematik1 = [
     "points": 30
   },
   {
-    "id": "matematik-167",
-    "question": "Bir üçgende bir köşeden karşı kenara indirilen ve o kenarı iki eş parçaya bölen doğru parçasına ne denir?",
-    "options": [
-      "Kenarortay",
-      "Açıortay",
-      "Yükseklik",
-      "Köşegen"
-    ],
-    "answer": "Kenarortay",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "matematik-168",
     "question": "Doğal logaritma fonksiyonu olan ln(e) ifadesinin matematiksel değeri kaça eşittir?",
     "options": [
@@ -2182,19 +2013,6 @@ const matematik1 = [
     "answer": "1",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "matematik-169",
-    "question": "Kalkülüste, sabit bir k sayısının (f(x) = k) türevi her zaman aşağıdakilerden hangisine eşittir?",
-    "options": [
-      "0",
-      "1",
-      "k",
-      "x"
-    ],
-    "answer": "0",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "matematik-170",
@@ -2288,162 +2106,6 @@ const matematik1 = [
     "points": 30
   },
   {
-    "id": "matematik-177",
-    "question": "Bir dik üçgende dik kenarlardan birinin uzunluğunu karşı açının sinüsüne oranlamak yerine, dik kenarların kareleri toplamını hipotenüsün karesine eşitleyen ünlü teorem hangisidir?",
-    "options": [
-      "Pisagor Teoremi",
-      "Öklid Teoremi",
-      "Thales Teoremi",
-      "Fermat Teoremi"
-    ],
-    "answer": "Pisagor Teoremi",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "matematik-179",
-    "question": "Bir limit işleminde pay ve paydanın limitleri alındığında 0/0 belirsizliği oluşuyorsa, türev yardımıyla bu belirsizliği çözen kural hangisidir?",
-    "options": [
-      "L'Hôpital Kuralı",
-      "Cramer Kuralı",
-      "Sandviç Teoremi",
-      "Taylor Kuralı"
-    ],
-    "answer": "L'Hôpital Kuralı",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "matematik-180",
-    "question": "Herhangi bir x sayısının 1. kuvveti aşağıdakilerden hangisine eşittir?",
-    "options": [
-      "Sayının kendisine",
-      "1'e",
-      "0'a",
-      "Sayının karesine"
-    ],
-    "answer": "Sayının kendisine",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "matematik-181",
-    "question": "Geometride komşu açılardan ölçüleri toplamı 90 derece olan iki açıya ne ad verilir?",
-    "options": [
-      "Tümler Açılar",
-      "Bütünler Açılar",
-      "Ters Açılar",
-      "Dış Açılar"
-    ],
-    "answer": "Tümler Açılar",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "matematik-182",
-    "question": "Bir madeni para ardı ardına 3 kez havaya atıldığında, toplam kaç farklı olası durum oluşur?",
-    "options": [
-      "8",
-      "6",
-      "4",
-      "16"
-    ],
-    "answer": "8",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "matematik-183",
-    "question": "Grafiği orijine göre simetrik olan ve f(-x) = -f(x) şartını sağlayan fonksiyon türüne ne ad verilir?",
-    "options": [
-      "Tek Fonksiyon",
-      "Çift Fonksiyon",
-      "Periyodik Fonksiyon",
-      "Doğrusal Fonksiyon"
-    ],
-    "answer": "Tek Fonksiyon",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "matematik-184",
-    "question": "Geometride komşu açılardan ölçüleri toplamı 180 derece olan iki açıya ne ad verilir?",
-    "options": [
-      "Bütünler Açılar",
-      "Tümler Açılar",
-      "İç Ters Açılar",
-      "Yöndeş Açılar"
-    ],
-    "answer": "Bütünler Açılar",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "matematik-185",
-    "question": "Kartezyen koordinat sisteminde dikey eksene verilen özel isim nedir?",
-    "options": [
-      "Ordinat Ekseni",
-      "Apsis Ekseni",
-      "Orijin",
-      "Kadrant Ekseni"
-    ],
-    "answer": "Ordinat Ekseni",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "matematik-186",
-    "question": "Bir fonksiyonun grafiğinde çukurluk yönünün değiştiği o kritik büküm noktasına ne ad verilir?",
-    "options": [
-      "Dönüm Noktası",
-      "Maksimum Noktası",
-      "Minimum Noktası",
-      "Kutup Noktası"
-    ],
-    "answer": "Dönüm Noktası",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "matematik-188",
-    "question": "Logaritma fonksiyonu, matematiksel olarak aşağıdaki fonksiyon türlerinden hangisinin tersidir?",
-    "options": [
-      "Üstel Fonksiyon",
-      "Polinom Fonksiyon",
-      "Trigonometrik Fonksiyon",
-      "Doğrusal Fonksiyon"
-    ],
-    "answer": "Üstel Fonksiyon",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "matematik-189",
-    "question": "Matematiksel mantıkta, 'p ve q' önermesinin doğruluk değerinin 1 çıkabilmesi için hangi durum zorunludur?",
-    "options": [
-      "Hem p hem de q önermesinin 1 olması",
-      "Sadece p önermesinin 1 olması",
-      "p veya q'dan birinin 1 olması",
-      "İkisinin de 0 olması"
-    ],
-    "answer": "Hem p hem de q önermesinin 1 olması",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "matematik-190",
-    "question": "Kenar uzunlukları 3, 4 ve 5 birim olan bir üçgenin açısına göre türü aşağıdakilerden hangisidir?",
-    "options": [
-      "Dik Üçgen",
-      "Eşkenar Üçgen",
-      "Geniş Açılı Üçgen",
-      "Dar Açılı Üçgen"
-    ],
-    "answer": "Dik Üçgen",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "matematik-191",
     "question": "Matematikte '0' sayısı ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
     "options": [
@@ -2455,32 +2117,6 @@ const matematik1 = [
     "answer": "Toplama işleminin etkisiz elemanıdır",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "matematik-194",
-    "question": "Bir üçgenin bir köşesinden karşı iç açıyı iki eşit parçaya bölecek şekilde çizilen doğru parçasına ne ad verilir?",
-    "options": [
-      "Açıortay",
-      "Kenarortay",
-      "Yükseklik",
-      "Köşegen"
-    ],
-    "answer": "Açıortay",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "matematik-195",
-    "question": "Bir matrisin asıl köşegeni üzerindeki elemanlarının toplamına matrisler cebirinde ne ad verilir?",
-    "options": [
-      "Matrisin İzi",
-      "Determinant",
-      "Rank",
-      "Matrisin Normu"
-    ],
-    "answer": "Matrisin İzi",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "matematik-196",
@@ -2505,32 +2141,6 @@ const matematik1 = [
       "√3"
     ],
     "answer": "1",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "matematik-198",
-    "question": "Matematiksel mantıkta, 'p veya q' önermesinin doğruluk değerinin 0 çıkabilmesi için hangi koşul gereklidir?",
-    "options": [
-      "Hem p hem de q önermesinin 0 olması",
-      "Sadece birinin 0 olması",
-      "p önermesinin 1 olması",
-      "İkisinin de 1 olması"
-    ],
-    "answer": "Hem p hem de q önermesinin 0 olması",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "matematik-199",
-    "question": "Kenar uzunlukları birbirine eşit olan ancak iç açıları 90 derece olmayan paralelkenar türevi dörtgene ne ad verilir?",
-    "options": [
-      "Eşkenar Dörtgen",
-      "Kare",
-      "Dikdörtgen",
-      "Yamuk"
-    ],
-    "answer": "Eşkenar Dörtgen",
     "difficulty": "medium",
     "points": 20
   },
@@ -2565,7 +2175,7 @@ const matematik1 = [
     "question": "Kalkülüste, bir f(x) fonksiyonunun türevinin sıfır olduğu ancak yön değiştirmediği (ekstremum oluşturmadığı) noktalara ne ad verilir?",
     "options": [
       "Eyer Noktası",
-      "Dönüm Noktası",
+      "Kutup Noktası",
       "Maksimum Noktası",
       "Minimum Noktası"
     ],
@@ -2600,19 +2210,6 @@ const matematik1 = [
     "points": 20
   },
   {
-    "id": "matematik-205",
-    "question": "İstatistikte, bir veri grubundaki tüm değerlerin toplamının toplam veri sayısına bölünmesiyle elde edilen ölçü birimi hangisidir?",
-    "options": [
-      "Aritmetik Ortalama",
-      "Geometrik Ortalama",
-      "Medyan",
-      "Mod"
-    ],
-    "answer": "Aritmetik Ortalama",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "matematik-206",
     "question": "Matematikte 'Sıfır' sayısı işaretine göre hangi grupta yer alır?",
     "options": [
@@ -2637,19 +2234,6 @@ const matematik1 = [
     "answer": "360°",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "matematik-208",
-    "question": "Matrisler teorisinde, satır ve sütun sayılarının yer değiştirilmesiyle elde edilen yeni matrise orijinal matrisin nesi denir?",
-    "options": [
-      "Transpozesi",
-      "Tersi",
-      "Determinantı",
-      "Eşleniği"
-    ],
-    "answer": "Transpozesi",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "matematik-209",
@@ -2782,19 +2366,6 @@ const matematik1 = [
     "points": 20
   },
   {
-    "id": "matematik-222",
-    "question": "Karmaşık sayılarda 'i' sanal sayı birimi olmak üzere, i² ifadesinin değeri kaça eşittir?",
-    "options": [
-      "-1",
-      "1",
-      "0",
-      "-i"
-    ],
-    "answer": "-1",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "matematik-223",
     "question": "Bir küpün toplam kaç adet kenarı vardır?",
     "options": [
@@ -2819,32 +2390,6 @@ const matematik1 = [
     "answer": "İmkansız Olay",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "matematik-225",
-    "question": "Kalkülüste, bir f(x) fonksiyonunun belirli bir [a, b] aralığındaki grafiğinin altında kalan net alanı hesaplayan matematiksel araca ne ad verilir?",
-    "options": [
-      "Belirli İntegral",
-      "Belirsiz İntegral",
-      "Kısmi Türev",
-      "Limit"
-    ],
-    "answer": "Belirli İntegral",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "matematik-226",
-    "question": "Bir çemberin merkezinden yay üzerindeki herhangi bir noktaya çizilen doğru parçasına ne ad verilir?",
-    "options": [
-      "Yarıçap",
-      "Çap",
-      "Kiriş",
-      "Teğet"
-    ],
-    "answer": "Yarıçap",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "matematik-228",
@@ -2912,19 +2457,6 @@ const matematik1 = [
     "points": 10
   },
   {
-    "id": "matematik-234",
-    "question": "Euler sabitinin taban olarak kullanıldığı logaritma fonksiyonuna özel olarak ne ad verilir?",
-    "options": [
-      "Doğal Logaritma",
-      "Bayağı Logaritma",
-      "Üstel Fonksiyon",
-      "Polinom"
-    ],
-    "answer": "Doğal Logaritma",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "matematik-235",
     "question": "Bir f(x) fonksiyonunda f(-x) = -f(x) eşitliği sağlanıyorsa, bu fonksiyonun grafiği aşağıdakilerden hangisine göre simetriktir?",
     "options": [
@@ -2936,19 +2468,6 @@ const matematik1 = [
     "answer": "Orijine göre",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "matematik-237",
-    "question": "Bir paranın arka arkaya 2 kez atılması deneyinde ikisinin de yazı gelme olasılığı kaçtır?",
-    "options": [
-      "1/4",
-      "1/2",
-      "3/4",
-      "1/8"
-    ],
-    "answer": "1/4",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "matematik-238",
@@ -2990,19 +2509,6 @@ const matematik1 = [
     "points": 20
   },
   {
-    "id": "matematik-242",
-    "question": "Bir eğrinin altındaki alanı hesaplarken kullanılan Riemann toplamında, bölüntü sayısı sonsuza giderken elde edilen limit değerine ne denir?",
-    "options": [
-      "Belirli İntegral",
-      "Türev",
-      "Süreklilik",
-      "Diferansiyel"
-    ],
-    "answer": "Belirli İntegral",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "matematik-244",
     "question": "Bir düzgün altıgenin dış açılarından birinin ölçüsü kaç derecedir?",
     "options": [
@@ -3025,45 +2531,6 @@ const matematik1 = [
       "Pozitif olmalıdır"
     ],
     "answer": "Sıfırdan farklı olmalıdır",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "matematik-246",
-    "question": "Sadece 1'e ve kendisine bölünebilen, 1'den büyük pozitif tam sayılara ne ad verilir?",
-    "options": [
-      "Asal Sayılar",
-      "Çift Sayılar",
-      "Tek Sayılar",
-      "Tam Kare Sayılar"
-    ],
-    "answer": "Asal Sayılar",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "matematik-247",
-    "question": "Trigonometride sin(x) / cos(x) oranı hangi fonksiyona eşittir?",
-    "options": [
-      "tan(x)",
-      "cot(x)",
-      "sec(x)",
-      "cosec(x)"
-    ],
-    "answer": "tan(x)",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "matematik-248",
-    "question": "Kalkülüste, bir f(x) fonksiyonunun türevinin türevine (ikinci türevine) fiziksel veya geometrik olarak ne ad verilir?",
-    "options": [
-      "İvme / Çukurluk Oranı",
-      "Hız / Teğet Eğimi",
-      "Alan",
-      "Süreklilik Katsayısı"
-    ],
-    "answer": "İvme / Çukurluk Oranı",
     "difficulty": "hard",
     "points": 30
   },
@@ -3133,19 +2600,6 @@ const matematik1 = [
     "points": 20
   },
   {
-    "id": "matematik-255",
-    "question": "İstatistikte, bir veri grubu küçükten büyüğe sıralandığında verilerin %50'sini altında, %50'sini üstünde bırakan değere ne denir?",
-    "options": [
-      "Medyan",
-      "Mod",
-      "Aritmetik Ortalama",
-      "Standart Sapma"
-    ],
-    "answer": "Medyan",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "matematik-256",
     "question": "Pozitif olmayan tam sayılar kümesine '0' sayısı dahil midir?",
     "options": [
@@ -3185,19 +2639,6 @@ const matematik1 = [
     "points": 30
   },
   {
-    "id": "matematik-259",
-    "question": "Rakamları birbirinden farklı en küçük iki basamaklı pozitif tam sayı hangisidir?",
-    "options": [
-      "10",
-      "11",
-      "12",
-      "13"
-    ],
-    "answer": "10",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "matematik-260",
     "question": "Geometride, başlangıç noktaları aynı olan iki ışının oluşturduğu açıklığa ne ad verilir?",
     "options": [
@@ -3207,32 +2648,6 @@ const matematik1 = [
       "Kenar"
     ],
     "answer": "Açı",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "matematik-261",
-    "question": "Bir eylemin olası tüm sonuçlarının kümesine olasılık teorisinde ne ad verilir?",
-    "options": [
-      "Örnek Uzay",
-      "Olay Uzayı",
-      "Ayrık Olay",
-      "Koşullu Olasılık"
-    ],
-    "answer": "Örnek Uzay",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "matematik-262",
-    "question": "Tüm kenar uzunlukları ve tüm iç açıları birbirine eşit olan üçgenlere ne ad verilir?",
-    "options": [
-      "Eşkenar Üçgen",
-      "İkizkenar Üçgen",
-      "Çeşitkenar Üçgen",
-      "Dik Üçgen"
-    ],
-    "answer": "Eşkenar Üçgen",
     "difficulty": "easy",
     "points": 10
   },
@@ -3250,21 +2665,8 @@ const matematik1 = [
     "points": 20
   },
   {
-    "id": "matematik-264",
-    "question": "Bir f(x) fonksiyonunun bir x=a noktasında yerel maksimumu varsa, fonksiyonun o noktadaki birinci türev değeri (f'(a)) kaçtır?",
-    "options": [
-      "0",
-      "1",
-      "-1",
-      "Tanımsız"
-    ],
-    "answer": "0",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "matematik-265",
-    "question": "Çemberi dıştan sadece bir noktada kesen doğruya geometride ne ad verilir?",
+    "question": "Çembere yalnızca bir noktada değen doğruya geometride ne ad verilir?",
     "options": [
       "Teğet",
       "Kiriş",
@@ -3311,19 +2713,6 @@ const matematik1 = [
       "Bölüm kadar"
     ],
     "answer": "0",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "matematik-269",
-    "question": "Geometride bir dairenin alanını veren ünlü formül aşağıdakilerden hangisidir?",
-    "options": [
-      "πr²",
-      "2πr",
-      "πd",
-      "2πr²"
-    ],
-    "answer": "πr²",
     "difficulty": "easy",
     "points": 10
   },
@@ -3378,32 +2767,6 @@ const matematik1 = [
     "answer": "Fonksiyonun kendisini",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "matematik-274",
-    "question": "Koordinat sisteminde eksenlerin kesiştiği noktasına ne ad verilir?",
-    "options": [
-      "Orijin",
-      "Apsis",
-      "Ordinat",
-      "Kutupsal Nokta"
-    ],
-    "answer": "Orijin",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "matematik-275",
-    "question": "İstatistikte, bir veri grubundaki en büyük değerden en küçük değer çıkarıldığında bulunan farka ne denir?",
-    "options": [
-      "Ranj",
-      "Mod",
-      "Medyan",
-      "Varyans"
-    ],
-    "answer": "Ranj",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "matematik-276",
@@ -3497,19 +2860,6 @@ const matematik1 = [
     "points": 20
   },
   {
-    "id": "matematik-283",
-    "question": "Grafiği hem x eksenine hem de y eksenine göre simetrik olmayan, sadece orijine göre simetrik olan fonksiyonlar genel olarak nasıldır?",
-    "options": [
-      "Tek Fonksiyondur",
-      "Çift Fonksiyondur",
-      "Birebir Fonksiyondur",
-      "Örten Fonksiyondur"
-    ],
-    "answer": "Tek Fonksiyondur",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "matematik-284",
     "question": "Bir ikizkenar dik üçgende dik olmayan açıların her birinin ölçüsü kaçar derecedir?",
     "options": [
@@ -3562,19 +2912,6 @@ const matematik1 = [
     "points": 10
   },
   {
-    "id": "matematik-288",
-    "question": "Trigonometride sin²(x) + cos²(x) ifadesinin değeri açı ne olursa olsun her zaman kaça eşittir?",
-    "options": [
-      "1",
-      "0",
-      "-1",
-      "2"
-    ],
-    "answer": "1",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "matematik-289",
     "question": "Kalkülüste, eˣ fonksiyonunun x'e göre birinci türevi aşağıdakilerden hangisidir?",
     "options": [
@@ -3601,19 +2938,6 @@ const matematik1 = [
     "points": 20
   },
   {
-    "id": "matematik-292",
-    "question": "Matrisler cebirinde, bir kare matrisin satır ve sütunlarının yer değiştirmesiyle oluşan transpoze matrisin determinantı, orijinal matrisin determinantına göre nasıldır?",
-    "options": [
-      "Birebir eşittir",
-      "Zıt işaretlisidir",
-      "Çarpmaya göre tersidir",
-      "Sıfırdır"
-    ],
-    "answer": "Birebir eşittir",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "matematik-293",
     "question": "Hem çift olan hem de asal olan tek tam sayı hangisidir?",
     "options": [
@@ -3625,32 +2949,6 @@ const matematik1 = [
     "answer": "2",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "matematik-294",
-    "question": "Trigonometride cos(x) / sin(x) oranı aşağıdaki fonksiyonlardan hangisine eşittir?",
-    "options": [
-      "cot(x)",
-      "tan(x)",
-      "sec(x)",
-      "cosec(x)"
-    ],
-    "answer": "cot(x)",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "matematik-295",
-    "question": "Kalkülüste, bir f(x) fonksiyonunun türevinin grafiksel olarak x ekseni ile yaptığı açının nesine (hangi trigonometrik değerine) eşittir?",
-    "options": [
-      "Tanjantına",
-      "Sinüsüne",
-      "Kosinisüne",
-      "Kotanjantına"
-    ],
-    "answer": "Tanjantına",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "matematik-296",
@@ -3704,19 +3002,6 @@ const matematik1 = [
     "difficulty": "easy",
     "points": 10
   },
-  {
-    "id": "matematik-300",
-    "question": "e sayısının yaklaşık değeri nedir?",
-    "options": [
-      "2.718",
-      "2.618",
-      "2.818",
-      "2.518"
-    ],
-    "answer": "2.718",
-    "difficulty": "easy",
-    "points": 10
-  }
 ];
 
 export default matematik1;

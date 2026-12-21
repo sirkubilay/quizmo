@@ -793,21 +793,8 @@ const cizgiFilmler1 = [
     "points": 20
   },
   {
-    "id": "cizgi-filmler-62",
-    "question": "Kuzey Kutbu'nda yaşayan, pembe renkli kıyafeti ve yaramazlıklarıyla sürekli ayı arkadaşını zor durumda bırakan küçük kız karakter kimdir?",
-    "options": [
-      "Maşa",
-      "Heidi",
-      "Dora",
-      "Peppa"
-    ],
-    "answer": "Maşa",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "cizgi-filmler-63",
-    "question": "Kendi yarattığı hayali şehir Townsville'i ele geçirmek için sürekli planlar yapan, Powerpuff Girls kızlarının en büyük düşmanı olan beyinli mutant maymun kimdir?",
+    "question": "Townsville şehrini ele geçirmek için sürekli planlar yapan, Powerpuff Girls'ün en büyük düşmanı olan dev beyinli mutant maymun kimdir?",
     "options": [
       "Mojo Jojo",
       "Aku",
@@ -1119,7 +1106,7 @@ const cizgiFilmler1 = [
   },
   {
     "id": "cizgi-filmler-87",
-    "question": "Scooby-Doo gizem ekibinin lideri olan, yeşil tişörtüyle bilinen, yemek yemeye aşırı düşkün ve Scooby'nin en yakın dostu olan karakter kimdir?",
+    "question": "Scooby-Doo gizem ekibinde yeşil tişörtüyle bilinen, yemek yemeye aşırı düşkün ve Scooby'nin en yakın dostu olan karakter kimdir?",
     "options": [
       "Shaggy Rogers",
       "Fred Jones",
@@ -1248,32 +1235,6 @@ const cizgiFilmler1 = [
     "points": 20
   },
   {
-    "id": "cizgi-filmler-97",
-    "question": "Charlie Brown'ın sadık köpeği olan, kulübesinin üzerinde hayaller kuran bembeyaz Beagle cinsi çizgi karakter hangisidir?",
-    "options": [
-      "Snoopy",
-      "Pluto",
-      "Goofy",
-      "Droopy"
-    ],
-    "answer": "Snoopy",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "cizgi-filmler-98",
-    "question": "Foster'ın Hayali Dostlar Mekanı çizgi dizisinde, malikanenin düzenini sağlayan, tek gözlü ve tavşan kulaklı olan yaşlı sert kadın karakter kimdir?",
-    "options": [
-      "Bayan Foster",
-      "Frankie Foster",
-      "Madame Foster",
-      "Duchess"
-    ],
-    "answer": "Bayan Foster",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "cizgi-filmler-99",
     "question": "Özgün adıyla 'The Raccoons' olan nostaljik yapımda, arkadaşlarıyla birlikte ormanı endüstriyel yıkımdan korumaya çalışan fırlama rakun karakter kimdir?",
     "options": [
@@ -1288,7 +1249,7 @@ const cizgiFilmler1 = [
   },
   {
     "id": "cizgi-filmler-100",
-    "question": "Gumball çizgi filminde, Elmore okulunun müdürü olan ve bir muz kabuğu görünümündeki karakter kimdir?",
+    "question": "Gumball çizgi filminde, Elmore okulunun müdürü olan, vücudu kahverengi tüylerle kaplı ve gözlüklü karakter kimdir?",
     "options": [
       "Müdür Brown",
       "Muz Joe",
@@ -1300,21 +1261,8 @@ const cizgiFilmler1 = [
     "points": 30
   },
   {
-    "id": "cizgi-filmler-101",
-    "question": "Bir grup çocuk ve konuşan bir köpeğin Gizem Makinesi adlı minibüsle dünyayı gezerek hayalet sırlarını çözdüğü çizgi film hangisidir?",
-    "options": [
-      "Scooby-Doo",
-      "Cesur Korkak Köpek",
-      "Afacanlar",
-      "Danny Phantom"
-    ],
-    "answer": "Scooby-Doo",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "cizgi-filmler-102",
-    "question": "Esrarengiz Kasaba çizgi filminde, Mabel Tennyson'ın bir panayırda kazanıp sahiplendiği ve adını 'Paytak' koyduğu evcil hayvanı hangi türdür?",
+    "question": "Esrarengiz Kasaba çizgi filminde, Mabel Pines'ın bir panayırda kazanıp sahiplendiği ve adını 'Paytak' koyduğu evcil hayvanı hangi türdür?",
     "options": [
       "Domuz",
       "Keçi",
@@ -1353,10 +1301,10 @@ const cizgiFilmler1 = [
   },
   {
     "id": "cizgi-filmler-105",
-    "question": "Bugs Bunny ve arkadaşatlarının yer aldığı efsanevi Warner Bros. çizgi film serisinin orijinal adı nedir?",
+    "question": "Bugs Bunny ve arkadaşlarının yer aldığı efsanevi Warner Bros. çizgi film serisinin adı nedir?",
     "options": [
       "Looney Tunes",
-      "Merrie Melodies",
+      "Silly Symphonies",
       "Tom ve Jerry",
       "Animaniacs"
     ],
@@ -1402,19 +1350,6 @@ const cizgiFilmler1 = [
     "answer": "Uçan bizon",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "cizgi-filmler-109",
-    "question": "Şirinler çizgi filminde Şirin Baba'dan sonra köyün liderliğini üstlenen, köydeki tek sarı uzun saçlı kız şirin kimdir?",
-    "options": [
-      "Şirine",
-      "Süslü",
-      "Gözlüklü",
-      "Örgülü"
-    ],
-    "answer": "Şirine",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "cizgi-filmler-110",
@@ -1521,19 +1456,6 @@ const cizgiFilmler1 = [
     "points": 20
   },
   {
-    "id": "cizgi-filmler-118",
-    "question": "Çöl ortasında 'Bip bip' sesi çıkararak inanılmaz hızlı koşan Road Runner kuşunu yakalamak için tuzaklar kuran çakalın adı nedir?",
-    "options": [
-      "Wile E. Coyote",
-      "Taz",
-      "Sylvester",
-      "Daffy"
-    ],
-    "answer": "Wile E. Coyote",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "cizgi-filmler-119",
     "question": "Foster'ın Hayali Dostlar Mekanı çizgi filminde, basketbol oynamayı çok seven, tek kolu ve tek gözü olan uzun boylu kırmızı hayali dost kimdir?",
     "options": [
@@ -1587,7 +1509,7 @@ const cizgiFilmler1 = [
   },
   {
     "id": "cizgi-filmler-123",
-    "question": "Samuray Jack'in yaratıcısı olan ve aynı zamanda Laboratuvarı, Powerpuff Girls gibi kült serilere imza atan ünlü animatör kimdir?",
+    "question": "Samuray Jack ve Dexter'ın Laboratuvarı gibi kült serilerin yaratıcısı olan ünlü animatör kimdir?",
     "options": [
       "Genndy Tartakovsky",
       "Craig McCracken",
@@ -1694,39 +1616,13 @@ const cizgiFilmler1 = [
     "question": "Esrarengiz Kasaba'da Dipper'ın gizemleri çözerken sürekli aşık olduğu, Gizemli Kulübe'de çalışan kızıl saçlı havalı kız karakter kimdir?",
     "options": [
       "Wendy Corduroy",
-      "Pacific Northwest",
+      "Pacifica Northwest",
       "Mabel Pines",
       "Gidion"
     ],
     "answer": "Wendy Corduroy",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "cizgi-filmler-132",
-    "question": "Bikini Kasabası'nda yaşayan SüngerBob'un evinin hemen yanında, bir kayanın altında uyuyan pembe deniz yıldızı dostunun adı nedir?",
-    "options": [
-      "Patrick Yıldız",
-      "Squidward",
-      "Bay Yengeç",
-      "Larry"
-    ],
-    "answer": "Patrick Yıldız",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "cizgi-filmler-133",
-    "question": "Gargamel ve kedisi Azman'ın en büyük hayali, ormandaki gizli köylerinde yaşayan hangi küçük mavi yaratıkları yakalamaktır?",
-    "options": [
-      "Şirinler",
-      "Teletabiler",
-      "Troller",
-      "Minyonlar"
-    ],
-    "answer": "Şirinler",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "cizgi-filmler-134",
@@ -1781,32 +1677,6 @@ const cizgiFilmler1 = [
     "points": 30
   },
   {
-    "id": "cizgi-filmler-138",
-    "question": "Alp Dağları'nda yaşayan, doğa sevgisi ve çıplak ayakla koşmasıyla bilinen, yazar Johanna Spyri'nin eserinden uyarlanan çizgi film hangisidir?",
-    "options": [
-      "Heidi",
-      "Candy Candy",
-      "Pollyanna",
-      "Sara"
-    ],
-    "answer": "Heidi",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "cizgi-filmler-139",
-    "question": "Gölgesinden hızlı silah çekmesiyle tanınan, Dalton kardeşlerin korkulu rüyası olan efsanevi kovboy çizgi karakteri kimdir?",
-    "options": [
-      "Redkit",
-      "Tommiks",
-      "Teksas",
-      "Kaptan Kin"
-    ],
-    "answer": "Redkit",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "cizgi-filmler-140",
     "question": "Steven Universe çizgi dizisinde, ana karakter Steven'ın göbeğinde taşıdığı mistik ve sihirli pembe kristal taş ona kimden miras kalmıştır?",
     "options": [
@@ -1844,45 +1714,6 @@ const cizgiFilmler1 = [
     "answer": "Pinky",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "cizgi-filmler-143",
-    "question": "Fineas ve Förb çizgi filminde, çocukların yaz tatilindeki çılgın projelerini annelerine yakalatmak için uğraşan Candace'in en çok korktuğu ve paniklediği durum nedir?",
-    "options": [
-      "Projelerin anne eve gelmeden yok olması",
-      "Perry'nin kaybolması",
-      "Heinz'ın dünyayı ele geçirmesi",
-      "Förb'ün konuşması"
-    ],
-    "answer": "Projelerin anne eve gelmeden yok olması",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "cizgi-filmler-144",
-    "question": "Jetgiller ailesinin ev işlerine bakan, aile üyelerine tavsiyeler veren ve nostaljik bir kişiliğe sahip olan robot hizmetçinin adı nedir?",
-    "options": [
-      "Rosie",
-      "Judy",
-      "Orbitty",
-      "Astro"
-    ],
-    "answer": "Rosie",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "cizgi-filmler-145",
-    "question": "Kırmızı küçük tişörtüyle gezen, ormandaki bal kavanozlarını bitirmesiyle ünlü, Piglet'in en yakın arkadaşı olan ayı karakter kimdir?",
-    "options": [
-      "Winnie the Pooh",
-      "Ayı Yogi",
-      "Paddington",
-      "Bobo"
-    ],
-    "answer": "Winnie the Pooh",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "cizgi-filmler-146",
@@ -2002,19 +1833,6 @@ const cizgiFilmler1 = [
     "points": 30
   },
   {
-    "id": "cizgi-filmler-155",
-    "question": "Danny Phantom çizgi filminde, Danny'nin babası Jack Fenton'ın hayaletleri yakalamak veya incelemek için geliştirdiği, genellikle ters tepen yeşil renkli aracın adı nedir?",
-    "options": [
-      "Fenton Assault Vehicle",
-      "Funnels",
-      "Ghost Portal",
-      "Fenton Thermos"
-    ],
-    "answer": "Fenton Assault Vehicle",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "cizgi-filmler-156",
     "question": "Samuray Jack çizgi dizisinin final sezonunda, Aku'nun tarikatı tarafından Jack'i öldürmek için yetiştirilen ancak daha sonra Jack'e aşık olup ona yardım eden kız kimdir?",
     "options": [
@@ -2039,19 +1857,6 @@ const cizgiFilmler1 = [
     "answer": "Nicole Watterson",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "cizgi-filmler-158",
-    "question": "The Powerpuff Girls'ün en büyük düşmanlarından biri olan, kırmızı tenli, ıstakoz kıskaçlı ellere sahip ve adı doğrudan telaffuz edilmeyip 'O' olarak hitap edilen karakter kimdir?",
-    "options": [
-      "O",
-      "Mojo Jojo",
-      "Fuzzy Lumpkins",
-      "Sedusa"
-    ],
-    "answer": "O",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "cizgi-filmler-159",
@@ -2145,19 +1950,6 @@ const cizgiFilmler1 = [
     "points": 30
   },
   {
-    "id": "cizgi-filmler-166",
-    "question": "Sahibi Jon Arbuckle ve şapşal köpek arkadaşı Odie ile aynı evde yaşayan, lazanyaya aşık olan miskin kedi hangisidir?",
-    "options": [
-      "Garfield",
-      "Sylvester",
-      "Tom",
-      "Heathcliff"
-    ],
-    "answer": "Garfield",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "cizgi-filmler-167",
     "question": "Ninja Kaplumbağalar ekibinde, mor bandaj takan, teknolojik icatları yapan ve silah olarak ahşap bir 'Bo' sopası kullanan kaplumbağa hangisidir?",
     "options": [
@@ -2234,19 +2026,6 @@ const cizgiFilmler1 = [
     "answer": "Azmuth",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "cizgi-filmler-173",
-    "question": "Deniz altında ananastan bir evde yaşayan, en yakın arkadaşı bir deniz yıldızı olan ve her sabah 'Ben hazırım!' diye bağıran çizgi karakter hangisidir?",
-    "options": [
-      "SüngerBob KareŞort",
-      "Patrick",
-      "Squidward",
-      "Sandy"
-    ],
-    "answer": "SüngerBob KareŞort",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "cizgi-filmler-174",
@@ -2392,19 +2171,6 @@ const cizgiFilmler1 = [
     "points": 30
   },
   {
-    "id": "cizgi-filmler-185",
-    "question": "Dexter'ın Laboratuvarı çizgi filminde, Dexter'ın her icadını sabote eden, laboratuvarda bale yapıp dans eden uzun boylu kız kardeşinin adı nedir?",
-    "options": [
-      "Dee Dee",
-      "Mandy",
-      "Penny",
-      "Suzy"
-    ],
-    "answer": "Dee Dee",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "cizgi-filmler-186",
     "question": "Avatar: Son Hava Bükücü serisinde, Aang'in yüz yıl boyunca donduğu buz kütlesini kazara kırarak onu dünyaya geri döndüren Güney Su Kabilesi kardeşleri kimlerdir?",
     "options": [
@@ -2416,19 +2182,6 @@ const cizgiFilmler1 = [
     "answer": "Katara ve Sokka",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "cizgi-filmler-187",
-    "question": "Kırmızı küçük bir tişört giyen, en yakın arkadaşı Piglet olan, ormandaki arı kovanlarından bal çalmasıyla ünlü sevimli ayı karakteri kimdir?",
-    "options": [
-      "Winnie the Pooh",
-      "Ayı Yogi",
-      "Paddington",
-      "Bobo"
-    ],
-    "answer": "Winnie the Pooh",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "cizgi-filmler-188",
@@ -2445,7 +2198,7 @@ const cizgiFilmler1 = [
   },
   {
     "id": "cizgi-filmler-189",
-    "question": "Billy ve Mandy'nin Ürkünç Maceraları'nda, Billy'nin burnunda yaşayan ve genellikle Mandy'den aşırı korkan yeşil renkli, küçük paranormal örümcek yaratığın adı nedir?",
+    "question": "Billy ve Mandy'nin Ürkünç Maceraları'nda, yumurtadan çıktığında ilk Billy'yi gördüğü için onu babası sayan dev örümceğin adı nedir?",
     "options": [
       "Jeff",
       "Nergal",
@@ -2535,19 +2288,6 @@ const cizgiFilmler1 = [
     "points": 20
   },
   {
-    "id": "cizgi-filmler-196",
-    "question": "Kafasında sürekli havuç çiğneyen, 'Naber cınım?' repliğiyle dünyaca ün kazanan efsanevi Warner Bros. tavşan karakteri kimdir?",
-    "options": [
-      "Bugs Bunny",
-      "Daffy Duck",
-      "Lola Bunny",
-      "Porky Pig"
-    ],
-    "answer": "Bugs Bunny",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "cizgi-filmler-197",
     "question": "Ben 10 serisinde Ben Tennyson'ın koluna yapışan, ona farklı uzaylı formlarına dönüşme yeteneği veren saatin galaktik adı nedir?",
     "options": [
@@ -2572,19 +2312,6 @@ const cizgiFilmler1 = [
     "answer": "İskoçyalı",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "cizgi-filmler-199",
-    "question": "Sürekli Dizi'de parkta çalışan, Benson'ın Mordecai ve Rigby'yi kovmakla tehdit ettiği anlarda onlara yardım eden, her zaman bilgelik taslayan ölümsüz Yeti kimdir?",
-    "options": [
-      "Skips",
-      "Pops",
-      "Kas Adam",
-      "Hayalet Geçer"
-    ],
-    "answer": "Skips",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "cizgi-filmler-200",
@@ -2704,32 +2431,6 @@ const cizgiFilmler1 = [
     "points": 30
   },
   {
-    "id": "cizgi-filmler-209",
-    "question": "Maşa ile Koca Ayı çizgi filminde, Koca Ayı'nın bahçesinde yetiştirmeye can attığı ve Maşa'nın sürekli koparıp mahvettiği en sevdiği meyve hangisidir?",
-    "options": [
-      "Ahududu",
-      "Çilek",
-      "Elma",
-      "Karpuz"
-    ],
-    "answer": "Ahududu",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "cizgi-filmler-210",
-    "question": "Teneffüs çizgi dizisinde, okulun katı kurallara sahip olan, her gizli eylemi Müdür Prickly'ye ispiyonlayan 'gözcü kabadayı' kız kimdir?",
-    "options": [
-      "Bayan Finster",
-      "Spinelli",
-      "Gretchen",
-      "Theresa"
-    ],
-    "answer": "Bayan Finster",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "cizgi-filmler-211",
     "question": "Avatar: Son Hava Bükücü serisinde, Toprak Krallığı'nın başkenti Ba Sing Se'yi perde arkasından yöneten Gizli Polis Teşkilatının adı nedir?",
     "options": [
@@ -2808,19 +2509,6 @@ const cizgiFilmler1 = [
     "points": 10
   },
   {
-    "id": "cizgi-filmler-217",
-    "question": "Ninja Kaplumbağalar ekibinde, mavi bandaj takan, çift katana kılıcı kullanan ve grubun taktiksel lideri olan en disiplinli kaplumbağa hangisidir?",
-    "options": [
-      "Leonardo",
-      "Raphael",
-      "Donatello",
-      "Michelangelo"
-    ],
-    "answer": "Leonardo",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "cizgi-filmler-218",
     "question": "Over the Garden Wall serisinde, Wirt ve Greg kardeşlerin yolda bulup yanlarına aldıkları, her bölümde farklı bir isim koydukları kurbağanın final bölümündeki asıl adı ne çıkmıştır?",
     "options": [
@@ -2856,19 +2544,6 @@ const cizgiFilmler1 = [
       "Bloo"
     ],
     "answer": "Eduardo",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "cizgi-filmler-221",
-    "question": "Generator Rex çizgi dizisinde, Rex'in hafızasını kaybetmeden önceki dönemine ait olan, siber suçlar işleyen beyaz saçlı eski dostu ve rakibi kimdir?",
-    "options": [
-      "Breach",
-      "Van Kleiss",
-      "ZAG-RS",
-      "Peter Meechum"
-    ],
-    "answer": "Breach",
     "difficulty": "hard",
     "points": 30
   },
@@ -2965,7 +2640,7 @@ const cizgiFilmler1 = [
   },
   {
     "id": "cizgi-filmler-229",
-    "question": "Macera Zamanı serisinde, Finn'in kaybettiği kolunun yerine takılan ve ona bitkisel/büyülü güçler veren mistik kılıcın adı nedir?",
+    "question": "Macera Zamanı serisinde, Finn'in bir büyücüden aldığı ve koluna sarılarak ona bağlanan lanetli kılıcın adı nedir?",
     "options": [
       "Çimen Kılıcı",
       "Fin Kılıcı",
@@ -3016,19 +2691,6 @@ const cizgiFilmler1 = [
     "points": 20
   },
   {
-    "id": "cizgi-filmler-233",
-    "question": "Şirinler çizgi filminde, Şirinler köyünün en pasaklı, sürekli üstü başı çamur içinde gezen ve evcil bir tırtılla dolaşan şirinin adı nedir?",
-    "options": [
-      "Pasaklı Şirin",
-      "Gözlüklü Şirin",
-      "Usta Şirin",
-      "Sakar Şirin"
-    ],
-    "answer": "Pasaklı Şirin",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "cizgi-filmler-234",
     "question": "The Transformers serisinde, ses dalgalarını kontrol edebilen ve göğsünden minik kaset robotlar çıkarabilen Decepticon casusu kimdir?",
     "options": [
@@ -3040,19 +2702,6 @@ const cizgiFilmler1 = [
     "answer": "Soundwave",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "cizgi-filmler-235",
-    "question": "Dexter'ın Laboratuvarı çizgi filminde, Dexter'ın her icadına karşı çıkan ama laboratuvarın yapay zekası olan bilgisayarla sürekli flört eden karakter kimdir?",
-    "options": [
-      "Mandark",
-      "Dee Dee",
-      "Action Hank",
-      "Major Glory"
-    ],
-    "answer": "Mandark",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "cizgi-filmler-236",
@@ -3082,7 +2731,7 @@ const cizgiFilmler1 = [
   },
   {
     "id": "cizgi-filmler-238",
-    "question": "Ninja Kaplumbağalar ekibinde, gözü kara, sarı saçlı, haber muhabiri olan ve kaplumbağalara insan dünyasındaki görevlerinde yardım eden dişi karakter kimdir?",
+    "question": "Ninja Kaplumbağalar'da, haber muhabiri olan ve kaplumbağalara insan dünyasındaki görevlerinde yardım eden kadın karakter kimdir?",
     "options": [
       "April O'Neil",
       "Karai",
@@ -3108,7 +2757,7 @@ const cizgiFilmler1 = [
   },
   {
     "id": "cizgi-filmler-240",
-    "question": "Cesur Korkak Köpek çizgi filminde, Nowhere kasabasındaki çiftlik evine sürekli dadanan, bilgisayar dehası olan şeytani kırmızı kedi karakterin adı nedir?",
+    "question": "Cesur Korkak Köpek çizgi filminde, Cesur'un karşısına sık sık çıkan, sinsi ve acımasız kırmızı kedinin adı nedir?",
     "options": [
       "Katz",
       "Le Quack",
@@ -3303,7 +2952,7 @@ const cizgiFilmler1 = [
   },
   {
     "id": "cizgi-filmler-255",
-    "question": "Danny Phantom çizgi filminde, Danny'nin hayalet güçlerini ondan saklamaya çalışan, okulun popüler çocuklarından biri olan sporcu rakibi kimdir?",
+    "question": "Danny Phantom çizgi filminde, okulun popüler sporcularından olan ve Danny'ye sürekli zorbalık yapan öğrenci kimdir?",
     "options": [
       "Dash Baxter",
       "Tucker Foley",
@@ -3331,12 +2980,12 @@ const cizgiFilmler1 = [
     "id": "cizgi-filmler-257",
     "question": "Gumball çizgi filminde, Gumball'ın okul arkadaşı olan, bir patates görünümündeki kaba saba ve sürekli hırçın davranan karakter kimdir?",
     "options": [
-      "Idoit",
+      "Idaho",
       "Muz Joe",
       "Tobias",
       "Bobert"
     ],
-    "answer": "Idoit",
+    "answer": "Idaho",
     "difficulty": "medium",
     "points": 20
   },
@@ -3406,32 +3055,6 @@ const cizgiFilmler1 = [
     "points": 20
   },
   {
-    "id": "cizgi-filmler-263",
-    "question": "Camp Lazlo çizgi dizisinde, Fasulye Kampı'nın tam karşısında yer alan ve izci kızların kaldığı kampın adı nedir?",
-    "options": [
-      "Domates Kampı",
-      "Fasulye Kampı",
-      "Çilek Kampı",
-      "Sincap Kampı"
-    ],
-    "answer": "Domates Kampı",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "cizgi-filmler-264",
-    "question": "Ayı Yogi çizgi filminde, Yogi'nin sürekli kaçmaya çalıştığı ve ziyaretçileri rahatsız ettiği için ceza aldığı doğa parkının adı nedir?",
-    "options": [
-      "Jellystone Parkı",
-      "Yellowstone Parkı",
-      "Greenwood Parkı",
-      "Stonehill Parkı"
-    ],
-    "answer": "Jellystone Parkı",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "cizgi-filmler-265",
     "question": "Chowder çizgi dizisinde, mutfaktaki işleri sabote etmeye çalışan, Mung Daal'ın ezeli rakibi olan ve devasa boyutlardaki sosyetik kadın şef kimdir?",
     "options": [
@@ -3456,19 +3079,6 @@ const cizgiFilmler1 = [
     "answer": "Liz Wilson",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "cizgi-filmler-267",
-    "question": "Ninja Kaplumbağalar ekibinde, her zaman diğerlerine göre daha çocuksu olan, kaykay yapmayı seven ve silah olarak 'Nunchaku' kullanan kaplumbağa hangisidir?",
-    "options": [
-      "Michelangelo",
-      "Leonardo",
-      "Raphael",
-      "Donatello"
-    ],
-    "answer": "Michelangelo",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "cizgi-filmler-268",
@@ -3498,7 +3108,7 @@ const cizgiFilmler1 = [
   },
   {
     "id": "cizgi-filmler-270",
-    "question": "Foster'ın Hayali Dostlar Mekanı'nda, malikanenin en disiplinli ve kuralcı üyesi olan, sürekli zıplayarak dolaşan yeşil küçük tavşan hayali dost kimdir?",
+    "question": "Foster'ın Hayali Dostlar Mekanı'nda, malikanenin en disiplinli ve kuralcı üyesi olan, silindir şapkalı ve monokl takan büyük tavşan kimdir?",
     "options": [
       "Bay Herriman",
       "Bloo",
@@ -3506,19 +3116,6 @@ const cizgiFilmler1 = [
       "Eduardo"
     ],
     "answer": "Bay Herriman",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "cizgi-filmler-271",
-    "question": "Generator Rex çizgi dizisinde, Rex'in evcil hayvanı gibi olan ancak aslında yüksek zekaya sahip ve konuşabilen Providence ajanı şempanzenin adı nedir?",
-    "options": [
-      "Bobo Haha",
-      "Ajan Altı",
-      "Caesar",
-      "White Knight"
-    ],
-    "answer": "Bobo Haha",
     "difficulty": "hard",
     "points": 30
   },
@@ -3562,32 +3159,6 @@ const cizgiFilmler1 = [
     "points": 20
   },
   {
-    "id": "cizgi-filmler-275",
-    "question": "Megas XLR çizgi filminde, Coop'un robotu kontrol etmek için konsol olarak kullandığı ve her bölüm vites attığı nostaljik oyun kolu hangi markanın tasarımıdır?",
-    "options": [
-      "Atari",
-      "Nintendo",
-      "PlayStation",
-      "Sega"
-    ],
-    "answer": "Atari",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "cizgi-filmler-276",
-    "question": "Sürekli Dizi'de parkta çalışan, Mordecai ve Rigby'nin en yakın arkadaşı olan ve sürekli 'Benim arabam nerede?' diyerek ortalıkta dolaşan yeşil hayalet karakter kimdir?",
-    "options": [
-      "Hayalet Geçer",
-      "Kas Adam",
-      "Benson",
-      "Pops"
-    ],
-    "answer": "Hayalet Geçer",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "cizgi-filmler-277",
     "question": "Tom ve Jerry çizgi filminde, Jerry'yi korumak için Tom'un üzerine yürüyen, genellikle bahçede kulübesinde uyuyan sinirli Bulldog köpeğinin adı nedir?",
     "options": [
@@ -3599,19 +3170,6 @@ const cizgiFilmler1 = [
     "answer": "Spike",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "cizgi-filmler-278",
-    "question": "Fineas ve Förb çizgi dizisinde, çocukların kurduğu arka bahçedeki devasa lunapark treni projesinin adı nedir?",
-    "options": [
-      "Roller Coaster",
-      "Inator",
-      "Space Shuttle",
-      "Perry Land"
-    ],
-    "answer": "Roller Coaster",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "cizgi-filmler-279",
@@ -3731,45 +3289,6 @@ const cizgiFilmler1 = [
     "points": 10
   },
   {
-    "id": "cizgi-filmler-288",
-    "question": "Ninja Kaplumbağalar ekibinde, taktiksel olarak grubun liderliğini üstlenen ve dövüşte çift katana kullanan kaplumbağa hangisidir?",
-    "options": [
-      "Leonardo",
-      "Raphael",
-      "Donatello",
-      "Michelangelo"
-    ],
-    "answer": "Leonardo",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "cizgi-filmler-289",
-    "question": "Billy ve Mandy'nin Ürkünç Maceraları çizgi filminde, yeraltı dünyasından gelen, Billy'nin evinin arkasındaki komşusu olan devasa gözlü canavarın adı nedir?",
-    "options": [
-      "Nergal",
-      "Grim",
-      "Jeff",
-      "Hoss Delgado"
-    ],
-    "answer": "Nergal",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "cizgi-filmler-290",
-    "question": "Cesur Korkak Köpek çizgi filminde, Cesur'un sahiplerinden biri olan ve Cesur'u her fırsatta 'Aptal köpek!' diye azarlayan huysuz yaşlı adam kimdir?",
-    "options": [
-      "Eustace Bagge",
-      "Muriel Bagge",
-      "Katz",
-      "Le Quack"
-    ],
-    "answer": "Eustace Bagge",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "cizgi-filmler-291",
     "question": "Redkit çizgi filminde, hapishaneden her fırsatta kaçan, boy sırasına göre dizilen dört kardeş suçlu çetesinin adı nedir?",
     "options": [
@@ -3848,32 +3367,6 @@ const cizgiFilmler1 = [
     "points": 10
   },
   {
-    "id": "cizgi-filmler-297",
-    "question": "Ben 10: Ultimate Alien serisinde, Ben Tennyson'ın uzaylı formlarının hücre yapısını değiştirerek onları savaşa hazır hale getiren akıllı Galvan mucidi kimdir?",
-    "options": [
-      "Azmuth",
-      "Albedo",
-      "Paradox",
-      "Phil"
-    ],
-    "answer": "Azmuth",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "cizgi-filmler-298",
-    "question": "Samuray Jack çizgi filminde, Jack'in gelecekteki dünyada Aku'ya karşı isyan başlatan kadim dostu İskoçyalı'nın bacağı hangi silahtan oluşmaktadır?",
-    "options": [
-      "Makineli tüfek",
-      "Lazer silahı",
-      "Kılıç",
-      "Baston"
-    ],
-    "answer": "Makineli tüfek",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "cizgi-filmler-299",
     "question": "Sürekli Dizi'de parkta çalışan Mordecai'ın, Margaret'tan sonra hayatına giren ve bulut güçlerine sahip olan ikinci sevgilisinin adı nedir?",
     "options": [
@@ -3887,38 +3380,31 @@ const cizgiFilmler1 = [
     "points": 20
   },
   { "id": "cizgi-filmler-301", "question": "Aşağıdaki çizgi filmlerin hangisi bir Japon anime serisidir?", "options": ["Tom ve Jerry", "Dragon Ball Z", "Scooby-Doo", "Bugs Bunny"], "answer": "Dragon Ball Z", "difficulty": "easy", "points": 10 },
-  { "id": "cizgi-filmler-302", "question": "Hangi çizgi film karakteri 'Spinach' (ıspanak) yiyerek güç kazanır?", "options": ["Superman", "Hulk", "Popeye", "Captain America"], "answer": "Popeye", "difficulty": "easy", "points": 10 },
-  { "id": "cizgi-filmler-303", "question": "Disney'in 'The Little Mermaid' (Küçük Deniz Kızı) filminde deniz kızının adı nedir?", "options": ["Arial", "Ariel", "Aurora", "Arielle"], "answer": "Ariel", "difficulty": "easy", "points": 10 },
+  { "id": "cizgi-filmler-303", "question": "Disney'in 'The Little Mermaid' (Küçük Deniz Kızı) filminde deniz kızının adı nedir?", "options": ["Ariel","Aurora","Belle","Jasmine"], "answer": "Ariel", "difficulty": "easy", "points": 10 },
   { "id": "cizgi-filmler-304", "question": "Pixar'ın 'Finding Nemo' filminde Nemo hangi tür balıktır?", "options": ["Sardalye", "Palyaço balığı", "Morina", "Alabalık"], "answer": "Palyaço balığı", "difficulty": "easy", "points": 10 },
   { "id": "cizgi-filmler-305", "question": "Hangi çizgi film Bedrock (Taş Devri) adlı ilkel şehirde geçmektedir?", "options": ["The Jetsons", "The Flintstones", "Scooby-Doo", "Yogi Bear"], "answer": "The Flintstones", "difficulty": "easy", "points": 10 },
   { "id": "cizgi-filmler-306", "question": "Bugs Bunny hangi stüdyoya aittir?", "options": ["Disney", "DreamWorks", "Warner Bros.", "Nickelodeon"], "answer": "Warner Bros.", "difficulty": "easy", "points": 10 },
   { "id": "cizgi-filmler-307", "question": "Disney'in 'Aladdin' filminde sihirli lambanın cini kaç dilek verir?", "options": ["1", "2", "3", "Sınırsız"], "answer": "3", "difficulty": "easy", "points": 10 },
   { "id": "cizgi-filmler-308", "question": "Rugrats çizgi filminde Ana bebeğin ismi nedir?", "options": ["Angelica", "Chuckie", "Tommy", "Phil"], "answer": "Tommy", "difficulty": "easy", "points": 10 },
-  { "id": "cizgi-filmler-309", "question": "Hangi çizgi filmdeki ana karakter bir denizaltında yaşayan bir sünger çocuktur?", "options": ["Aqua Man", "SpongeBob SquarePants", "Nemo", "Patrick Star"], "answer": "SpongeBob SquarePants", "difficulty": "easy", "points": 10 },
   { "id": "cizgi-filmler-310", "question": "Disney'in 'Beauty and the Beast' (Güzel ve Çirkin) filmindeki güzelin adı nedir?", "options": ["Cinderella", "Aurora", "Belle", "Jasmine"], "answer": "Belle", "difficulty": "easy", "points": 10 },
   { "id": "cizgi-filmler-311", "question": "Powerpuff Girls (Güçlü Kızlar) çizgi filminde kızların isimlerinden hangisi yanlıştır?", "options": ["Blossom", "Bubbles", "Buttercup", "Breezy"], "answer": "Breezy", "difficulty": "easy", "points": 10 },
   { "id": "cizgi-filmler-312", "question": "Pixar'ın 'Toy Story' filminde oyuncakların lideri olan kovboy bebek hangisidir?", "options": ["Buzz Lightyear", "Woody", "Rex", "Hamm"], "answer": "Woody", "difficulty": "easy", "points": 10 },
   { "id": "cizgi-filmler-313", "question": "Bakugan: Battle Brawlers çizgi filminde ana karakterin adı nedir?", "options": ["Shun", "Dan Kuso", "Marucho", "Runo"], "answer": "Dan Kuso", "difficulty": "easy", "points": 10 },
-  { "id": "cizgi-filmler-314", "question": "Hangi çizgi film karakteri sarı bir köpek ile yaşar ve 'Çocuklar Koşuyor' diye söylenen müziğiyle tanınır?", "options": ["Pluto", "Clifford", "Scooby-Doo", "Blue (Blue's Clues)"], "answer": "Clifford", "difficulty": "easy", "points": 10 },
   { "id": "cizgi-filmler-315", "question": "Disney'in 'Snow White' (Pamuk Prenses) filminde cüceler kaç tanedir?", "options": ["5", "6", "7", "8"], "answer": "7", "difficulty": "easy", "points": 10 },
   { "id": "cizgi-filmler-316", "question": "Asterix ve Obelix çizgi romanının orijinal dili nedir?", "options": ["İngilizce", "Almanca", "Fransızca", "İtalyanca"], "answer": "Fransızca", "difficulty": "easy", "points": 10 },
-  { "id": "cizgi-filmler-317", "question": "Dragon Ball Z'de Goku'nun en önemli rakibinden sonra en çok bilinen karakteri kim olmuştur?", "options": ["Piccolo", "Vegeta", "Gohan", "Krillin"], "answer": "Vegeta", "difficulty": "easy", "points": 10 },
+  { "id": "cizgi-filmler-317", "question": "Dragon Ball Z'de Goku'nun en büyük rakibi olan Saiyan prensi kimdir?", "options": ["Piccolo", "Vegeta", "Gohan", "Krillin"], "answer": "Vegeta", "difficulty": "easy", "points": 10 },
   { "id": "cizgi-filmler-318", "question": "Pinky ve Brain çizgi filminde iki karakterin tek amacı nedir?", "options": ["Kafesten kaçmak", "Dünyaya hâkim olmak", "Süperkahramana dönüşmek", "Bilim adamı olmak"], "answer": "Dünyaya hâkim olmak", "difficulty": "easy", "points": 10 },
   { "id": "cizgi-filmler-319", "question": "Hangi Disney filmi 'Hakuna Matata' şarkısını içermektedir?", "options": ["Moana", "Tarzan", "Aladdin", "The Lion King"], "answer": "The Lion King", "difficulty": "easy", "points": 10 },
-  { "id": "cizgi-filmler-320", "question": "Phineas and Ferb çizgi filminde kızkardeşlerinin adı nedir?", "options": ["Candace", "Isabella", "Vanessa", "Stacy"], "answer": "Candace", "difficulty": "easy", "points": 10 },
-  { "id": "cizgi-filmler-321", "question": "Ninjago çizgi filminde Zane'nin özel özelliği nedir?", "options": ["Ateş ninjası", "Buz ninjası", "Su ninjası", "Robot/Titanium ninja"], "answer": "Buz ninjası", "difficulty": "easy", "points": 10 },
+  { "id": "cizgi-filmler-321", "question": "Ninjago çizgi filminde Zane hangi elementin ninjasıdır?", "options": ["Buz","Ateş","Toprak","Yıldırım"], "answer": "Buz", "difficulty": "easy", "points": 10 },
   { "id": "cizgi-filmler-322", "question": "Johnny Bravo çizgi filmindeki ana karakteri en iyi hangi özellik tanımlar?", "options": ["Zeki bir dedektif", "Kaslı ama aptal, kendine hayran", "Süperkahramanlar ile savaşan kötü adam", "Bilge bir yoda benzeri karakter"], "answer": "Kaslı ama aptal, kendine hayran", "difficulty": "easy", "points": 10 },
   { "id": "cizgi-filmler-323", "question": "Disney'in 'Mulan' filminde Mulan hangi ülkenin kızıdır?", "options": ["Japonya", "Çin", "Kore", "Moğolistan"], "answer": "Çin", "difficulty": "easy", "points": 10 },
-  { "id": "cizgi-filmler-324", "question": "Courage the Cowardly Dog (Korkak Köpek Courage) çizgi filminde köpeğin sahibi ve eşinin isimleri nelerdir?", "options": ["Tom ve Alice", "Eustace ve Muriel", "Bob ve Linda", "Frank ve Helen"], "answer": "Eustace ve Muriel", "difficulty": "easy", "points": 10 },
   { "id": "cizgi-filmler-325", "question": "Türkiye'de 'Pepee' çizgi filminin konusu nedir?", "options": ["Küçük bir çocuğun günlük yaşamı ve öğrenme serüveni", "Bir müzisyenin macerası", "Bir balıkçı ailenin yaşamı", "Uzayda maceralar"], "answer": "Küçük bir çocuğun günlük yaşamı ve öğrenme serüveni", "difficulty": "easy", "points": 10 },
   { "id": "cizgi-filmler-326", "question": "Pixar'ın 'WALL-E' filminde WALL-E'nin en sevdiği film parçası hangisidir?", "options": ["Star Wars", "Grease", "Hello Dolly", "The Wizard of Oz"], "answer": "Hello Dolly", "difficulty": "easy", "points": 10 },
-  { "id": "cizgi-filmler-327", "question": "Gravity Falls çizgi filminin geçtiği hayali kasabanın adı nedir?", "options": ["Gravity Hollow", "Gravity Falls", "Gravity City", "Mystery Mountain"], "answer": "Gravity Falls", "difficulty": "easy", "points": 10 },
   { "id": "cizgi-filmler-328", "question": "Hangi Japon anime serisi 'Titan'lardan kaçan insanların hikayesini anlatır?", "options": ["Sword Art Online", "Naruto", "Shingeki no Kyojin (Attack on Titan)", "Bleach"], "answer": "Shingeki no Kyojin (Attack on Titan)", "difficulty": "easy", "points": 10 },
   { "id": "cizgi-filmler-329", "question": "Pixar'ın 'Coco' filminin ana teması nedir?", "options": ["Uzay keşfi", "Müzik ve Meksika Ölüler Günü geleneği", "Spor müsabakası", "Balık dünyası"], "answer": "Müzik ve Meksika Ölüler Günü geleneği", "difficulty": "easy", "points": 10 },
-  { "id": "cizgi-filmler-330", "question": "Ben 10 çizgi filminde Ben'in saatinin adı nedir?", "options": ["Omnitrix", "Ultimatrix", "Mechatrix", "Biomatrix"], "answer": "Omnitrix", "difficulty": "easy", "points": 10 },
   { "id": "cizgi-filmler-331", "question": "My Little Pony: Friendship is Magic çizgi filminde hangi şehirde geçmektedir?", "options": ["Rainbow City", "Ponyville", "Equestria Falls", "Crystal Kingdom"], "answer": "Ponyville", "difficulty": "medium", "points": 20 },
   { "id": "cizgi-filmler-332", "question": "Doraemon çizgi filminde Doraemon'un cebinden çıkardığı aletler nerede saklanmaktadır?", "options": ["Omzundaki çantada", "Karnındaki cepçikte (4. boyutlu cep)", "Başındaki düğmede", "Ayağındaki kapsülde"], "answer": "Karnındaki cepçikte (4. boyutlu cep)", "difficulty": "medium", "points": 20 },
-  { "id": "cizgi-filmler-333", "question": "Bir Elin Sesi anime filminde baş karakterin adı ve kordaki rolü nedir?", "options": ["Naruto; gitarist", "Kousei Arima; piyano", "Yuki Cross; keman", "Kanade Tachibana; org"], "answer": "Kousei Arima; piyano", "difficulty": "medium", "points": 20 },
+  { "id": "cizgi-filmler-333", "question": "'Your Lie in April' (Shigatsu wa Kimi no Uso) animesinin baş karakteri Kousei Arima hangi enstrümanı çalar?", "options": ["Piyano","Keman","Gitar","Çello"], "answer": "Piyano", "difficulty": "medium", "points": 20 },
   { "id": "cizgi-filmler-334", "question": "DreamWorks'ün 'How to Train Your Dragon' (Ejderhanı Nasıl Eğitirsin) filminde Hiccup'ın ejderhasının adı nedir?", "options": ["Spikey", "Toothless", "Shadow", "Fury"], "answer": "Toothless", "difficulty": "medium", "points": 20 },
   { "id": "cizgi-filmler-335", "question": "Invader Zim çizgi filminde Zim hangi gezegenin uzaylısıdır?", "options": ["Mars", "Irk", "Zarkon", "Krypton"], "answer": "Irk", "difficulty": "medium", "points": 20 },
   { "id": "cizgi-filmler-336", "question": "Star vs. the Forces of Evil çizgi filminde Star hangi gezegende prensestir?", "options": ["Mewni", "Ludo Land", "Omnitraxus", "Echo Creek"], "answer": "Mewni", "difficulty": "medium", "points": 20 },
@@ -3927,21 +3413,15 @@ const cizgiFilmler1 = [
   { "id": "cizgi-filmler-339", "question": "Disney'in 'Ratatouille' filminde baş karakterin adı ve mesleği nedir?", "options": ["Remy; aşçı olmak isteyen sıçan", "Gusteau; şef", "Linguini; garson", "Colette; pastane ustası"], "answer": "Remy; aşçı olmak isteyen sıçan", "difficulty": "medium", "points": 20 },
   { "id": "cizgi-filmler-340", "question": "Hunter x Hunter anime serisinde Gon'un özel yeteneği nasıl adlandırılır?", "options": ["Sharingan", "Nen", "Chakra", "Hamon"], "answer": "Nen", "difficulty": "medium", "points": 20 },
   { "id": "cizgi-filmler-341", "question": "DreamWorks'ün 'Kung Fu Panda' serisinde Po'nun dövüş ustası kimdir?", "options": ["Tigress", "Shifu", "Oogway", "Crane"], "answer": "Shifu", "difficulty": "medium", "points": 20 },
-  { "id": "cizgi-filmler-342", "question": "Korra'nın Efsanesi (Legend of Korra) çizgi filminde Korra hangi element benderının son halkasıdır?", "options": ["Hava", "Ateş", "Su", "Toprak"], "answer": "Su", "difficulty": "medium", "points": 20 },
+  { "id": "cizgi-filmler-342", "question": "Korra'nın Efsanesi (Legend of Korra) çizgi filminde Avatar Korra hangi elementin kabilesinde doğmuştur?", "options": ["Hava", "Ateş", "Su", "Toprak"], "answer": "Su", "difficulty": "medium", "points": 20 },
   { "id": "cizgi-filmler-343", "question": "Avatar: The Last Airbender'da Zuko'nun kız kardeşinin adı nedir?", "options": ["Ty Lee", "Mai", "Azula", "Suki"], "answer": "Azula", "difficulty": "medium", "points": 20 },
   { "id": "cizgi-filmler-344", "question": "BoJack Horseman çizgi filminde BoJack hangi meslekle ünlüdür?", "options": ["Siyasetçi", "Müzisyen", "Komedyen", "Televizyon oyuncusu"], "answer": "Televizyon oyuncusu", "difficulty": "medium", "points": 20 },
   { "id": "cizgi-filmler-345", "question": "Naruto anime serisinde Naruto'nun içinde hapsolan dokuz kuyruklu tilkinin adı nedir?", "options": ["Kyuubi", "Shukaku", "Matatabi", "Isobu"], "answer": "Kyuubi", "difficulty": "medium", "points": 20 },
   { "id": "cizgi-filmler-346", "question": "Archer FX çizgi filminde Sterling Archer hangi meslekte çalışır?", "options": ["Polis", "Askeri pilot", "Casusluk ajanı", "Dedektif"], "answer": "Casusluk ajanı", "difficulty": "medium", "points": 20 },
-  { "id": "cizgi-filmler-347", "question": "Steven Universe çizgi filminde Steven'ın annesi kim ve özelliği nedir?", "options": ["Amethyst; mor taş", "Pearl; deniz kızı", "Rose Quartz; Kristal Gem", "Garnet; zaman gören"], "answer": "Rose Quartz; Kristal Gem", "difficulty": "medium", "points": 20 },
   { "id": "cizgi-filmler-348", "question": "Bleach anime serisinde Ichigo'nun kullandığı kılıç tipine ne ad verilir?", "options": ["Katana", "Zanpakuto", "Nodachi", "Wakizashi"], "answer": "Zanpakuto", "difficulty": "medium", "points": 20 },
-  { "id": "cizgi-filmler-349", "question": "Gravity Falls'da Mabel ve Dipper'ın büyükbabaları Kim olarak geçer?", "options": ["Grunkle Stan", "Ford Pines", "McGucket", "Blendin Blandin"], "answer": "Grunkle Stan", "difficulty": "medium", "points": 20 },
   { "id": "cizgi-filmler-350", "question": "Fullmetal Alchemist: Brotherhood anime serisinde Edward ve Alphonse Elric ne arıyor?", "options": ["Büyücülerin kitabı", "Philosopher's Stone (Felsefe Taşı)", "Altın eldivenler", "İmparatorluk mühürü"], "answer": "Philosopher's Stone (Felsefe Taşı)", "difficulty": "medium", "points": 20 },
-  { "id": "cizgi-filmler-351", "question": "Regular Show çizgi filminde Mordecai hangi tür hayvanı temsil eder?", "options": ["Rakun", "Mavi alakarga (Blue Jay)", "Kirpi", "Samur"], "answer": "Mavi alakarga (Blue Jay)", "difficulty": "medium", "points": 20 },
-  { "id": "cizgi-filmler-352", "question": "Rick and Morty çizgi filminde Rick hangi ülkede doğmuş bir bilim insanıdır?", "options": ["Japonya", "Rusya", "Amerika", "İngiltere"], "answer": "Amerika", "difficulty": "medium", "points": 20 },
-  { "id": "cizgi-filmler-353", "question": "Miraculous Ladybug çizgi filminde Marinette'in gizli kimliği nedir?", "options": ["Cat Noir", "Rena Rouge", "Ladybug", "Queen Bee"], "answer": "Ladybug", "difficulty": "medium", "points": 20 },
   { "id": "cizgi-filmler-354", "question": "One Piece anime serisinde Monkey D. Luffy'nin yemek yemesiyle kazandığı güç nedir?", "options": ["Dev güç", "Kauçuk vücudu", "Lav gücü", "Donma gücü"], "answer": "Kauçuk vücudu", "difficulty": "medium", "points": 20 },
   { "id": "cizgi-filmler-355", "question": "Demon Slayer anime serisinde baş karakterin adı ve kız kardeşinin durumu nedir?", "options": ["Zenitsu; kardeşi uyuyor", "Tanjiro; kardeşi Nezuko iblis olmuş", "Inosuke; kardeşi kaybolmuş", "Giyu; kardeşi yaralanmış"], "answer": "Tanjiro; kardeşi Nezuko iblis olmuş", "difficulty": "medium", "points": 20 },
-  { "id": "cizgi-filmler-356", "question": "Adventure Time çizgi filminde Finn'in en yakın arkadaşının adı ve türü nedir?", "options": ["Jake; sihirli köpek", "Ice King; penguen", "BMO; robot", "Marceline; vampir"], "answer": "Jake; sihirli köpek", "difficulty": "medium", "points": 20 },
   { "id": "cizgi-filmler-357", "question": "The Owl House çizgi filminde Luz Noceda nereye kapı açan sihirli bir kapı bulur?", "options": ["Cennet Dünyası", "Boiling Isles (Kaynayan Adalar)", "Shadow Realm", "Crystal Kingdom"], "answer": "Boiling Isles (Kaynayan Adalar)", "difficulty": "medium", "points": 20 },
   { "id": "cizgi-filmler-358", "question": "My Hero Academia (Boku no Hero Academia) anime serisinde kahramanlar hangi güçlere sahiptir?", "options": ["Nin jutsu", "Quirk (özgün güçler)", "Alchemy", "Chakra"], "answer": "Quirk (özgün güçler)", "difficulty": "medium", "points": 20 },
   { "id": "cizgi-filmler-359", "question": "Haikyuu!! anime serisinde ana karakter Hinata'nın en önemli özelliği nedir?", "options": ["Olağanüstü smaç gücü", "Küçük boyuna rağmen inanılmaz zıplama ve ısrarcılık", "Kusursuz servis becerisi", "Mükemmel set tekniği"], "answer": "Küçük boyuna rağmen inanılmaz zıplama ve ısrarcılık", "difficulty": "medium", "points": 20 },
@@ -3960,10 +3440,10 @@ const cizgiFilmler1 = [
   { "id": "cizgi-filmler-372", "question": "Nausicaä of the Valley of the Wind Miyazaki filminde hangi ekolojik tema işlenir?", "options": ["Deniz kirliliği", "Çevre felaketi sonrası doğayla uyumlu yaşam ve savaşın anlamsızlığı", "Nükleer enerji kullanımı", "Uzay kolonizasyonu"], "answer": "Çevre felaketi sonrası doğayla uyumlu yaşam ve savaşın anlamsızlığı", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-373", "question": "Cowboy Bebop anime serisindeki topluluk ne yaparak hayatını kazanmaktadır?", "options": ["Uzayda keşif", "Ödülle aranan suçluları yakalamak (bounty hunter)", "Galaktik ticaret", "Uzay korsanlığı"], "answer": "Ödülle aranan suçluları yakalamak (bounty hunter)", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-374", "question": "Berserk manga/anime serisinde Guts'ın en önemli silahı hangisidir?", "options": ["Kristal kılıç", "Dragonslayer (dev demir kılıç)", "Çift kılıç", "Büyülü mızrak"], "answer": "Dragonslayer (dev demir kılıç)", "difficulty": "hard", "points": 30 },
-  { "id": "cizgi-filmler-375", "question": "Inside Out 2 filminde (2024) yeni eklenen temel duygu hangisidir?", "options": ["Suçluluk", "Endişe (Anxiety)", "Utanç", "Kıskançlık"], "answer": "Endişe (Anxiety)", "difficulty": "hard", "points": 30 },
+  { "id": "cizgi-filmler-375", "question": "Inside Out 2 filminde (2024) yeni eklenen temel duygu hangisidir?", "options": ["Endişe (Anxiety)","Öfke","Neşe","Üzüntü"], "answer": "Endişe (Anxiety)", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-376", "question": "Trigun anime serisinde Vash the Stampede'nin üzerindeki 60 milyar çift dolar ödülün nedeni nedir?", "options": ["Pek çok suç işlemesi", "Bir şehri yok ettiği iddia edilmesi", "Uzay korsanlığı", "Hükümet karşıtı eylemler"], "answer": "Bir şehri yok ettiği iddia edilmesi", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-377", "question": "Soul (2020) Pixar filminin ele aldığı felsefi soru nedir?", "options": ["Ölümden sonra ne olur?", "Yaşamın anlamı nedir ve tutkuyla yaşamak yeterli mi?", "Cennet gerçek mi?", "Müziğin insanı iyileştirme gücü var mı?"], "answer": "Yaşamın anlamı nedir ve tutkuyla yaşamak yeterli mi?", "difficulty": "hard", "points": 30 },
-  { "id": "cizgi-filmler-378", "question": "Devilman Crybaby Netflix animesin'in orijinal eserinin yaratıcısı kimdir?", "options": ["Osamu Tezuka", "Go Nagai", "Akira Toriyama", "Yoshihiro Togashi"], "answer": "Go Nagai", "difficulty": "hard", "points": 30 },
+  { "id": "cizgi-filmler-378", "question": "Netflix animesi Devilman Crybaby'nin uyarlandığı orijinal manganın yaratıcısı kimdir?", "options": ["Osamu Tezuka", "Go Nagai", "Akira Toriyama", "Yoshihiro Togashi"], "answer": "Go Nagai", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-379", "question": "Primal (Genndy Tartakovsky) animasyonunun en dikkat çekici anlatım özelliği nedir?", "options": ["Ağırlıklı olarak diyalog", "Diyalogsuz, salt görsel ve müzik aracılığıyla ilkel çağda dinozor ve insan dostluğu anlatımı", "Şarkılı müzikal bölümler", "Felsefe tartışmaları"], "answer": "Diyalogsuz, salt görsel ve müzik aracılığıyla ilkel çağda dinozor ve insan dostluğu anlatımı", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-380", "question": "The Dragon Prince (Netflix) çizgi filminde sihir kaç tür unsurdan oluşur?", "options": ["4", "5", "6", "7"], "answer": "6", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-381", "question": "Mob Psycho 100 anime serisinde Mob (Shigeo Kageyama)'nın özel yeteneği nedir?", "options": ["Ateş kontrolü", "Telepati ve telekinezi gibi esper güçleri", "Zaman durdurma", "Dönüşüm yeteneği"], "answer": "Telepati ve telekinezi gibi esper güçleri", "difficulty": "hard", "points": 30 },
@@ -3974,19 +3454,17 @@ const cizgiFilmler1 = [
   { "id": "cizgi-filmler-386", "question": "Lupin III anime serisi orijinal olarak hangi manga sanatçısının eserinden türemiştir?", "options": ["Rumiko Takahashi", "Monkey Punch", "Leiji Matsumoto", "Go Nagai"], "answer": "Monkey Punch", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-387", "question": "Paprika (Satoshi Kon, 2006) filminde temel kavram nedir ve Christopher Nolan'ın hangi filmi için ilham kaynağı olduğu öne sürülmektedir?", "options": ["Zaman yolculuğu; Interstellar", "Rüyaların içine girme ve bilinçdışına dalmak; Inception", "Paralel evrenler; Tenet", "Beyin kontrolü; Memento"], "answer": "Rüyaların içine girme ve bilinçdışına dalmak; Inception", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-388", "question": "Perfect Blue (Satoshi Kon, 1997) anime filminde hangi psikolojik tema işlenir?", "options": ["Sosyal medya bağımlılığı", "Kimlik çöküşü, stalkerlik ve gerçeklikle yanılsamanın iç içe geçmesi", "Yapay zeka ile insan ilişkisi", "Ölüm korkusu ve yas"], "answer": "Kimlik çöküşü, stalkerlik ve gerçeklikle yanılsamanın iç içe geçmesi", "difficulty": "hard", "points": 30 },
-  { "id": "cizgi-filmler-389", "question": "Tekkon Kinkreet (Michael Arias, 2006) filminde Matsumoto'nun çizgi romanını uyarlayan anlatı özelliği nedir?", "options": ["Pastel renkler ve masal dünyası", "Neon siyah-beyaz kontrast ve sert sokak çocuklarının hayatta kalma mücadelesi", "Sessiz anlatı ve sakin mekanlar", "Savaş epik anlatısı"], "answer": "Neon siyah-beyaz kontrast ve sert sokak çocuklarının hayatta kalma mücadelesi", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-390", "question": "Tuca and Bertie animasyonunun hangi kanalda yayınlandığı ve hangi yaratıcıya ait olduğu doğrudur?", "options": ["Netflix; Lisa Hanawalt", "Netflix başlangıç, sonra Adult Swim; Lisa Hanawalt", "HBO Max; Dan Harmon", "Hulu; Raphael Bob-Waksberg"], "answer": "Netflix başlangıç, sonra Adult Swim; Lisa Hanawalt", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-391", "question": "Ghost in the Shell (1995) anime filmindeki 'Puppet Master'ın motivasyonu nedir?", "options": ["Dünyayı fethetmek", "Bilinç sahibi yapay zeka olarak tanınmak ve özgür olmak", "İnsanlığı yok etmek", "Askeri silah olmak"], "answer": "Bilinç sahibi yapay zeka olarak tanınmak ve özgür olmak", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-392", "question": "Rick and Morty'de 'Interdimensional Cable' bölümleri neden seri içinde bir fenomene dönüşmüştür?", "options": ["Seri'nin en korkutucu bölümleri", "Büyük bölümünün doğaçlama yaratıcılığı ve farklı paralel evren kanallarındaki absürd kanalların yaratıcı anlatımı", "Minimum animasyon kalitesiyle üretilmiş olmaları", "Önceki mevsimlerle en güçlü bağlantıyı sağlamaları"], "answer": "Büyük bölümünün doğaçlama yaratıcılığı ve farklı paralel evren kanallarındaki absürd kanalların yaratıcı anlatımı", "difficulty": "hard", "points": 30 },
-  { "id": "cizgi-filmler-393", "question": "When Marnie Was There (Studio Ghibli, 2014) filminin ana teması nedir?", "options": ["Çevre felaketi", "Bilinmeyen geçmiş, hafıza ve gizemli bir dostu anımsamak; yalnızlık ve kimlik arayışı", "Uzay macerası", "Savaş dönemi kahramamlığı"], "answer": "Bilinmeyen geçmiş, hafıza ve gizemli bir dostu anımsamak; yalnızlık ve kimlik arayışı", "difficulty": "hard", "points": 30 },
+  { "id": "cizgi-filmler-393", "question": "When Marnie Was There (Studio Ghibli, 2014) filminin ana teması nedir?", "options": ["Çevre felaketi","Bilinmeyen geçmiş, hafıza ve gizemli bir dostu anımsamak; yalnızlık ve kimlik arayışı","Uzay macerası","Savaş dönemi kahramanlığı"], "answer": "Bilinmeyen geçmiş, hafıza ve gizemli bir dostu anımsamak; yalnızlık ve kimlik arayışı", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-394", "question": "JoJo's Bizarre Adventure serisinde her 'part' farklı bir başkarakter izler. Birinci Part'ın başkarakteri ve dönemin kötü adamı kimdir?", "options": ["Joseph Joestar; Kars", "Jonathan Joestar; Dio Brando", "Josuke Higashikata; Yoshikage Kira", "Jotaro Kujo; DIO"], "answer": "Jonathan Joestar; Dio Brando", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-395", "question": "Vinland Saga anime serisinin tarihi arka planı nedir?", "options": ["Japonya'nın Edo dönemi", "Viking çağı ve Askeladd ile genç Thorfinn arasındaki kompleks ilişki", "Antik Roma'nın çöküşü", "Ortaçağ Engizisyonu"], "answer": "Viking çağı ve Askeladd ile genç Thorfinn arasındaki kompleks ilişki", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-396", "question": "Puss in Boots: The Last Wish (2022) filminde Puss'u takip eden korkunç karakter hangisidir ve neyi simgeler?", "options": ["Devasa ejderha; kötü kader", "Büyük Kötü Kurt; ölümün kişileşmesi", "Cadı; sonsuz yaşlanma", "Büyücü; korku"], "answer": "Büyük Kötü Kurt; ölümün kişileşmesi", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-397", "question": "Promare (Trigger studio, 2019) animasyonunda ana tema nedir?", "options": ["Yapay zeka ile insan çatışması", "Ateşi kontrol eden 'Burnish' ile insanlık arasındaki çatışma ve kimlik meselesi", "Denizaltı macerası", "Uzay kolonizasyonu"], "answer": "Ateşi kontrol eden 'Burnish' ile insanlık arasındaki çatışma ve kimlik meselesi", "difficulty": "hard", "points": 30 },
-  { "id": "cizgi-filmler-398", "question": "What We Do in the Shadows'ın animasyon uyarlaması var mıdır ve bu seri hangi yapım şirketine aittir?", "options": ["Evet; Netflix", "Hayır; yalnızca canlı aksiyon uyarlaması mevcuttur", "Evet; FX/Hulu", "Evet; Amazon Prime"], "answer": "Hayır; yalnızca canlı aksiyon uyarlaması mevcuttur", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-399", "question": "Your Name (Kimi no Na wa, 2016) Makoto Shinkai filminin temel olayı nedir?", "options": ["İki ülke arasındaki savaş", "Farklı zaman dilimlerinde beden değiş tokuşu yapan iki genç", "Uzay araştırmacılarının zorlu yolculuğu", "Salgın hastalıkla mücadele"], "answer": "Farklı zaman dilimlerinde beden değiş tokuşu yapan iki genç", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-400", "question": "Promised Neverland anime serisinde yetimhanedeki çocukların keşfettiği gerçek ne hakkındadır?", "options": ["Yetimhane aslında bir tıbbi deney yeri", "Çocuklar insan görünümlü iblisler için yetiştirilmektedir ve yetimhane bir 'yetiştirme çiftliği'", "Savaşan çocuk askerleri yetiştirilen askeri kampus", "Bilinç transferi deneyleri yapılan laboratuvar"], "answer": "Çocuklar insan görünümlü iblisler için yetiştirilmektedir ve yetimhane bir 'yetiştirme çiftliği'", "difficulty": "hard", "points": 30 },
-  { "id": "cizgi-filmler-401", "question": "Assassination Classroom'da (Ansatsu Kyoushitsu) Korosensei'nin özelliği nedir?", "options": ["Görünmez ninja öğretmen", "Ahtapot benzeri süper hızlı varlık; ayı yakalamayı öğretirken de öğrencilerini ölümünden önce iyi bir sınava hazırlaması gereken öğretmen", "Robot olmayan yapay zeka öğretmen", "Emekli süperkahramanın öğretmenlik kariyeri"], "answer": "Ahtapot benzeri süper hızlı varlık; ayı yakalamayı öğretirken de öğrencilerini ölümünden önce iyi bir sınava hazırlaması gereken öğretmen", "difficulty": "hard", "points": 30 },
+  { "id": "cizgi-filmler-401", "question": "Assassination Classroom'da (Ansatsu Kyoushitsu) Korosensei'nin özelliği nedir?", "options": ["Ahtapot benzeri, süper hızlı bir varlık olup kendisini öldürmesi gereken sınıfa öğretmenlik yapması","Görünmez olabilen bir ninja olarak gizlice öğretmenlik yapması","Bir yapay zeka olarak ekrandan ders vermesi","Emekli bir süper kahraman olarak öğrencilerini savaşa hazırlaması"], "answer": "Ahtapot benzeri, süper hızlı bir varlık olup kendisini öldürmesi gereken sınıfa öğretmenlik yapması", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-402", "question": "Puella Magi Madoka Magica anime serisinin ana yanıltmacası nedir?", "options": ["Sahte kahraman çocuklar serisi izlenimi verip aslında karanlık varoluşçu temalar işler", "İzleyiciyi farklı dillerde ses ile yanıltması", "Gerçekçi dövüş sahneleri içerdiği izlenimi vermesi", "Karanlık korku öğeleri içermemesi"], "answer": "Sahte kahraman çocuklar serisi izlenimi verip aslında karanlık varoluşçu temalar işler", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-403", "question": "Ranking of Kings (Ousama Ranking) anime serisinde genellikle animeden beklenmeyecek hangi temalar işlenmektedir?", "options": ["Uzay macerası", "Engelliliği olan bir prens üzerinden toplumun önyargısı, özgüven ve gerçek güç kavramları", "Romantik komedi", "Savaş taktiği"], "answer": "Engelliliği olan bir prens üzerinden toplumun önyargısı, özgüven ve gerçek güç kavramları", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-404", "question": "Grave of the Fireflies (Studio Ghibli, Isao Takahata, 1988) filminin konusu nedir?", "options": ["Orman tanrılarıyla iletişim kuran kız", "İkinci Dünya Savaşı'nda Japonya'da bombalama altında çaresizce yaşam mücadelesi veren iki yetim kardeş", "Büyü öğrenen genç bir savaşçı", "Kayıp denizkızı arayan çocuk"], "answer": "İkinci Dünya Savaşı'nda Japonya'da bombalama altında çaresizce yaşam mücadelesi veren iki yetim kardeş", "difficulty": "hard", "points": 30 },
@@ -3997,21 +3475,20 @@ const cizgiFilmler1 = [
   { "id": "cizgi-filmler-409", "question": "Toonami'nin Amerikan anime kültürüne etkisi neydi?", "options": ["İlk anime üretim stüdyosu olması", "1997'den itibaren Cartoon Network'te anime yayınlayan aksiyon programı bloğu; Dragon Ball Z, Naruto, Bleach gibi serileri Batı'ya taşıması", "Çocuk animasyonlarını yetişkin bloğuna taşıması", "Japonya ile ortak prodüksiyon antlaşması"], "answer": "1997'den itibaren Cartoon Network'te anime yayınlayan aksiyon programı bloğu; Dragon Ball Z, Naruto, Bleach gibi serileri Batı'ya taşıması", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-410", "question": "FLCL (Fooly Cooly) anime serisinin anlatım biçimi neden sıradışı kabul edilir?", "options": ["Çok uzun bölümleriyle", "Parodik, absürd ve hiperaktif anlatısı; sıradan görünen olayların arasında dünya dışı ve felsefi unsurları beklenmedik tempoda birleştirmesi", "Tamamen sessiz sahnelerden oluşması", "Her bölümde farklı yönetmen kullanılması"], "answer": "Parodik, absürd ve hiperaktif anlatısı; sıradan görünen olayların arasında dünya dışı ve felsefi unsurları beklenmedik tempoda birleştirmesi", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-411", "question": "Scooby-Doo'nun ilk bölümü hangi yılda yayınlanmıştır?", "options": ["1965", "1969", "1972", "1980"], "answer": "1969", "difficulty": "hard", "points": 30 },
-  { "id": "cizgi-filmler-412", "question": "Disney'in animasyonlarında 'Silver Age' olarak bilinen dönem hangi filmle başlamış ve bitmiştir?", "options": ["Bambi ile başlamış, Sleeping Beauty ile bitmiştir", "101 Dalmatians ile başlamış, Jungle Book ile bitmiştir", "Cinderella ile başlamış, Sleeping Beauty ile bitmiştir", "Alice in Wonderland ile başlamış, Robin Hood ile bitmiştir"], "answer": "Cinderella ile başlamış, Sleeping Beauty ile bitmiştir", "difficulty": "hard", "points": 30 },
+  { "id": "cizgi-filmler-412", "question": "Disney'in animasyonlarında 'Silver Age' olarak bilinen dönem hangi filmle başlamış ve bitmiştir?", "options": ["Cinderella ile başlamış, The Jungle Book ile bitmiştir","Bambi ile başlamış, Sleeping Beauty ile bitmiştir","101 Dalmatians ile başlamış, The Aristocats ile bitmiştir","Alice in Wonderland ile başlamış, Robin Hood ile bitmiştir"], "answer": "Cinderella ile başlamış, The Jungle Book ile bitmiştir", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-413", "question": "Hanna-Barbera'nın çizgi film üretimine katkısı neydi?", "options": ["İlk bilgisayar animasyonu", "Zaman ve bütçe tasarrufu için 'limited animation' tekniğini geliştirmeleri; Flintstones, Yogi Bear gibi ikon seriler üretmeleri", "İlk sesli çizgi film", "İlk renkli animasyon"], "answer": "Zaman ve bütçe tasarrufu için 'limited animation' tekniğini geliştirmeleri; Flintstones, Yogi Bear gibi ikon seriler üretmeleri", "difficulty": "hard", "points": 30 },
-  { "id": "cizgi-filmler-414", "question": "Disney'in 2002 yılında çıkardığı 'Lilo & Stitch' filminin o dönem için sıradışı özelliği neydi?", "options": ["İlk bilgisayar animasyonu", "Asya kültürünü merkeze alan karo animasyon", "Hawaii'de geçen ve aile kavramını parçalanmış bir aile üzerinden işleyen sıradışı tema; Stitch'in belirgin bir kötü adam olduğu açılış", "İlk müzikal Disney filmi"], "answer": "Hawaii'de geçen ve aile kavramını parçalanmış bir aile üzerinden işleyen sıradışı tema; Stitch'in belirgin bir kötü adam olduğu açılış", "difficulty": "hard", "points": 30 },
+  { "id": "cizgi-filmler-414", "question": "Disney'in 2002 yılında çıkardığı 'Lilo & Stitch' filminin o dönem için sıradışı özelliği neydi?", "options": ["Hawaii'de geçmesi ve parçalanmış bir aileyi işlemesi","Disney'in ilk bilgisayar animasyonu olması","Disney'in ilk müzikal filmi olması","Tamamen sessiz bir film olması"], "answer": "Hawaii'de geçmesi ve parçalanmış bir aileyi işlemesi", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-415", "question": "The Simpsons çizgi filminin 1989'dan bu yana devam etmesi neden dikkat çekicidir?", "options": ["En kısa süre yayınlanan prime time animasyon", "Amerikan kültürel ve siyasi eleştirisi yapan, en uzun süre yayınlanan prime time animasyonlu seri olması", "İlk Avrupa yapımı animasyon", "Hiç ödül almayan ancak uzun süre yayınlanan seri"], "answer": "Amerikan kültürel ve siyasi eleştirisi yapan, en uzun süre yayınlanan prime time animasyonlu seri olması", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-416", "question": "Don Bluth'un Disney'den ayrılarak bağımsız yönettiği filmler arasında hangileri yer almaktadır?", "options": ["The Little Mermaid ve Beauty and the Beast", "The Secret of NIMH ve An American Tail", "Bambi ve Dumbo", "Sleeping Beauty ve Cinderella"], "answer": "The Secret of NIMH ve An American Tail", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-417", "question": "DuckTales çizgi filminin 2017 reboot'unda hangi önemli değişiklik yapıldı?", "options": ["Karakter isimleri değiştirildi", "Karakterlerin derinleştirilmesi ve üçüz çocukların ayrı kişiliklere kavuşturulması, daha zengin lore ve gizem unsurları eklendi", "Serinin müzikali yapıldı", "Macera yerine okul hayatına odaklanıldı"], "answer": "Karakterlerin derinleştirilmesi ve üçüz çocukların ayrı kişiliklere kavuşturulması, daha zengin lore ve gizem unsurları eklendi", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-418", "question": "The Ren & Stimpy Show neden tartışmalı bir çizgi film olarak tarihe geçmiştir?", "options": ["Çok düşük animasyon kalitesi", "Döneminin çocuk kanalı formatında alışılmamış yetişkin mizahı, vücut horor sahneleri ve John Kricfalusi'nin yaratıcı-kontrol sürtüşmeleri", "Tamamen yabancı dilde yayınlanması", "Bilinçsizce kötü reklamcılık"], "answer": "Döneminin çocuk kanalı formatında alışılmamış yetişkin mizahı, vücut horor sahneleri ve John Kricfalusi'nin yaratıcı-kontrol sürtüşmeleri", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-419", "question": "Craig of the Creek çizgi filminin diğer çocuk animasyonlarından ayrıldığı özellik nedir?", "options": ["Uzay maceralarına dayalı olması", "İki Creek sanatçısının deneyimlerine dayanan; doğal bir dere etrafında kendi dünyası olan çocuk topluluk kültürünü gerçekçi şekilde betimlemesi", "Çizgi roman çizgisini birebir taklit etmesi", "Her bölümde farklı ülkede geçmesi"], "answer": "İki Creek sanatçısının deneyimlerine dayanan; doğal bir dere etrafında kendi dünyası olan çocuk topluluk kültürünü gerçekçi şekilde betimlemesi", "difficulty": "hard", "points": 30 },
-  { "id": "cizgi-filmler-420", "question": "Infinity Train (Cartoon Network/HBO Max) çizgi filminin temel fikri nedir?", "options": ["Bir çocuğun uzayda trende macerası", "Her vagonu ayrı bir boyuta açılan gizemlı trende kişisel gelişim yolculuğu; kişinin içsel engelleri aşarak 'sayısının' sıfırlanması", "Farklı boyutlarda yarışan süperkahramanlar", "Zaman yolculuğu eden bir demiryolu makinisti"], "answer": "Her vagonu ayrı bir boyuta açılan gizemlı trende kişisel gelişim yolculuğu; kişinin içsel engelleri aşarak 'sayısının' sıfırlanması", "difficulty": "hard", "points": 30 },
-  { "id": "cizgi-filmler-421", "question": "Kaguya-sama: Love Is War anime serisinin temel konsepti nedir?", "options": ["Savaş mücadelesi", "İki öğrenci konseyi başkanının birbirlerine itiraf ettirmek için psikolojik manevra savaşı", "Sihirli dönüşüm serisi", "Müzik yarışması animasyonu"], "answer": "İki öğrenci konseyi başkanının birbirlerine itiraf ettirmek için psikolojik manevra savaşı", "difficulty": "hard", "points": 30 },
+  { "id": "cizgi-filmler-420", "question": "Infinity Train (Cartoon Network/HBO Max) çizgi filminin temel fikri nedir?", "options": ["Gizemli bir trende, elindeki sayıyı sıfırlamak için kişisel gelişim yolculuğu yapan yolcular","Bir çocuğun uzayda giden bir trendeki macerası","Farklı boyutlarda yarışan süper kahramanlar","Zaman yolculuğu yapan bir demiryolu makinisti"], "answer": "Gizemli bir trende, elindeki sayıyı sıfırlamak için kişisel gelişim yolculuğu yapan yolcular", "difficulty": "hard", "points": 30 },
+  { "id": "cizgi-filmler-421", "question": "Kaguya-sama: Love Is War anime serisinin temel konsepti nedir?", "options": ["Öğrenci konseyi başkanı ile yardımcısının birbirine aşkını itiraf ettirmek için verdiği psikolojik savaş","İki rakip okulun öğrencileri arasındaki dövüş turnuvası","Sihirli güçlerle dönüşen lise öğrencilerinin savaşı","Bir müzik yarışmasına hazırlanan öğrenci grubu"], "answer": "Öğrenci konseyi başkanı ile yardımcısının birbirine aşkını itiraf ettirmek için verdiği psikolojik savaş", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-422", "question": "Sailor Moon anime serisi öncülüğünde şekillenen 'magical girl' (mahou shoujo) alt türünün temel özellikleri nelerdir?", "options": ["Askeri güç kazanan kadın savaşçılar", "Özel güç kazandıran dönüşümler, romantik alt plot ve duygusal bağ yoluyla kötülüğe karşı savaşan genç kız kahramanlar", "Yalnızca büyü içeren savaş animasyonları", "Çocuk bale ve müzik animasyonları"], "answer": "Özel güç kazandıran dönüşümler, romantik alt plot ve duygusal bağ yoluyla kötülüğe karşı savaşan genç kız kahramanlar", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-423", "question": "The Spectacular Spider-Man (2008) animasyonunun neden eleştirmenler ve hayranlar tarafından övüldüğü söylenir?", "options": ["En uzun süre devam eden Spider-Man animasyonu", "Greg Weisman'ın yönetiminde; karakter gelişimi, etkileyici villainlar ve çizgi roman kanonuna sadık olmakla birlikte özgün bir anlatı kurması", "En yüksek bütçeli süperkahramanı animasyonu", "MCU'ya bağlı resmi animasyon"], "answer": "Greg Weisman'ın yönetiminde; karakter gelişimi, etkileyici villainlar ve çizgi roman kanonuna sadık olmakla birlikte özgün bir anlatı kurması", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-424", "question": "Osamu Tezuka'nın 'Astro Boy' Japon animasyon tarihine etkisi nedir?", "options": ["Pek çok Japon animasyon stüdyosunu kapattıran eser", "İlk uzun soluklu Japon TV animasyonu; Japon çizgi filmlerinin küresel yayılmasının öncüsü ve manga-anime köprüsü", "İlk renkli Japon animasyonu", "Hollywood yapımı ilk animasyon"], "answer": "İlk uzun soluklu Japon TV animasyonu; Japon çizgi filmlerinin küresel yayılmasının öncüsü ve manga-anime köprüsü", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-425", "question": "South Park yaratıcıları Trey Parker ve Matt Stone neden animasyon tarihinde önemlidir?", "options": ["İlk animasyon prime time komedisi ürettikleri için", "Absürd ve siyasi yetişkin komedinin sınırlarını zorlayan; her hafta siyasi güncel olayları iğneleyen yüzlerce bölüme imza atmaları", "Karakter tasarımlarını ilk kez CGI ile üretmeleri", "South Park'ı Japon animasyon tekniğiyle üretmeleri"], "answer": "Absürd ve siyasi yetişkin komedinin sınırlarını zorlayan; her hafta siyasi güncel olayları iğneleyen yüzlerce bölüme imza atmaları", "difficulty": "hard", "points": 30 },
-  { "id": "cizgi-filmler-426", "question": "Dexter's Laboratory çizgi filminde Dexter'ın özelliği ve en büyük sırrı nedir?", "options": ["Süperkahramanı destekleyen uçan araba ustası; kardeşinden saklıyor", "Büyük bir laboratuvarda buluşlar yapan dahi çocuk; bu laboratuvarı ailesinden saklaması", "Farklı boyutlarda macera yaşayan uzay pilot çocuk", "Matematik dehası; öğretmeninden saklıyor"], "answer": "Büyük bir laboratuvarda buluşlar yapan dahi çocuk; bu laboratuvarı ailesinden saklaması", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-427", "question": "Wander Over Yonder çizgi filminin ana karakteri Wander'ın felsefi yaklaşımı nedir?", "options": ["Kötülüğü güçle yenmek", "Tüm evrenin en nazik ve iyimser varlığı olarak şiddet yerine sevgi ve nezaket yoluyla kötülüğü dönüştürmeye çalışmak", "Gücü en yüksek olana itaat etmek", "Adaleti kendi elleriyle sağlamak"], "answer": "Tüm evrenin en nazik ve iyimser varlığı olarak şiddet yerine sevgi ve nezaket yoluyla kötülüğü dönüştürmeye çalışmak", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-428", "question": "Sym-Bionic Titan çizgi filminde hangi unsurlar bir araya gelir?", "options": ["Uzay yarışı ve roman", "Birleşik robot meka, efsanevi güç ve liseli hayat; uzaylı prenses, savaşçı ve robot koruyucudan oluşan üçlü", "Su altı macerası ve müzik", "Zaman yolculuğu ve detective hikayesi"], "answer": "Birleşik robot meka, efsanevi güç ve liseli hayat; uzaylı prenses, savaşçı ve robot koruyucudan oluşan üçlü", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-429", "question": "Maoyu (Mao Yuusha) anime serisinde Şeytan Kraliçesi ile Kahraman arasındaki ilişki nasıl gelişir?", "options": ["Şeytan Kraliçesi Kahraman tarafından öldürülür", "Kahraman, Şeytan Kraliçesi ile savaşı bitirmek ve toplumu iyileştirmek için ittifak kurar", "İkisi savaşmayı sürdürür", "Şeytan Kraliçesi Kahraman'ı esir alır"], "answer": "Kahraman, Şeytan Kraliçesi ile savaşı bitirmek ve toplumu iyileştirmek için ittifak kurar", "difficulty": "hard", "points": 30 },
@@ -4024,11 +3501,11 @@ const cizgiFilmler1 = [
   { "id": "cizgi-filmler-436", "question": "Kimagure Orange Road anime serisindeki üçgen ilişkinin önemi nedir?", "options": ["İlk bilim kurgu anime üçgeni", "1980'lerin romantik anime türünün öncüsü; Kyosuke, Madoka ve Hikaru arasındaki derin ve melankoli dolu üçgen", "Aksiyon savaş serisi üçgeni", "Uzay prensesi üçgeni"], "answer": "1980'lerin romantik anime türünün öncüsü; Kyosuke, Madoka ve Hikaru arasındaki derin ve melankoli dolu üçgen", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-437", "question": "Fire Force (Enen no Shouboutai) anime serisinde itfaiyecilerin görevi nedir?", "options": ["Su ile yangın söndürmek", "Alev almış ruhlardan (Infernal) oluşan yaratıkları yok etmek ve insanların neden alev aldığını araştırmak", "Yanmaz binalar inşa etmek", "İnsanları ateşten süpergüç kazandıran prosedür"], "answer": "Alev almış ruhlardan (Infernal) oluşan yaratıkları yok etmek ve insanların neden alev aldığını araştırmak", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-438", "question": "Bocchi the Rock! anime serisinin özgün yanı nedir?", "options": ["Savaş müzik grubu", "Sosyal anksiyetesi olan bir kızın rock müzisyeni olma serüveni; özgün animasyon denemeleri ve içten komedi", "Ünlü bandın biyografisi", "Müzik yarışması animasyonu"], "answer": "Sosyal anksiyetesi olan bir kızın rock müzisyeni olma serüveni; özgün animasyon denemeleri ve içten komedi", "difficulty": "hard", "points": 30 },
-  { "id": "cizgi-filmler-439", "question": "Birinci bölümüyle akıllarda yer eden 'Dorohedoro' anime serisinin ana güçlük nedir?", "options": ["Karanlık fantezi ve vücut horor ögelerini mizah ile entegre ederek çoklu soru işareti bırakan muğlak dünya", "Temiz ve çocuğa uygun anlatı", "Siyasi allegori animasyonu", "Tamamen CGI kullanmama kararı"], "answer": "Karanlık fantezi ve vücut horor ögelerini mizah ile entegre ederek çoklu soru işareti bırakan muğlak dünya", "difficulty": "hard", "points": 30 },
-  { "id": "cizgi-filmler-440", "question": "Kimetsu no Yaiba (Demon Slayer) anime serisinin ufola katkı studio olarak hangisi bilinir?", "options": ["Kyoto Animation", "Ufotable", "Bones", "Wit Studio"], "answer": "Ufotable", "difficulty": "hard", "points": 30 },
+  { "id": "cizgi-filmler-439", "question": "'Dorohedoro' anime serisinin anlatım tarzı nasıl tanımlanabilir?", "options": ["Karanlık fantezi ve vücut korkusunu mizahla birleştiren bir anlatı","Küçük çocuklara uygun, neşeli bir masal","Gerçek olaylara dayanan siyasi bir belgesel","Lise hayatını anlatan romantik bir komedi"], "answer": "Karanlık fantezi ve vücut korkusunu mizahla birleştiren bir anlatı", "difficulty": "hard", "points": 30 },
+  { "id": "cizgi-filmler-440", "question": "Kimetsu no Yaiba (Demon Slayer) anime serisini hangi stüdyo üretmiştir?", "options": ["Kyoto Animation", "Ufotable", "Bones", "Wit Studio"], "answer": "Ufotable", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-441", "question": "Nichijou anime serisinin komedi anlayışı nasıl özetlenebilir?", "options": ["Klasik durum komedisi", "Alelade günlük yaşam olgularının absürd, abartılı ve bazen epik bir animasyonla canlandırılması", "Kara komedi", "Fantezi tabanlı komedi"], "answer": "Alelade günlük yaşam olgularının absürd, abartılı ve bazen epik bir animasyonla canlandırılması", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-442", "question": "Gintama anime serisinin özgün anlatı tekniği nedir?", "options": ["Ciddi samuray dramı", "Ciddi ve absürd komedinin iç içe geçtiği, 4. duvarı yıkan ve kendi refahını çökertebilecek kadar manga/anime kültürüne gönderme yapan meta humor", "Karanlık distopik kurgu", "Tamamen müzikal samuray animasyonu"], "answer": "Ciddi ve absürd komedinin iç içe geçtiği, 4. duvarı yıkan ve kendi refahını çökertebilecek kadar manga/anime kültürüne gönderme yapan meta humor", "difficulty": "hard", "points": 30 },
-  { "id": "cizgi-filmler-443", "question": "Legend of Galactic Heroes (Ginga Eiyuu Densetsu) OVA serisinin neden anime tarihinin 'epik' olarak değerlendirildiği söylenir?", "options": ["En uzun mühimmat savaş sahneleri", "110 bölüm boyunca iki galaktik imparatorluk arasındaki savaşı siyasi, felsefi ve stratejik derinlikte anlatan yetişkin bilim kurgu şaheseri", "En yüksek bütçeli animasyon serisi", "Hiçbir şiddet içermeyen barışçıl animasyon"], "answer": "110 bölüm boyunca iki galaktik imparatorluk arasındaki savaşı siyasi, felsefi ve stratejik derinlikte anlatan yetişkin bilim kurgu şaheseri", "difficulty": "hard", "points": 30 },
+  { "id": "cizgi-filmler-443", "question": "Legend of Galactic Heroes (Ginga Eiyuu Densetsu) OVA serisinin neden anime tarihinin 'epik' olarak değerlendirildiği söylenir?", "options": ["110 bölüm boyunca Galaktik İmparatorluk ile Özgür Gezegenler İttifakı'nın savaşını siyasi ve felsefi derinlikle anlatması","Bugüne kadarki en yüksek bütçeli anime olması","Her bölümünün farklı bir yönetmence çekilmesi","Hiç savaş sahnesi içermeyen bir uzay serisi olması"], "answer": "110 bölüm boyunca Galaktik İmparatorluk ile Özgür Gezegenler İttifakı'nın savaşını siyasi ve felsefi derinlikle anlatması", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-444", "question": "Rascal Does Not Dream of Bunny Girl Senpai anime serisindeki 'Adolescence Syndrome' nedir?", "options": ["Gençlik dönemi depresyonu", "Gençlerin derin psikolojik durumlarının gerçek fiziksel olgulara dönüştüğü kuantum benzeri fenomen", "Bilim insanlarının test ettiği yeni ilaç", "Savaş gençlerinin yaşadığı travma"], "answer": "Gençlerin derin psikolojik durumlarının gerçek fiziksel olgulara dönüştüğü kuantum benzeri fenomen", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-445", "question": "Gurren Lagann (Tengen Toppa Gurren Lagann) anime serisinin ana mesajı nedir?", "options": ["Gelecek her zaman karanlıktır", "İnsanlığın potansiyeli sonsuz; imkansız görünen engelleri azim ve irade ile aşmak", "Teknoloji insanlığı yıkacak", "Sadece seçilmişler başarıya ulaşabilir"], "answer": "İnsanlığın potansiyeli sonsuz; imkansız görünen engelleri azim ve irade ile aşmak", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-446", "question": "From the New World (Shinsekai Yori) anime serisinde gelecek Japonya'sı nasıl tasvir edilir?", "options": ["Teknolojik utopya", "Psişik güçleri olan insanların yaşadığı, kontrolü kaybedecek olanların 'temizlendiği' distopik toplum", "Savaş sonrası harabeye dönmüş ülke", "Uzaylı işgali altındaki gelecek"], "answer": "Psişik güçleri olan insanların yaşadığı, kontrolü kaybedecek olanların 'temizlendiği' distopik toplum", "difficulty": "hard", "points": 30 },
@@ -4051,13 +3528,13 @@ const cizgiFilmler1 = [
   { "id": "cizgi-filmler-463", "question": "Liz and the Blue Bird (Naoko Yamada, 2018) filminin diğer Hibike! Euphonium filmlerinden farkı nedir?", "options": ["Orkestra sahne rekabeti", "Oda sessizliği, nüanslı beden dili ve ayrılık temasını iki kız kardeş ruhun ilişkisi üzerinden anlatan minimalist güzelliği", "Savaş draması arkaplanı", "Komedi müzikal"], "answer": "Oda sessizliği, nüanslı beden dili ve ayrılık temasını iki kız kardeş ruhun ilişkisi üzerinden anlatan minimalist güzelliği", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-464", "question": "The Wind Rises (Kaze Tachinu, Miyazaki, 2013) filminin tarihi arka planı nedir?", "options": ["İkinci Dünya Savaşı öncesi Japonya'da Mitsubishi Zero uçağının tasarımcısı Jiro Horikoshi'nin hayatı", "Edo dönemi samuray dramı", "Meiji restorasyonu sonrası modernleşme", "Hiroşima sonrası yeniden yapılanma"], "answer": "İkinci Dünya Savaşı öncesi Japonya'da Mitsubishi Zero uçağının tasarımcısı Jiro Horikoshi'nin hayatı", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-465", "question": "Akame ga Kill anime serisinde Night Raid grubunun amacı nedir?", "options": ["İmparatorluğu güçlendirmek", "Yozlaşmış İmparatorluğa karşı savaşan devrimci suikast grubu; devrimci orduya hizmet etmek", "Kanun uygulayıcı güç", "Köy koruma milisi"], "answer": "Yozlaşmış İmparatorluğa karşı savaşan devrimci suikast grubu; devrimci orduya hizmet etmek", "difficulty": "hard", "points": 30 },
-  { "id": "cizgi-filmler-466", "question": "Charlotte anime serisinin başında ortaya çıkan güç sistemi nasıl işler?", "options": ["Dilek dileyerek güç kazanılır", "Ergenlik çağındaki gençlerde geçici süperguçler görünür; büyüyünce kaybolur", "Genetik kalıtsal güçler", "Kimyasal deney sonucu"], "answer": "Ergenlik çağındaki gençlerde geçici süperguçler görünür; büyüyünce kaybolur", "difficulty": "hard", "points": 30 },
+  { "id": "cizgi-filmler-466", "question": "Charlotte anime serisinin başında ortaya çıkan güç sistemi nasıl işler?", "options": ["Bazı gençlerde ergenlikte geçici süper güçler görülür, büyüyünce kaybolur","Dilek dileyerek güç kazanılır","Güçler yalnızca aileden kalıtımla geçer","Güçler bir kimyasal deney sonucu ortaya çıkar"], "answer": "Bazı gençlerde ergenlikte geçici süper güçler görülür, büyüyünce kaybolur", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-467", "question": "Anohana (AnoHana: The Flower We Saw That Day) anime serisinde temel çatışma nedir?", "options": ["Bir çocuğun okul baskısı", "Küçükken ölen Menma'nın hayaletinin arkadaşlarıyla tekrar görünmesi ve ölüm ile veda teması", "Aşk üçgeni", "Suçlu bulmak"], "answer": "Küçükken ölen Menma'nın hayaletinin arkadaşlarıyla tekrar görünmesi ve ölüm ile veda teması", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-468", "question": "A Silent Voice (Koe no Katachi, 2016) filminde işlenen ana temalar nelerdir?", "options": ["Aşk ve evlilik", "Zorbalık, suçluluk, bağışlanma ve sağırlık/engel üzerinden empati gelişimi", "Uzay macerası", "Tarihsel savaş dramı"], "answer": "Zorbalık, suçluluk, bağışlanma ve sağırlık/engel üzerinden empati gelişimi", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-469", "question": "Miss Kobayashi's Dragon Maid anime serisi neyi anlatır?", "options": ["Devlerin yaşadığı şehir", "Kobayashi'nin dairesine taşınan ejderha Tohru ile günlük yaşamı; aile kavramını normun dışında yorumlama", "Ninja akademisi", "Uzay gemisi ekibi"], "answer": "Kobayashi'nin dairesine taşınan ejderha Tohru ile günlük yaşamı; aile kavramını normun dışında yorumlama", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-470", "question": "Kaiji anime serisinde Kaiji'nin temel sorunu ve seri boyunca nasıl ilerlediği nedir?", "options": ["Uzay yarışma turnuvası", "Derin borcu olan Kaiji'nin hayatı tehlikede olan kumar oyunlarıyla borcunu ödemeye çalışması", "Okul şampiyonluğu mücadelesi", "Hükümet casusluk görevi"], "answer": "Derin borcu olan Kaiji'nin hayatı tehlikede olan kumar oyunlarıyla borcunu ödemeye çalışması", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-471", "question": "Akira (1988) Katsuhiro Otomo filminin günümüz kültürel etkisi neden bu kadar büyüktür?", "options": ["İlk renksiz Japon animasyonu", "Neo-Tokyo'da geçen distopik bilim kurgu; Japon animasyonunun ve cyberpunk türünün küresel algısını kökten değiştiren öncü eser", "İlk çocuk Japon animasyonu", "İlk animasyon müzikal"], "answer": "Neo-Tokyo'da geçen distopik bilim kurgu; Japon animasyonunun ve cyberpunk türünün küresel algısını kökten değiştiren öncü eser", "difficulty": "hard", "points": 30 },
-  { "id": "cizgi-filmler-472", "question": "Nana anime/manga serisinde iki farklı 'Nana'nın hikayesi nasıl anlatılır?", "options": ["Bir samuray ile bir şair", "Farklı geçmişlerden gelen aynı adlı iki genç kadının Tokyo'daki daireyiyle birlikte birleşen hayatları; aşk, müzik ve kaybetme", "İki farklı çağ", "Bir polis iki dedektif"], "answer": "Farklı geçmişlerden gelen aynı adlı iki genç kadının Tokyo'daki daireyiyle birlikte birleşen hayatları; aşk, müzik ve kaybetme", "difficulty": "hard", "points": 30 },
+  { "id": "cizgi-filmler-472", "question": "Nana anime/manga serisinde iki farklı 'Nana'nın hikayesi nasıl anlatılır?", "options": ["Tokyo'da aynı evi paylaşan, aynı adlı iki genç kadının kesişen hayatları üzerinden","Bir samuray ile bir şairin dostluğu üzerinden","İki farklı çağda yaşayan iki kadının mektupları üzerinden","Bir polis ile bir dedektifin ortaklığı üzerinden"], "answer": "Tokyo'da aynı evi paylaşan, aynı adlı iki genç kadının kesişen hayatları üzerinden", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-473", "question": "Wolf Children (Ookami Kodomo no Ame to Yuki, Mamoru Hosoda, 2012) filminin ana teması nedir?", "options": ["Kurt sürüsü macerası", "İnsan-kurt melez çocukların anneleriyle doğada büyüyüp kimliklerini bulmaya çalışmaları; annelik ve özgür seçim", "Orman rehberi dramı", "Efsanevi savaşçı destanı"], "answer": "İnsan-kurt melez çocukların anneleriyle doğada büyüyüp kimliklerini bulmaya çalışmaları; annelik ve özgür seçim", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-474", "question": "Colorful (2010, Keiichi Hara) animasyonunun tematik çerçevesi nedir?", "options": ["Renk teorisi üzerine belgesel", "Bir ruhun başka bir bedenle dünyaya geri dönerek ölümünü anlama şansı bulması; yaşamın anlamını keşfetme yolculuğu", "Boya savaşı yarışması", "Gökkuşağı gibi çeşitli şehirler turisi"], "answer": "Bir ruhun başka bir bedenle dünyaya geri dönerek ölümünü anlama şansı bulması; yaşamın anlamını keşfetme yolculuğu", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-475", "question": "Sword Art Online'ın (SAO) animasyon tarihindeki önemi ve yarattığı 'isekai' türü üzerindeki etkisi nedir?", "options": ["İlk robot animasyonu", "VRMMORPG'de mahsur kalan oyuncular; isekai alt türünün (başka dünyaya gidilen anime) popülerleşmesinde büyük pay sahibi", "İlk sualtı animasyonu", "İlk dans müzikal animasyonu"], "answer": "VRMMORPG'de mahsur kalan oyuncular; isekai alt türünün (başka dünyaya gidilen anime) popülerleşmesinde büyük pay sahibi", "difficulty": "hard", "points": 30 },
@@ -4078,14 +3555,14 @@ const cizgiFilmler1 = [
   { "id": "cizgi-filmler-490", "question": "Jujutsu Kaisen anime serisinde 'Cursed Energy' nasıl ortaya çıkar?", "options": ["Güneşten alınan enerji", "İnsanların negatif duygularından doğan enerji; bu enerjiyi kullanan lanetli ruhlar ve sorcerer'lar var", "Volkanik güç", "Elektromanyetik dalgalar"], "answer": "İnsanların negatif duygularından doğan enerji; bu enerjiyi kullanan lanetli ruhlar ve sorcerer'lar var", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-491", "question": "Lycoris Recoil anime serisinin özgünlüğü nedir?", "options": ["Robot savaş animasyonu", "Eğitilmiş genç kadın ajanların (Lycoris) Japonya'yı gizlice koruması; espri ve aksiyon dengesinin başarısı", "Uzay macerası", "Okul spor yarışması"], "answer": "Eğitilmiş genç kadın ajanların (Lycoris) Japonya'yı gizlice koruması; espri ve aksiyon dengesinin başarısı", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-492", "question": "Cyberpunk: Edgerunners (Netflix, 2022) animasyonu neyin uyarlamasıdır?", "options": ["Anime klisesi uyarlama", "CD Projekt Red'in video oyunu Cyberpunk 2077'nin animasyon uyarlaması; oyunun satışlarını artıran beklenmedik saygı gören bağımsız anlatı", "Orijinal Netflix IP'si", "Popüler manga uyarlaması"], "answer": "CD Projekt Red'in video oyunu Cyberpunk 2077'nin animasyon uyarlaması; oyunun satışlarını artıran beklenmedik saygı gören bağımsız anlatı", "difficulty": "hard", "points": 30 },
-  { "id": "cizgi-filmler-493", "question": "Scott Pilgrim Takes Off (Netflix, 2022 animasyon) orijinal Scott Pilgrim hikayesinden nasıl ayrılır?", "options": ["Kötü son eklenmiş", "Animasyonun farklı bir anlatı yolu izleyerek Scott'ın erkenden düşürülmesiyle Ramona Flowers ve diğer karakterlerin ön plana çıkması", "Müzikal eklenmiş", "Kötü adamların kazanması"], "answer": "Animasyonun farklı bir anlatı yolu izleyerek Scott'ın erkenden düşürülmesiyle Ramona Flowers ve diğer karakterlerin ön plana çıkması", "difficulty": "hard", "points": 30 },
+  { "id": "cizgi-filmler-493", "question": "Scott Pilgrim Takes Off (Netflix, 2023 animasyon) orijinal Scott Pilgrim hikayesinden nasıl ayrılır?", "options": ["Kötü son eklenmiş", "Animasyonun farklı bir anlatı yolu izleyerek Scott'ın erkenden düşürülmesiyle Ramona Flowers ve diğer karakterlerin ön plana çıkması", "Müzikal eklenmiş", "Kötü adamların kazanması"], "answer": "Animasyonun farklı bir anlatı yolu izleyerek Scott'ın erkenden düşürülmesiyle Ramona Flowers ve diğer karakterlerin ön plana çıkması", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-494", "question": "Pluto (Naoki Urasawa, anime 2023) Astro Boy evrenine katkısı nedir?", "options": ["Astro Boy'un orijinal yeniden çizimi", "Osamu Tezuka'nın klasik hikayesini gerçekçi, yetişkin ve karanlık bir sorgulama ile yeniden yorumlayan Naoki Urasawa'nın adaptasyonu", "Çocuklar için masal", "Astro Boy hayat hikayesi belgeseli"], "answer": "Osamu Tezuka'nın klasik hikayesini gerçekçi, yetişkin ve karanlık bir sorgulama ile yeniden yorumlayan Naoki Urasawa'nın adaptasyonu", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-495", "question": "Delicious in Dungeon animasyonunun Trigger stüdyosu tarafından üretilmesinin katkısı nedir?", "options": ["Siyah beyaz sahneler", "Trigger'ın canlı animasyon tekniği ve ekspresif animasyon; yemek sahnelerinin iştah açıcı görselleri", "Gerçekçi karanlık ton", "Minimum animasyon kararı"], "answer": "Trigger'ın canlı animasyon tekniği ve ekspresif animasyon; yemek sahnelerinin iştah açıcı görselleri", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-496", "question": "Solo Leveling anime serisinde Sung Jinwoo'nun 'Sistem' ile ilişkisi nasıldır?", "options": ["Sistem ona rastgele görevler verir", "Dünyanın en zayıf hunter'ı olarak ölen Jinwoo'nun gizemli Sistemle 'Player' olmayı kabul etmesiyle sadece o levellanabilen tek kişi oluşu", "Sistem onu robot yapar", "Sistem sadece bilgi verir"], "answer": "Dünyanın en zayıf hunter'ı olarak ölen Jinwoo'nun gizemli Sistemle 'Player' olmayı kabul etmesiyle sadece o levellanabilen tek kişi oluşu", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-497", "question": "Kaijuu 8-gou (Kaiju No. 8) anime serisinin güç konsepti nasıldır?", "options": ["İnsan genetiği değişikliği", "Kaiju hücrelerine dönüşebilen Kafka Hibino; Defense Force'a katılma hayali kurarken kaiju formuna girebilmek", "Robot savaş takımı", "Psikolojik güç"], "answer": "Kaiju hücrelerine dönüşebilen Kafka Hibino; Defense Force'a katılma hayali kurarken kaiju formuna girebilmek", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-498", "question": "Shangri-La Frontier anime serisinin oyun içi anlatı mantığı nasıldır?", "options": ["Tek oyuncu dünyası", "Berbat oyun avcısı Rakuro'nun en zor oyuna geçişi; bug ve glitch temelli stratejiyle epic boss'larla mücadele", "Takım bazlı eSports animasyonu", "Tarihi rol yapma oyunu"], "answer": "Berbat oyun avcısı Rakuro'nun en zor oyuna geçişi; bug ve glitch temelli stratejiyle epic boss'larla mücadele", "difficulty": "hard", "points": 30 },
   { "id": "cizgi-filmler-499", "question": "Bucchigiri?! anime serisinin özgün karması nedir?", "options": ["Uzay ve spor", "Japon okul kavgası kültürü ile cin/ruh folklörünü harmanlayan; ruh içeren protagonistin güç kazandığı sıradışı delinquent animasyonu", "Tarihsel dram ve müzik", "Polis ve dedektif komedi"], "answer": "Japon okul kavgası kültürü ile cin/ruh folklörünü harmanlayan; ruh içeren protagonistin güç kazandığı sıradışı delinquent animasyonu", "difficulty": "hard", "points": 30 },
-  { "id": "cizgi-filmler-500", "question": "Foster's Home for Imaginary Friends çizgi filminde Wilt'in özelliği ve karakterini en iyi tanımlayan unsur nedir?", "options": ["Her zaman bencil davranan basketbolcu hayvan", "Çok uzun boyuyla dikkat çeken, yardımsever ve özür dileyen, sol kolu olmayan kırmızı hayali arkadaş", "Öfkeli ve agresif basketbol oyuncusu", "Sihirli güçlere sahip mavi hayali varlık"], "answer": "Çok uzun boyuyla dikkat çeken, yardımsever ve özür dileyen, sol kolu olmayan kırmızı hayali arkadaş", "difficulty": "hard", "points": 30 }
+  { "id": "cizgi-filmler-349", "question": "Gravity Falls çizgi dizisinde, Gizem Kulübesi'ni işleten ve yaz tatilinde Dipper ile Mabel'e bakan büyük amca kimdir?", "options": ["Grunkle Stan", "Ford Pines", "McGucket", "Blendin Blandin"], "answer": "Grunkle Stan", "difficulty": "medium", "points": 20 },
 ];
 
 export default cizgiFilmler1;

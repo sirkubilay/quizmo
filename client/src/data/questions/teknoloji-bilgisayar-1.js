@@ -208,19 +208,6 @@ const teknolojiBilgisayar1 = [
     "points": 30
   },
   {
-    "id": "teknoloji-bilgisayar-17",
-    "question": "Aşağıdakilerden hangisi bir veri depolama birimidir?",
-    "options": [
-      "SSD",
-      "CPU",
-      "GPU",
-      "Monitör"
-    ],
-    "answer": "SSD",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "teknoloji-bilgisayar-18",
     "question": "Bir yazılım projesinde kod değişikliklerini takip etmek ve yönetmek için en yaygın kullanılan sürüm kontrol sistemi nedir?",
     "options": [
@@ -404,12 +391,12 @@ const teknolojiBilgisayar1 = [
   },
   {
     "id": "teknoloji-bilgisayar-32",
-    "question": "İşletim sisteminde, işlemcinin o an üzerinde çalıştığı iş birimine ne ad verilir?",
+    "question": "İşletim sisteminde, çalışmakta olan bir programa ne ad verilir?",
     "options": [
       "Process",
-      "Thread",
-      "Task",
-      "Job"
+      "Driver",
+      "Folder",
+      "Shell"
     ],
     "answer": "Process",
     "difficulty": "medium",
@@ -819,19 +806,6 @@ const teknolojiBilgisayar1 = [
     "points": 30
   },
   {
-    "id": "teknoloji-bilgisayar-64",
-    "question": "Yazılım hatalarını bulmak için yapılan işleme ne denir?",
-    "options": [
-      "Debugging",
-      "Coding",
-      "Hosting",
-      "Rendering"
-    ],
-    "answer": "Debugging",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "teknoloji-bilgisayar-65",
     "question": "İnternet trafiğini şifreleyerek güvenli hale getiren protokol hangisidir?",
     "options": [
@@ -871,19 +845,6 @@ const teknolojiBilgisayar1 = [
     "points": 10
   },
   {
-    "id": "teknoloji-bilgisayar-68",
-    "question": "Bir bilgisayarın ağdaki benzersiz kimlik numarasına ne denir?",
-    "options": [
-      "IP Adresi",
-      "MAC Adresi",
-      "Hostname",
-      "URL"
-    ],
-    "answer": "IP Adresi",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "teknoloji-bilgisayar-69",
     "question": "Yazılım geliştirmede 'Refactoring' ne anlama gelir?",
     "options": [
@@ -897,19 +858,6 @@ const teknolojiBilgisayar1 = [
     "points": 30
   },
   {
-    "id": "teknoloji-bilgisayar-70",
-    "question": "Taşınabilir bilgisayarların pil gücü bittiğinde işleri kaydetmeye yarayan teknolojiye genel olarak ne denir?",
-    "options": [
-      "Güç Yönetimi",
-      "Uyku Modu",
-      "BIOS",
-      "SATA"
-    ],
-    "answer": "Güç Yönetimi",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "teknoloji-bilgisayar-71",
     "question": "Veri tabanında yeni bir veri eklemek için hangi SQL komutu kullanılır?",
     "options": [
@@ -921,19 +869,6 @@ const teknolojiBilgisayar1 = [
     "answer": "INSERT",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-72",
-    "question": "Kullanıcının sunucuya dosyalarını yüklemesi veya sunucudan indirmesi için kullanılan protokol hangisidir?",
-    "options": [
-      "FTP",
-      "DHCP",
-      "SMTP",
-      "SNMP"
-    ],
-    "answer": "FTP",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "teknoloji-bilgisayar-73",
@@ -975,19 +910,6 @@ const teknolojiBilgisayar1 = [
     "points": 20
   },
   {
-    "id": "teknoloji-bilgisayar-76",
-    "question": "Bilgisayarda yazıları yazarken kullanılan giriş birimi nedir?",
-    "options": [
-      "Klavye",
-      "Fare",
-      "Hoparlör",
-      "Yazıcı"
-    ],
-    "answer": "Klavye",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "teknoloji-bilgisayar-77",
     "question": "İşletim sisteminde çalışan bir programı kapatmak için yaygın olarak kullanılan 'Görev Yöneticisi' hangi tuşlarla açılır?",
     "options": [
@@ -1012,19 +934,6 @@ const teknolojiBilgisayar1 = [
     "answer": "Pipeline",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-79",
-    "question": "İnternet tarayıcılarında geçmişi silmek için genellikle hangi menü kullanılır?",
-    "options": [
-      "Ayarlar",
-      "Görünüm",
-      "Dosya",
-      "Yardım"
-    ],
-    "answer": "Ayarlar",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "teknoloji-bilgisayar-80",
@@ -1105,19 +1014,6 @@ const teknolojiBilgisayar1 = [
     "points": 30
   },
   {
-    "id": "teknoloji-bilgisayar-86",
-    "question": "Bilgisayarda dosya kopyalamak için kullanılan kısayol nedir?",
-    "options": [
-      "Ctrl + C",
-      "Ctrl + X",
-      "Ctrl + V",
-      "Ctrl + A"
-    ],
-    "answer": "Ctrl + C",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "teknoloji-bilgisayar-87",
     "question": "HTML dilinde bir tablo satırı oluşturmak için kullanılan etiket nedir?",
     "options": [
@@ -1171,7 +1067,7 @@ const teknolojiBilgisayar1 = [
   },
   {
     "id": "teknoloji-bilgisayar-91",
-    "question": "Bir yazılımın versiyonunu kontrol etmek için kullanılan komut satırı aracı nedir?",
+    "question": "Komut satırında bir yazılımın sürümünü öğrenmek için genellikle hangi parametre kullanılır?",
     "options": [
       "--version",
       "help",
@@ -1235,19 +1131,6 @@ const teknolojiBilgisayar1 = [
     "points": 30
   },
   {
-    "id": "teknoloji-bilgisayar-96",
-    "question": "Bilgisayarın sesini kapatmak veya açmak için kullanılan birim hangisidir?",
-    "options": [
-      "Hoparlör",
-      "Ekran",
-      "Yazıcı",
-      "Klavye"
-    ],
-    "answer": "Hoparlör",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "teknoloji-bilgisayar-97",
     "question": "Bir dosyayı arşivlemek için kullanılan dosya uzantısı nedir?",
     "options": [
@@ -1287,32 +1170,6 @@ const teknolojiBilgisayar1 = [
     "points": 20
   },
   {
-    "id": "teknoloji-bilgisayar-100",
-    "question": "İnternet bağlantısını ev veya ofis içindeki cihazlara dağıtan ağ donanımı hangisidir?",
-    "options": [
-      "Router",
-      "Monitör",
-      "Klavye",
-      "Fare"
-    ],
-    "answer": "Router",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-101",
-    "question": "Yazılım geliştirmede 'Debugging' terimi neyi ifade eder?",
-    "options": [
-      "Kod hatalarını ayıklama",
-      "Kod yazma",
-      "Veri tabanı tasarımı",
-      "Sunucu yönetimi"
-    ],
-    "answer": "Kod hatalarını ayıklama",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "teknoloji-bilgisayar-102",
     "question": "Bulut bilişim mimarisinde 'PaaS' ne anlama gelir?",
     "options": [
@@ -1324,19 +1181,6 @@ const teknolojiBilgisayar1 = [
     "answer": "Platform as a Service",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-103",
-    "question": "Bilgisayarın geçici verilerini depolayan ve hızlı erişim sağlayan bellek türü nedir?",
-    "options": [
-      "RAM",
-      "SSD",
-      "HDD",
-      "CD-ROM"
-    ],
-    "answer": "RAM",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "teknoloji-bilgisayar-105",
@@ -1352,19 +1196,6 @@ const teknolojiBilgisayar1 = [
     "points": 30
   },
   {
-    "id": "teknoloji-bilgisayar-106",
-    "question": "Bir bilgisayar ağına bağlanmak için gereken fiziksel girişe ne ad verilir?",
-    "options": [
-      "Ethernet Portu",
-      "USB Girişi",
-      "HDMI Portu",
-      "VGA Girişi"
-    ],
-    "answer": "Ethernet Portu",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "teknoloji-bilgisayar-107",
     "question": "Bir programlama dilinde değişkenin değerini ekrana yazdırmak için genellikle kullanılan komut nedir?",
     "options": [
@@ -1374,45 +1205,6 @@ const teknolojiBilgisayar1 = [
       "while"
     ],
     "answer": "print",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "teknoloji-bilgisayar-109",
-    "question": "Bilgisayar ekranındaki en küçük görüntü birimine ne ad verilir?",
-    "options": [
-      "Piksel",
-      "Bit",
-      "Byte",
-      "Hertz"
-    ],
-    "answer": "Piksel",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-110",
-    "question": "İnternet tarayıcısı nedir?",
-    "options": [
-      "Web sayfalarını görüntüleme yazılımı",
-      "İşletim sistemi",
-      "Veri tabanı",
-      "Donanım"
-    ],
-    "answer": "Web sayfalarını görüntüleme yazılımı",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-111",
-    "question": "Bir dosyanın sıkıştırılmış halini açmak için kullanılan format nedir?",
-    "options": [
-      "ZIP veya RAR",
-      "PDF",
-      "JPG",
-      "EXE"
-    ],
-    "answer": "ZIP veya RAR",
     "difficulty": "medium",
     "points": 20
   },
@@ -1430,19 +1222,6 @@ const teknolojiBilgisayar1 = [
     "points": 30
   },
   {
-    "id": "teknoloji-bilgisayar-113",
-    "question": "Dosyaları kalıcı olarak silmek için kullanılan tuş kombinasyonu nedir?",
-    "options": [
-      "Shift + Delete",
-      "Ctrl + C",
-      "Ctrl + V",
-      "Alt + F4"
-    ],
-    "answer": "Shift + Delete",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "teknoloji-bilgisayar-114",
     "question": "HTML belgesinde bir web sayfasının başlığını tanımlayan etiket hangisidir?",
     "options": [
@@ -1454,19 +1233,6 @@ const teknolojiBilgisayar1 = [
     "answer": "<title>",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "teknoloji-bilgisayar-115",
-    "question": "Bilgisayar ağlarında veri trafiğini izlemek ve paketleri yakalamak için kullanılan araç nedir?",
-    "options": [
-      "Wireshark",
-      "Notepad",
-      "Excel",
-      "Chrome"
-    ],
-    "answer": "Wireshark",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "teknoloji-bilgisayar-116",
@@ -1495,71 +1261,6 @@ const teknolojiBilgisayar1 = [
     "points": 20
   },
   {
-    "id": "teknoloji-bilgisayar-118",
-    "question": "Dağıtık sistemlerde kullanılan, yüksek erişilebilirlik ve ölçeklenebilirlik sağlayan yapı nedir?",
-    "options": [
-      "Load Balancer",
-      "Firewall",
-      "Router",
-      "Switch"
-    ],
-    "answer": "Load Balancer",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-119",
-    "question": "İnternet üzerinde dosya paylaşımı sağlayan protokol hangisidir?",
-    "options": [
-      "FTP",
-      "SSH",
-      "HTTP",
-      "SMTP"
-    ],
-    "answer": "FTP",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-120",
-    "question": "Bilgisayarda kopyala işleminin kısayolu nedir?",
-    "options": [
-      "Ctrl + C",
-      "Ctrl + X",
-      "Ctrl + V",
-      "Ctrl + A"
-    ],
-    "answer": "Ctrl + C",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-121",
-    "question": "Bir yazılımın 'Derlenmesi' ne anlama gelir?",
-    "options": [
-      "Kodun makine diline çevrilmesi",
-      "Kodun kaydedilmesi",
-      "Kodun çalıştırılması",
-      "Kodun silinmesi"
-    ],
-    "answer": "Kodun makine diline çevrilmesi",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "teknoloji-bilgisayar-122",
-    "question": "Bir web sunucusunun durumunu izlemek için kullanılan terim nedir?",
-    "options": [
-      "Monitoring",
-      "Logging",
-      "Debugging",
-      "Deployment"
-    ],
-    "answer": "Monitoring",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "teknoloji-bilgisayar-123",
     "question": "Bilgisayardaki hoparlör ne işe yarar?",
     "options": [
@@ -1571,71 +1272,6 @@ const teknolojiBilgisayar1 = [
     "answer": "Ses çıkışı",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-124",
-    "question": "Bir yazılımın sürümünü kontrol etmek için kullanılan genel komut nedir?",
-    "options": [
-      "--version",
-      "help",
-      "info",
-      "check"
-    ],
-    "answer": "--version",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "teknoloji-bilgisayar-125",
-    "question": "Konteynerları yönetmek için kullanılan popüler platform nedir?",
-    "options": [
-      "Kubernetes",
-      "Docker",
-      "Jenkins",
-      "Ansible"
-    ],
-    "answer": "Kubernetes",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-126",
-    "question": "Bilgisayarda verileri uzun süreli saklayan donanım nedir?",
-    "options": [
-      "HDD/SSD",
-      "RAM",
-      "CPU",
-      "Anakart"
-    ],
-    "answer": "HDD/SSD",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-127",
-    "question": "İşletim sisteminde bir programı aniden kapatmak için hangi kısa yol kullanılır?",
-    "options": [
-      "Alt + F4",
-      "Win + R",
-      "Ctrl + P",
-      "Ctrl + S"
-    ],
-    "answer": "Alt + F4",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "teknoloji-bilgisayar-128",
-    "question": "Veri tabanında birincil anahtar nedir?",
-    "options": [
-      "Benzersiz bir kayıt",
-      "Tablo adı",
-      "Veri türü",
-      "Sorgu komutu"
-    ],
-    "answer": "Benzersiz bir kayıt",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "teknoloji-bilgisayar-129",
@@ -1688,19 +1324,6 @@ const teknolojiBilgisayar1 = [
     "answer": "Response",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-133",
-    "question": "Bilgisayar ağlarında güvenliği sağlayan temel yazılım nedir?",
-    "options": [
-      "Firewall",
-      "Antivirüs",
-      "Dosya Gezgini",
-      "Tarayıcı"
-    ],
-    "answer": "Firewall",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "teknoloji-bilgisayar-134",
@@ -1872,19 +1495,6 @@ const teknolojiBilgisayar1 = [
     "points": 20
   },
   {
-    "id": "teknoloji-bilgisayar-148",
-    "question": "Bir ağda cihazların iletişim kurduğu adres türü nedir?",
-    "options": [
-      "IP Adresi",
-      "Email",
-      "Dosya adı",
-      "İsim"
-    ],
-    "answer": "IP Adresi",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "teknoloji-bilgisayar-149",
     "question": "Programlamada 'for' döngüsü neyi sağlar?",
     "options": [
@@ -1976,19 +1586,6 @@ const teknolojiBilgisayar1 = [
     "points": 30
   },
   {
-    "id": "teknoloji-bilgisayar-156",
-    "question": "Bilgisayarda internet sitelerine giriş yapmak için adres çubuğunun başına yazılan ve güvenli bağlantıyı ifade eden kısaltma hangisidir?",
-    "options": [
-      "https://",
-      "ftp://",
-      "ssh://",
-      "smtp://"
-    ],
-    "answer": "https://",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "teknoloji-bilgisayar-157",
     "question": "İnternet sitelerinde veri transferini hızlandırmak için statik dosyaların dünya genelindeki sunucularda tutulması sistemine ne denir?",
     "options": [
@@ -2013,19 +1610,6 @@ const teknolojiBilgisayar1 = [
     "answer": "Unit Test",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-159",
-    "question": "Bilgisayarda geçici bilgileri saklayan ve elektrik kesildiğinde içeriği tamamen sıfırlanan bellek hangisidir?",
-    "options": [
-      "RAM",
-      "SSD",
-      "ROM",
-      "Flash Bellek"
-    ],
-    "answer": "RAM",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "teknoloji-bilgisayar-160",
@@ -2104,19 +1688,6 @@ const teknolojiBilgisayar1 = [
     "answer": "Monolitik Mimari",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-166",
-    "question": "Bir web sayfasında arka plan rengini, yazı boyutunu ve genel mizanpajı düzenlemek için kullanılan dil hangisidir?",
-    "options": [
-      "CSS",
-      "HTML",
-      "SQL",
-      "XML"
-    ],
-    "answer": "CSS",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "teknoloji-bilgisayar-167",
@@ -2262,32 +1833,6 @@ const teknolojiBilgisayar1 = [
     "points": 20
   },
   {
-    "id": "teknoloji-bilgisayar-178",
-    "question": "Yazılım dünyasında kodun kalitesini artırmak, okunabilirliği güçlendirmek amacıyla çalışan koda yeni özellik eklemeden yapısını değiştirmeye ne denir?",
-    "options": [
-      "Refactoring",
-      "Debugging",
-      "Compiling",
-      "Deploying"
-    ],
-    "answer": "Refactoring",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-179",
-    "question": "Bilgisayarda tüm seçili ögeleri veya metinlerin tamamını tek seferde seçmek için hangi klavye kısayolu kullanılır?",
-    "options": [
-      "Ctrl + A",
-      "Ctrl + C",
-      "Ctrl + V",
-      "Ctrl + Z"
-    ],
-    "answer": "Ctrl + A",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "teknoloji-bilgisayar-180",
     "question": "İnternet tarayıcısında açık olan bir web sayfasını tamamen yenilemek için klavyeden hangi tuşa basılır?",
     "options": [
@@ -2315,29 +1860,16 @@ const teknolojiBilgisayar1 = [
   },
   {
     "id": "teknoloji-bilgisayar-182",
-    "question": "Yazılımda nesne yönelimli programlama yaparken bir sınıfın dışarıdan doğrudan türetilemeyen, sadece kalıtım yoluyla aktarılan şablon sınıf olmasına ne denir?",
+    "question": "Nesne yönelimli programlamada, doğrudan nesnesi oluşturulamayan ve kalıtım yoluyla kullanılan şablon sınıfa ne denir?",
     "options": [
       "Abstract Class",
-      "Interface",
+      "Final Class",
       "Static Class",
       "Concrete Class"
     ],
     "answer": "Abstract Class",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-183",
-    "question": "Bilgisayarda bir metni veya dosyayı kesmek için hangi klavye kısayolu kullanılır?",
-    "options": [
-      "Ctrl + X",
-      "Ctrl + C",
-      "Ctrl + V",
-      "Ctrl + Z"
-    ],
-    "answer": "Ctrl + X",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "teknoloji-bilgisayar-184",
@@ -2366,19 +1898,6 @@ const teknolojiBilgisayar1 = [
     "points": 30
   },
   {
-    "id": "teknoloji-bilgisayar-186",
-    "question": "Kullanıcıların internet trafiğini şifreleyerek gizlilik sağlayan ve engelli sitelere erişime imkan tanıyan ağ teknolojisi kısaltması nedir?",
-    "options": [
-      "VPN",
-      "DNS",
-      "IP",
-      "URL"
-    ],
-    "answer": "VPN",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "teknoloji-bilgisayar-187",
     "question": "CSS'te bir HTML ögesinin dışındaki diğer ögelerle olan dış boşluğunu ayarlamak için hangi özellik kullanılır?",
     "options": [
@@ -2390,45 +1909,6 @@ const teknolojiBilgisayar1 = [
     "answer": "margin",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "teknoloji-bilgisayar-188",
-    "question": "Yapay zeka ve makine öğrenmesinde, modelin eğitim verilerine aşırı uyum sağlayıp yeni verilere karşı başarısız olması durumuna ne denir?",
-    "options": [
-      "Overfitting",
-      "Underfitting",
-      "Data Augmentation",
-      "Feature Engineering"
-    ],
-    "answer": "Overfitting",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-189",
-    "question": "Bilgileri saklamak ve internette sörf yapmak için kullanılan, Google tarafından geliştirilen popüler web tarayıcısı hangisidir?",
-    "options": [
-      "Chrome",
-      "Windows",
-      "Python",
-      "Android"
-    ],
-    "answer": "Chrome",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-190",
-    "question": "Bir bilgisayarda verileri işlemeyi sağlayan, gigahertz birimiyle hız katsayısı ölçülen merkezi işlem birimi kısaltması nedir?",
-    "options": [
-      "CPU",
-      "RAM",
-      "SSD",
-      "GPU"
-    ],
-    "answer": "CPU",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "teknoloji-bilgisayar-191",
@@ -2444,19 +1924,6 @@ const teknolojiBilgisayar1 = [
     "points": 20
   },
   {
-    "id": "teknoloji-bilgisayar-192",
-    "question": "Yazılım dünyasında mikroservis mimarilerini paketlemek, izole etmek ve hızlıca ayağa kaldırmak için kullanılan konteyner teknolojisi hangisidir?",
-    "options": [
-      "Docker",
-      "Kubernetes",
-      "VirtualBox",
-      "VMware"
-    ],
-    "answer": "Docker",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "teknoloji-bilgisayar-193",
     "question": "Bilgilerin ekran kartından monitöre aktarılmasını sağlayan yüksek çözünürlüklü dijital görüntü ve ses iletim kablosu standartı hangisidir?",
     "options": [
@@ -2468,19 +1935,6 @@ const teknolojiBilgisayar1 = [
     "answer": "HDMI",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-194",
-    "question": "JavaScript programlama dilinde bir değişkenin değerini ve türünü değiştirmeden sabit kalmasını sağlayan modern değişken tanımlama kelimesi hangisidir?",
-    "options": [
-      "const",
-      "let",
-      "var",
-      "static"
-    ],
-    "answer": "const",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "teknoloji-bilgisayar-195",
@@ -2496,24 +1950,11 @@ const teknolojiBilgisayar1 = [
     "points": 30
   },
   {
-    "id": "teknoloji-bilgisayar-196",
-    "question": "Akıllı cep telefonlarında, tabletlerde ve televizyonlarda kullanılan Google imzalı popüler mobil işletim sistemi hangisidir?",
-    "options": [
-      "Android",
-      "iOS",
-      "Windows",
-      "Linux"
-    ],
-    "answer": "Android",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "teknoloji-bilgisayar-197",
     "question": "HTML dilinde sayfaya tıklanabilir bir buton veya form gönderme tetikleyicisi eklemek için kullanılan etiket hangisidir?",
     "options": [
       "<button>",
-      "<input>",
+      "<p>",
       "<label>",
       "<a>"
     ],
@@ -2665,19 +2106,6 @@ const teknolojiBilgisayar1 = [
     "points": 30
   },
   {
-    "id": "teknoloji-bilgisayar-209",
-    "question": "Bilgisayarın fişi çekildiğinde veya elektrik kesildiğinde içinde saklanan tüm bilgileri koruyan kalıcı depolama birimi hangisidir?",
-    "options": [
-      "Sabit Disk",
-      "RAM",
-      "Cache Bellek",
-      "İşlemci Kaydedicileri"
-    ],
-    "answer": "Sabit Disk",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "teknoloji-bilgisayar-210",
     "question": "Veri tabanından belirli şartlara uyan verileri çekmek ve listelemek için hangi temel SQL komutu kullanılır?",
     "options": [
@@ -2710,7 +2138,7 @@ const teknolojiBilgisayar1 = [
       "Abstraction",
       "Inheritance",
       "Polymorphism",
-      "Encapsulation"
+      "Recursion"
     ],
     "answer": "Abstraction",
     "difficulty": "hard",
@@ -2730,19 +2158,6 @@ const teknolojiBilgisayar1 = [
     "points": 10
   },
   {
-    "id": "teknoloji-bilgisayar-214",
-    "question": "HTML belgelerinde tarayıcı sekmesinde veya arama motoru sonuçlarında görünen sayfa başlığı hangi etiket içine yazılır?",
-    "options": [
-      "<title>",
-      "<head>",
-      "<h1>",
-      "<meta>"
-    ],
-    "answer": "<title>",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "teknoloji-bilgisayar-215",
     "question": "Yazılım mimarisinde bileşenlerin doğrudan birbirine bağımlı olması yerine, bir olay tetiklenmesiyle haberleştiği model hangisidir?",
     "options": [
@@ -2756,32 +2171,6 @@ const teknolojiBilgisayar1 = [
     "points": 30
   },
   {
-    "id": "teknoloji-bilgisayar-216",
-    "question": "Bilgisayarda bir metni veya dosyayı tamamen silmeden, bulunduğu yerden kaldırıp hafızaya alma kısayolu hangisidir?",
-    "options": [
-      "Ctrl + X",
-      "Ctrl + C",
-      "Ctrl + V",
-      "Ctrl + Z"
-    ],
-    "answer": "Ctrl + X",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-217",
-    "question": "Web sayfalarında kullanılan CSS kutu modelinde, bir ögenin kenarlığı ile kendi içeriği arasındaki iç boşluğa ne ad verilir?",
-    "options": [
-      "padding",
-      "margin",
-      "spacing",
-      "width"
-    ],
-    "answer": "padding",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "teknoloji-bilgisayar-218",
     "question": "İşletim sistemlerinde birden fazla sürecin veya iş parçacığının paylaşılan aynı veriye aynı anda erişmeye çalışmasıyla oluşan hata durumuna ne denir?",
     "options": [
@@ -2793,32 +2182,6 @@ const teknolojiBilgisayar1 = [
     "answer": "Race Condition",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-219",
-    "question": "İnternet dünyasında akıllı telefonların, tabletlerin ve bilgisayarların web sitelerine bağlanmasını sağlayan programların genel adı nedir?",
-    "options": [
-      "Web Tarayıcısı",
-      "Arama Motoru",
-      "Sosyal Medya",
-      "E-Posta İstemcisi"
-    ],
-    "answer": "Web Tarayıcısı",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-220",
-    "question": "Bilgisayarda yanlışlıkla yapılan bir işlemi iptal etmek ve bir önceki adıma geri dönmek için hangi tuş kombinasyonu kullanılır?",
-    "options": [
-      "Ctrl + Z",
-      "Ctrl + Y",
-      "Ctrl + S",
-      "Ctrl + P"
-    ],
-    "answer": "Ctrl + Z",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "teknoloji-bilgisayar-221",
@@ -2899,58 +2262,6 @@ const teknolojiBilgisayar1 = [
     "points": 10
   },
   {
-    "id": "teknoloji-bilgisayar-227",
-    "question": "Veri tabanında kayıtlı olan mevcut bir veriyi veya satırı güncellemek için hangi SQL komutu kullanılır?",
-    "options": [
-      "UPDATE",
-      "INSERT",
-      "ALTER",
-      "MERGE"
-    ],
-    "answer": "UPDATE",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "teknoloji-bilgisayar-228",
-    "question": "Uygulamaların altyapı bağımlılıklarıyla birlikte izole bir şekilde paketlenmesini ve her sunucuda aynı şekilde çalışmasını sağlayan konteynerlaştırma teknolojisi hangisidir?",
-    "options": [
-      "Docker",
-      "Kubernetes",
-      "VirtualBox",
-      "VMware"
-    ],
-    "answer": "Docker",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-229",
-    "question": "Bil bilgisayarın ekran kartında üretilen yüksek çözünürlüklü görüntü ve ses verilerini monitöre aktaran modern dijital kablo standardı hangisidir?",
-    "options": [
-      "HDMI",
-      "VGA",
-      "SATA",
-      "IDE"
-    ],
-    "answer": "HDMI",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-230",
-    "question": "Dünya genelindeki web sitelerini ve sunucuları barındıran ağ sistemini ifade eden 'WWW' kısaltmasının açılımı nedir?",
-    "options": [
-      "World Wide Web",
-      "World Wide Win",
-      "Web Wide World",
-      "Wide World Web"
-    ],
-    "answer": "World Wide Web",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "teknoloji-bilgisayar-231",
     "question": "Web geliştirme süreçlerinde istemci ile sunucu arasında yapılandırılmış veri alışverişi yapmaya yarayan, JavaScript nesne gösterimine dayalı hafif veri formatı hangisidir?",
     "options": [
@@ -2960,123 +2271,6 @@ const teknolojiBilgisayar1 = [
       "CSV"
     ],
     "answer": "JSON",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "teknoloji-bilgisayar-232",
-    "question": "Yazılım geliştirmede 'SOLID' tasarım prensiplerinin ilk harfi olan 'S' neyi savunur?",
-    "options": [
-      "Bir sınıfın veya fonksiyonun sadece tek bir görevi ve sorumluluğu olmasını",
-      "Tüm kodun tek bir dosyada yazılmasını",
-      "Yazılımın sadece tek bir platformda çalışmasını",
-      "Veri tabanında tek bir tablo kullanılmasını"
-    ],
-    "answer": "Bir sınıfın veya fonksiyonun sadece tek bir görevi ve sorumluluğu olmasını",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-233",
-    "question": "Bilgisayarda açık olan tüm pencereleri veya aktif olarak çalışan bir programı anında kapatmak için hangi klavye kısayolu kullanılır?",
-    "options": [
-      "Alt + F4",
-      "Ctrl + F4",
-      "Ctrl + W",
-      "Esc"
-    ],
-    "answer": "Alt + F4",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-234",
-    "question": "Bir yazılım projesinin geliştirilme aşamalarındaki kod değişikliklerini gün gün kaydeden ve sürüm takibi yapan en popüler sistem hangisidir?",
-    "options": [
-      "Git",
-      "Docker",
-      "Jenkins",
-      "NPM"
-    ],
-    "answer": "Git",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "teknoloji-bilgisayar-235",
-    "question": "Web uygulamalarında HTTP protokolünün durumsuz yapısını aşmak ve kullanıcı oturumunu güvenli bir şifreli token ile taşımak için kullanılan standart hangisidir?",
-    "options": [
-      "JWT",
-      "Cookie",
-      "Session ID",
-      "Basic Auth"
-    ],
-    "answer": "JWT",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-236",
-    "question": "Bilgisayarda mouse yardımıyla seçilen bir metni veya nesneyi panoya kopyalamak için hangi klavye kısayolu kullanılır?",
-    "options": [
-      "Ctrl + C",
-      "Ctrl + V",
-      "Ctrl + X",
-      "Ctrl + A"
-    ],
-    "answer": "Ctrl + C",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-237",
-    "question": "NoSQL veri tabanı sistemleri arasında yer alan, verileri tablolar yerine esnek JSON benzeri dokümanlar halinde saklayan popüler sistem hangisidir?",
-    "options": [
-      "MongoDB",
-      "MySQL",
-      "PostgreSQL",
-      "Oracle"
-    ],
-    "answer": "MongoDB",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "teknoloji-bilgisayar-239",
-    "question": "Bilgisayar ağlarında veri trafiğinin güvenliğini denetleyen, sisteme sızmaya çalışan zararlı yazılımları veya bağlantıları engelleyen yapıya ne denir?",
-    "options": [
-      "Firewall",
-      "Modem",
-      "Switch",
-      "Router"
-    ],
-    "answer": "Firewall",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-240",
-    "question": "Bir web sayfasındaki tüm içeriğin seçilmesini sağlayan klavye kısayolu aşağıdakilerden hangisidir?",
-    "options": [
-      "Ctrl + A",
-      "Ctrl + S",
-      "Ctrl + F",
-      "Ctrl + N"
-    ],
-    "answer": "Ctrl + A",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-241",
-    "question": "CSS dilinde bir web sayfasındaki ögelerin dış boşluğunu ayarlamak için kullanılan özellik hangisidir?",
-    "options": [
-      "margin",
-      "padding",
-      "border",
-      "display"
-    ],
-    "answer": "margin",
     "difficulty": "medium",
     "points": 20
   },
@@ -3094,19 +2288,6 @@ const teknolojiBilgisayar1 = [
     "points": 30
   },
   {
-    "id": "teknoloji-bilgisayar-243",
-    "question": "İnternet tarayıcısında açık olan mevcut sekmeyi veya sayfayı yenilemek için klavyeden hangi fonksiyon tuşuna basılır?",
-    "options": [
-      "F5",
-      "F1",
-      "F11",
-      "F12"
-    ],
-    "answer": "F5",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "teknoloji-bilgisayar-245",
     "question": "Yazılım mimarisinde bir uygulamanın tüm işlevlerinin küçük, bağımsız, kendi veri tabanına sahip ve API'ler üzerinden haberleşen servisler halinde tasarlanmasına ne denir?",
     "options": [
@@ -3118,84 +2299,6 @@ const teknolojiBilgisayar1 = [
     "answer": "Mikroservis Mimarisi",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-246",
-    "question": "Panoya kopyalanmış veya kesilmiş olan bir veriyi istenen yere aktarmak için hangi klavye kısayolu kullanılır?",
-    "options": [
-      "Ctrl + V",
-      "Ctrl + C",
-      "Ctrl + X",
-      "Ctrl + S"
-    ],
-    "answer": "Ctrl + V",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-247",
-    "question": "Ağ sistemlerinde yerel ağdaki özel IP adreslerinin, dış internete çıkarken genel IP adresine dönüştürülmesi işlemine ne ad verilir?",
-    "options": [
-      "NAT",
-      "DHCP",
-      "DNS Routing",
-      "Subnetting"
-    ],
-    "answer": "NAT",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "teknoloji-bilgisayar-248",
-    "question": "Yazılım geliştirmede bağımlılıkların sınıflara doğrudan verilmesi yerine dışarıdan enjekte edilmesini sağlayan ve gevşek bağlılığı destekleyen tasarım deseni hangisidir?",
-    "options": [
-      "Dependency Injection",
-      "Singleton",
-      "Factory Pattern",
-      "Observer"
-    ],
-    "answer": "Dependency Injection",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-249",
-    "question": "İnternet tarayıcılarında JavaScript ile HTML elementlerinin yapısına, içeriğine ve stiline dinamik olarak müdahale etmeyi sağlayan nesne modelinin adı nedir?",
-    "options": [
-      "DOM",
-      "JSON",
-      "AJAX",
-      "BOM"
-    ],
-    "answer": "DOM",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "teknoloji-bilgisayar-250",
-    "question": "Bilgisayarda verileri işleyen ve tüm donanım parçalarının yönetimini üstlenen merkezi işlem biriminin kısaltması nedir?",
-    "options": [
-      "CPU",
-      "RAM",
-      "SSD",
-      "GPU"
-    ],
-    "answer": "CPU",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-251",
-    "question": "Web sayfalarının tarayıcılar tarafından doğru yorumlanabilmesi için sayfa yapısını, metinleri ve görselleri yerleştirmede kullanılan temel işaretleme dili hangisidir?",
-    "options": [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "SQL"
-    ],
-    "answer": "HTML",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "teknoloji-bilgisayar-252",
@@ -3224,19 +2327,6 @@ const teknolojiBilgisayar1 = [
     "points": 10
   },
   {
-    "id": "teknoloji-bilgisayar-254",
-    "question": "CSS kutu modelinde, bir HTML ögesinin sınır çizgisi ile dışındaki diğer ögeler arasındaki mesafeye ne ad verilir?",
-    "options": [
-      "margin",
-      "padding",
-      "spacing",
-      "border-width"
-    ],
-    "answer": "margin",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "teknoloji-bilgisayar-255",
     "question": "Kriptografide, hem şifreleme hem de şifre çözme işlemleri için aynı gizli anahtarın kullanıldığı şifreleme türüne ne ad verilir?",
     "options": [
@@ -3248,19 +2338,6 @@ const teknolojiBilgisayar1 = [
     "answer": "Simetrik Şifreleme",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-256",
-    "question": "Bilgisayarda o an açık olan tüm uygulamaların geçici verilerini saklayan, bilgisayar kapandığında ise tamamen boşalan bellek türü hangisidir?",
-    "options": [
-      "RAM",
-      "SSD",
-      "HDD",
-      "ROM"
-    ],
-    "answer": "RAM",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "teknoloji-bilgisayar-257",
@@ -3289,45 +2366,6 @@ const teknolojiBilgisayar1 = [
     "points": 30
   },
   {
-    "id": "teknoloji-bilgisayar-259",
-    "question": "Bilgileri uzun süreli ve kalıcı olarak saklayan, içinde mekanik dönen disk barındırmayan modern depolama biriminin kısaltması nedir?",
-    "options": [
-      "SSD",
-      "HDD",
-      "RAM",
-      "CPU"
-    ],
-    "answer": "SSD",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-260",
-    "question": "Veri tabanındaki bir tabloya yepyeni bir satır veya kayıt eklemek için kullanılan standart SQL komutu hangisidir?",
-    "options": [
-      "INSERT",
-      "SELECT",
-      "UPDATE",
-      "DELETE"
-    ],
-    "answer": "INSERT",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-261",
-    "question": "Web uygulamalarında istemci ile sunucu arasında yapılandırılmış ve hafif veri transferi yapmaya yarayan nesne tabanlı dosya formatı hangisidir?",
-    "options": [
-      "JSON",
-      "XML",
-      "HTML",
-      "CSV"
-    ],
-    "answer": "JSON",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "teknoloji-bilgisayar-262",
     "question": "Nesne yönelimli programlamada, alt sınıfların üst sınıftan gelen bir metodu kendi ihtiyaçlarına göre yeniden yazmasına ne ad verilir?",
     "options": [
@@ -3339,32 +2377,6 @@ const teknolojiBilgisayar1 = [
     "answer": "Method Overriding",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-263",
-    "question": "Bilgisayarda yanlışlıkla yapılan bir işlemi geri almak ve bir önceki duruma dönmek için hangi klavye kısayolu kullanılır?",
-    "options": [
-      "Ctrl + Z",
-      "Ctrl + Y",
-      "Ctrl + C",
-      "Ctrl + V"
-    ],
-    "answer": "Ctrl + Z",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-264",
-    "question": "İnternet tarayıcılarında kullanıcının oturum durumunu, tercihlerini veya sepet bilgilerini saklayan küçük metin dosyalarına ne ad verilir?",
-    "options": [
-      "Cookie",
-      "Cache",
-      "History",
-      "Token"
-    ],
-    "answer": "Cookie",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "teknoloji-bilgisayar-265",
@@ -3380,149 +2392,6 @@ const teknolojiBilgisayar1 = [
     "points": 30
   },
   {
-    "id": "teknoloji-bilgisayar-267",
-    "question": "Bir veri tabanında arama ve sorgulama işlemlerini ciddi oranda hızlandırmak amacıyla belirli sütunlar üzerinde oluşturulan özel yapıya ne denir?",
-    "options": [
-      "Index",
-      "Trigger",
-      "View",
-      "Foreign Key"
-    ],
-    "answer": "Index",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "teknoloji-bilgisayar-268",
-    "question": "Yazılım geliştirmede gevşek bağlılığı sağlamak amacıyla, bir sınıfın bağımlı olduğu nesnelerin dışarıdan enjekte edilmesi esasına dayanan tasarım deseni hangisidir?",
-    "options": [
-      "Dependency Injection",
-      "Singleton Pattern",
-      "Factory Pattern",
-      "Observer Pattern"
-    ],
-    "answer": "Dependency Injection",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-272",
-    "question": "İşletim sistemlerinde bellekte nesnelere yer ayrılmasına rağmen, işleri bittiğinde bellekten temizlenmemeleri sonucu oluşan kaynak tüketimi hatasına ne denir?",
-    "options": [
-      "Memory Leak",
-      "Stack Overflow",
-      "Deadlock",
-      "Segmentation Fault"
-    ],
-    "answer": "Memory Leak",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-273",
-    "question": "Kullanıcıların internet trafiğini şifreleyerek gizlilik sağlayan ve farklı bir konumdaymış gibi ağa bağlanmaya yarayan teknoloji hangisidir?",
-    "options": [
-      "VPN",
-      "DNS",
-      "IP",
-      "URL"
-    ],
-    "answer": "VPN",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-277",
-    "question": "Bir ağ sisteminde, yerel ağdaki cihazların dış internete çıkarken IP adreslerinin değiştirilmesi ve yönlendirilmesi işlemine ne ad verilir?",
-    "options": [
-      "NAT",
-      "DHCP",
-      "Subnetting",
-      "VLAN"
-    ],
-    "answer": "NAT",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "teknoloji-bilgisayar-279",
-    "question": "Bir dökümandaki veya web sayfasındaki tüm metin ve içeriklerin tamamını tek seferde seçmek için hangi klavye kısayolu kullanılır?",
-    "options": [
-      "Ctrl + A",
-      "Ctrl + S",
-      "Ctrl + C",
-      "Ctrl + F"
-    ],
-    "answer": "Ctrl + A",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-280",
-    "question": "CSS dilinde bir HTML ögesinin sınır çizgisi ile kendi içindeki metin veya görsel arasındaki iç boşluğu ayarlayan özellik hangisidir?",
-    "options": [
-      "padding",
-      "margin",
-      "border-width",
-      "display"
-    ],
-    "answer": "padding",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "teknoloji-bilgisayar-281",
-    "question": "Yapay zeka ve derin öğrenmede algoritmaların insan beynindeki nöron yapısından esinlenerek tasarlanmış modeline ne ad verilir?",
-    "options": [
-      "Yapay Sinir Ağları",
-      "Karar Ağaçları",
-      "Doğrusal Regresyon",
-      "Destek Vektör Makineleri"
-    ],
-    "answer": "Yapay Sinir Ağları",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-285",
-    "question": "Google tarafından geliştirilen ve akıllı cep telefonları ile tabletlerde yaygın olarak kullanılan mobil işletim sistemi hangisidir?",
-    "options": [
-      "Android",
-      "iOS",
-      "Windows",
-      "Linux"
-    ],
-    "answer": "Android",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-287",
-    "question": "Yapay zeka modellerinin eğitim verilerine aşırı uyum sağlayıp yeni gelen gerçek veriler karşısında başarısız olması durumuna ne denir?",
-    "options": [
-      "Overfitting",
-      "Underfitting",
-      "Regularization",
-      "Data Augmentation"
-    ],
-    "answer": "Overfitting",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-288",
-    "question": "Bil bilgisayarda verileri kalıcı olarak silmek ve Geri Dönüşüm Kutusu'na göndermeden yok etmek için hangi tuş kombinasyonu kullanılır?",
-    "options": [
-      "Shift + Delete",
-      "Delete",
-      "Ctrl + Delete",
-      "Backspace"
-    ],
-    "answer": "Shift + Delete",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "teknoloji-bilgisayar-289",
     "question": "Kullanıcıların internet sitelerinin adlarını akılda tutmasını kolaylaştıran adres yapılarının genel adı nedir?",
     "options": [
@@ -3534,45 +2403,6 @@ const teknolojiBilgisayar1 = [
     "answer": "Domain",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-290",
-    "question": "Bir yazılım projesinde kaynak kodların kalitesini artırmak amacıyla, çalışan koda yeni bir özellik eklemeden yapısını ve okunabilirliğini iyileştirme işlemine ne denir?",
-    "options": [
-      "Refactoring",
-      "Debugging",
-      "Compiling",
-      "Deploying"
-    ],
-    "answer": "Refactoring",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "teknoloji-bilgisayar-292",
-    "question": "Ağ sistemlerinde yerel ağ donanımlarının üretici tarafından üzerine basılan ve değiştirilemeyen fiziksel donanım adresine ne ad verilir?",
-    "options": [
-      "MAC Adresi",
-      "IP Adresi",
-      "Subnet Mask",
-      "Gateway"
-    ],
-    "answer": "MAC Adresi",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-293",
-    "question": "SQL dilinde bir tablodaki belirli satır veya verileri tamamen silmek için hangi komut kullanılır?",
-    "options": [
-      "DELETE",
-      "DROP",
-      "TRUNCATE",
-      "REMOVE"
-    ],
-    "answer": "DELETE",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "teknoloji-bilgisayar-294",
@@ -3588,19 +2418,6 @@ const teknolojiBilgisayar1 = [
     "points": 30
   },
   {
-    "id": "teknoloji-bilgisayar-295",
-    "question": "Bilgisayarda seçilen bir metni veya dosyayı bulunduğu yerden tamamen kesip taşımak üzere hafızaya alma kısayolu hangisidir?",
-    "options": [
-      "Ctrl + X",
-      "Ctrl + C",
-      "Ctrl + V",
-      "Ctrl + Z"
-    ],
-    "answer": "Ctrl + X",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "teknoloji-bilgisayar-296",
     "question": "Programlama dillerinde belirli bir kod bloğunun belirli bir koşul sağlandığı sürece ardı ardına tekrar tekrar çalışmasını sağlayan yapılara ne denir?",
     "options": [
@@ -3612,19 +2429,6 @@ const teknolojiBilgisayar1 = [
     "answer": "Döngü",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "teknoloji-bilgisayar-297",
-    "question": "Bir web uygulamasında kullanıcının başarıyla giriş yaptığını kanıtlayan ve HTTP isteklerinin başlığında taşınan şifreli şeffaf token standardı hangisidir?",
-    "options": [
-      "JWT",
-      "Cookie",
-      "Session ID",
-      "OAuth"
-    ],
-    "answer": "JWT",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "teknoloji-bilgisayar-298",

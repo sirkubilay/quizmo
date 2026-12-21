@@ -792,14 +792,6 @@ const okyanuslarVeDenizler1 = [
     points: 30
   },
   {
-    id: 208,
-    question: "Okyanus akıntılarının Dünya'nın dönüşü nedeniyle kuzey yarımkürede saat yönünde döndüğü olguya ne denir?",
-    options: ["Coriolis etkisi", "Gulf Stream", "Termohalin dolaşım", "Ekman taşınımı"],
-    answer: "Coriolis etkisi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 209,
     question: "İç deniz Marmara da sayıldığında Türkiye'nin kaç denize kıyısı vardır?",
     options: ["4","2","3","5"],

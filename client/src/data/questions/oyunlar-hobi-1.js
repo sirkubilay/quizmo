@@ -1742,7 +1742,15 @@ const oyunlarVeHobi1 = [
     answer: "Afrika ve Orta Doğu",
     difficulty: "medium",
     points: 20
-  }
+  },
+  {
+    id: 273,
+    question: "Yön bulmak amacıyla harita ve pusulayla yapılan spor ya da hobi etkinliğinin adı nedir?",
+    options: ["Oryantiring", "Trekking", "Geocaching", "Bushcraft"],
+    answer: "Oryantiring",
+    difficulty: "easy",
+    points: 10
+  },
 ];
 
 export default oyunlarVeHobi1;

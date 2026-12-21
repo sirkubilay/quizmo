@@ -105,7 +105,7 @@ const biyoloji1 = [
   },
   {
     "id": "biyoloji-9",
-    "question": "Mayoz bölünmenin Profez I evresinde görülen, homolog kromozomların kardeş olmayan kromatitleri arasındaki gen alışverişine ne ad verilir?",
+    "question": "Mayoz bölünmenin Profaz I evresinde görülen, homolog kromozomların kardeş olmayan kromatitleri arasındaki gen alışverişine ne ad verilir?",
     "options": [
       "Krossing-over",
       "Sinapsis",
@@ -222,7 +222,7 @@ const biyoloji1 = [
   },
   {
     "id": "biyoloji-18",
-    "question": "Sıcak kanlı hayvanlarda çevre sıcaklığı değişse bile iç ortamın dengede ve kararlı tutulması eğilimine felsefi ve biyolojik olarak ne ad verilir?",
+    "question": "Canlılarda çevre koşulları değişse bile iç ortamın dengede ve kararlı tutulmasına ne ad verilir?",
     "options": [
       "Homeostazi",
       "Adaptasyon",
@@ -235,7 +235,7 @@ const biyoloji1 = [
   },
   {
     "id": "biyoloji-19",
-    "question": "Kalıtım biliminin kurucusu kabul edilen, bezelyeler üzerinde yaptığı melezleme çalışmalarıyla kalıtım kanunlarını ortaya koyan bilim insanısı kimdir?",
+    "question": "Kalıtım biliminin kurucusu kabul edilen, bezelyeler üzerinde yaptığı çaprazlama çalışmalarıyla kalıtım kanunlarını ortaya koyan bilim insanı kimdir?",
     "options": [
       "Gregor Mendel",
       "Charles Darwin",
@@ -326,7 +326,7 @@ const biyoloji1 = [
   },
   {
     "id": "biyoloji-26",
-    "question": "Protein sentezi sırasında DNA'daki şifreye göre üretilen ve bu şifreyi sitoplazmadır ribozoma taşıyan RNA çeşidi hangisidir?",
+    "question": "Protein sentezi sırasında DNA'daki şifreye göre üretilen ve bu şifreyi sitoplazmadaki ribozoma taşıyan RNA çeşidi hangisidir?",
     "options": [
       "mRNA",
       "tRNA",
@@ -352,7 +352,7 @@ const biyoloji1 = [
   },
   {
     "id": "biyoloji-28",
-    "question": "Çizgili kasların kasılması sırasında mikroskop altında kaybolduğu gözlenen, iki Z çizgisi arasında kalan kasılma birimine ne ad verilir?",
+    "question": "Çizgili kaslarda iki Z çizgisi arasında kalan ve kasılma sırasında boyu kısalan kasılma birimine ne ad verilir?",
     "options": [
       "Sarkomer",
       "Miyofibril",
@@ -499,7 +499,7 @@ const biyoloji1 = [
     "options": [
       "Bekçi Hücreleri",
       "Epidermis Hücreleri",
-      "Nadi Hücreleri",
+      "Arkadaş Hücreleri",
       "Tüy Hücreleri"
     ],
     "answer": "Bekçi Hücreleri",
@@ -719,7 +719,7 @@ const biyoloji1 = [
     "question": "Hücre içi sindirim organeli olan lizozomun, yaşlanmış veya işlevini yitirmiş kendi organellerini parçalayıp geri dönüştürmesi sürecine ne ad verilir?",
     "options": [
       "Otofaji",
-      "Otoliiz",
+      "Otoliz",
       "Fagositoz",
       "Pinositoz"
     ],
@@ -833,7 +833,7 @@ const biyoloji1 = [
   },
   {
     "id": "biyoloji-65",
-    "question": "Oksijensiz solunum veya fermantasyonda, pirüvatın laktik aide dönüşmesi sırasında NADH moleküllerinin yükseltgenmesinin temel amacı nedir?",
+    "question": "Laktik asit fermantasyonunda, pirüvatın laktik aside dönüşmesi sırasında NADH moleküllerinin yükseltgenmesinin temel amacı nedir?",
     "options": [
       "Glikolizin devamlılığı için NAD+ koenzimini yeniden üretmek",
       "Hücreye doğrudan ATP kazandırmak",
@@ -1053,19 +1053,6 @@ const biyoloji1 = [
     "points": 30
   },
   {
-    "id": "biyoloji-82",
-    "question": "İnsan vücudunda kalsiyum emilimini artırarak kemik gelişimini destekleyen, güneş ışığı yardımıyla deride de sentezlenebilen vitamin hangisidir?",
-    "options": [
-      "D Vitamini",
-      "C Vitamini",
-      "B12 Vitamini",
-      "K Vitamini"
-    ],
-    "answer": "D Vitamini",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "biyoloji-83",
     "question": "Bitkilerde iletim demetlerinin gelişimini ve enine büyümeyi sağlayan lateral meristem dokusuna ne ad verilir?",
     "options": [
@@ -1223,7 +1210,7 @@ const biyoloji1 = [
   },
   {
     "id": "biyoloji-95",
-    "question": "İnsan gözünde cisimlerin uzaklığına bağlı olarak göz merceğinin kalınlığının silisli kaslar yardımıyla ayarlanıp görüntünün netleştirilmesi olayına ne ad verilir?",
+    "question": "İnsan gözünde cisimlerin uzaklığına bağlı olarak göz merceğinin kalınlığının kirpiksi kaslar yardımıyla ayarlanıp görüntünün netleştirilmesi olayına ne ad verilir?",
     "options": [
       "Göz Uyumu",
       "Katarakt",
@@ -1340,7 +1327,7 @@ const biyoloji1 = [
   },
   {
     "id": "biyoloji-104",
-    "question": "Dişi üreme sisteminde, yumurtalıktan salınan yumurtanın döllenmenin gerçekleştiği döl yatağına taşınmasını sağlayan kanal hangisidir?",
+    "question": "Dişi üreme sisteminde, yumurtalıktan salınan yumurtayı döl yatağına taşıyan ve döllenmenin gerçekleştiği kanal hangisidir?",
     "options": [
       "Fallopi Tüpü",
       "Uterus",
@@ -1456,26 +1443,13 @@ const biyoloji1 = [
     "points": 20
   },
   {
-    "id": "biyoloji-113",
-    "question": "Karaciğer tarafından salgılanan ve safra kesesinde depolanan safra sıvısı, sindirim kanalında hangi besin grubunun mekanik sindirimini gerçekleştirir?",
-    "options": [
-      "Yağlar",
-      "Proteinler",
-      "Karbonhidratlar",
-      "Nükleik asitler"
-    ],
-    "answer": "Yağlar",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "biyoloji-114",
     "question": "Belirli bir habitatta çevre şartlarının bozulması ya da yeni alanların açılması sonucu, zaman içinde baskın türlerin sırayla birbirinin yerini alması sürecine ne ad verilir?",
     "options": [
       "Süksesyon",
       "Eutrofizasyon",
       "Adaptasyon",
-      "Speki rasyon"
+      "Türleşme"
     ],
     "answer": "Süksesyon",
     "difficulty": "medium",
@@ -1496,7 +1470,7 @@ const biyoloji1 = [
   },
   {
     "id": "biyoloji-116",
-    "question": "Hücre zarından madde geçişlerinde, hücre içi yoğunluğu hücre dışından fazla olan bir ortama konulan hücrenin su kaybederek büzüşmesi olayına ne ad verilir?",
+    "question": "Hücrenin, kendisinden daha yoğun (hipertonik) bir ortama konulduğunda su kaybederek büzüşmesi olayına ne ad verilir?",
     "options": [
       "Plazmoliz",
       "Deplazmoliz",
@@ -1509,7 +1483,7 @@ const biyoloji1 = [
   },
   {
     "id": "biyoloji-117",
-    "question": "Orta beyin ve arka beyin yapılarının birleşimiyle oluşan; solunum, yutma, kusma gibi hayati refleksleri ve kalp atım hızını kontrol eden merkez neresidir?",
+    "question": "Arka beyinde yer alan; solunum, yutma, kusma gibi hayati refleksleri ve kalp atım hızını kontrol eden merkez neresidir?",
     "options": [
       "Omurilik Soğanı",
       "Pons",
@@ -1651,19 +1625,6 @@ const biyoloji1 = [
     "points": 30
   },
   {
-    "id": "biyoloji-128",
-    "question": "Hücre içinde polimer maddelerin su harcanarak yapı taşlarına ayrılması hidroliz olarak bilinirken, küçük moleküllerin su açığa çıkararak birleşmesi tepkimesine ne ad verilir?",
-    "options": [
-      "Dehidrasyon",
-      "Hidratasyon",
-      "Oksidasyon",
-      "Sentezlenme"
-    ],
-    "answer": "Dehidrasyon",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "biyoloji-129",
     "question": "İnsan gözünde ağ tabakanın merkezinde bulunan, koni reseptörlerinin en yoğun yerleştiği ve görüntünün en net ve renkli algılandığı bölgeye ne ad verilir?",
     "options": [
@@ -1688,58 +1649,6 @@ const biyoloji1 = [
     "answer": "Mutasyon",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "biyoloji-131",
-    "question": "Hücre zarında bulunan sodyum-potasyum pompası, iyonları derişim farkına karşı taşırken her bir döngü için hangi oranda taşıma yapar?",
-    "options": [
-      "3 Sodyum dışarı, 2 Potasyum içeri",
-      "2 Sodyum dışarı, 3 Potasyum içeri",
-      "3 Sodyum içeri, 2 Potasyum dışarı",
-      "1 Sodyum dışarı, 1 Potasyum içeri"
-    ],
-    "answer": "3 Sodyum dışarı, 2 Potasyum içeri",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "biyoloji-132",
-    "question": "Kan plazmasında bulunan, yaralanma anında pıhtılaşma mekanizmasında rol oynayarak kan kaybını engelleyen hücresel elemanlar hangileridir?",
-    "options": [
-      "Trombositler",
-      "Alyuvarlar",
-      "Akyuvarlar",
-      "Makrofajlar"
-    ],
-    "answer": "Trombositler",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "biyoloji-134",
-    "question": "Gelişmiş bitkilerin yaprak dokusunda kloroplast içeren, fotosentezin en yoğun gerçekleştirildiği temel doku katmanına ne ad verilir?",
-    "options": [
-      "Mezofil",
-      "Epidermis",
-      "Peridermis",
-      "Korteks"
-    ],
-    "answer": "Mezofil",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "biyoloji-135",
-    "question": "Canlıların kalıtsal özelliklerini ve genlerin yapı ile işleyiş mekanizmalarını nesiller boyu inceleyen biyoloji alt dalı hangisidir?",
-    "options": [
-      "Genetik",
-      "Sitoloji",
-      "Histoloji",
-      "Anatomi"
-    ],
-    "answer": "Genetik",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "biyoloji-136",
@@ -1885,19 +1794,6 @@ const biyoloji1 = [
     "points": 10
   },
   {
-    "id": "biyoloji-147",
-    "question": "Mantar hücrelerinin hücre duvarının yapısında bulunan ve eklembacaklıların dış iskeletini de oluşturan azotlu polisakkarit hangisidir?",
-    "options": [
-      "Kitin",
-      "Selüloz",
-      "Glikojen",
-      "Nişasta"
-    ],
-    "answer": "Kitin",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "biyoloji-148",
     "question": "Oksijenli solunum reaksiyonlarında moleküler oksijenin son elektron alıcısı olarak görev yaptığı evre hangisidir?",
     "options": [
@@ -2010,7 +1906,7 @@ const biyoloji1 = [
       "Kontraktil koful",
       "Peksin tabakası"
     ],
-    "answer": "Ara lamel",
+    "answer": "Hücre plağı",
     "difficulty": "medium",
     "points": 20
   },
@@ -2119,19 +2015,6 @@ const biyoloji1 = [
     "points": 20
   },
   {
-    "id": "biyoloji-165",
-    "question": "Kas kasılması sırasında, miyozin başının aktin iplikçiğine bağlanabilmesi için troponin kompleksini uyararak tropomiyozin şeridinin yerini değiştiren iyon hangisidir?",
-    "options": [
-      "Kalsiyum",
-      "Magnezyum",
-      "Sodyum",
-      "Potasyum"
-    ],
-    "answer": "Kalsiyum",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "biyoloji-166",
     "question": "Bitkilerde gövde ucundaki apikal tomurcuğun, yanal tomurcukların büyümesini baskılayarak bitkinin boyuna uzamasını sağlayan hormonal etkiye ne ad verilir?",
     "options": [
@@ -2177,7 +2060,7 @@ const biyoloji1 = [
       "Konjugasyon",
       "Transformasyon",
       "Transdüksiyon",
-      "Filsyon"
+      "Fisyon"
     ],
     "answer": "Konjugasyon",
     "difficulty": "medium",
@@ -2288,19 +2171,6 @@ const biyoloji1 = [
     "points": 30
   },
   {
-    "id": "biyoloji-178",
-    "question": "Bitkilerin kök uçlarında ve gövde uçlarında bulunan, bitkinin ömrü boyunca boyuna büyümesini sağlayan doku türü hangisidir?",
-    "options": [
-      "Uç meristem",
-      "Yanal meristem",
-      "Sürekli doku",
-      "İletim doku"
-    ],
-    "answer": "Uç meristem",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "biyoloji-179",
     "question": "Sağlıklı bir insanda, idrar toplama kanalından üre moleküllerinin yaklaşık ne kadarı difüzyonla medulla sıvısına geri emilir?",
     "options": [
@@ -2385,24 +2255,11 @@ const biyoloji1 = [
       "Asetilasyon",
       "Metilasyon",
       "Fosforilasyon",
-      "Ubikitini rasyon"
+      "Ubikitinasyon"
     ],
     "answer": "Asetilasyon",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "biyoloji-186",
-    "question": "Hücre zarından madde geçişlerinde, çözünen maddelerin taşıyıcı proteinler yardımıyla enerji harcanmadan derişimlerinin yüksek olduğu ortamdan düşük olduğu ortama geçişine ne ad verilir?",
-    "options": [
-      "Kolaylaştırılmış difüzyon",
-      "Basit difüzyon",
-      "Aktif taşıma",
-      "Ozmoz"
-    ],
-    "answer": "Kolaylaştırılmış difüzyon",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "biyoloji-187",
@@ -2626,19 +2483,6 @@ const biyoloji1 = [
     "points": 30
   },
   {
-    "id": "biyoloji-204",
-    "question": "Protein sentezi tamamlandıktan sonra işlevsel hale gelebilmesi için üç boyutlu yapısını kazanmasını sağlayan hücresel organel hangisidir?",
-    "options": [
-      "Golgi aygıtı",
-      "Ribozom",
-      "Lizozom",
-      "Peroksizom"
-    ],
-    "answer": "Golgi aygıtı",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "biyoloji-205",
     "question": "İnsan vücudunda eksikliğinde kanın pıhtılaşma süresinin uzamasına neden olan, yeşil yapraklı sebzelerde bolca bulunan vitamin hangisidir?",
     "options": [
@@ -2650,19 +2494,6 @@ const biyoloji1 = [
     "answer": "K Vitamini",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "biyoloji-206",
-    "question": "Mitoz bölünmenin hangi evresinde, kromatitleri bir arada tutan sentromer bölgesi bölünür ve kardeş kromatitler zıt kutuplara çekilir?",
-    "options": [
-      "Anafaz",
-      "Metafaz",
-      "Profaz",
-      "Telofaz"
-    ],
-    "answer": "Anafaz",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "biyoloji-207",
@@ -2718,7 +2549,7 @@ const biyoloji1 = [
   },
   {
     "id": "biyoloji-211",
-    "question": "Bitkilerde meyve olgunlaşmasını uyaran, yaprak dökümünü tetleyen ve gaz halinde salgılanan tek bitkisel hormon hangisidir?",
+    "question": "Bitkilerde meyve olgunlaşmasını uyaran, yaprak dökümünü tetikleyen ve gaz halinde salgılanan tek bitkisel hormon hangisidir?",
     "options": [
       "Etilen",
       "Oksin",
@@ -2767,19 +2598,6 @@ const biyoloji1 = [
     "answer": "İndikatör tür",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "biyoloji-215",
-    "question": "Oksijenli solunumda, Krebs döngüsü esnasında substrat düzeyinde fosforilasyon ile sentezlenen yüksek enerjili fosfat molekülü hangisidir?",
-    "options": [
-      "GTP",
-      "ATP",
-      "FADH2",
-      "NADH"
-    ],
-    "answer": "GTP",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "biyoloji-216",
@@ -2834,19 +2652,6 @@ const biyoloji1 = [
     "points": 30
   },
   {
-    "id": "biyoloji-220",
-    "question": "Böbreklerde süzülen sıvının içinde bulunan suyun büyük kısmının geri emilimi nefron kanallarının hangi özel bölgesinde ve hangi hormon etkisiyle artırılır?",
-    "options": [
-      "Toplama kanalı - ADH",
-      "Bowman kapsülü - Aldosteron",
-      "Henle kulpu - Kalsitonin",
-      "Proksimal tüp - Parathormon"
-    ],
-    "answer": "Toplama kanalı - ADH",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "biyoloji-221",
     "question": "Hücre bölünmesi esnasında kromozomların hareketini sağlayan ve sentrozomlar tarafından organize edilen mikrotübül kökenli yapılara ne ad verilir?",
     "options": [
@@ -2884,19 +2689,6 @@ const biyoloji1 = [
     "answer": "Kütikula",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "biyoloji-224",
-    "question": "İki farklı canlı türünün birbirine zarar vermeden, içlerinden birinin fayda sağladığı, diğerinin ise bu ilişkiden hiç etkilenmediği ortak yaşam biçimi hangisidir?",
-    "options": [
-      "Kommensalizm",
-      "Mutualizm",
-      "Parazitizm",
-      "Amensalizm"
-    ],
-    "answer": "Kommensalizm",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "biyoloji-225",
@@ -2990,19 +2782,6 @@ const biyoloji1 = [
     "points": 30
   },
   {
-    "id": "biyoloji-232",
-    "question": "Kan plazmasında en bol bulunan ve solunum gazlarının taşınmasında görevli olan çekirdeksiz hücre elemanları hangileridir?",
-    "options": [
-      "Alyuvarlar",
-      "Akyuvarlar",
-      "Trombositler",
-      "Makrofajlar"
-    ],
-    "answer": "Alyuvarlar",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "biyoloji-233",
     "question": "Bitki kök emici tüyleriyle alınan suyun, korteks tabakasındaki hücre çeperleri boyunca kesintiye uğramadan merkezi silindire doğru ilerlediği taşıma yoluna ne ad verilir?",
     "options": [
@@ -3066,19 +2845,6 @@ const biyoloji1 = [
     "answer": "Topoiizomeraz",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "biyoloji-238",
-    "question": "İnsan embriyosunun büyüme sürecinde, hücrelerin göç ederek içe doğru çökmesiyle ilk kez ilkel bağırsak boşluğunun oluştuğu evre hangisidir?",
-    "options": [
-      "Gastrula",
-      "Blastula",
-      "Morula",
-      "Zigot"
-    ],
-    "answer": "Gastrula",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "biyoloji-239",
@@ -3214,12 +2980,12 @@ const biyoloji1 = [
     "id": "biyoloji-249",
     "question": "İnsan vücudunda çizgili kasların kemiklere bağlanmasını sağlayan, lifli bağ dokudan oluşmuş sağlam yapılara ne ad verilir?",
     "options": [
-      "Tendona",
+      "Tendon",
       "Ligament",
       "Eklem kapsülü",
       "Menisküs"
     ],
-    "answer": "Tendona",
+    "answer": "Tendon",
     "difficulty": "medium",
     "points": 20
   },
@@ -3227,12 +2993,12 @@ const biyoloji1 = [
     "id": "biyoloji-250",
     "question": "Ökaryotik hücrelerde mRNA sentezlendikten sonra, protein sentezine katılmayan anlamsız dizilerin kesilip atılması ve anlamlı dizilerin birleştirilmesi sürecine ne ad verilir?",
     "options": [
-      "mRNA eklenmesi",
+      "Uç birleştirme (splicing)",
       "Transkripsiyon",
       "Metilasyon",
       "Translasyon"
     ],
-    "answer": "mRNA eklenmesi",
+    "answer": "Uç birleştirme (splicing)",
     "difficulty": "hard",
     "points": 30
   },
@@ -3250,19 +3016,6 @@ const biyoloji1 = [
     "points": 30
   },
   {
-    "id": "biyoloji-252",
-    "question": "Gelişmiş bitkilerin yapraklarında kök basıncı ve terleme ile taşınan suyun dışarı atılamayıp yaprak kenarlarından sıvı olarak sızması olayına ne ad verilir?",
-    "options": [
-      "Guttasyon",
-      "Transpirasyon",
-      "Evaporasyon",
-      "Sublimasyon"
-    ],
-    "answer": "Guttasyon",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "biyoloji-253",
     "question": "DNA replikasyonu sırasında kesintili zincir üzerinde sentezlenen Okazaki fragmanlarının başlangıcına eklenen RNA primerlerini yıkarak buralara uygun DNA nükleotitlerini yerleştiren enzim hangisidir?",
     "options": [
@@ -3274,19 +3027,6 @@ const biyoloji1 = [
     "answer": "DNA Polimeraz I",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "biyoloji-254",
-    "question": "İnsan embriyosunun blastula evresindeki hücrelerin göç ederek üç tabakalı ilkel embriyonik yapıyı oluşturduğu gelişim basamağı hangisidir?",
-    "options": [
-      "Gastrulasyon",
-      "Segmentasyon",
-      "Morulasyon",
-      "Organogenez"
-    ],
-    "answer": "Gastrulasyon",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "biyoloji-255",
@@ -3367,32 +3107,6 @@ const biyoloji1 = [
     "points": 30
   },
   {
-    "id": "biyoloji-261",
-    "question": "Mitoz bölünmenin hangi evresinde, yoğunlaşmış olan kromozomlar sentromerlerinden iğ ipliklerine bağlanarak hücrenin ekvator düzlemine dizilir?",
-    "options": [
-      "Metafaz",
-      "Profaz",
-      "Anafaz",
-      "Telofaz"
-    ],
-    "answer": "Metafaz",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "biyoloji-262",
-    "question": "İnsan gözünde korneanın hemen arkasında yer alan, merceğe gelen ışık miktarını ortasındaki boşluğu büyütüp küçülterek ayarlayan yapı hangisidir?",
-    "options": [
-      "İris",
-      "Sert tabaka",
-      "Damar tabaka",
-      "Sarı nokta"
-    ],
-    "answer": "İris",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "biyoloji-263",
     "question": "Hücre solunumu sırasında açığa çıkan enerjinin, ADP molekülüne yüksek enerjili fosfat bağı eklenerek ATP'ye dönüştürülmesi tepkimesine ne ad verilir?",
     "options": [
@@ -3419,19 +3133,6 @@ const biyoloji1 = [
     "points": 30
   },
   {
-    "id": "biyoloji-265",
-    "question": "Aynı türe ait popülasyonun bireyleri arasında, mutasyonlar ve mayoz bölünme sonucu ortaya çıkan kalıtsal çeşitliliklere genel olarak ne ad verilir?",
-    "options": [
-      "Genetik varyasyon",
-      "Modifikasyon",
-      "Adaptasyon",
-      "Doğal seçilim"
-    ],
-    "answer": "Genetik varyasyon",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "biyoloji-266",
     "question": "Mitokondri iç zarında yer alan elektron taşıma sisteminde, elektronların proton pompalama yeteneği olmayan ve doğrudan Krebs döngüsünden gelen FADH2'yi yükseltgeyen kompleksi hangisidir?",
     "options": [
@@ -3443,19 +3144,6 @@ const biyoloji1 = [
     "answer": "Kompleks II",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "biyoloji-267",
-    "question": "Bitkilerde boyuna büyümeyi sağlayan uç meristem dokusunun aksine, kök ve gövdenin enine kalınlaşmasını sağlayan doku hangisidir?",
-    "options": [
-      "Yanal meristem",
-      "Mantar doku",
-      "Temel doku",
-      "Örtü doku"
-    ],
-    "answer": "Yanal meristem",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "biyoloji-268",
@@ -3482,19 +3170,6 @@ const biyoloji1 = [
     "answer": "Sodyum",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "biyoloji-270",
-    "question": "Hücre zarından geçemeyecek büyüklükteki katı maddelerin, hücre zarı tarafından yalancı ayaklar oluşturularak koful şeklinde içeri alınması sürecine ne ad verilir?",
-    "options": [
-      "Fagositoz",
-      "Pinositoz",
-      "Ekzositoz",
-      "Aktif taşıma"
-    ],
-    "answer": "Fagositoz",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "biyoloji-271",
@@ -3545,32 +3220,6 @@ const biyoloji1 = [
       "Adenilasyon"
     ],
     "answer": "Metilasyon",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "biyoloji-275",
-    "question": "Hücre zarından madde geçişlerinde, çok yoğun ortamdan az yoğun ortama doğru küçük moleküllerin bir taşıyıcı protein veya enerjiye ihtiyaç duymadan geçmesi olayına ne ad verilir?",
-    "options": [
-      "Basit difüzyon",
-      "Kolaylaştırılmış difüzyon",
-      "Aktif taşıma",
-      "Ozmoz"
-    ],
-    "answer": "Basit difüzyon",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "biyoloji-276",
-    "question": "Bitkilerde, ksilem borularında suyun taşınması sırasında su moleküllerinin boruların hidrofilik çeperlerine tutunmasını sağlayan fiziksel kuvvet hangisidir?",
-    "options": [
-      "Adhezyon",
-      "Kohezyon",
-      "Kök basıncı",
-      "Kılcallık"
-    ],
-    "answer": "Adhezyon",
     "difficulty": "hard",
     "points": 30
   },
@@ -3651,19 +3300,6 @@ const biyoloji1 = [
     "answer": "Alyuvarlar",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "biyoloji-283",
-    "question": "Hücre zarlarının yapısında bulunan ve zarın seçici geçirgenliğini, madde alışverişini kontrol eden çift katmanlı temel organik molekül grubu hangisidir?",
-    "options": [
-      "Fosfolipidler",
-      "Trigliseridler",
-      "Glikoproteinler",
-      "Steroitler"
-    ],
-    "answer": "Fosfolipidler",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "biyoloji-284",
@@ -3814,7 +3450,7 @@ const biyoloji1 = [
     "options": [
       "Kohlea",
       "Vestibulum",
-      "Tul Tulumcuk",
+      "Tulumcuk",
       "Yarım daire kanalları"
     ],
     "answer": "Kohlea",
@@ -3846,19 +3482,6 @@ const biyoloji1 = [
     "answer": "Golgi aygıtı",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "biyoloji-298",
-    "question": "Biyokimyasal tepkimelerin aktivasyon enerjisini düşürerek reaksiyon hızını artıran protein yapılı organik katalizörlere genel olarak ne ad verilir?",
-    "options": [
-      "Enzim",
-      "Hormon",
-      "Vitamin",
-      "Substrat"
-    ],
-    "answer": "Enzim",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "biyoloji-299",
@@ -3895,26 +3518,10 @@ const biyoloji1 = [
     "points": 10
   },
   {
-    "id": "biyoloji-302",
-    "question": "Bitkilerde fotosentez hangi organelde gerçekleşir?",
-    "options": ["Kloroplast", "Mitokondri", "Ribozom", "Çekirdek"],
-    "answer": "Kloroplast",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "biyoloji-303",
     "question": "İnsan vücudundaki en büyük organ hangisidir?",
     "options": ["Deri", "Karaciğer", "Akciğer", "Mide"],
     "answer": "Deri",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "biyoloji-304",
-    "question": "İnsanlardaki toplam kromozom sayısı kaçtır?",
-    "options": ["46", "23", "48", "44"],
-    "answer": "46",
     "difficulty": "easy",
     "points": 10
   },
@@ -3931,38 +3538,6 @@ const biyoloji1 = [
     "question": "Fotosentez için gerekli olan yeşil pigmente ne ad verilir?",
     "options": ["Klorofil", "Karoten", "Ksantofil", "Antosiyalin"],
     "answer": "Klorofil",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "biyoloji-307",
-    "question": "Enerji üretiminden sorumlu organele ne ad verilir?",
-    "options": ["Mitokondri", "Kloroplast", "Ribozom", "Lizozom"],
-    "answer": "Mitokondri",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "biyoloji-308",
-    "question": "Protein sentezinin gerçekleştiği organele ne ad verilir?",
-    "options": ["Ribozom", "Mitokondri", "Golgi cisimciği", "Lizozom"],
-    "answer": "Ribozom",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "biyoloji-309",
-    "question": "Vücudumuzu hastalıklara karşı koruyan beyaz kan hücrelerine ne ad verilir?",
-    "options": ["Lökositler", "Eritrositler", "Trombositler", "Lenfositler"],
-    "answer": "Lökositler",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "biyoloji-310",
-    "question": "Kanda oksijen taşıyan kırmızı kan hücrelerine ne ad verilir?",
-    "options": ["Eritrositler", "Lökositler", "Trombositler", "Monositler"],
-    "answer": "Eritrositler",
     "difficulty": "easy",
     "points": 10
   },
@@ -4011,14 +3586,6 @@ const biyoloji1 = [
     "question": "DNA'nın çift sarmal yapısını ilk kez kim açıklamıştır?",
     "options": ["Watson ve Crick", "Mendel ve Morgan", "Darwin ve Huxley", "Pasteur ve Koch"],
     "answer": "Watson ve Crick",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "biyoloji-317",
-    "question": "Proteinin yapı taşları nelerdir?",
-    "options": ["Amino asitler", "Yağ asitleri", "Nükleotitler", "Monosakkaritler"],
-    "answer": "Amino asitler",
     "difficulty": "easy",
     "points": 10
   },
@@ -4081,7 +3648,7 @@ const biyoloji1 = [
   {
     "id": "biyoloji-325",
     "question": "Besinlerin emiliminde görev yapan parmak benzeri çıkıntılara ne ad verilir?",
-    "options": ["Villus", "Krista", "Mikrovilli", "Papilla"],
+    "options": ["Villus","Krista","Alveol","Papilla"],
     "answer": "Villus",
     "difficulty": "easy",
     "points": 10
@@ -4119,14 +3686,6 @@ const biyoloji1 = [
     "points": 10
   },
   {
-    "id": "biyoloji-330",
-    "question": "Beynin denge ve koordinasyondan sorumlu bölümü hangisidir?",
-    "options": ["Serebellum", "Serebrum", "Medulla oblongata", "Hipotalamus"],
-    "answer": "Serebellum",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "biyoloji-331",
     "question": "Omurgalı hayvanların temel özelliği nedir?",
     "options": ["Omurga sahibi olmaları", "Kanatlarının olması", "Soğukkanlı olmaları", "Suda yaşamaları"],
@@ -4135,26 +3694,10 @@ const biyoloji1 = [
     "points": 10
   },
   {
-    "id": "biyoloji-332",
-    "question": "DNA'dan RNA sentezine ne ad verilir?",
-    "options": ["Transkripsiyon", "Translasyon", "Replikasyon", "Mutasyon"],
-    "answer": "Transkripsiyon",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "biyoloji-333",
     "question": "Hücre içindeki sıvıya ne ad verilir?",
     "options": ["Sitoplazma", "Nukleoplazma", "Hücre suyu", "Vakuol sıvısı"],
     "answer": "Sitoplazma",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "biyoloji-334",
-    "question": "Kan pıhtılaşmasında görev yapan hücrelere ne ad verilir?",
-    "options": ["Trombositler", "Eritrositler", "Lökositler", "Lenfositler"],
-    "answer": "Trombositler",
     "difficulty": "easy",
     "points": 10
   },
@@ -4199,14 +3742,6 @@ const biyoloji1 = [
     "points": 10
   },
   {
-    "id": "biyoloji-340",
-    "question": "Hücre zarından enerji harcanarak madde geçişine ne ad verilir?",
-    "options": ["Aktif taşıma", "Difüzyon", "Osmoz", "Pinositoz"],
-    "answer": "Aktif taşıma",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "biyoloji-341",
     "question": "Memelilerde döllenmiş yumurtanın geliştiği organa ne ad verilir?",
     "options": ["Rahim (Uterus)", "Yumurtalık", "Fallop tüpü", "Serviks"],
@@ -4219,30 +3754,6 @@ const biyoloji1 = [
     "question": "Besinleri sindiren enzimler hangi organelde bulunur?",
     "options": ["Lizozom", "Mitokondri", "Ribozom", "Golgi cisimciği"],
     "answer": "Lizozom",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "biyoloji-343",
-    "question": "Bir tür içindeki bireyler arasındaki genetik farklılıklara ne ad verilir?",
-    "options": ["Genetik çeşitlilik", "Biyolojik çeşitlilik", "Polimorfizm", "Mutasyon"],
-    "answer": "Genetik çeşitlilik",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "biyoloji-344",
-    "question": "Beslenme ilişkilerini gösteren zincire ne ad verilir?",
-    "options": ["Besin zinciri", "Enerji piramidi", "Ekolojik ağ", "Biyom"],
-    "answer": "Besin zinciri",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "biyoloji-345",
-    "question": "Bitki hücresinde hücre zarının dışındaki sert yapıya ne ad verilir?",
-    "options": ["Hücre duvarı", "Kloroplast", "Tonoplast", "Kutikula"],
-    "answer": "Hücre duvarı",
     "difficulty": "easy",
     "points": 10
   },
@@ -4271,14 +3782,6 @@ const biyoloji1 = [
     "points": 10
   },
   {
-    "id": "biyoloji-349",
-    "question": "Canlılarda enerji taşıyan temel moleküle ne ad verilir?",
-    "options": ["ATP", "ADP", "NADH", "GTP"],
-    "answer": "ATP",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "biyoloji-350",
     "question": "İnsanlarda cinsiyet hangi kromozomlar tarafından belirlenir?",
     "options": ["X ve Y kromozomları", "1 ve 2 numaralı kromozomlar", "Mitokondriyal DNA", "Otozomal kromozomlar"],
@@ -4291,14 +3794,6 @@ const biyoloji1 = [
     "question": "Bağışıklık sisteminin temel işlevi nedir?",
     "options": ["Vücudu hastalık etkenlerinden korumak", "Besin sindirmek", "Hormon üretmek", "Kas koordinasyonu sağlamak"],
     "answer": "Vücudu hastalık etkenlerinden korumak",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "biyoloji-352",
-    "question": "Kanda oksijen taşıyan protein hangisidir?",
-    "options": ["Hemoglobin", "Albumin", "Fibrinojen", "Globulin"],
-    "answer": "Hemoglobin",
     "difficulty": "easy",
     "points": 10
   },
@@ -4327,14 +3822,6 @@ const biyoloji1 = [
     "points": 10
   },
   {
-    "id": "biyoloji-356",
-    "question": "Bitkilerde yapraklardaki CO₂ ve O₂ gaz alışverişinin gerçekleştiği küçük gözeneklere ne ad verilir?",
-    "options": ["Stoma", "Villus", "Trakeid", "Lentisel"],
-    "answer": "Stoma",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "biyoloji-357",
     "question": "Bir ekosistemde üreticilerden başlayarak tüketicilere enerji aktarımının gösterildiği şemaya ne ad verilir?",
     "options": ["Enerji piramidi", "Besin ağı", "Biyom haritası", "Sınıflandırma şeması"],
@@ -4343,16 +3830,8 @@ const biyoloji1 = [
     "points": 10
   },
   {
-    "id": "biyoloji-358",
-    "question": "Kalıtsal bilgilerin aktarıldığı çift sarmal yapılı molekülün adı nedir?",
-    "options": ["DNA", "RNA", "Protein", "ATP"],
-    "answer": "DNA",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "biyoloji-359",
-    "question": "Solucan ve deniz kestanesi gibi organizmaların solunumu nasıl gerçekleşir?",
+    "question": "Toprak solucanında solunum nasıl gerçekleşir?",
     "options": ["Deri solunumu ile", "Akciğerle", "Solungaçla", "Trakea ile"],
     "answer": "Deri solunumu ile",
     "difficulty": "easy",
@@ -4383,14 +3862,6 @@ const biyoloji1 = [
     "points": 10
   },
   {
-    "id": "biyoloji-363",
-    "question": "Ökaryot hücrelerin prokaryot hücrelerden en önemli farkı nedir?",
-    "options": ["Zarla çevrili çekirdeğe sahip olmaları", "Hücre duvarının olması", "Ribozom bulundurmaları", "DNA içermeleri"],
-    "answer": "Zarla çevrili çekirdeğe sahip olmaları",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "biyoloji-364",
     "question": "Doğal seçilim teorisine göre hangi bireyler yaşamını sürdürür?",
     "options": ["Çevreye en iyi uyum sağlayanlar", "En büyük olanlar", "En hızlı üreyanlar", "En güçlü olanlar"],
@@ -4403,22 +3874,6 @@ const biyoloji1 = [
     "question": "Balinalarda solunumun gerçekleştiği organ hangisidir?",
     "options": ["Akciğer", "Solungaç", "Deri", "Hava kesesi"],
     "answer": "Akciğer",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "biyoloji-366",
-    "question": "Hücre bölünmesinin vücut hücreleri için adı nedir?",
-    "options": ["Mitoz", "Mayoz", "Amitoz", "Sitokinez"],
-    "answer": "Mitoz",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "biyoloji-367",
-    "question": "İnsan midesindeki asit ortamı hangi enzimin çalışmasını sağlar?",
-    "options": ["Pepsin", "Amilaz", "Lipaz", "Tripsin"],
-    "answer": "Pepsin",
     "difficulty": "easy",
     "points": 10
   },
@@ -4463,26 +3918,10 @@ const biyoloji1 = [
     "points": 20
   },
   {
-    "id": "biyoloji-373",
-    "question": "İnsan böbreğinin filtrasyon birimi nedir?",
-    "options": ["Nefron", "Glomerulus", "Tubül", "Bowman kapsülü"],
-    "answer": "Nefron",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "biyoloji-374",
     "question": "Enzim ile substrat ilişkisini açıklayan klasik model hangisidir?",
     "options": ["Anahtar-kilit modeli", "İndüklenmiş uyum modeli", "Alosterik model", "Zincirleme model"],
     "answer": "Anahtar-kilit modeli",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "biyoloji-375",
-    "question": "Plazmid nedir?",
-    "options": ["Bakteri hücrelerinde çekirdek dışı halkasal DNA", "Hücre zarı proteini", "Ribozomal RNA türü", "Mitokondriyal yapı"],
-    "answer": "Bakteri hücrelerinde çekirdek dışı halkasal DNA",
     "difficulty": "medium",
     "points": 20
   },
@@ -4503,34 +3942,10 @@ const biyoloji1 = [
     "points": 20
   },
   {
-    "id": "biyoloji-378",
-    "question": "Bağışıklık sisteminde T lenfositler nerede olgunlaşır?",
-    "options": ["Timus bezi", "Kemik iliği", "Dalak", "Lenf düğümleri"],
-    "answer": "Timus bezi",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "biyoloji-379",
-    "question": "Canlılarda iç dengenin (sıcaklık, pH vb.) sabit tutulmasına ne ad verilir?",
-    "options": ["Homeostasis", "Adaptasyon", "Aklimasyon", "Termoregülasyon"],
-    "answer": "Homeostasis",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "biyoloji-380",
-    "question": "Bitkilerde stoma açılıp kapanmasını düzenleyen hücreler nelerdir?",
-    "options": ["Bekçi hücreler (Guard cells)", "Epidermis hücreleri", "Mezofil hücreleri", "Kambiyum hücreleri"],
-    "answer": "Bekçi hücreler (Guard cells)",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "biyoloji-381",
     "question": "Besin zincirinde toksinlerin üst basamaklarda birikmesine ne ad verilir?",
-    "options": ["Biyolojik birikim (Biyomagnifikasyon)", "Biyoakümülasyon", "Biyodegradасyon", "Biyotransformasyon"],
-    "answer": "Biyolojik birikim (Biyomagnifikasyon)",
+    "options": ["Biyomagnifikasyon (biyolojik büyütme)","Biyodegradasyon","Biyotransformasyon","Ötrofikasyon"],
+    "answer": "Biyomagnifikasyon (biyolojik büyütme)",
     "difficulty": "medium",
     "points": 20
   },
@@ -4539,22 +3954,6 @@ const biyoloji1 = [
     "question": "Mendel'in ikinci kanunu 'bağımsız dağılım kanunu' ne anlama gelir?",
     "options": ["Farklı genlerin allelleri birbirinden bağımsız ayrılır", "Dominant alel her zaman baskındır", "Tüm genler bağlantılı kalıtılır", "Eşcinsel gametler eşit oranda üretilir"],
     "answer": "Farklı genlerin allelleri birbirinden bağımsız ayrılır",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "biyoloji-383",
-    "question": "Hücre zarının lipit çift tabakasında kolesterolün görevi nedir?",
-    "options": ["Zarın akışkanlığını düzenlemek", "Protein sentezlemek", "Enerji depolamak", "ATP üretmek"],
-    "answer": "Zarın akışkanlığını düzenlemek",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "biyoloji-384",
-    "question": "Viral RNA'yı DNA'ya çeviren enzim hangisidir?",
-    "options": ["Ters transkriptaz", "DNA polimeraz", "RNA polimeraz", "Restriksiyon enzimi"],
-    "answer": "Ters transkriptaz",
     "difficulty": "medium",
     "points": 20
   },
@@ -4592,7 +3991,7 @@ const biyoloji1 = [
   },
   {
     "id": "biyoloji-389",
-    "question": "İnsan karaciğerinin temel işlevlerinden biri değildir?",
+    "question": "Aşağıdakilerden hangisi insan karaciğerinin temel işlevlerinden biri değildir?",
     "options": ["Karbondioksit üretimi", "Safra üretimi", "Glikoz depolama (glikojen)", "Toksin arındırma"],
     "answer": "Karbondioksit üretimi",
     "difficulty": "medium",
@@ -4681,14 +4080,14 @@ const biyoloji1 = [
   {
     "id": "biyoloji-400",
     "question": "Bir ekosistemde üreticilerin fotosentezle bağladığı toplam enerjiye ne ad verilir?",
-    "options": ["Birincil üretim", "İkincil üretim", "Net birincil üretim", "Gros üretim"],
-    "answer": "Birincil üretim",
+    "options": ["Brüt birincil üretim","Net birincil üretim","İkincil üretim","Biyokütle kaybı"],
+    "answer": "Brüt birincil üretim",
     "difficulty": "medium",
     "points": 20
   },
   {
     "id": "biyoloji-401",
-    "question": "Kanda pH tamponlamasında hangi sistem rol oynar?",
+    "question": "Kan pH'ının dengelenmesinde rol oynayan en önemli tampon sistemi hangisidir?",
     "options": ["Bikarbonat tampon sistemi", "Fosfat tampon sistemi", "Protein tampon sistemi", "Hemoglobin tampon sistemi"],
     "answer": "Bikarbonat tampon sistemi",
     "difficulty": "medium",
@@ -4743,14 +4142,6 @@ const biyoloji1 = [
     "points": 20
   },
   {
-    "id": "biyoloji-408",
-    "question": "mRNA'daki üçlü kodonların karşılık geldiği tRNA kısmına ne ad verilir?",
-    "options": ["Antikodon", "Kodon", "İntron", "Ekzon"],
-    "answer": "Antikodon",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "biyoloji-409",
     "question": "Birincil aktif taşımada enerji kaynağı olarak ne kullanılır?",
     "options": ["ATP", "NADH", "FADH₂", "GTP"],
@@ -4776,7 +4167,7 @@ const biyoloji1 = [
   },
   {
     "id": "biyoloji-412",
-    "question": "Repressör proteini hangi molekül inaktive eder?",
+    "question": "Repressör proteinini hangi molekül inaktive eder?",
     "options": ["İndüktör molekül", "Promoter dizisi", "Operatör bölgesi", "Ribozom"],
     "answer": "İndüktör molekül",
     "difficulty": "medium",
@@ -4787,14 +4178,6 @@ const biyoloji1 = [
     "question": "Antijenlere özgün antikorlar hangi hücreler tarafından üretilir?",
     "options": ["Plazma hücreleri", "T lenfositler", "Makrofajlar", "NK hücreleri"],
     "answer": "Plazma hücreleri",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "biyoloji-414",
-    "question": "Fotosentezin ışıktan bağımsız reaksiyonları (Calvin döngüsü) nerede gerçekleşir?",
-    "options": ["Kloroplast stromasında", "Tilakoit zarında", "Mitokondri matriksinde", "Sitoplazmada"],
-    "answer": "Kloroplast stromasında",
     "difficulty": "medium",
     "points": 20
   },
@@ -4823,14 +4206,6 @@ const biyoloji1 = [
     "points": 20
   },
   {
-    "id": "biyoloji-418",
-    "question": "Salgı yolu (secretory pathway) hangi organellerden geçer?",
-    "options": ["Endoplazmik retikulum → Golgi → dışarıya", "Mitokondri → lizozom → dışarıya", "Çekirdek → ribozom → dışarıya", "Kloroplast → vakuol → dışarıya"],
-    "answer": "Endoplazmik retikulum → Golgi → dışarıya",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "biyoloji-419",
     "question": "Bir türün yalnızca belirli bir coğrafi bölgede yaşamasına ne ad verilir?",
     "options": ["Endemizm", "Kozmopolitizm", "Biyocoğrafya", "Adaptif radyasyon"],
@@ -4847,42 +4222,10 @@ const biyoloji1 = [
     "points": 20
   },
   {
-    "id": "biyoloji-421",
-    "question": "Komensalizm ne anlama gelir?",
-    "options": ["Bir türün yararlandığı, diğerinin etkilenmediği ekolojik ilişki", "Her iki türün yararlandığı ilişki", "Bir türün diğerine zarar verdiği ilişki", "Türler arası rekabet"],
-    "answer": "Bir türün yararlandığı, diğerinin etkilenmediği ekolojik ilişki",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "biyoloji-422",
-    "question": "Bitki hormonu absisik asit (ABA) hangi süreçlerde rol oynar?",
-    "options": ["Stoma kapanması ve tohumun uyku hali", "Meyve olgunlaşması ve çiçeklenme", "Kök uzaması ve çimlenme", "Yaprak gelişimi ve fototropizm"],
-    "answer": "Stoma kapanması ve tohumun uyku hali",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "biyoloji-423",
     "question": "Plasmodesmata nedir?",
     "options": ["Bitki hücreleri arasındaki sitoplazma bağlantı kanalları", "Bakteri flagellası", "Mantar misel bağlantısı", "Sinir terminali"],
     "answer": "Bitki hücreleri arasındaki sitoplazma bağlantı kanalları",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "biyoloji-424",
-    "question": "Kemosintez yapan bakteriler enerjilerini nereden alır?",
-    "options": ["İnorganik kimyasal bileşiklerin oksidasyonundan", "Güneş ışığından", "Organik madde tüketiminden", "ATP hidrolizinden"],
-    "answer": "İnorganik kimyasal bileşiklerin oksidasyonundan",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "biyoloji-425",
-    "question": "Hücre bölünmesini engelleyen tümör baskılayıcı genlerin en önemli temsilcisi hangisidir?",
-    "options": ["p53", "Ras", "Myc", "EGFR"],
-    "answer": "p53",
     "difficulty": "medium",
     "points": 20
   },
@@ -4907,22 +4250,6 @@ const biyoloji1 = [
     "question": "Lateral gen transferi (LGT) nedir?",
     "options": ["Türler arasında evrimsel soy dışı genetik materyal aktarımı", "Gen içi mutasyon", "Rekombinasyon", "Homolog gen kopyalanması"],
     "answer": "Türler arasında evrimsel soy dışı genetik materyal aktarımı",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "biyoloji-429",
-    "question": "Bitkilerde floem yoluyla organik besin taşımasını açıklayan hipotez hangisidir?",
-    "options": ["Basınç-akış hipotezi", "Kohezyon-gerilim hipotezi", "Kapiler güç hipotezi", "Osmotik pompa hipotezi"],
-    "answer": "Basınç-akış hipotezi",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "biyoloji-430",
-    "question": "Ekosistemdeki 'ekolojik niş' kavramı ne anlama gelir?",
-    "options": ["Türün ekosistemde oynadığı rol ve kullandığı kaynaklar", "Türün yaşadığı coğrafi alan", "Türün popülasyon büyüklüğü", "Türün besin zincirindeki konumu"],
-    "answer": "Türün ekosistemde oynadığı rol ve kullandığı kaynaklar",
     "difficulty": "medium",
     "points": 20
   },
@@ -5111,14 +4438,6 @@ const biyoloji1 = [
     "points": 30
   },
   {
-    "id": "biyoloji-454",
-    "question": "İnsanlarda p53 proteinin kanser baskılayıcı işlevi nedir?",
-    "options": ["DNA hasarı sonrası hücre döngüsünü durdurmak veya apoptoz başlatmak", "DNA replikasyonunu hızlandırmak", "Hücre büyümesini uyarmak", "Mitotik kontrol noktalarını devre dışı bırakmak"],
-    "answer": "DNA hasarı sonrası hücre döngüsünü durdurmak veya apoptoz başlatmak",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "biyoloji-455",
     "question": "Epigenetik miras ne anlama gelir?",
     "options": ["DNA dizisinde değişiklik olmadan kalıtılan gen ekspresyon değişimleri", "Çevreden kazanılan özelliklerin kalıtımı", "Mitokondriyal genler aracılığıyla aktarılan bilgi", "RNA aracılı kalıtım"],
@@ -5191,26 +4510,10 @@ const biyoloji1 = [
     "points": 30
   },
   {
-    "id": "biyoloji-464",
-    "question": "Nöromüsküler kavşakta asetilkolin salınımı için hangi kanallar devreye girer?",
-    "options": ["Voltaj kapılı kalsiyum kanalları", "Sodyum-potasyum pompası", "Ligand kapılı klorür kanalları", "AMPA reseptörleri"],
-    "answer": "Voltaj kapılı kalsiyum kanalları",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "biyoloji-465",
     "question": "mRNA 3' ucuna poliadenilasyon için sinyal dizisi nedir?",
     "options": ["AAUAAA dizisi", "AUG dizisi", "TATA kutusu", "GC-zengin dizi"],
     "answer": "AAUAAA dizisi",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "biyoloji-466",
-    "question": "Glomüler filtrasyon sırasında proteinlerin ve kan hücrelerinin Bowman kapsülüne geçişini engelleyen yapı hangisidir?",
-    "options": ["Bazal membran ve filtrasyon yarıkları", "Endotel delikler", "Podosit ayakçıkları", "Mezengial hücreler"],
-    "answer": "Bazal membran ve filtrasyon yarıkları",
     "difficulty": "hard",
     "points": 30
   },
@@ -5223,17 +4526,9 @@ const biyoloji1 = [
     "points": 30
   },
   {
-    "id": "biyoloji-468",
-    "question": "İnsanlarda Hox genleri hangi gelişimsel süreci yönetir?",
-    "options": ["Vücut ekseninde segmentlerin ön-arka kimliğini belirlemek", "Organlara kan akışını düzenlemek", "Sinir hücrelerinin bağlantı kurmasını sağlamak", "Bağışıklık hücrelerini olgunlaştırmak"],
-    "answer": "Vücut ekseninde segmentlerin ön-arka kimliğini belirlemek",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "biyoloji-469",
-    "question": "Protein yanlış katlanması (misfolding) ile ilişkili nörodejeneratif hastalıklara örnek veriniz.",
-    "options": ["Prion hastalıkları ve Alzheimer hastalığı", "Multiple skleroz ve Parkinson", "ALS ve Huntington", "Epilepsi ve migren"],
+    "question": "Protein yanlış katlanması (misfolding) ile ilişkili nörodejeneratif hastalıklara örnek hangisidir?",
+    "options": ["Prion hastalıkları ve Alzheimer hastalığı","Multipl skleroz ve menenjit","Epilepsi ve migren","İnme ve beyin sarsıntısı"],
     "answer": "Prion hastalıkları ve Alzheimer hastalığı",
     "difficulty": "hard",
     "points": 30
@@ -5329,8 +4624,8 @@ const biyoloji1 = [
   {
     "id": "biyoloji-481",
     "question": "Sinaptogenez (sinaps oluşumu) sırasında nöronlar arası hangi moleküller yol gösterici olarak işlev yapar?",
-    "options": ["Nörotrofinler (BDNF, NGF) ve semaforitler", "Monoaminler ve peptit nörotransmitterler", "İyonotropik reseptörler", "Steroid hormonlar"],
-    "answer": "Nörotrofinler (BDNF, NGF) ve semaforitler",
+    "options": ["Nörotrofinler (BDNF, NGF) ve semaforinler","Monoaminler ve peptit nörotransmitterler","İyonotropik reseptörler","Steroid hormonlar"],
+    "answer": "Nörotrofinler (BDNF, NGF) ve semaforinler",
     "difficulty": "hard",
     "points": 30
   },
@@ -5485,7 +4780,15 @@ const biyoloji1 = [
     "answer": "Aşırı bağışıklık tepkilerini ve otoimmüniteyi baskılamak",
     "difficulty": "hard",
     "points": 30
-  }
+  },
+  {
+    "id": "biyoloji-468",
+    "question": "İnsanlarda Hox genleri hangi gelişimsel süreci yönetir?",
+    "options": ["Vücut ekseninde segmentlerin ön-arka kimliğini belirlemek", "Organlara kan akışını düzenlemek", "Sinir hücrelerinin bağlantı kurmasını sağlamak", "Bağışıklık hücrelerini olgunlaştırmak"],
+    "answer": "Vücut ekseninde segmentlerin ön-arka kimliğini belirlemek",
+    "difficulty": "hard",
+    "points": 30
+  },
 ];
 
 export default biyoloji1;

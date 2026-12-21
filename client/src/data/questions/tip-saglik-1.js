@@ -1566,7 +1566,15 @@ const tipVeSaglik1 = [
     answer: "Kilo / Boy²",
     difficulty: "easy",
     points: 10
-  }
+  },
+  {
+    id: 177,
+    question: "Hangi kan grubuna sahip bireyler 'genel alıcı' olarak adlandırılır?",
+    options: ["AB", "0", "A", "B"],
+    answer: "AB",
+    difficulty: "easy",
+    points: 10
+  },
 ];
 
 export default tipVeSaglik1;

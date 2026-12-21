@@ -443,7 +443,7 @@ const felsefe1 = [
   },
   {
     "id": "felsefe-35",
-    "question": "Hristiyan felsefesinde 'Anlamak için inanıyorum' mantığını güden, 'İtirafım' ve 'Tanrı Devleti' eserleriyle bilinen Orta Çağ felsefesinin en büyük patristik düşünürü kimdir?",
+    "question": "Hristiyan felsefesinde 'Anlamak için inanıyorum' mantığını güden, 'İtiraflar' ve 'Tanrı Devleti' eserleriyle bilinen, patristik dönemin en büyük düşünürü kimdir?",
     "options": [
       "Thomas Aquinas",
       "Aziz Augustinus",
@@ -531,19 +531,6 @@ const felsefe1 = [
     "answer": "Altın Orta",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "felsefe-42",
-    "question": "'Yöntem Üzerine Konuşma' adlı eserinde dogmatik uykusundan uyanmak için her şeyden şüphe eden ama şüphe eyleminin kendisinden şüphe edemeyeceğini görerek kesin bilgiye ulaşan düşünür kimdir?",
-    "options": [
-      "René Descartes",
-      "David Hume",
-      "Baruch Spinoza",
-      "John Locke"
-    ],
-    "answer": "René Descartes",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "felsefe-43",
@@ -1119,7 +1106,7 @@ const felsefe1 = [
   },
   {
     "id": "felsefe-87",
-    "question": "Simülasyon ve Simülatr teorisiyle tanınan, modern kitle iletişim araçlarının gerçeğin yerini alan sanal gerçeklikler ürettiğini savunan postmodern Fransız düşünür kimdir?",
+    "question": "Simülasyon ve simülakr teorisiyle tanınan, modern kitle iletişim araçlarının gerçeğin yerini alan sanal gerçeklikler ürettiğini savunan postmodern Fransız düşünür kimdir?",
     "options": [
       "Jean Baudrillard",
       "Jean-François Lyotard",
@@ -1277,12 +1264,12 @@ const felsefe1 = [
     "id": "felsefe-99",
     "question": "Evrendeki kötülüklerin ve acıların varlığı ile mutlak iyi, mutlak güçlü bir Tanrı inancının mantıksal olarak nasıl bağdaşabileceğini sorgulayan felsefi problem hangisidir?",
     "options": [
-      "Teodise",
+      "Kötülük Problemi",
       "Eskatoloji",
       "Soteryoloji",
       "Ontoloji"
     ],
-    "answer": "Teodise",
+    "answer": "Kötülük Problemi",
     "difficulty": "medium",
     "points": 20
   },
@@ -1641,12 +1628,12 @@ const felsefe1 = [
     "id": "felsefe-127",
     "question": "İnsanın kendi ahlaki değerlerini ve karakterini eylemleriyle zaman içinde kendisinin inşa ettiğini, bu yüzden insanın kendi kendisinin hakimi olduğunu savunan görüş hangisidir?",
     "options": [
-      "Ototerminizm",
+      "Otodeterminizm",
       "Determinizm",
       "Fatalizm",
       "Sosyologizm"
     ],
-    "answer": "Ototerminizm",
+    "answer": "Otodeterminizm",
     "difficulty": "medium",
     "points": 20
   },
@@ -1786,7 +1773,7 @@ const felsefe1 = [
     "options": [
       "Distopya",
       "Ekotopya",
-      "Kakotopya",
+      "Arkadya",
       "Uchronia"
     ],
     "answer": "Distopya",
@@ -2031,12 +2018,12 @@ const felsefe1 = [
     "id": "felsefe-157",
     "question": "İnsanın ahlaki açıdan özgür olduğunu ama aynı zamanda doğadaki nedensellik yasalarının da işlediğini söyleyerek determinizm ile özgür iradeyi bağdaştırmaya çalışan felsefi yaklaşım hangisidir?",
     "options": [
-      "Bağdaşırıcılık",
+      "Bağdaşırcılık",
       "Sert Determinizm",
       "Libertaryanizm",
       "Fatalizm"
     ],
-    "answer": "Bağdaşırıcılık",
+    "answer": "Bağdaşırcılık",
     "difficulty": "hard",
     "points": 30
   },
@@ -2250,7 +2237,7 @@ const felsefe1 = [
   },
   {
     "id": "felsefe-174",
-    "question": "Thomas Hobbes'un ünlü eseri 'Leviathan'da, toplumsal sözleşmeyle yaratılan, mutlak ve sınırsız güce sahip olan devleti simgeleyen mitolojik deniz canavarı figürü hangisidir?",
+    "question": "Thomas Hobbes'un, toplumsal sözleşmeyle kurulan mutlak güçlü devleti simgelemek için kullandığı ve en ünlü eserine adını veren mitolojik deniz canavarı hangisidir?",
     "options": [
       "Leviathan",
       "Behemoth",
@@ -2364,19 +2351,6 @@ const felsefe1 = [
     "answer": "Konseptualizm",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "felsefe-183",
-    "question": "Ahlak felsefesinde, eylemlerin niyetine veya sonucuna bakmaksızın, sırf 'ödev' olduğu için yapılması gereken mutlak kurallara dayanan etik kurama ne ad verilir?",
-    "options": [
-      "Deontolojik Etik",
-      "Teleolojik Etik",
-      "Utilitarizm",
-      "Hedonizm"
-    ],
-    "answer": "Deontolojik Etik",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "felsefe-184",
@@ -2600,19 +2574,6 @@ const felsefe1 = [
     "points": 30
   },
   {
-    "id": "felsefe-201",
-    "question": "Felsefe tarihinde zihnin işleyişini 'Brikolaj' kavramıyla açıklayan, yapısalcı antropolojinin ve mit kuramlarının öncüsü olan Fransız düşünür kimdir?",
-    "options": [
-      "Claude Lévi-Strauss",
-      "Jacques Derrida",
-      "Michel Foucault",
-      "Louis Althusser"
-    ],
-    "answer": "Claude Lévi-Strauss",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "felsefe-202",
     "question": "Siyaset felsefesinde, egemenliğin kaynağını tanrısal bir güce dayandıran ve devletin dini kurallarla yönetilmesi gerektiğini savunan yönetim biçimine ne ad verilir?",
     "options": [
@@ -2639,19 +2600,6 @@ const felsefe1 = [
     "points": 20
   },
   {
-    "id": "felsefe-204",
-    "question": "Epistemolojide, iki önermenin birbiriyle çelişmemesini ifade eden tutarlılık ölçütünün aksine, bilginin dış dünyadaki nesnel gerçeklikle doğrudan örtüşmesini şart koşan ölçüt hangisidir?",
-    "options": [
-      "Uygunluk",
-      "Apaçıklık",
-      "Tümel Uzlaşım",
-      "Yararlılık"
-    ],
-    "answer": "Uygunluk",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "felsefe-205",
     "question": "Immanuel Kant'ın estetik teorisinde, hayal gücünü ve aklı aşan, insanda korkuyla karışık bir hayranlık ve yücelik duygusu uyandıran doğa olayları için kullandığı kavram hangisidir?",
     "options": [
@@ -2665,25 +2613,12 @@ const felsefe1 = [
     "points": 30
   },
   {
-    "id": "felsefe-206",
-    "question": "Bilgi felsefesinde, 'Hiçbir şey yoktur, olsa da bilinemez, bilinse de aktarılamaz' diyerek nihilizmin ve agnostisizmin ilk radikal savunmasını yapan Sofist düşünür kimdir?",
-    "options": [
-      "Gorgias",
-      "Protagoras",
-      "Thrasymakhos",
-      "Hippias"
-    ],
-    "answer": "Gorgias",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "felsefe-207",
     "question": "Felsefe tarihinde, her türlü yargıyı askıya alarak ruhsal sarsılmazlığa ulaşılabileceğini savunan Pyrrhoncu kuşkuculuğun argümanlarını 'Troposlar' adı altında sistemleştiren antik şüpheci kimdir?",
     "options": [
       "Sextus Empiricus",
       "Arkesilaos",
-      "K Carneades",
+      "Karneades",
       "Timon"
     ],
     "answer": "Sextus Empiricus",
@@ -2717,19 +2652,6 @@ const felsefe1 = [
     "points": 20
   },
   {
-    "id": "felsefe-210",
-    "question": "Bilim felsefesinde, bilimsel teorilerin mutlak doğrular olmadığını, sadece bilim insanlarının sorunları çözmek için kullandığı geçici araçlar olduğunu savunan Enstrümantalist bilim yaklaşımı kime aittir?",
-    "options": [
-      "John Dewey",
-      "Karl Popper",
-      "Thomas Kuhn",
-      "Paul Feyerabend"
-    ],
-    "answer": "John Dewey",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "felsefe-211",
     "question": "Ahlak felsefesinde, ahlaki ifadelerin aslında nesnel bir gerçeği belirtmediğini, sadece konuşanın duygularını ve onaylamasını yansıttığını savunan Emotivizm akımının diğer adı nedir?",
     "options": [
@@ -2754,19 +2676,6 @@ const felsefe1 = [
     "answer": "Monizm",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "felsefe-213",
-    "question": "Hristiyan felsefesinde, Akıllı Tasarım ve Tanrı'nın varlığı sorununu Aristoteles'in 'Hareket Ettirilmeyen İlk Hareket Ettirici' mantığıyla temellendiren Skolastik düşünür kimdir?",
-    "options": [
-      "Thomas Aquinas",
-      "Aziz Augustinus",
-      "Anselmus",
-      "Ockhamlı William"
-    ],
-    "answer": "Thomas Aquinas",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "felsefe-214",
@@ -2834,19 +2743,6 @@ const felsefe1 = [
     "points": 30
   },
   {
-    "id": "felsefe-219",
-    "question": "Mantıksal Pozitivizmin ampirik doğrulama ilkesine karşı çıkan, 'Hiçbir miktarda beyaz kuğu gözlemi tüm kuğuların beyaz olduğu önermesini kanıtlayamaz' diyerek yanlışlanabilirliği getiren filozof kimdir?",
-    "options": [
-      "Karl Popper",
-      "Rudolf Carnap",
-      "Ludwig Wittgenstein",
-      "Otto Neurath"
-    ],
-    "answer": "Karl Popper",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "felsefe-220",
     "question": "Sanat felsefesinde, sanatın oyun gibi hiçbir çıkar gözetmeksizin, insanı günlük kaygılardan uzaklaştıran ve özgürleştiren bir etkinlik olduğunu savunan kuram hangisidir?",
     "options": [
@@ -2861,7 +2757,7 @@ const felsefe1 = [
   },
   {
     "id": "felsefe-221",
-    "question": "Felsefe tarihinde tüm bilgilerin ve ahlakın temelinin 'duyumlar' olduğunu savunan, insan zihnini dış dünyanın rüzgarıyla dönen bir yel değirmenine benzeten Sensüalizm akımının öncüsü kimdir?",
+    "question": "Tüm bilgilerin duyumlardan geldiğini savunan ve bunu, duyuları tek tek kazanan bir heykel benzetmesiyle açıklayan Fransız duyumcu filozof kimdir?",
     "options": [
       "Étienne Bonnot de Condillac",
       "John Locke",
@@ -2925,45 +2821,6 @@ const felsefe1 = [
     "points": 30
   },
   {
-    "id": "felsefe-226",
-    "question": "Modern epistemolojide, özne ile nesne arasındaki ayrımı ortadan kaldırmaya çalışan ve bilginin doğruluğunu 'yaşantısal boyuttaki pratik nakit değerine' bağlayan felsefi akım hangisidir?",
-    "options": [
-      "Pragmatizm",
-      "Rasyonalizm",
-      "Ampirizm",
-      "Pozitivizm"
-    ],
-    "answer": "Pragmatizm",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "felsefe-227",
-    "question": "Hristiyan felsefesinde 'İnanmadıkça anlayamazsınız' diyerek akıl yürütmenin temeline mutlak imanı yerleştiren Patristik dönemin en etkili ismi kimdir?",
-    "options": [
-      "Aziz Augustinus",
-      "Thomas Aquinas",
-      "Ockhamlı William",
-      "Anselmus"
-    ],
-    "answer": "Aziz Augustinus",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "felsefe-228",
-    "question": "Mantıkta, iki önerme arasındaki çelişkiyi çözerken 'Bir şey aynı zamanda hem doğru hem yanlış olamaz' kuralını ifade eden temel akıl ilkesi hangisidir?",
-    "options": [
-      "Çelişmezlik İlkesi",
-      "Özdeşlik İlkesi",
-      "Üçüncü Halin İmkansızlığı",
-      "Yeter-Sebep İlkesi"
-    ],
-    "answer": "Çelişmezlik İlkesi",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "felsefe-229",
     "question": "Felsefede hiçbir şeyin nedensiz olarak var olamayacağını, her olgunun arkasında mantıksal veya fiziksel bir gerekçe bulunması gerektiğini savunan Leibniz ilkesi hangisidir?",
     "options": [
@@ -2990,19 +2847,6 @@ const felsefe1 = [
     "points": 30
   },
   {
-    "id": "felsefe-231",
-    "question": "Varlık felsefesinde, gerçek varlığın maddesel değil, zihinsel veya ruhsal fikirlerden oluştuğunu savunan ana akım hangisidir?",
-    "options": [
-      "İdealizm",
-      "Materyalizm",
-      "Nihilizm",
-      "Pozitivizm"
-    ],
-    "answer": "İdealizm",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "felsefe-232",
     "question": "Frankfurt Okulu'nun kurucularından olan, modern rasyonelleşmenin insanı sistemin kölesi haline getirdiğini savunan ve 'Tek Boyutlu İnsan' eseriyle bilinen düşünür kimdir?",
     "options": [
@@ -3014,32 +2858,6 @@ const felsefe1 = [
     "answer": "Herbert Marcuse",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "felsefe-233",
-    "question": "Geleneksel felsefenin büyük teorilerini 'Metanarrative' olarak adlandıran ve postmodernizmi bu anlatılara yönelik bir kuşku olarak tanımlayan düşünür kimdir?",
-    "options": [
-      "Jean-François Lyotard",
-      "Jacques Derrida",
-      "Michel Foucault",
-      "Jean Baudrillard"
-    ],
-    "answer": "Jean-François Lyotard",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "felsefe-234",
-    "question": "Evrenin ana maddesini tek bir unsura indirgemek yerine, su, ateş, hava ve toprak olmak üzere dört temel elemente dayandıran Çokçu antik filozof kimdir?",
-    "options": [
-      "Empedokles",
-      "Thales",
-      "Anaksimenes",
-      "Demokritos"
-    ],
-    "answer": "Empedokles",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "felsefe-235",
@@ -3081,19 +2899,6 @@ const felsefe1 = [
     "points": 30
   },
   {
-    "id": "felsefe-238",
-    "question": "Bilgi felsefesinde, kesin ve mutlak doğru bilgiye ulaşmanın imkansız olduğunu, duyuların ve aklın bizi sürekli yanılttığını savunan felsefi akım hangisidir?",
-    "options": [
-      "Skeptisizm",
-      "Rasyonalizm",
-      "Dogmatizm",
-      "Pozitivizm"
-    ],
-    "answer": "Skeptisizm",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "felsefe-239",
     "question": "Francis Bacon'ın insan zihnini yanıltan yanılsamaları sınıflandırırken, toplumsal dilin ve kelimelerin yanlış kullanılmasından doğan ön yargılara verdiği ad hangisidir?",
     "options": [
@@ -3123,12 +2928,12 @@ const felsefe1 = [
     "id": "felsefe-241",
     "question": "Bacon felsefesinde, bireyin aldığı eğitim, yetiştirilme tarzı ve kişisel çevre özelliklerinden dolayı edindiği öznel ön yargılara ne ad verilir?",
     "options": [
-      "Maıgara İdolleri",
+      "Mağara İdolleri",
       "Kabile İdolleri",
       "Tiyatro İdolleri",
       "Çarşı Pazar İdolleri"
     ],
-    "answer": "Maıgara İdolleri",
+    "answer": "Mağara İdolleri",
     "difficulty": "hard",
     "points": 30
   },
@@ -3159,19 +2964,6 @@ const felsefe1 = [
     "points": 30
   },
   {
-    "id": "felsefe-244",
-    "question": "Siyaset felsefesinde, bireyin haklarını devletin ve toplumun menfaatlerinin üstünde tutan, 'bırakınız yapsınlar' ilkesiyle özdeşleşen ekonomik-siyasi doktrin hangisidir?",
-    "options": [
-      "Liberalizm",
-      "Sosyalizm",
-      "Merkantilizm",
-      "Anarşizm"
-    ],
-    "answer": "Liberalizm",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "felsefe-245",
     "question": "Aristoteles'in ahlak felsefesinde, insanın tüm eylemlerinin nihai hedefi olan, ruhun erdeme uygun aktif bir şekilde yaşamasını ifade eden 'en yüksek mutluluk' kavramı hangisidir?",
     "options": [
@@ -3181,19 +2973,6 @@ const felsefe1 = [
       "Catharsis"
     ],
     "answer": "Eudaimonia",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "felsefe-246",
-    "question": "Felsefe tarihinde nesnelerin insan zihninden bağımsız olarak var olduğunu savunan Realizm akımının aksine, her şeyin zihinsel tasarımlardan ibaret olduğunu öne süren kuram hangisidir?",
-    "options": [
-      "İdealizm",
-      "Materyalizm",
-      "Fenomenalizm",
-      "Nominalizm"
-    ],
-    "answer": "İdealizm",
     "difficulty": "hard",
     "points": 30
   },
@@ -3224,58 +3003,6 @@ const felsefe1 = [
     "points": 30
   },
   {
-    "id": "felsefe-249",
-    "question": "İslam felsefesinde, kelamcıların atomcu evren anlayışına karşı Aristotelesçi töz-araz ve madde-form ilişkisini savunan, akılcılığı doruk noktasına ulaştıran felsefi ekol hangisidir?",
-    "options": [
-      "Meşşailik",
-      "İşrakilik",
-      "Tasavvuf",
-      "Maturidilik"
-    ],
-    "answer": "Meşşailik",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "felsefe-250",
-    "question": "Siyaset felsefesinde totaliter rejimlerin işleyişini bireyi yalnızlaştırma, ideolojik propaganda ve terör mekanizmaları üzerinden analiz eden 'Totalitarizmin Kaynakları' eseri kime aittir?",
-    "options": [
-      "Hannah Arendt",
-      "Simone de Beauvoir",
-      "Karl Popper",
-      "Theodor Adorno"
-    ],
-    "answer": "Hannah Arendt",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "felsefe-251",
-    "question": "Felsefe tarihinde nesnelerin insan zihninden tamamen bağımsız bir gerçekliğe sahip olduğunu savunan Realizm akımının, bilginin nesnesi ile öznesi arasındaki ilişkiyi ele alan epistemolojik türü hangisidir?",
-    "options": [
-      "Epistemolojik Realizm",
-      "Ontolojik Realizm",
-      "Kavram Realizmi",
-      "Saf Realizm"
-    ],
-    "answer": "Epistemolojik Realizm",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "felsefe-252",
-    "question": "Siyaset felsefesinde, her bireyin sadece kendi çıkarlarını düşündüğü kaotik doğa durumundan kurtulmak amacıyla egemenliği devlete devrettiği hayali toplumsal uzlaşmaya ne ad verilir?",
-    "options": [
-      "Toplumsal Sözleşme",
-      "Anayasal Düzen",
-      "Genel İrade",
-      "Sivil İtaatsizlik"
-    ],
-    "answer": "Toplumsal Sözleşme",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "felsefe-253",
     "question": "Ahlak felsefesinde, ahlaki kuralların ve ödevlerin kültürel veya bireysel birer kurgu olduğunu, dolayısıyla nesnel bir 'ahlak gerçeğinden' söz edilemeyeceğini savunan bilişselci olmayan yaklaşım hangisidir?",
     "options": [
@@ -3285,19 +3012,6 @@ const felsefe1 = [
       "Doğal Yasa Teorisi"
     ],
     "answer": "Ahlaki Antirealizm",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "felsefe-254",
-    "question": "Bilim felsefesinde, yeni bir bilimsel teorinin eskisini tamamen ortadan kaldırmadığını, aksine eski teorinin doğrularını da kapsayarak onu genişlettiğini savunan 'Birikimsel Bilim' anlayışının en önemli temsilcisi kimdir?",
-    "options": [
-      "Hans Reichenbach",
-      "Thomas Kuhn",
-      "Karl Popper",
-      "Paul Feyerabend"
-    ],
-    "answer": "Hans Reichenbach",
     "difficulty": "hard",
     "points": 30
   },
@@ -3389,32 +3103,6 @@ const felsefe1 = [
       "Ampirizm"
     ],
     "answer": "Kritisizm",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "felsefe-262",
-    "question": "Ahlak felsefesinde, insanın doğası gereği acıdan kaçıp hazza yöneldiğini ve ahlaki eylemlerin temel amacının mutlu olmak için haz elde etmek olduğunu savunan antik akım hangisidir?",
-    "options": [
-      "Hedonizm",
-      "Stoacılık",
-      "Kinizm",
-      "Nihilizm"
-    ],
-    "answer": "Hedonizm",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "felsefe-263",
-    "question": "Siyaset felsefesinde mülkiyeti, bireysel özgürlüğün korunması için doğa durumundan beri var olan vazgeçilmez bir hak olarak gören ve devletin bu hakka müdahalesini sınırlayan liberalizmin öncüsü kimdir?",
-    "options": [
-      "John Locke",
-      "Thomas Hobbes",
-      "Jean-Jacques Rousseau",
-      "Karl Marx"
-    ],
-    "answer": "John Locke",
     "difficulty": "hard",
     "points": 30
   },
@@ -3536,45 +3224,6 @@ const felsefe1 = [
     "points": 30
   },
   {
-    "id": "felsefe-273",
-    "question": "Bilim felsefesinde, bilimsel çalışmaların sadece bilim insanlarının nesnel gözlemlerine ve deneylerine dayandığını, metafiziksel unsurlardan tamamen temizlenmesi gerektiğini savunan 19. yüzyıl akımı hangisidir?",
-    "options": [
-      "Pozitivizm",
-      "Kritisizm",
-      "İdealizm",
-      "Rasyonalizm"
-    ],
-    "answer": "Pozitivizm",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "felsefe-274",
-    "question": "Bilimsel ilerlemenin doğrusal olmadığını, dönem dönem hakim olan dünya görüşlerinin devrimsel kırılmalarla değiştiğini savunan Thomas Kuhn'un bu sürece verdiği ad hangisidir?",
-    "options": [
-      "Bilimsel Devrimlerin Yapısı",
-      "Yönteme Hayır",
-      "Yanlışlanabilirlik İlkesi",
-      "Mantıksal Doğrulama"
-    ],
-    "answer": "Bilimsel Devrimlerin Yapısı",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "felsefe-275",
-    "question": "Orta Çağ felsefesinde, akıl ile inancın sınırlarını çizerken 'Anlamak için inanıyorum' formülünü ortaya koyan, Anselmus'u da derinden etkileyen Patristik filozof kimdir?",
-    "options": [
-      "Aziz Augustinus",
-      "Thomas Aquinas",
-      "Ockhamlı William",
-      "Abelardus"
-    ],
-    "answer": "Aziz Augustinus",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "felsefe-276",
     "question": "Plotinos'un Sudûr felsefesinde, mutlak ve aşkın olan 'Bir'den taşan ilk hiyerarşik basamak olan, evrensel aklı ve bütün ideaları içinde barındıran kozmik ilke hangisidir?",
     "options": [
@@ -3584,32 +3233,6 @@ const felsefe1 = [
       "Hyle"
     ],
     "answer": "Nous",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "felsefe-277",
-    "question": "Doğada ve toplumsal olaylarda her şeyin kör bir tesadüf eseri değil, belirli bir amaca, ereğe ve plana uygun olarak gerçekleştiğini savunan felsefi yaklaşıma ne ad verilir?",
-    "options": [
-      "Teleoloji",
-      "Mekanizm",
-      "Nihilizm",
-      "Materyalizm"
-    ],
-    "answer": "Teleoloji",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "felsefe-278",
-    "question": "Descartes'ın düalist sistemindeki zihin ve beden arasındaki uçurumu kapatmak için, ruhsal durumlar ile fiziksel hareketlerin birbirine paralel olarak ama doğrudan etkileşim kurmadan yaratıldığını savunan Okazyonalizmin kurucusu kimdir?",
-    "options": [
-      "Nicolas Malebranche",
-      "Gottfried Leibniz",
-      "Baruch Spinoza",
-      "Thomas Hobbes"
-    ],
-    "answer": "Nicolas Malebranche",
     "difficulty": "hard",
     "points": 30
   },
@@ -3625,84 +3248,6 @@ const felsefe1 = [
     "answer": "Yöneticiler ve Koruyucular",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "felsefe-280",
-    "question": "Epistemolojide, hiçbir deneyime ve duyusal tecrübeye başvurmadan, sadece mantıksal akıl yürütme yoluyla doğruluğu kesin olarak bilinebilen önsel bilgilere ne ad verilir?",
-    "options": [
-      "A priori",
-      "A posteriori",
-      "Dogma",
-      "Fenomen"
-    ],
-    "answer": "A priori",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "felsefe-281",
-    "question": "Pragmatizmin Amerikan felsefesindeki en önemli temsilcilerinden olan, bilginin statik bir gerçeklik değil, insanın sorun çözme sürecinde kullandığı dinamik bir 'enstrüman' olduğunu savunan filozof kimdir?",
-    "options": [
-      "John Dewey",
-      "William James",
-      "Charles Sanders Peirce",
-      "Richard Rorty"
-    ],
-    "answer": "John Dewey",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "felsefe-282",
-    "question": "Dil felsefesinde, kelimelerin anlamlarının toplumsal pratikler ve kurallar çerçevesinde sürekli değiştiğini savunarak 'Dil Oyunları' teorisini kuran geç dönem Wittgenstein başyapıtı hangisidir?",
-    "options": [
-      "Felsefi Soruşturmalar",
-      "Tractatus",
-      "Mavi Kitap",
-      "Kesinlik Üzerine"
-    ],
-    "answer": "Felsefi Soruşturmalar",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "felsefe-283",
-    "question": "Tarihsel ve toplumsal ilerlemeyi, insan zihninin ve tinin kendi bilincine ulaşma yolculuğu olarak kurgulayan ve diyalektik yöntemi idealist sistemin merkezine oturtan filozof kimdir?",
-    "options": [
-      "G. W. F. Hegel",
-      "Karl Marx",
-      "Immanuel Kant",
-      "Arthur Schopenhauer"
-    ],
-    "answer": "G. W. F. Hegel",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "felsefe-284",
-    "question": "Ahlaki doğruların ve değerlerin tamamen Tanrı'nın mutlak buyruklarına dayandığını, bir eylemin sırf Tanrı emrettiği için iyi olduğunu savunan teolojik etik kuramı hangisidir?",
-    "options": [
-      "İlahi Komut Teorisi",
-      "Doğal Yasa Teorisi",
-      "Erdem Etiği",
-      "Faydacılık"
-    ],
-    "answer": "İlahi Komut Teorisi",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "felsefe-285",
-    "question": "Ahlak felsefesinde kurallardan ziyade bireyin ahlaki karakterini, asil duruşunu ve ölçülülüğünü temele alan, temelleri Sokrates ve Aristoteles tarafından atılan çağdaş etik yaklaşımı hangisidir?",
-    "options": [
-      "Erdem Etiği",
-      "Deontoloji",
-      "Utilitarizm",
-      "Hedonizm"
-    ],
-    "answer": "Erdem Etiği",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "felsefe-286",
@@ -3731,19 +3276,6 @@ const felsefe1 = [
     "points": 20
   },
   {
-    "id": "felsefe-288",
-    "question": "Epistemolojide, zihindeki bir önermenin doğruluğunu, o önermenin ait olduğu felsefi veya bilimsel sistemin diğer tüm önermeleriyle çelişmemesi şartına bağlayan ölçüt hangisidir?",
-    "options": [
-      "Tutarlılık",
-      "Uygunluk",
-      "Apaçıklık",
-      "Tümel Uzlaşım"
-    ],
-    "answer": "Tutarlılık",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "felsefe-289",
     "question": "Immanuel Kant felsefesinde, saf aklın sınırlarını aşan, insanın duyusal olarak deneyimleyemediği ama pratik ahlak açısından varlığını varsaymak zorunda olduğu metafiziksel alanlara ne ad verilir?",
     "options": [
@@ -3766,19 +3298,6 @@ const felsefe1 = [
       "Anaksimandros"
     ],
     "answer": "Herakleitos",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "felsefe-291",
-    "question": "Kuşkucu filozof Sextus Empiricus'un, dogmatik filozofların kesin doğrulara ulaştığı iddialarını çürütmek ve yargıları askıya almak amacıyla kullandığı kuşkucu argümanların genel adı nedir?",
-    "options": [
-      "Kuşkucu Troposlar",
-      "Sokratik Söylemler",
-      "Kıyas Formülleri",
-      "Zeno Paradoksları"
-    ],
-    "answer": "Kuşkucu Troposlar",
     "difficulty": "hard",
     "points": 30
   },
@@ -3860,45 +3379,6 @@ const felsefe1 = [
     "difficulty": "hard",
     "points": 30
   },
-  {
-    "id": "felsefe-298",
-    "question": "Nietzsche felsefesinde, hayatın içgüdüsel coşkusunu, yaratıcı gücünü, kuralsızlığı ve esrimeyi simgeleyen Dionysosyen ilkeye karşıt olarak; düzeni, aklı, ölçüyü ve mantığı simgeleyen kavram hangisidir?",
-    "options": [
-      "Apollonik",
-      "Sokratik",
-      "Platonik",
-      "Hegelyen"
-    ],
-    "answer": "Apollonik",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "felsefe-299",
-    "question": "Siyaset felsefesinde, devlet otoritesinin birey üzerindeki tüm sınırlandırmalarını reddeden, toplumsal düzenin devlet olmadan da gönüllü iş birlikleriyle sağlanabileceğini savunan akım hangisidir?",
-    "options": [
-      "Anarşizm",
-      "Liberalizm",
-      "Sosyalizm",
-      "Faşizm"
-    ],
-    "answer": "Anarşizm",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "felsefe-300",
-    "question": "Sartre felsefesinde, bilinç sahibi olmayan, kendi içine kapalı, katı ve değişmez nesnel varoluş biçimini tanımlamak için kullanılan felsefi kavram hangisidir?",
-    "options": [
-      "Kendinde-Varlık",
-      "Kendisi-İçin-Varlık",
-      "Dasein",
-      "Numen"
-    ],
-    "answer": "Kendinde-Varlık",
-    "difficulty": "hard",
-    "points": 30
-  }
 ];
 
 export default felsefe1;

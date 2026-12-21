@@ -2164,7 +2164,6 @@ const ingilizce1 = [
   { id: 349, question: "What does 'meticulous' mean?", options: ["Careless", "Very careful and precise", "Fast", "Lazy"], answer: "Very careful and precise", difficulty: "medium", points: 20 },
   { id: 350, question: "Which sentence uses 'which' correctly?", options: ["The book which I read yesterday was interesting", "The boy which I met was kind", "The city which I born is Istanbul", "The man which called me was rude"], answer: "The book which I read yesterday was interesting", difficulty: "medium", points: 20 },
   { id: 351, question: "What does 'inevitable' mean?", options: ["Avoidable", "Impossible", "Certain to happen", "Unlikely"], answer: "Certain to happen", difficulty: "medium", points: 20 },
-  { id: 352, question: "Choose the correct preposition: 'She has been waiting ___ two hours.'", options: ["since", "for", "during", "from"], answer: "for", difficulty: "medium", points: 20 },
   { id: 353, question: "What is the meaning of 'deteriorate'?", options: ["Improve", "Get worse", "Stay the same", "Disappear"], answer: "Get worse", difficulty: "medium", points: 20 },
   { id: 354, question: "Which word is an antonym of 'benevolent'?", options: ["Kind", "Generous", "Malevolent", "Charitable"], answer: "Malevolent", difficulty: "medium", points: 20 },
   { id: 355, question: "Choose the correct form: 'By the time she arrived, he ___ already left.'", options: ["has", "have", "had", "was"], answer: "had", difficulty: "medium", points: 20 },

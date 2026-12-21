@@ -629,7 +629,6 @@ const questions = [
   {id:633,question:"Romelu Lukaku hangi ülkenin futbolcusudur?",options:["Hollanda","Belçika","Fransa","İtalya"],answer:"Belçika",difficulty:"easy",points:10},
   {id:634,question:"Harry Kane hangi ülkenin futbolcusudur?",options:["Galler","İrlanda","Kuzey İrlanda","İngiltere"],answer:"İngiltere",difficulty:"easy",points:10},
   {id:635,question:"Harry Kane Premier Lig gol rekorunu kırmadan hangi takıma transfer oldu?",options:["Real Madrid","PSG","Al Nassr","Bayern Münih"],answer:"Bayern Münih",difficulty:"easy",points:10},
-  {id:636,question:"Premier Lig gol rekorunu elinde tutan oyuncu kimdir?",options:["Wayne Rooney","Andrew Cole","Frank Lampard","Alan Shearer"],answer:"Alan Shearer",difficulty:"medium",points:20},
   {id:638,question:"Rüştü Reçber hangi takımlarda oynamıştır?",options:["Fenerbahçe-Beşiktaş-Barcelona","Fenerbahçe-Galatasaray","Beşiktaş-Galatasaray","Fenerbahçe-Barcelona"],answer:"Fenerbahçe-Beşiktaş-Barcelona",difficulty:"medium",points:20},
   {id:639,question:"Arda Turan kaç milli maça çıkmıştır?",options:["100","110","120","130"],answer:"100",difficulty:"medium",points:20},
   {id:640,question:"Hakan Çalhanoğlu Inter Milan'da hangi pozisyonda oynuyor?",options:["Hücumcu","Sağ kanat","Defansif orta saha","Stoper"],answer:"Defansif orta saha",difficulty:"medium",points:20},
@@ -754,7 +753,6 @@ const questions = [
   {id:799,question:"Voleybolda 'ace' ne anlama gelir?",options:["Çift faul","Rakibin karşılayamadığı servis sayı","Blok","Smaç"],answer:"Rakibin karşılayamadığı servis sayı",difficulty:"easy",points:10},
 
   // GÜREŞ & DÖVÜŞ SPORLARI
-  {id:802,question:"Kırkpınar Yağlı Güreş Turnuvası hangi şehirde düzenlenir?",options:["Ankara","Edirne","İstanbul","Bursa"],answer:"Edirne",difficulty:"easy",points:10},
   {id:804,question:"UNESCO tarafından insanlığın somut olmayan mirası olarak tescillenen Türk sporu hangisidir?",options:["Cirit","Okçuluk","Kırkpınar Yağlı Güreşi","At yarışı"],answer:"Kırkpınar Yağlı Güreşi",difficulty:"medium",points:20},
   {id:805,question:"Olimpik güreşte 'Grekoromen' stilinin özelliği nedir?",options:["Yalnızca bacak hareketleri","Bel altının yasak olduğu stil","Serbest stil","Kıyafetsiz güreş"],answer:"Bel altının yasak olduğu stil",difficulty:"medium",points:20},
   {id:806,question:"Boks tarihinde 'The Greatest' lakabıyla bilinen boksör kimdir?",options:["Mike Tyson","Joe Frazier","George Foreman","Muhammad Ali"],answer:"Muhammad Ali",difficulty:"easy",points:10},
@@ -777,7 +775,6 @@ const questions = [
 
   // RUGBY & GOLF & BEYSBOl
   {id:829,question:"Golf'te 'par' ne anlama gelir?",options:["Çukura girme sayısı","Bir delik için belirlenen standart vuruş sayısı","En düşük skor","Ceza vuruşu"],answer:"Bir delik için belirlenen standart vuruş sayısı",difficulty:"easy",points:10},
-  {id:830,question:"Golf'ün 'Grand Slam'i kaç turnuvadan oluşur?",options:["2","3","4","5"],answer:"4",difficulty:"easy",points:10},
   {id:831,question:"Tiger Woods kaç kez Masters turnuvasını kazanmıştır?",options:["3","4","5","6"],answer:"5",difficulty:"medium",points:20},
   {id:832,question:"Beysbolda 'home run' ne anlama gelir?",options:["Oyun dışı vuruş","Topu saha dışına vurup tüm basları tamamlama","Faul","Grev"],answer:"Topu saha dışına vurup tüm basları tamamlama",difficulty:"easy",points:10},
   {id:833,question:"MLB (Beysbol Ana Ligi) hangi ülkede oynanır?",options:["Yalnızca ABD","ABD ve Kanada","ABD ve Japonya","ABD ve Meksika"],answer:"ABD ve Kanada",difficulty:"medium",points:20},
@@ -819,7 +816,6 @@ const questions = [
   {id:876,question:"Futbolda 'false nine' pozisyonu ne anlama gelir?",options:["Kaleci numarası","9 numaralı forvet yerine oynayan ama derinliğe çekilen oyuncu","Yedek forvet","9 maçlık ceza"],answer:"9 numaralı forvet yerine oynayan ama derinliğe çekilen oyuncu",difficulty:"medium",points:20},
   {id:877,question:"Pep Guardiola'nın ilk menajerlık yaptığı büyük takım hangisidir?",options:["Manchester City","Bayern Münih","Barcelona B","Barcelona"],answer:"Barcelona B",difficulty:"hard",points:30},
   {id:878,question:"Johan Cruyff hangi taktik anlayışının öncüsüdür?",options:["Catenaccio","Tiki-taka","Total Football","Route One"],answer:"Total Football",difficulty:"medium",points:20},
-  {id:879,question:"Real Madrid'in 2023-24 ŞL finalinde rakibi kimdi?",options:["PSG","Manchester City","Bayern Münih","Borussia Dortmund"],answer:"Borussia Dortmund",difficulty:"medium",points:20},
 
   // ATLETİZM & DİĞER SPORLAR
   {id:881,question:"Javelin (cirit) atmada dünya rekoru kimin adına kayıtlıdır (erkekler)?",options:["Jan Železný","Uwe Hohn","Andreas Thorkildsen","Julius Yego"],answer:"Jan Železný",difficulty:"hard",points:30},

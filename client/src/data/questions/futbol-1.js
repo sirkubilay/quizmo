@@ -4914,19 +4914,6 @@ const futbol1 = [
     "points": 30
   },
   {
-    "id": "futbol-484",
-    "question": "Galatasaray'ın 2000 UEFA Süper Kupası'nda Real Madrid'e attığı iki golü kim attı?",
-    "options": [
-      "Mario Jardel",
-      "Hakan Şükür",
-      "Hasan Şaş",
-      "Gheorghe Hagi"
-    ],
-    "answer": "Mario Jardel",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "futbol-486",
     "question": "2002 Dünya Kupası'nda Türkiye-Brezilya maçındaki skor nedir?",
     "options": [
@@ -5081,7 +5068,6 @@ const futbol1 = [
 
   // TÜRK FUTBOLU - EK
   {"id":"futbol-552","question":"Fenerbahçe 2024-25 sezonunda Şampiyonlar Ligi 3. ön eleme turunda hangi takıma elendi?","options":["Lille","Celtic","Olympiakos","Lugano"],"answer":"Lille","difficulty":"hard","points":30},
-  {"id":"futbol-553","question":"Beşiktaş 2020-21 Süper Lig şampiyonluğunu kazandığındaki teknik direktör kimdi?","options":["Şenol Güneş","Sergen Yalçın","Aykut Kocaman","Abdullah Avcı"],"answer":"Sergen Yalçın","difficulty":"medium","points":20},
   {"id":"futbol-554","question":"Trabzonspor 2021-22 sezonunda şampiyonluk kazanırken kaç maç kaybetti?","options":["1","2","3","4"],"answer":"3","difficulty":"hard","points":30},
   {"id":"futbol-556","question":"Süper Lig tarihinde en fazla maç oynayan yabancı oyuncu kimdir?","options":["Fernando Muslera","Alex de Souza","Atiba Hutchinson","Roberto Carlos"],"answer":"Fernando Muslera","difficulty":"medium","points":20},
   {"id":"futbol-557","question":"Türkiye'nin Euro 2024'te gruptan çıkmayı başarıp başarmadığı nedir?","options":["Evet, çeyrek finale çıktı","Evet, yarı finale çıktı","Hayır, gruptan çıkamadı","Evet ama son 16'da elendi"],"answer":"Evet, çeyrek finale çıktı","difficulty":"easy","points":10},
@@ -5250,7 +5236,6 @@ const futbol1 = [
   {"id":"futbol-735","question":"La Liga 2024-25 şampiyonu kimdir?","options":["Real Madrid","Barcelona","Atletico Madrid","Girona"],"answer":"Barcelona","difficulty":"easy","points":10},
   {"id":"futbol-736","question":"Ligue 1 2024-25 şampiyonu kimdir?","options":["PSG","Monaco","Marseille","Lille"],"answer":"PSG","difficulty":"easy","points":10},
   {"id":"futbol-737","question":"Manchester City, 'treble' kazandığı 2022-23 sezonunda Şampiyonlar Ligi finalinde hangi takımı yendi?","options":["Real Madrid","AC Milan","Inter Milan","Bayern Münih"],"answer":"Inter Milan","difficulty":"easy","points":10},
-  {"id":"futbol-738","question":"Erling Haaland hangi ülkenin milli takımında oynamaktadır?","options":["Danimarka","İsveç","Norveç","Finlandiya"],"answer":"Norveç","difficulty":"easy","points":10},
   {"id":"futbol-739","question":"Bukayo Saka hangi kulüpte oynamaktadır?","options":["Chelsea","Tottenham","Arsenal","Manchester City"],"answer":"Arsenal","difficulty":"easy","points":10},
   {"id":"futbol-742","question":"Hansi Flick, Barcelona'nın teknik direktörlüğüne hangi yılda getirildi?","options":["2023","2024","2025","2022"],"answer":"2024","difficulty":"medium","points":20},
   {"id":"futbol-743","question":"Mikel Arteta Arsenal'ı yönetmeye hangi yılda başladı?","options":["2018","2019","2020","2021"],"answer":"2019","difficulty":"medium","points":20},

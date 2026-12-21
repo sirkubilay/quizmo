@@ -235,7 +235,7 @@ const fizik1 = [
   },
   {
     "id": "fizik-19",
-    "question": "Yüksek energili bir fotonun durmakta olan serbest bir elektronla çarpışarak saçılması olayına ne ad verilir?",
+    "question": "Yüksek enerjili bir fotonun durmakta olan serbest bir elektronla çarpışarak saçılması olayına ne ad verilir?",
     "options": [
       "Compton Saçılması",
       "Fotoelektrik Etki",
@@ -326,7 +326,7 @@ const fizik1 = [
   },
   {
     "id": "fizik-26",
-    "question": "Bir kapalı yüzeyden geçen toplam elektrik akısının, yüzeyin içindeki net yüke oranını veren elektrostatik yasası hangisidir?",
+    "question": "Kapalı bir yüzeyden geçen toplam elektrik akısının, yüzeyin içindeki net yükle orantılı olduğunu belirten yasa hangisidir?",
     "options": [
       "Gauss Yasası",
       "Ampere Yasası",
@@ -365,7 +365,7 @@ const fizik1 = [
   },
   {
     "id": "fizik-29",
-    "question": "Işık hızına yakın hızlarda hareket eden bir gözlemci için zamanın daha yavaş akması olayına görelilik teorisinde ne ad verilir?",
+    "question": "Işık hızına yakın hızda hareket eden bir saatin, durgun gözlemciye göre daha yavaş işlemesine görelilik teorisinde ne ad verilir?",
     "options": [
       "Zaman Genişlemesi",
       "Boy Kısalması",
@@ -505,19 +505,6 @@ const fizik1 = [
     "answer": "Foton",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "fizik-40",
-    "question": "Katı maddelerin birim yüzeye etki eden dik kuvvet miktarına ne ad verilir?",
-    "options": [
-      "Basınç",
-      "Gerilme",
-      "Güç",
-      "İş"
-    ],
-    "answer": "Basınç",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "fizik-41",
@@ -1105,19 +1092,6 @@ const fizik1 = [
     "points": 20
   },
   {
-    "id": "fizik-86",
-    "question": "Elektromanyetik dalgaların kırınım ve girişim yapabilmesi, ışığın hangi modelle açıklandığını gösterir?",
-    "options": [
-      "Dalga Modeli",
-      "Tanecik Modeli",
-      "Kuantum Modeli",
-      "Klasik Model"
-    ],
-    "answer": "Dalga Modeli",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "fizik-87",
     "question": "Hava ortamından su ortamına bakan bir kişinin, suyun içindeki balıkları olduğundan daha yakında görmesinin sebebi nedir?",
     "options": [
@@ -1313,56 +1287,17 @@ const fizik1 = [
     "points": 10
   },
   {
-    "id": "fizik-102",
-    "question": "Bir cismin kütlesi ile hızının çarpımına eşit olan vektörel nicelik aşağıdakilerden hangisidir?",
-    "options": [
-      "Çizgisel Momentum",
-      "Kinetik Enerji",
-      "Tork",
-      "İtme"
-    ],
-    "answer": "Çizgisel Momentum",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "fizik-103",
-    "question": "Fotonların elektronlarla çarpışarak momentum ve enerji transfer etmesi esasına dayanan, ışığın tanecik modelini destekleyen olay hangisidir?",
-    "options": [
-      "Compton Saçılması",
-      "Kırınım",
-      "Girişim",
-      "Kılcallık"
-    ],
-    "answer": "Compton Saçılması",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "fizik-104",
     "question": "Fizikte iş yapılabilmesi için uygulanan kuvvet ile cismin yer değiştirme doğrultusu arasında nasıl bir ilişki olmalıdır?",
     "options": [
-      "Aynı doğrultuda olmalıdır",
+      "Birbirine dik olmamalıdır",
       "Birbirine dik olmalıdır",
       "Doğrultunun bir önemi yoktur",
       "Kuvvet sıfır olmalıdır"
     ],
-    "answer": "Aynı doğrultuda olmalıdır",
+    "answer": "Birbirine dik olmamalıdır",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "fizik-105",
-    "question": "Bir akışkanın daralan bir kesitten geçerken akış hızının artıp, basıncının düşmesi ilkesine ne ad verilir?",
-    "options": [
-      "Bernoulli İlkesi",
-      "Pascal Prensibi",
-      "Archimedes İlkesi",
-      "Toricelli Yasası"
-    ],
-    "answer": "Bernoulli İlkesi",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "fizik-107",
@@ -1376,32 +1311,6 @@ const fizik1 = [
     "answer": "Katı",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "fizik-108",
-    "question": "Sıvı moleküllerinin kendi aralarındaki çekim kuvvetine kohezyon denirken, sıvının temas ettiği başka bir yüzeye yapışmasını sağlayan kuvvete ne denir?",
-    "options": [
-      "Adhezyon",
-      "Yüzey Gerilimi",
-      "Kılcallık",
-      "Viskozite"
-    ],
-    "answer": "Adhezyon",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "fizik-109",
-    "question": "Albert Einstein'a 1921 yılında Nobel Fizik Ödülü'nü kazandıran ve ışığın fotonlardan oluştuğunu kanıtlayan kuantum olayı hangisidir?",
-    "options": [
-      "Fotoelektrik Etki",
-      "Genel Görelilik",
-      "Özel Görelilik",
-      "Siyah Cisim Işıması"
-    ],
-    "answer": "Fotoelektrik Etki",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "fizik-110",
@@ -1430,32 +1339,6 @@ const fizik1 = [
     "points": 10
   },
   {
-    "id": "fizik-112",
-    "question": "Kuvvetin bir döndürme eksenine göre olan döndürme etkisine mekanikte ne ad verilir?",
-    "options": [
-      "Tork",
-      "İmpuls",
-      "Güç",
-      "İş"
-    ],
-    "answer": "Tork",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "fizik-113",
-    "question": "Dönen katı bir cismin dönme hareketindeki hız değişimine karşı gösterdiği direnç ölçüsüne ne ad verilir?",
-    "options": [
-      "Eylemsizlik Momenti",
-      "Açısal Momentum",
-      "Merkezcil İvme",
-      "Teğetsel Kuvvet"
-    ],
-    "answer": "Eylemsizlik Momenti",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "fizik-114",
     "question": "Işığın yansıma kanunlarına göre, gelen ışının normalle yaptığı açı aşağıdakilerden hangisine her zaman eşittir?",
     "options": [
@@ -1467,32 +1350,6 @@ const fizik1 = [
     "answer": "Yansıma açısına",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "fizik-115",
-    "question": "Bir dalga kaynağının gözlemciye yaklaşması veya uzaklaşması durumunda dalganın frekansında algılanan değişime ne ad verilir?",
-    "options": [
-      "Doppler Etkisi",
-      "Fotoelektrik Etki",
-      "Kırınım",
-      "Girişim"
-    ],
-    "answer": "Doppler Etkisi",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "fizik-116",
-    "question": "Süperiletkenlerin en belirgin özelliklerinden biri olan ve maddeden iç manyetik alan çizgilerinin tamamen dışarı itilmesi olayına ne denir?",
-    "options": [
-      "Meissner Etkisi",
-      "Zeeman Etkisi",
-      "Hall Etkisi",
-      "Stark Etkisi"
-    ],
-    "answer": "Meissner Etkisi",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "fizik-117",
@@ -1508,19 +1365,6 @@ const fizik1 = [
     "points": 10
   },
   {
-    "id": "fizik-119",
-    "question": "Evrendeki dört temel kuvvetten biri olan ve atom çekirdeğindeki kuarkları bir arada tutan en güçlü kuvvet hangisidir?",
-    "options": [
-      "Güçlü Nükleer Kuvvet",
-      "Elektromanyetik Kuvvet",
-      "Zayıf Nükleer Kuvvet",
-      "Kütle Çekim Kuvveti"
-    ],
-    "answer": "Güçlü Nükleer Kuvvet",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "fizik-120",
     "question": "Açık hava basıncını ölçmek amacıyla barometreyi icat eden ünlü İtalyan fizikçi kimdir?",
     "options": [
@@ -1530,19 +1374,6 @@ const fizik1 = [
       "Isaac Newton"
     ],
     "answer": "Evangelista Torricelli",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "fizik-121",
-    "question": "Bir dalganın bir saniyede ürettiği tam dalga sayısı aşağıdakilerden hangisiyle tanımlanır?",
-    "options": [
-      "Frekans",
-      "Periyot",
-      "Genlik",
-      "Dalga Boyu"
-    ],
-    "answer": "Frekans",
     "difficulty": "easy",
     "points": 10
   },
@@ -1558,58 +1389,6 @@ const fizik1 = [
     "answer": "Kritik Açı",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "fizik-123",
-    "question": "Büyük kütleli radyoaktif atom çekirdeklerinin nötronlarla vurularak daha küçük çekirdeklere bölünmesi reaksiyonuna ne denir?",
-    "options": [
-      "Nükleer Fizyon",
-      "Nükleer Füzyon",
-      "Alfa Bozunumu",
-      "Beta Bozunumu"
-    ],
-    "answer": "Nükleer Fizyon",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "fizik-124",
-    "question": "Durgun sıvıların, kapalı bir kaba uygulanan basıncı her yöne ve her noktaya aynen ilettiğini belirten yasa hangisidir?",
-    "options": [
-      "Pascal Prensibi",
-      "Bernoulli İlkesi",
-      "Archimedes İlkesi",
-      "Hooke Yasası"
-    ],
-    "answer": "Pascal Prensibi",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "fizik-125",
-    "question": "Değişen bir manyetik akının, devrede akı değişimine karşı koyacak yönde bir indüksiyon akımı oluşturacağını belirten yasa hangisidir?",
-    "options": [
-      "Lenz Yasası",
-      "Faraday Yasası",
-      "Ampere Yasası",
-      "Ohm Yasası"
-    ],
-    "answer": "Lenz Yasası",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "fizik-129",
-    "question": "Sıcaklıkları farklı iki madde temas ettiğinde, aralarında sıcaklığı yüksek olandan düşük olana aktarılan enerji türü nedir?",
-    "options": [
-      "Isı",
-      "Sıcaklık",
-      "İç Enerji",
-      "Entalpi"
-    ],
-    "answer": "Isı",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "fizik-130",
@@ -1629,7 +1408,7 @@ const fizik1 = [
     "question": "Sıvıların sıcaklığı arttıkça yüzey gerilimi değeri genel olarak nasıl değişir?",
     "options": [
       "Azalır",
-      "Artır",
+      "Artar",
       "Değişmez",
       "Önce artar sonra azalır"
     ],
@@ -1651,21 +1430,8 @@ const fizik1 = [
     "points": 10
   },
   {
-    "id": "fizik-134",
-    "question": "Katı bir maddenin sıcaklığını 1 °C değiştirmek için maddeye verilmesi gereken ısı miktarına ne ad verilir?",
-    "options": [
-      "Isı Sığası",
-      "Öz Isı",
-      "Gizli Isı",
-      "İç Enerji"
-    ],
-    "answer": "Isı Sığası",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "fizik-136",
-    "question": "Termodinamiğin hangi yasası, kapalı bir sistemde entropinin her zaman artma eğiliminde olduğunu belirtir?",
+    "question": "Termodinamiğin hangi yasası, yalıtılmış bir sistemde entropinin azalmayacağını belirtir?",
     "options": [
       "İkinci Yasa",
       "Birinci Yasa",
@@ -1688,45 +1454,6 @@ const fizik1 = [
     "answer": "Voltmetre",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "fizik-138",
-    "question": "Isının dalgalar veya ışınım yoluyla, maddesel bir ortama ihtiyaç duymadan yayılması yöntemine ne denir?",
-    "options": [
-      "Radyasyon",
-      "Kondüksiyon",
-      "Konveksiyon",
-      "Süblimleşme"
-    ],
-    "answer": "Radyasyon",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "fizik-140",
-    "question": "Aşağıdaki dalgalardan hangisi boyuna bir dalga olup, yayılabilmesi için mutlak maddesel bir ortama ihtiyaç duyar?",
-    "options": [
-      "Ses Dalgaları",
-      "Işık Dalgaları",
-      "Radyo Dalgaları",
-      "X-Işınları"
-    ],
-    "answer": "Ses Dalgaları",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "fizik-141",
-    "question": "İki elektrik yükünün birbirine uyguladığı elektriksel kuvveti hesaplayan temel fizik yasası hangisidir?",
-    "options": [
-      "Coulomb Yasası",
-      "Ohm Yasası",
-      "Ampere Yasası",
-      "Gauss Yasası"
-    ],
-    "answer": "Coulomb Yasası",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "fizik-142",
@@ -1820,19 +1547,6 @@ const fizik1 = [
     "points": 20
   },
   {
-    "id": "fizik-157",
-    "question": "Alternatif akımı doğru akıma dönüştürmek amacıyla kullanılan ve akımı tek yönde ileten yarı iletken devre elemanı hangisidir?",
-    "options": [
-      "Diyot",
-      "Transistör",
-      "Kondansatör",
-      "Reosta"
-    ],
-    "answer": "Diyot",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "fizik-158",
     "question": "Düz aynaya gelen bir ışık ışınının gelme açısı 30 derece ise, yansıma açısı kaç derecedir?",
     "options": [
@@ -1844,19 +1558,6 @@ const fizik1 = [
     "answer": "30",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "fizik-159",
-    "question": "Aynı sıcaklıktaki saf suyun yüzey gerilimini azaltmak için suya aşağıdakilerden hangisi eklenmelidir?",
-    "options": [
-      "Sabun veya deterjan",
-      "Tuz",
-      "Kum",
-      "Zeytinyağı"
-    ],
-    "answer": "Sabun veya deterjan",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "fizik-160",
@@ -1911,45 +1612,6 @@ const fizik1 = [
     "points": 20
   },
   {
-    "id": "fizik-164",
-    "question": "Kararsız ağır atom çekirdeklerinin bölünerek daha hafif çekirdeklere dönüşmesi nükleer reaksiyonuna ne ad verilir?",
-    "options": [
-      "Fizyon",
-      "Füzyon",
-      "İyonizasyon",
-      "Süblimleşme"
-    ],
-    "answer": "Fizyon",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "fizik-165",
-    "question": "Fizikte birim zamandaki sürat veya hız değişim vektörüne verilen isim nedir?",
-    "options": [
-      "İvme",
-      "Konum",
-      "Mesafe",
-      "Kuvvet"
-    ],
-    "answer": "İvme",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "fizik-166",
-    "question": "Bir elektrik devresinde potansiyel farkı ölçmek için devreye paralel olarak bağlanan ölçüm cihazı hangisidir?",
-    "options": [
-      "Voltmetre",
-      "Ampermetre",
-      "Ommetre",
-      "Galvanometre"
-    ],
-    "answer": "Voltmetre",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "fizik-167",
     "question": "Elektrik akımı taşıyan düz bir telin çevresinde oluşan manyetik alanın yönünü bulmak için hangi kural kullanılır?",
     "options": [
@@ -1985,45 +1647,6 @@ const fizik1 = [
       "Gama Işınları"
     ],
     "answer": "Görünür Işık",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "fizik-170",
-    "question": "Basınç altındaki bir akışkanın boru hattında dar bir kesite girdiğinde hızının artıp basıncının düşmesini açıklayan fizik ilkesi hangisidir?",
-    "options": [
-      "Bernoulli İlkesi",
-      "Pascal Prensibi",
-      "Toricelli Yasası",
-      "Archimedes Prensibi"
-    ],
-    "answer": "Bernoulli İlkesi",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "fizik-171",
-    "question": "Bir dalga hareketinde ardışık iki dalga tepesi veya iki dalga çukuru arasındaki en kısa mesafeye ne ad verilir?",
-    "options": [
-      "Dalga Boyu",
-      "Genlik",
-      "Frekans",
-      "Periyot"
-    ],
-    "answer": "Dalga Boyu",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "fizik-172",
-    "question": "Işığın saydam bir ortamdan başka bir saydam ortama geçerken doğrultu değiştirmesi olayına optikte ne ad verilir?",
-    "options": [
-      "Kırılma",
-      "Yansıma",
-      "Kırınım",
-      "Girişim"
-    ],
-    "answer": "Kırılma",
     "difficulty": "medium",
     "points": 20
   },
@@ -2067,19 +1690,6 @@ const fizik1 = [
     "points": 20
   },
   {
-    "id": "fizik-176",
-    "question": "Işık hızına yakın hızlarda hareket eden bir cismin, durgun bir gözlemci tarafından boyunun daha kısa ölçülmesi olayına ne ad verilir?",
-    "options": [
-      "Boy Kısalması",
-      "Zaman Genişlemesi",
-      "Kütle Çekimsel Kırmızıya Kayma",
-      "Doppler Daralması"
-    ],
-    "answer": "Boy Kısalması",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "fizik-177",
     "question": "Mıknatısların uç kısımlarında çekim gücünün en yoğun olduğu bölgelere ne ad verilir?",
     "options": [
@@ -2089,84 +1699,6 @@ const fizik1 = [
       "Yörünge"
     ],
     "answer": "Kutup",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "fizik-179",
-    "question": "Yüksek frekanslı bir fotonun durmakta olan serbest bir elektronla çarpışarak saçılması ve enerji kaybetmesi olayına ne denir?",
-    "options": [
-      "Compton Saçılması",
-      "Fotoelektrik Etki",
-      "Kırınım",
-      "Çift Oluşumu"
-    ],
-    "answer": "Compton Saçılması",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "fizik-180",
-    "question": "Doğada bulunan sülfürik asit gibi katı veya sıvı maddelerin doğrudan gaz haline geçmesi eylemine ne denir?",
-    "options": [
-      "Süblimleşme",
-      "Yoğunlaşma",
-      "Kırağılaşma",
-      "Buharlaşma"
-    ],
-    "answer": "Süblimleşme",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "fizik-183",
-    "question": "Kuantum fiziğine göre ışığın ve elektromanyetik radyasyonun dalga boyunun en küçük enerji paketçiklerine verilen isim nedir?",
-    "options": [
-      "Foton",
-      "Elektron",
-      "Kuark",
-      "Gluon"
-    ],
-    "answer": "Foton",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "fizik-184",
-    "question": "Aşağıdaki dalgalardan hangisi yayılabilmek için mutlaka maddesel bir ortama ihtiyaç duyan mekanik bir dalgadır?",
-    "options": [
-      "Ses Dalgası",
-      "Radyo Dalgası",
-      "X-Işını",
-      "Mikrodalga"
-    ],
-    "answer": "Ses Dalgası",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "fizik-185",
-    "question": "Durgun haldeki elektrik yüklerinin birbirine uyguladığı itme veya çekme kuvvetini açıklayan temel elektrostatik yasası hangisidir?",
-    "options": [
-      "Coulomb Yasası",
-      "Ohm Yasası",
-      "Ampere Yasası",
-      "Gauss Yasası"
-    ],
-    "answer": "Coulomb Yasası",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "fizik-187",
-    "question": "SI birim sisteminde kuvvet niceliğinin ölçü birimi aşağıdakilerden hangisidir?",
-    "options": [
-      "Newton",
-      "Joule",
-      "Watt",
-      "Pascal"
-    ],
-    "answer": "Newton",
     "difficulty": "easy",
     "points": 10
   },
@@ -2262,19 +1794,6 @@ const fizik1 = [
     "points": 10
   },
   {
-    "id": "fizik-198",
-    "question": "Bir ses dalgasının bir saniyedeki titreşim sayısı arttıkça, sesin hangi özelliği artar ve ses incelir?",
-    "options": [
-      "Frekansı",
-      "Şiddeti",
-      "Genliği",
-      "Hızı"
-    ],
-    "answer": "Frekansı",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "fizik-199",
     "question": "Elektrik yüklerinin çevresinde oluşturduğu ve başka yüklere elektriksel kuvvet uygulamalarını sağlayan görünmez alana ne denir?",
     "options": [
@@ -2301,21 +1820,8 @@ const fizik1 = [
     "points": 10
   },
   {
-    "id": "fizik-201",
-    "question": "Fizikte bir cismin kütlesi ile yerçekimi ivmesinin çarpımına ne ad verilir?",
-    "options": [
-      "Ağırlık",
-      "Hacim",
-      "Özkütle",
-      "Momentum"
-    ],
-    "answer": "Ağırlık",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "fizik-202",
-    "question": "Bir dalganın bir ortamdan başka bir ortama geçerken frekansı aşağıdakilerden hangisine bağlı olarak değişir?",
+    "question": "Bir dalga bir ortamdan başka bir ortama geçerken frekansı nasıl değişir?",
     "options": [
       "Değişmez, sadece kaynağa bağlıdır",
       "Ortamın yoğunluğuna bağlıdır",
@@ -2351,19 +1857,6 @@ const fizik1 = [
     "answer": "İnce Kenarlı Mercek",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "fizik-205",
-    "question": "Sıvıların içinde yukarı doğru hareket eden bir cisme etki eden kaldırma kuvveti, cisminin hangi niceliğine eşittir?",
-    "options": [
-      "Yeri değişen sıvının ağırlığına",
-      "Cismin toplam ağırlığına",
-      "Sıvının toplam hacmine",
-      "Kabın taban alanına"
-    ],
-    "answer": "Yeri değişen sıvının ağırlığına",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "fizik-206",
@@ -2489,7 +1982,7 @@ const fizik1 = [
       "2",
       "1/2",
       "4",
-      "Katı değildir, eşittir"
+      "1"
     ],
     "answer": "2",
     "difficulty": "medium",
@@ -2533,19 +2026,6 @@ const fizik1 = [
     "answer": "X-Işınları",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "fizik-219",
-    "question": "Bir boru hattındaki akışkanın hızı arttıkça, boru çeperlerine uyguladığı statik basıncın düşeceğini kanıtlayan hidrodinamik ilkesi hangisidir?",
-    "options": [
-      "Bernoulli İlkesi",
-      "Pascal Prensibi",
-      "Archimedes İlkesi",
-      "Toricelli Yasası"
-    ],
-    "answer": "Bernoulli İlkesi",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "fizik-220",
@@ -2652,19 +2132,6 @@ const fizik1 = [
     "points": 20
   },
   {
-    "id": "fizik-229",
-    "question": "Işığın dalga modeline göre açıklanamayan, sadece tanecik modeliyle açıklanabilen ve Einstein'a Nobel kazandıran olay hangisidir?",
-    "options": [
-      "Fotoelektrik Etki",
-      "Kırınım",
-      "Girişim",
-      "Işığın kırılması"
-    ],
-    "answer": "Fotoelektrik Etki",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "fizik-230",
     "question": "Aşağıdaki fiziksel büyüklüklerden hangisi SI birim sisteminde temel bir büyüklüktür?",
     "options": [
@@ -2689,19 +2156,6 @@ const fizik1 = [
     "answer": "N kutbundan S kutbuna doğrudur",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "fizik-232",
-    "question": "Bir ses dalgasının insan kulağı tarafından duyulan gürlüğü doğrudan sesin hangi fiziksel özelliğine bağlıdır?",
-    "options": [
-      "Genlik",
-      "Frekans",
-      "Hız",
-      "Periyot"
-    ],
-    "answer": "Genlik",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "fizik-233",
@@ -2756,32 +2210,6 @@ const fizik1 = [
     "points": 30
   },
   {
-    "id": "fizik-237",
-    "question": "Deniz seviyesindeki açık hava basıncını cıva sütunu kullanarak ilk kez santimetre cinsinden ölçen bilim insanı kimdir?",
-    "options": [
-      "Torricelli",
-      "Pascal",
-      "Newton",
-      "Galileo"
-    ],
-    "answer": "Torricelli",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "fizik-238",
-    "question": "Fizikte bir cismin konumundaki en kısa yönlü değişime ne ad verilir?",
-    "options": [
-      "Yer Değiştirme",
-      "Alınan Yol",
-      "Sürat",
-      "Yörünge"
-    ],
-    "answer": "Yer Değiştirme",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "fizik-239",
     "question": "Düzgün dairesel hareket yapan bir cismin çizgisel hız vektörünün yönünün sürekli değişmesi nedeniyle merkeze doğru oluşan ivmeye ne denir?",
     "options": [
@@ -2806,19 +2234,6 @@ const fizik1 = [
     "answer": "Öz Isı",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "fizik-246",
-    "question": "Newton'ın birinci hareket yasasına göre, net kuvvet sıfır olan bir cisim ne yapar?",
-    "options": [
-      "Hızını ve yönünü korur",
-      "Yavaşlar",
-      "Hızlanır",
-      "Durur"
-    ],
-    "answer": "Hızını ve yönünü korur",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "fizik-247",
@@ -2871,19 +2286,6 @@ const fizik1 = [
     "answer": "PE = mgh",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "fizik-251",
-    "question": "Fiziksel bir sistemde sürtünme olmadığında hangi büyüklük korunur?",
-    "options": [
-      "Mekanik enerji",
-      "Kinetik enerji",
-      "Potansiyel enerji",
-      "Isı enerjisi"
-    ],
-    "answer": "Mekanik enerji",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "fizik-252",
@@ -2947,19 +2349,6 @@ const fizik1 = [
       "Mutlak sıfır sıcaklığı"
     ],
     "answer": "Termal dengeyi",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "fizik-257",
-    "question": "Termodinamiğin ikinci yasasına göre, kapalı bir sistemde entropi zamanla nasıl değişir?",
-    "options": [
-      "Artar veya sabit kalır",
-      "Azalır",
-      "Her zaman sıfıra eşit olur",
-      "Enerjiye bağlı olarak değişir"
-    ],
-    "answer": "Artar veya sabit kalır",
     "difficulty": "hard",
     "points": 30
   },
@@ -3055,19 +2444,6 @@ const fizik1 = [
     "points": 20
   },
   {
-    "id": "fizik-265",
-    "question": "Isı transferinin maddesel bir ortam gerektirmeden elektromanyetik dalgalar ile gerçekleşmesine ne denir?",
-    "options": [
-      "Işıma",
-      "İletim",
-      "Taşıma",
-      "Süblimleşme"
-    ],
-    "answer": "Işıma",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "fizik-266",
     "question": "Boşluktaki ışık hızı yaklaşık kaç metre/saniyedir?",
     "options": [
@@ -3159,19 +2535,6 @@ const fizik1 = [
     "points": 20
   },
   {
-    "id": "fizik-274",
-    "question": "Sesin en hızlı yayıldığı ortam hangisidir?",
-    "options": [
-      "Katı maddeler",
-      "Sıvılar",
-      "Gazlar",
-      "Vakum"
-    ],
-    "answer": "Katı maddeler",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "fizik-275",
     "question": "İki dalganın üst üste gelerek daha büyük genlikli bir dalga oluşturmasına ne denir?",
     "options": [
@@ -3181,19 +2544,6 @@ const fizik1 = [
       "Polarizasyon"
     ],
     "answer": "Yapıcı Girişim",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "fizik-276",
-    "question": "Elektrik akımı taşıyan bir iletkenin çevresinde oluşan manyetik alanı inceleyen Biot-Savart Yasası hangi bilim insanı tarafından formüle edilmiştir?",
-    "options": [
-      "Biot ve Savart",
-      "Maxwell ve Faraday",
-      "Ohm ve Ampere",
-      "Coulomb ve Gauss"
-    ],
-    "answer": "Biot ve Savart",
     "difficulty": "hard",
     "points": 30
   },
@@ -3212,7 +2562,7 @@ const fizik1 = [
   },
   {
     "id": "fizik-278",
-    "question": "Kirchhoff'un akım yasasına göre, bir düğüm noktasına giren akımların toplamı çıkan akımların toplamına neye eşittir?",
+    "question": "Kirchhoff'un akım yasasına göre, bir düğüm noktasına giren akımların toplamı ile çıkan akımların toplamı arasındaki ilişki nedir?",
     "options": [
       "Eşittir",
       "İki katıdır",
@@ -3254,7 +2604,7 @@ const fizik1 = [
     "question": "Paralel bağlı iki özdeş direncin eşdeğer direnci, bir direncin kaçta biridir?",
     "options": [
       "Yarısı",
-      "İkisi",
+      "İki katı",
       "Dörtte biri",
       "Eşittir"
     ],
@@ -3272,19 +2622,6 @@ const fizik1 = [
       "Akım şiddetine"
     ],
     "answer": "Manyetik akının değişim hızına",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "fizik-283",
-    "question": "Gauss Yasası'na göre, kapalı bir yüzeyden geçen toplam elektrik akısı içindeki net yüke orantılıdır. Bu yasa kimin tarafından formüle edilmiştir?",
-    "options": [
-      "Carl Friedrich Gauss",
-      "Michael Faraday",
-      "James Maxwell",
-      "André Ampère"
-    ],
-    "answer": "Carl Friedrich Gauss",
     "difficulty": "hard",
     "points": 30
   },
@@ -3367,19 +2704,6 @@ const fizik1 = [
     "points": 30
   },
   {
-    "id": "fizik-290",
-    "question": "Pauli Dışarlama İlkesi'ne göre, aynı atomdaki iki elektron aynı kuantum sayılarına sahip olabilir mi?",
-    "options": [
-      "Hayır, olamaz",
-      "Evet, olabilir",
-      "Sadece spin kuantum sayıları farklı olursa olabilir",
-      "Bu yalnızca dış kabuk elektronları için geçerlidir"
-    ],
-    "answer": "Hayır, olamaz",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "fizik-291",
     "question": "Niels Bohr atom modelinde, elektron yüksek enerji seviyesinden düşük enerji seviyesine geçtiğinde ne olur?",
     "options": [
@@ -3391,32 +2715,6 @@ const fizik1 = [
     "answer": "Foton yayar",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "fizik-292",
-    "question": "Özel görelilik teorisine göre, ışık hızına yaklaşan bir cismin kütlesi nasıl değişir?",
-    "options": [
-      "Artar",
-      "Azalır",
-      "Değişmez",
-      "Sıfır olur"
-    ],
-    "answer": "Artar",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "fizik-293",
-    "question": "Zaman genişlemesi nedir?",
-    "options": [
-      "Işık hızına yakın hızda hareket eden bir gözlemci için zamanın daha yavaş geçmesi",
-      "Yerçekimi etkisiyle zamanın hızlanması",
-      "Mutlak sıfırda zamanın durması",
-      "Göreli hızda uzaklığın artması"
-    ],
-    "answer": "Işık hızına yakın hızda hareket eden bir gözlemci için zamanın daha yavaş geçmesi",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "fizik-294",
@@ -3443,32 +2741,6 @@ const fizik1 = [
     "answer": "Bozonlar",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "fizik-296",
-    "question": "Pascal Prensibi'ne göre, kapalı bir kap içindeki sıvıya uygulanan basınç nasıl iletilir?",
-    "options": [
-      "Her yöne eşit biçimde iletilir",
-      "Yalnızca aşağıya iletilir",
-      "Yalnızca uygulandığı noktaya iletilir",
-      "Yalnızca yüzeye iletilir"
-    ],
-    "answer": "Her yöne eşit biçimde iletilir",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "fizik-297",
-    "question": "Archimedes Prensibi'ne göre, sıvıya batırılan bir cisme etki eden kaldırma kuvveti neye eşittir?",
-    "options": [
-      "Cismin yerinden ettiği sıvının ağırlığına",
-      "Cismin kendi ağırlığına",
-      "Cismin hacmine",
-      "Sıvının toplam kütlesine"
-    ],
-    "answer": "Cismin yerinden ettiği sıvının ağırlığına",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "fizik-298",
@@ -3498,7 +2770,7 @@ const fizik1 = [
   },
   {
     "id": "fizik-300",
-    "question": "Bir sıvının yoğunluğu arttıkça kaldırma kuvveti nasıl değişir?",
+    "question": "Tamamen batmış bir cisme etki eden kaldırma kuvveti, sıvının yoğunluğu arttıkça nasıl değişir?",
     "options": [
       "Artar",
       "Azalır",

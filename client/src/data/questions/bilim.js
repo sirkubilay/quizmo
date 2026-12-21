@@ -878,7 +878,6 @@ const questions = [
   {id:810,question:"'Enzimlerin' temel işlevi nedir?",options:["Enerji depolamak","Kimyasal tepkimeleri katalize etmek","Hücre zarı oluşturmak","Genetik bilgi taşımak"],answer:"Kimyasal tepkimeleri katalize etmek",difficulty:"easy",points:10},
 
   // YER BİLİMLERİ & JEOLOJİ
-  {id:811,question:"Yerkürenin en dıştaki katmanı nedir?",options:["Manto","Dış çekirdek","İç çekirdek","Kabuk (Litosfer)"],answer:"Kabuk (Litosfer)",difficulty:"easy",points:10},
   {id:812,question:"Levha tektoniği teorisine göre kıtalar ne üzerinde hareket eder?",options:["Magma üzerinde","Tektonik levhalar üzerinde","Yerküre çekirdeği üzerinde","Okyanus tabanı üzerinde"],answer:"Tektonik levhalar üzerinde",difficulty:"easy",points:10},
   {id:813,question:"'Richter ölçeği' neyi ölçer?",options:["Tsunami yüksekliğini","Depremin büyüklüğünü","Volkan patlamasını","Rüzgar hızını"],answer:"Depremin büyüklüğünü",difficulty:"easy",points:10},
   {id:814,question:"Dünya'nın en derin noktası nerededir?",options:["Hint Okyanusu","Arktik Okyanus","Pasifik - Mariana Çukuru","Atlantik - Puerto Rico Çukuru"],answer:"Pasifik - Mariana Çukuru",difficulty:"easy",points:10},

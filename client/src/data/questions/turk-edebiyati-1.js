@@ -1392,14 +1392,6 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 203,
-    question: "Türk edebiyatında 'tiyatro' alanında Bertolt Brecht'in epik tiyatro kuramından etkilenen ve bu anlayışı Türkiye'ye taşıyan yazar kimdir?",
-    options: ["Haldun Taner", "Güngör Dilmen", "Orhan Asena", "Recep Bilginer"],
-    answer: "Haldun Taner",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 204,
     question: "Türk edebiyatında 'tarihi roman' türünün öncüsü olarak değerlendirilen ve Osmanlı tarihini konu alan 'Cezmi' adlı romanı yazan kimdir?",
     options: ["Namık Kemal", "Ahmet Mithat Efendi", "Abdülhak Hamit Tarhan", "Recaizade Mahmut Ekrem"],

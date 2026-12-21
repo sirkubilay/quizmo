@@ -370,7 +370,6 @@ const questions = [
   {id:380,question:"Bakır üretiminde dünya birincisi ülke hangisidir?",options:["ABD","Peru","Şili","Zambia"],answer:"Şili",difficulty:"medium",points:20},
 
   // NÜFUS VE KENTLEŞME
-  {id:382,question:"Türkiye'nin en kalabalık ili hangisidir?",options:["Ankara","Bursa","İzmir","İstanbul"],answer:"İstanbul",difficulty:"easy",points:10},
   {id:383,question:"Türkiye'nin ikinci büyük şehri hangisidir?",options:["Bursa","Ankara","İzmir","Konya"],answer:"Ankara",difficulty:"easy",points:10},
   {id:384,question:"Türkiye nüfusu yaklaşık kaçtır?",options:["60 milyon","75 milyon","85 milyon","100 milyon"],answer:"85 milyon",difficulty:"medium",points:20},
   {id:385,question:"Hangi kıta en seyrek nüfuslu kıtadır?",options:["Güney Amerika","Afrika","Avustralya","Kuzey Amerika"],answer:"Avustralya",difficulty:"medium",points:20},
