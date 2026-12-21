@@ -520,28 +520,12 @@ const hukukVeSiyaset1 = [
     points: 30
   },
   {
-    id: 66,
-    question: "Hukukta bir suçun işlenmesini önlemek için yasaların belirlediği caydırıcı ceza ve yaptırımlara ne ad verilir?",
-    options: ["Müeyyide", "İptal", "Tebligat", "İbra"],
-    answer: "Müeyyide",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 67,
     question: "Siyasette, kararların azınlık haklarını koruyarak çoğunluğun iradesiyle alınması anlayışına ne ad verilir?",
     options: ["Liberal Demokrasi", "Otoriter Yönetim", "Totalitarizm", "Oligarşi"],
     answer: "Liberal Demokrasi",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 68,
-    question: "Jean-Jacques Rousseau'nun siyaset felsefesinde, bireysel iradelerin ötesinde toplumun ortak iyiliğini temsil eden kavram nedir?",
-    options: ["Genel İrade", "Bireysel İrade", "Egemen İrade", "Yürütme İradesi"],
-    answer: "Genel İrade",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 69,
@@ -624,28 +608,12 @@ const hukukVeSiyaset1 = [
     points: 10
   },
   {
-    id: 79,
-    question: "Devletin vergi, harcama ve bütçe politikasıyla ekonomiye yön verme çabasına ne ad verilir?",
-    options: ["Maliye Politikası", "Para Politikası", "Ticaret Politikası", "Eğitim Politikası"],
-    answer: "Maliye Politikası",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 80,
     question: "Hukukta, bir suçun işlendiği tarihte yürürlükte olmayan bir kanunun sonradan çıkarılarak o suça uygulanamayacağı ilkesi nedir?",
     options: ["Kanunların Geriye Yürümezliği İlkesi", "Masumiyet Karinesi", "Hukuki Güvenlik", "Eşitlik İlkesi"],
     answer: "Kanunların Geriye Yürümezliği İlkesi",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 81,
-    question: "Hukukta, tarafların bir sözleşmeyi karşılıklı olarak feshetmeleri işlemine ne ad verilir?",
-    options: ["Sözleşmenin Sona Erdirilmesi", "Temyiz", "İlam", "Vesayet"],
-    answer: "Sözleşmenin Sona Erdirilmesi",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 82,
@@ -686,14 +654,6 @@ const hukukVeSiyaset1 = [
     answer: "Aristokrasi",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 87,
-    question: "Mahkemelerin, yasaların anayasaya uygunluğunu denetlemesi görevine ne ad verilir?",
-    options: ["Anayasa Yargısı", "İdare Yargısı", "Ceza Yargısı", "Özel Yargı"],
-    answer: "Anayasa Yargısı",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 88,
@@ -782,14 +742,6 @@ const hukukVeSiyaset1 = [
     answer: "Liderin kişisel karizması",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 99,
-    question: "Hukuk sisteminde mirasçının ölümüyle mirasın yasal mirasçılara geçişine ne ad verilir?",
-    options: ["Miras Hukuku", "Aile Hukuku", "Borçlar Hukuku", "Ticaret Hukuku"],
-    answer: "Miras Hukuku",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 100,
@@ -928,14 +880,6 @@ const hukukVeSiyaset1 = [
     points: 10
   },
   {
-    id: 117,
-    question: "Siyasette, sivil toplum örgütlerinin, sendikaların ve medyanın devletten bağımsız olarak faaliyet gösterdiği alana genel olarak ne ad verilir?",
-    options: ["Sivil Toplum", "Bürokrasi", "Yasama", "Yürütme"],
-    answer: "Sivil Toplum",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 118,
     question: "Max Weber'in tanımladığı, liderin kişisel karizmasına dayanan ve kurumsal işleyişten çok liderin otoritesinin mutlak olduğu yönetim biçimi nedir?",
     options: ["Karizmatik Otorite", "Geleneksel Otorite", "Rasyonel-Yasal Otorite", "Otokratik Yönetim"],
@@ -984,22 +928,6 @@ const hukukVeSiyaset1 = [
     points: 20
   },
   {
-    id: 124,
-    question: "Siyaset biliminde devletin temel hak ve özgürlükleri yasalara bağlı kalarak koruduğu, keyfi yönetimin engellendiği sistemin adı nedir?",
-    options: ["Hukuk Devleti", "Polis Devleti", "Teokratik Devlet", "Monarşi"],
-    answer: "Hukuk Devleti",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 125,
-    question: "Anayasa hukukunda, mahkemelerin yasaların anayasaya uygunluğunu denetlediği sürece ne ad verilir?",
-    options: ["Anayasa Yargısı", "İdare Yargısı", "Ceza Yargısı", "Özel Yargı"],
-    answer: "Anayasa Yargısı",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 126,
     question: "Demokrasilerde, seçimlerin belirli aralıklarla, serbest ve gizli oy esasına göre yapılması neyi ifade eder?",
     options: ["Seçimlerin Meşruiyeti", "Oligarşi", "Atama Usulü", "Otoriterlik"],
@@ -1008,44 +936,12 @@ const hukukVeSiyaset1 = [
     points: 20
   },
   {
-    id: 127,
-    question: "Immanuel Kant'ın 'Ebedi Barış' adlı eserinde savunduğu, devletlerin hukuka dayalı bir federasyon çatısı altında barış içinde yaşayabileceği fikri neyin temelini oluşturur?",
-    options: ["Uluslararası Hukuk", "Savaş teorisi", "Milliyetçilik", "Otoriter yönetim"],
-    answer: "Uluslararası Hukuk",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 128,
-    question: "Siyasette, yasama organının yürütmeyi denetlemek için sorduğu yazılı sorulara ne ad verilir?",
-    options: ["Yazılı Soru Önergesi", "Gensoru", "Veto", "Danışma"],
-    answer: "Yazılı Soru Önergesi",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 129,
     question: "Hukuk sisteminde mahkeme kararının bir üst mahkemece değiştirilmeden yerinde görülmesine ne ad verilir?",
     options: ["Kararın Onanması", "Temyiz", "İlam", "Vesayet"],
     answer: "Kararın Onanması",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 130,
-    question: "Karl Popper'ın 'Açık Toplum ve Düşmanları' eserinde ifade ettiği, eleştiriye açık, yönetenlerin barışçıl yollarla değişebildiği toplum modeli nedir?",
-    options: ["Açık Toplum", "Kapalı Toplum", "Totaliter Toplum", "Geleneksel Toplum"],
-    answer: "Açık Toplum",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 131,
-    question: "Siyasette, farklı fikirlerin, çıkarların ve değerlerin bir arada ifade edilebilmesi ve karar alma süreçlerine katılabilmesi durumu nedir?",
-    options: ["Çoğulculuk", "Monizm", "Otoriterlik", "Oligarşi"],
-    answer: "Çoğulculuk",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 132,
@@ -1064,14 +960,6 @@ const hukukVeSiyaset1 = [
     points: 10
   },
   {
-    id: 134,
-    question: "Hukukta bir kimsenin kendisine verilen zararın tazmin edilmesini mahkemeden talep etmesine ne ad verilir?",
-    options: ["Tazminat Davası", "Ceza Davası", "İdari Dava", "İcra Takibi"],
-    answer: "Tazminat Davası",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 135,
     question: "Hannah Arendt'in kavramlaştırdığı, modern devletin kurumları aracılığıyla bireyi sürekli gözetim altında tutma biçimi nedir?",
     options: ["Panoptikon", "Özgür Toplum", "Sivil Toplum", "Sosyal Devlet"],
@@ -1086,22 +974,6 @@ const hukukVeSiyaset1 = [
     answer: "Miras Hukuku",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 137,
-    question: "Siyasette, sivil toplum örgütlerinin, sendikaların ve medyanın devletten bağımsız faaliyet gösterdiği alana ne ad verilir?",
-    options: ["Sivil Toplum", "Bürokrasi", "Yasama", "Yürütme"],
-    answer: "Sivil Toplum",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 138,
-    question: "Machiavelli'nin 'Prens' eserinde savunduğu, devletin bekası için yöneticinin ahlaki kuralların ötesine geçerek gerekli her türlü sert yöntemi kullanabileceği anlayışa ne ad verilir?",
-    options: ["Makyavelizm", "Ütopizm", "Hümanizm", "Liberalizm"],
-    answer: "Makyavelizm",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 139,
@@ -1304,28 +1176,12 @@ const hukukVeSiyaset1 = [
     points: 10
   },
   {
-    id: 164,
-    question: "Devletin vergi, harcama ve bütçe politikalarıyla ekonomiye yön verme çabasına ne ad verilir?",
-    options: ["Maliye Politikası", "Para Politikası", "Ticaret Politikası", "Eğitim Politikası"],
-    answer: "Maliye Politikası",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 165,
     question: "Hukuka aykırı olan veya yasal şartları taşımayan bir sözleşmenin baştan itibaren geçersiz olmasına ne ad verilir?",
     options: ["Mutlak Butlan", "Fesih", "Temyiz", "Vesayet"],
     answer: "Mutlak Butlan",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 166,
-    question: "Mahkemelerin yasaların anayasaya uygunluğunu denetlemesi nedir?",
-    options: ["Anayasa Yargısı", "İdare Yargısı", "Ceza Yargısı", "Özel Yargı"],
-    answer: "Anayasa Yargısı",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 167,
@@ -1376,14 +1232,6 @@ const hukukVeSiyaset1 = [
     points: 10
   },
   {
-    id: 173,
-    question: "Siyasette, yasamanın hükümeti denetlemek için sorduğu yazılı sorular nedir?",
-    options: ["Yazılı Soru Önergesi", "Gensoru", "Veto", "Danışma"],
-    answer: "Yazılı Soru Önergesi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 174,
     question: "Foucault'nun modern devlet kurumlarındaki sürekli gözetim mekanizmasına verdiği isim nedir?",
     options: ["Panoptikon", "Açık Toplum", "Sivil Toplum", "Sosyal Devlet"],
@@ -1398,14 +1246,6 @@ const hukukVeSiyaset1 = [
     answer: "Tazminat Davası",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 176,
-    question: "Hukuk sisteminde mirasçının ölümüyle mirasın geçişi nedir?",
-    options: ["Miras Hukuku", "Aile Hukuku", "Borçlar Hukuku", "Ticaret Hukuku"],
-    answer: "Miras Hukuku",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 177,
@@ -1440,14 +1280,6 @@ const hukukVeSiyaset1 = [
     points: 30
   },
   {
-    id: 181,
-    question: "Mahkemelerin yasaların anayasaya uygunluğunu denetlemesi görevi nedir?",
-    options: ["Anayasa Yargısı", "İdare Yargısı", "Ceza Yargısı", "Özel Yargı"],
-    answer: "Anayasa Yargısı",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 182,
     question: "Hukuk sisteminde bir sözleşmenin kanuna aykırı olduğu için baştan geçersiz sayılması nedir?",
     options: ["Mutlak Butlan", "Fesih", "Temyiz", "Vesayet"],
@@ -1464,28 +1296,12 @@ const hukukVeSiyaset1 = [
     points: 30
   },
   {
-    id: 184,
-    question: "Seçimlerin belirli aralıklarla, serbest ve gizli oy esasına göre yapılması neyi ifade eder?",
-    options: ["Seçimlerin Meşruiyeti", "Oligarşi", "Atama Usulü", "Otoriterlik"],
-    answer: "Seçimlerin Meşruiyeti",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 185,
     question: "John Locke'un 'Hükümet Üzerine İki İnceleme' eserinde belirttiği üç temel hak nedir?",
     options: ["Yaşam, Özgürlük ve Mülkiyet", "Eşitlik, Kardeşlik ve Özgürlük", "İfade, İnanç ve Çalışma", "Adalet, Huzur ve Refah"],
     answer: "Yaşam, Özgürlük ve Mülkiyet",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 186,
-    question: "Hukuk sisteminde bir davanın taraflarının mahkemeye sunduğu yazılı talepler nedir?",
-    options: ["Dilekçe", "İlam", "Temyiz", "İbra"],
-    answer: "Dilekçe",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 187,
@@ -1512,30 +1328,6 @@ const hukukVeSiyaset1 = [
     points: 20
   },
   {
-    id: 190,
-    question: "Siyaset biliminde, iktidarın denetlenmesi ve keyfi kararların önlenmesi için farklı kurumların birbirini kontrol etmesi ilkesine ne ad verilir?",
-    options: ["Çek-Denge", "Otokrasi", "Merkeziyetçilik", "Mutlakiyet"],
-    answer: "Çek-Denge",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 191,
-    question: "Hukukta bir sözleşmenin tarafların karşılıklı iradeleriyle bozulmasına ne ad verilir?",
-    options: ["Fesih", "Temyiz", "İlam", "Vesayet"],
-    answer: "Fesih",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 192,
-    question: "Uluslararası hukukta, bir devletin kendi topraklarında yaşayan vatandaşları üzerinde sahip olduğu yargılama yetkisine ne ad verilir?",
-    options: ["Ülkesellik İlkesi", "Mütekabiliyet", "Diplomatik Dokunulmazlık", "İltica"],
-    answer: "Ülkesellik İlkesi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 193,
     question: "Adalet kavramını 'eşitlere eşit davranmak' olarak tanımlayan ve dağıtıcı adalet kavramını geliştiren filozof kimdir?",
     options: ["Aristoteles", "Platon", "Sokrates", "Kant"],
@@ -1544,36 +1336,12 @@ const hukukVeSiyaset1 = [
     points: 30
   },
   {
-    id: 194,
-    question: "Bir kişinin hukuki olarak reşit olma, yani haklarını kullanma ehliyetine ne ad verilir?",
-    options: ["Fiil Ehliyeti", "Vesayet", "Miras", "Temyiz"],
-    answer: "Fiil Ehliyeti",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 195,
     question: "Siyasette, yasamanın hükümeti denetlemek için sorduğu yazılı soru önergesi nedir?",
     options: ["Yazılı Soru Önergesi", "Gensoru", "Veto", "Danışma"],
     answer: "Yazılı Soru Önergesi",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 196,
-    question: "Hukukta bir suçun işlenmesini önlemek için yasaların belirlediği caydırıcı yaptırıma ne ad verilir?",
-    options: ["Müeyyide", "İptal", "Tebligat", "İbra"],
-    answer: "Müeyyide",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 197,
-    question: "Michel Foucault'nun 'Hapishanenin Doğuşu' adlı eserinde tartıştığı, modern devlet kurumlarının bireyi gözetim altında tutma biçimi nedir?",
-    options: ["Panoptikon", "Özgür Toplum", "Sivil Toplum", "Sosyal Devlet"],
-    answer: "Panoptikon",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 198,
@@ -1592,44 +1360,12 @@ const hukukVeSiyaset1 = [
     points: 10
   },
   {
-    id: 200,
-    question: "Uluslararası hukukta, devletlerin diplomatik temsilcilerinin ev sahibi ülke yasalarına karşı dokunulmazlığına ne ad verilir?",
-    options: ["Diplomatik Dokunulmazlık", "İltica", "Mültecilik", "Vatandaşlık"],
-    answer: "Diplomatik Dokunulmazlık",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 201,
     question: "Machiavelli'nin 'Prens' eserinde devletin bekası için yöneticinin ahlaki kuralların ötesine geçebileceğini savunduğu anlayışa ne ad verilir?",
     options: ["Makyavelizm", "Ütopizm", "Hümanizm", "Liberalizm"],
     answer: "Makyavelizm",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 202,
-    question: "Hukuk sisteminde mahkeme kararının bir üst mahkemece incelenmesi nedir?",
-    options: ["Temyiz", "Mübaşirlik", "İlam", "Vesayet"],
-    answer: "Temyiz",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 203,
-    question: "Siyasette, yasama organının yürütmeyi denetlemek için sorduğu yazılı sorular nedir?",
-    options: ["Yazılı Soru Önergesi", "Gensoru", "Veto", "Danışma"],
-    answer: "Yazılı Soru Önergesi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 204,
-    question: "Siyasette, devletin vergi, harcama ve bütçe politikalarıyla ekonomiye yön verme çabasına ne ad verilir?",
-    options: ["Maliye Politikası", "Para Politikası", "Ticaret Politikası", "Eğitim Politikası"],
-    answer: "Maliye Politikası",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 205,
@@ -1640,36 +1376,12 @@ const hukukVeSiyaset1 = [
     points: 30
   },
   {
-    id: 206,
-    question: "Tarafların sözleşme şartlarını serbestçe belirleyebilmesi ilkesine ne ad verilir?",
-    options: ["İrade Serbestisi", "Zorlama", "Hile", "Hata"],
-    answer: "İrade Serbestisi",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 207,
-    question: "Siyaset biliminde devletin temel hak ve özgürlükleri yasalara bağlı kalarak koruduğu sistem nedir?",
-    options: ["Hukuk Devleti", "Polis Devleti", "Teokratik Devlet", "Monarşi"],
-    answer: "Hukuk Devleti",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 208,
     question: "Siyasette, iktidarın denetlenmesi için kurumların birbirini kontrol etmesi ilkesi nedir?",
     options: ["Çek-Denge", "Otokrasi", "Merkeziyetçilik", "Mutlakiyet"],
     answer: "Çek-Denge",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 209,
-    question: "Tocqueville'in ABD'de gözlemlediği, çoğunluğun fikirlerinin azınlık haklarını baskılaması tehlikesi nedir?",
-    options: ["Çoğunluğun Tiranlığı", "Demokratik Katılım", "Sivil Toplum", "Güçler Ayrılığı"],
-    answer: "Çoğunluğun Tiranlığı",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 210,
@@ -1704,22 +1416,6 @@ const hukukVeSiyaset1 = [
     points: 10
   },
   {
-    id: 214,
-    question: "Siyasette, yasama gücünün çift meclis tarafından kullanılması sistemi nedir?",
-    options: ["Çift Meclisli Sistem", "Tek Meclisli Sistem", "Karma Sistem", "Kura Sistemi"],
-    answer: "Çift Meclisli Sistem",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 215,
-    question: "Weber'in karizmatik otorite dediği yönetim biçiminin en önemli özelliği nedir?",
-    options: ["Liderin kişisel karizması", "Gelenekler", "Yazılı yasalar", "Zor kullanma"],
-    answer: "Liderin kişisel karizması",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 216,
     question: "Seçim sistemlerinde çok sayıda partinin temsiline imkan tanıyan usul nedir?",
     options: ["Nispi Temsil Sistemi", "Dar Bölge Sistemi", "Karma Sistem", "Kura Sistemi"],
@@ -1728,108 +1424,12 @@ const hukukVeSiyaset1 = [
     points: 20
   },
   {
-    id: 217,
-    question: "Karl Popper'ın 'Açık Toplum ve Düşmanları' eserinde ifade ettiği, yönetenlerin barışçıl yollarla değişebildiği toplum nedir?",
-    options: ["Açık Toplum", "Kapalı Toplum", "Totaliter Toplum", "Geleneksel Toplum"],
-    answer: "Açık Toplum",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 218,
-    question: "Hukukta bir suçun işlenmesini önlemek için yasaların belirlediği ceza nedir?",
-    options: ["Müeyyide", "İptal", "Tebligat", "İbra"],
-    answer: "Müeyyide",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 219,
-    question: "Siyaset biliminde devletin ideolojik aygıtları ile toplumu kendine uyumlu hale getirmesi sürecini açıklayan düşünür kimdir?",
-    options: ["Louis Althusser", "Antonio Gramsci", "Karl Marx", "Max Weber"],
-    answer: "Louis Althusser",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 220,
     question: "Siyasette, yasama organının yürütmeyi denetlemek için sunduğu yazılı soru önergesi nedir?",
     options: ["Yazılı Soru Önergesi", "Gensoru", "Veto", "Danışma"],
     answer: "Yazılı Soru Önergesi",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 221,
-    question: "Bir devletin yasama, yürütme ve yargı yetkilerinin farklı organlar tarafından kullanılması ilkesine ne ad verilir?",
-    options: ["Kuvvetler Ayrılığı", "Mutlak Monarşi", "Oligarşi", "Teokrasi"],
-    answer: "Kuvvetler Ayrılığı",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 222,
-    question: "Uluslararası hukukta, devletlerin diplomatik temsilcilerinin ev sahibi ülke yasalarına karşı sahip olduğu ayrıcalığa ne ad verilir?",
-    options: ["Diplomatik Dokunulmazlık", "İltica", "Vatandaşlık", "Mütekabiliyet"],
-    answer: "Diplomatik Dokunulmazlık",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 223,
-    question: "Hukukta bir suçun işlenmesini önlemek için yasaların belirlediği caydırıcı cezaya ne ad verilir?",
-    options: ["Müeyyide", "İptal", "Tebligat", "İbra"],
-    answer: "Müeyyide",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 224,
-    question: "Seçim sistemlerinde, partilerin aldıkları oy oranına göre milletvekili çıkardığı sisteme ne ad verilir?",
-    options: ["Nispi Temsil Sistemi", "Dar Bölge Sistemi", "Karma Sistem", "Kura Sistemi"],
-    answer: "Nispi Temsil Sistemi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 225,
-    question: "Machiavelli'nin 'Prens' eserinde devletin bekası için yöneticinin ahlaki kuralların ötesine geçebileceğini savunduğu anlayış nedir?",
-    options: ["Makyavelizm", "Ütopizm", "Hümanizm", "Liberalizm"],
-    answer: "Makyavelizm",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 226,
-    question: "Mahkemelerin yasaların anayasaya uygunluğunu denetlemesi görevine ne ad verilir?",
-    options: ["Anayasa Yargısı", "İdare Yargısı", "Ceza Yargısı", "Özel Yargı"],
-    answer: "Anayasa Yargısı",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 227,
-    question: "Siyasette, iktidarın denetlenmesi ve keyfi kararların önlenmesi için kurumların birbirini kontrol etmesi ilkesine ne ad verilir?",
-    options: ["Çek-Denge", "Otokrasi", "Merkeziyetçilik", "Mutlakiyet"],
-    answer: "Çek-Denge",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 228,
-    question: "Siyasette, yasamanın hükümeti denetlemek için sorduğu sert soru önergesi nedir?",
-    options: ["Gensoru", "Yazılı Soru", "Veto", "Danışma"],
-    answer: "Gensoru",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 229,
-    question: "Alexis de Tocqueville'in ABD'de gözlemlediği, çoğunluğun fikirlerinin azınlık haklarını baskılaması tehlikesi nedir?",
-    options: ["Çoğunluğun Tiranlığı", "Demokratik Katılım", "Sivil Toplum", "Güçler Ayrılığı"],
-    answer: "Çoğunluğun Tiranlığı",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 230,
@@ -1841,27 +1441,11 @@ const hukukVeSiyaset1 = [
   },
   {
     id: 231,
-    question: "Hukuk sisteminde mirasçının ölümüyle mirasın geçişini düzenleyen hukuk dalı nedir?",
+    question: "Mirasbırakanın ölümüyle mirasın geçişini düzenleyen hukuk dalı nedir?",
     options: ["Miras Hukuku", "Aile Hukuku", "Borçlar Hukuku", "Ticaret Hukuku"],
     answer: "Miras Hukuku",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 232,
-    question: "Karl Popper'ın 'Açık Toplum ve Düşmanları' eserinde ifade ettiği, yönetenlerin barışçıl yollarla değişebildiği toplum modeli nedir?",
-    options: ["Açık Toplum", "Kapalı Toplum", "Totaliter Toplum", "Geleneksel Toplum"],
-    answer: "Açık Toplum",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 233,
-    question: "Siyaset biliminde devletin toplumun her alanını ideolojik baskıyla kontrol ettiği yönetim biçimi nedir?",
-    options: ["Totalitarizm", "Demokrasi", "Otoriterizm", "Oligarşi"],
-    answer: "Totalitarizm",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 234,
@@ -1894,14 +1478,6 @@ const hukukVeSiyaset1 = [
     answer: "Fiil Ehliyeti",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 238,
-    question: "Siyasette, yasamanın yürütmeyi denetlemek için kullandığı yazılı başvuru önergesi nedir?",
-    options: ["Yazılı Soru Önergesi", "Gensoru", "Veto", "Danışma"],
-    answer: "Yazılı Soru Önergesi",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 239,
@@ -1956,22 +1532,6 @@ const hukukVeSiyaset1 = [
     question: "Anayasaların, devlet yapısını ve vatandaşın temel haklarını düzenlemesi nedir?",
     options: ["Anayasal Düzen", "Kanunilik", "Yönetmelik", "Genelge"],
     answer: "Anayasal Düzen",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 246,
-    question: "Siyasette, yasama organının hükümeti denetlemek için sorduğu yazılı sorular nedir?",
-    options: ["Yazılı Soru Önergesi", "Gensoru", "Veto", "Danışma"],
-    answer: "Yazılı Soru Önergesi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 247,
-    question: "Hukukta davanın taraflarının mahkemeye sunduğu yazılı talepler nedir?",
-    options: ["Dilekçe", "İlam", "Temyiz", "İbra"],
-    answer: "Dilekçe",
     difficulty: "easy",
     points: 10
   },
@@ -2526,7 +2086,7 @@ const hukukVeSiyaset1 = [
   { id: 425, question: "Ceza hukukunda, devlet sırrı niteliğindeki bilgilerin yetkisiz kişilere verilmesini düzenleyen suç tipine ne ad verilir?", options: ["Casusluk", "Devlet Sırrını Açıklama", "Hıyanet", "Gizliliği İhlal"], answer: "Devlet Sırrını Açıklama", difficulty: "hard", points: 30 },
   { id: 426, question: "Anayasa hukukunda, hakların birden fazla devlette güvence altına alındığı çok katmanlı koruma sistemine ne ad verilir?", options: ["Çok Katmanlı Anayasacılık", "Avrupa İnsan Hakları Sistemi", "Ulusüstü Koruma", "Evrensel Yargı Koruması"], answer: "Çok Katmanlı Anayasacılık", difficulty: "hard", points: 30 },
   { id: 427, question: "Borçlar hukukunda, sözleşmenin hiç kurulmamış sayılması sonucunu doğuran sakatlığa ne ad verilir?", options: ["Yokluk", "Butlan", "İptal Edilebilirlik", "Askıya Alınabilirlik"], answer: "Yokluk", difficulty: "hard", points: 30 },
-  { id: 428, question: "Uluslararası hukukta, Roma Statüsü ile kurulan ve savaş suçları ile insanlığa karşı suçları yargılayan mahkeme hangisidir?", options: ["Uluslararası Ceza Mahkemesi", "Uluslararası Adalet Divanı", "Uluslararası Ceza Mahkemesi", "Avrupa İnsan Hakları Mahkemesi"], answer: "Uluslararası Ceza Mahkemesi", difficulty: "hard", points: 30 },
+  { id: 428, question: "Uluslararası hukukta, Roma Statüsü ile kurulan ve savaş suçları ile insanlığa karşı suçları yargılayan mahkeme hangisidir?", options: ["Uluslararası Ceza Mahkemesi","Uluslararası Adalet Divanı","Daimi Tahkim Mahkemesi","Avrupa İnsan Hakları Mahkemesi"], answer: "Uluslararası Ceza Mahkemesi", difficulty: "hard", points: 30 },
   { id: 429, question: "Türk hukukunda, anayasaya aykırılığı somut bir davada ileri sürülen kanun hükümlerinin incelenmesi için başvurulan yola ne ad verilir?", options: ["Somut Norm Denetimi", "Soyut Norm Denetimi", "Bireysel Başvuru", "İtiraz Yolu"], answer: "Somut Norm Denetimi", difficulty: "hard", points: 30 },
   { id: 430, question: "İdare hukukunda, kamu görevlilerinin hukuka aykırı eylemlerinden doğan zararlar için devletin sorumlu tutulduğu ilkeye ne ad verilir?", options: ["Hizmet Kusuru İlkesi", "Kişisel Kusur İlkesi", "Kusursuz Sorumluluk", "Kusur Paylaşımı"], answer: "Hizmet Kusuru İlkesi", difficulty: "hard", points: 30 },
   { id: 431, question: "Ceza hukukunda, aynı eylem nedeniyle bir kişinin iki kez yargılanamaması ve cezalandırılamaması ilkesini ifade eden Latince deyim nedir?", options: ["Ne Bis In Idem", "Nullum Crimen Sine Lege", "In Dubio Pro Reo", "Nulla Poena Sine Lege"], answer: "Ne Bis In Idem", difficulty: "hard", points: 30 },

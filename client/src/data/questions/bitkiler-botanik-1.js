@@ -608,14 +608,6 @@ const bitkilerVeBotanik1 = [
     points: 10
   },
   {
-    id: 77,
-    question: "Bitkilerde ışığa doğru yönelmeye ne ad verilir?",
-    options: ["Fototropizm", "Geotropizm", "Hidrotropizm", "Kemotropizm"],
-    answer: "Fototropizm",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 78,
     question: "Bitkilerin kökleri neyi arar?",
     options: ["Su ve mineral", "Güneş", "Kuşları", "Hava"],
@@ -1088,14 +1080,6 @@ const bitkilerVeBotanik1 = [
     points: 10
   },
   {
-    id: 137,
-    question: "Bitkilerde büyüme hormonları hangisidir?",
-    options: ["Oksin", "Adrenalin", "Testosteron", "İnsülin"],
-    answer: "Oksin",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 138,
     question: "Bitkilerde doku kültürünü sağlayan doku hangisidir?",
     options: ["Meristem", "Epidermis", "Ksilem", "Floem"],
@@ -1296,14 +1280,6 @@ const bitkilerVeBotanik1 = [
     points: 20
   },
   {
-    id: 163,
-    question: "Bitkilerde, hücre bölünmesini sağlayan doku grubu nedir?",
-    options: ["Meristem", "Epidermis", "Ksilem", "Floem"],
-    answer: "Meristem",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 164,
     question: "Bitkilerde suyun topraktan emilmesini sağlayan ince uzantılar nedir?",
     options: ["Kök emici tüyleri", "Kök ucu", "Kök şapkası", "Kök gövdesi"],
@@ -1344,22 +1320,6 @@ const bitkilerVeBotanik1 = [
     points: 30
   },
   {
-    id: 169,
-    question: "Bitkilerde çiçeklenmeyi teşvik eden hormon nedir?",
-    options: ["Florigen", "Oksin", "Giberellin", "Absisik asit"],
-    answer: "Florigen",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 170,
-    question: "Bitkilerin mineralleri alması için neye ihtiyacı vardır?",
-    options: ["Kök", "Yaprak", "Çiçek", "Gövde"],
-    answer: "Kök",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 171,
     question: "Bitkilerde tohumun çimlenmesini sağlayan hormon nedir?",
     options: ["Giberellin", "Oksin", "Etilen", "Absisik asit"],
@@ -1390,14 +1350,6 @@ const bitkilerVeBotanik1 = [
     answer: "İkisi de",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 175,
-    question: "Bitkilerde kök ucunu koruyan nedir?",
-    options: ["Kök şapkası", "Kök emici tüyleri", "Kök ucu", "Kök gövdesi"],
-    answer: "Kök şapkası",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 176,
@@ -1464,14 +1416,6 @@ const bitkilerVeBotanik1 = [
     points: 30
   },
   {
-    id: 184,
-    question: "Mutfağın vazgeçilmez baharatlarından olan ve yaprakları kullanılan bitki hangisidir?",
-    options: ["Defne", "Kaktüs", "Çam", "Yosun"],
-    answer: "Defne",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 185,
     question: "Bitkilerde yaprağın dala bağlandığı geniş bölgeye ne denir?",
     options: ["Boğum", "Internodyum", "Kambiyum", "Epidermis"],
@@ -1502,14 +1446,6 @@ const bitkilerVeBotanik1 = [
     answer: "Meristem",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 189,
-    question: "Meyvenin etli kısmını oluşturan temel doku nedir?",
-    options: ["Parankima", "Sklerenkima", "Epidermis", "Ksilem"],
-    answer: "Parankima",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 190,
@@ -1568,14 +1504,6 @@ const bitkilerVeBotanik1 = [
     points: 10
   },
   {
-    id: 197,
-    question: "Tohumun çimlenmesini engelleyen hormon nedir?",
-    options: ["Absisik asit", "Giberellin", "Oksin", "Etilen"],
-    answer: "Absisik asit",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 198,
     question: "Polenlerin dişi organa yapışan kısmı hangisidir?",
     options: ["Tepecik", "Stilus", "Ovaryum", "Anter"],
@@ -1592,28 +1520,12 @@ const bitkilerVeBotanik1 = [
     points: 10
   },
   {
-    id: 200,
-    question: "Gövdeyi destekleyen doku hangisidir?",
-    options: ["Sklerenkima", "Parankima", "Epidermis", "Floem"],
-    answer: "Sklerenkima",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 201,
     question: "Meyve olgunlaşmasını sağlayan hormon nedir?",
     options: ["Giberellin", "Oksin", "Etilen", "Absisik asit"],
     answer: "Giberellin",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 202,
-    question: "Yaprak dökümünü etkileyen hormon hangisidir?",
-    options: ["Etilen", "Oksin", "Giberellin", "Sitokinin"],
-    answer: "Etilen",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 203,
@@ -1640,14 +1552,6 @@ const bitkilerVeBotanik1 = [
     points: 20
   },
   {
-    id: 206,
-    question: "Hücre bölünmesini sağlayan doku nedir?",
-    options: ["Meristem", "Epidermis", "Ksilem", "Floem"],
-    answer: "Meristem",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 207,
     question: "Tohumla çoğalan bir bitki hangisidir?",
     options: ["Elma", "Eğrelti otu", "Yosun", "Mantarlar"],
@@ -1662,14 +1566,6 @@ const bitkilerVeBotanik1 = [
     answer: "Kök emici tüyleri",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 209,
-    question: "Yapısal destek sağlayan madde nedir?",
-    options: ["Lignin", "Selüloz", "Kitin", "Nişasta"],
-    answer: "Lignin",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 210,
@@ -1692,22 +1588,6 @@ const bitkilerVeBotanik1 = [
     question: "Fotosentezin gerçekleştiği organel nedir?",
     options: ["Kloroplast", "Mitokondri", "Golgi", "Ribozom"],
     answer: "Kloroplast",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 213,
-    question: "Kökler suyu nereden alır?",
-    options: ["Toprak", "Güneş", "Rüzgar", "Hava"],
-    answer: "Toprak",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 214,
-    question: "Çiçeklenmeyi teşvik eden hormon nedir?",
-    options: ["Florigen", "Oksin", "Giberellin", "Absisik asit"],
-    answer: "Florigen",
     difficulty: "hard",
     points: 30
   },
@@ -1736,14 +1616,6 @@ const bitkilerVeBotanik1 = [
     points: 30
   },
   {
-    id: 218,
-    question: "Tohumu çimlendiren hormon nedir?",
-    options: ["Giberellin", "Oksin", "Etilen", "Absisik asit"],
-    answer: "Giberellin",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 219,
     question: "Bitkilerde iletimin ana maddesi nedir?",
     options: ["Su", "Protein", "Yağ", "Nişasta"],
@@ -1768,14 +1640,6 @@ const bitkilerVeBotanik1 = [
     points: 10
   },
   {
-    id: 222,
-    question: "Kök ucunu koruyan yapı nedir?",
-    options: ["Kök şapkası", "Kök emici tüyleri", "Kök ucu", "Kök gövdesi"],
-    answer: "Kök şapkası",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 223,
     question: "Güneşin hareketini gün boyu takip eden meşhur çiçek hangisidir?",
     options: ["Ayçiçeği", "Papatya", "Lale", "Gül"],
@@ -1792,14 +1656,6 @@ const bitkilerVeBotanik1 = [
     points: 20
   },
   {
-    id: 225,
-    question: "Bitkilerde hücre bölünmesini sağlayan doku türü hangisidir?",
-    options: ["Meristem", "Epidermis", "Ksilem", "Floem"],
-    answer: "Meristem",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 226,
     question: "Tohumla çoğalan ve meyve veren bitki hangisidir?",
     options: ["Elma", "Yosun", "Eğrelti otu", "Mantar"],
@@ -1814,22 +1670,6 @@ const bitkilerVeBotanik1 = [
     answer: "Kök emici tüyleri",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 228,
-    question: "Bitkilerde yapısal destek sağlayan sert madde nedir?",
-    options: ["Lignin", "Selüloz", "Nişasta", "Kitin"],
-    answer: "Lignin",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 229,
-    question: "Sonbaharda yapraklarını döken geniş yapraklı ağaç hangisidir?",
-    options: ["Çınar", "Çam", "Sedir", "Ardıç"],
-    answer: "Çınar",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 230,
@@ -1912,22 +1752,6 @@ const bitkilerVeBotanik1 = [
     points: 20
   },
   {
-    id: 240,
-    question: "Bitkilerde hücre bölünmesini hızlandıran hormon nedir?",
-    options: ["Sitokinin", "Oksin", "Etilen", "Giberellin"],
-    answer: "Sitokinin",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 241,
-    question: "Hangi bitki kaktüs ailesine aittir?",
-    options: ["Opuntia", "Papatya", "Lale", "Gül"],
-    answer: "Opuntia",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 242,
     question: "Bitkilerin mineral ihtiyacını karşılayan organ hangisidir?",
     options: ["Kök", "Yaprak", "Çiçek", "Gövde"],
@@ -1976,14 +1800,6 @@ const bitkilerVeBotanik1 = [
     points: 30
   },
   {
-    id: 248,
-    question: "Ayçiçeği enerjisini nereden alır?",
-    options: ["Güneş", "Mantar", "Yosun", "Eğrelti otu"],
-    answer: "Güneş",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 249,
     question: "Kök ucunu koruyan kısımdır?",
     options: ["Kök şapkası", "Kök tüyü", "Kök ucu", "Gövde"],
@@ -2006,14 +1822,6 @@ const bitkilerVeBotanik1 = [
     answer: "Tohumla",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 252,
-    question: "Su emen kılcal yapılardır?",
-    options: ["Kök emici tüyleri", "Yaprak tüyü", "Gövde tüyü", "Çiçek tüyü"],
-    answer: "Kök emici tüyleri",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 253,
@@ -2040,36 +1848,12 @@ const bitkilerVeBotanik1 = [
     points: 20
   },
   {
-    id: 256,
-    question: "Fotosentez organelidir?",
-    options: ["Kloroplast", "Mitokondri", "Golgi", "Ribozom"],
-    answer: "Kloroplast",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 257,
-    question: "Kökler suyu alır?",
-    options: ["Topraktan", "Güneşten", "Rüzgardan", "Havadan"],
-    answer: "Topraktan",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 258,
     question: "Fotosentez amacı nedir?",
     options: ["Besin üretimi", "Güneşlenme", "Büyüme", "Su alımı"],
     answer: "Besin üretimi",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 259,
-    question: "Çiçeklenmeyi teşvik eden hormondur?",
-    options: ["Florigen", "Oksin", "Giberellin", "Absisik asit"],
-    answer: "Florigen",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 260,
@@ -2126,14 +1910,6 @@ const bitkilerVeBotanik1 = [
     answer: "Su",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 267,
-    question: "İletim ana maddesi nedir?",
-    options: ["Su", "Protein", "Yağ", "Nişasta"],
-    answer: "Su",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 268,
@@ -2402,7 +2178,6 @@ const bitkilerVeBotanik1 = [
   { id: 301, question: "Yaprakların yüzeyindeki gaz alışverişini sağlayan küçük gözenekler nedir?", options: ["Kloroplast", "Stoma", "Lentisel", "Kallus"], answer: "Stoma", difficulty: "easy", points: 10 },
   { id: 302, question: "Bitkinin güneş ışığına doğru büyümesine ne denir?", options: ["Geotropizm", "Hidrotropizm", "Fototropizm", "Tigmotropizm"], answer: "Fototropizm", difficulty: "easy", points: 10 },
   { id: 303, question: "Kaktüsün su depoladığı organ nedir?", options: ["Kök", "Yaprak", "Gövde", "Çiçek"], answer: "Gövde", difficulty: "easy", points: 10 },
-  { id: 304, question: "En hızlı büyüyen bitki türü hangisidir?", options: ["Çam", "Bambu", "Mısır", "Kavak"], answer: "Bambu", difficulty: "easy", points: 10 },
   { id: 305, question: "Çiçeklerin tozlaşmasına en çok yardımcı olan böcek nedir?", options: ["Kelebek", "Arı", "Uğur böceği", "Eşek arısı"], answer: "Arı", difficulty: "easy", points: 10 },
   { id: 306, question: "Domates botanik açıdan sebze mi meyvedir?", options: ["Sebze", "Meyve", "Baklagil", "Yumru"], answer: "Meyve", difficulty: "easy", points: 10 },
   { id: 307, question: "Çay hangi bitkinin yapraklarından yapılır?", options: ["Camellia japonica", "Camellia sinensis", "Hibiscus sabdariffa", "Camomilla recutita"], answer: "Camellia sinensis", difficulty: "easy", points: 10 },
@@ -2439,7 +2214,6 @@ const bitkilerVeBotanik1 = [
   { id: 338, question: "Kayısı Türkiye'nin hangi şehriyle özdeşleşmiştir?", options: ["Bursa", "Gaziantep", "İzmir", "Malatya"], answer: "Malatya", difficulty: "easy", points: 10 },
   { id: 339, question: "Fındık Türkiye'nin hangi bölgesinde en fazla üretilir?", options: ["Ege", "Akdeniz", "Karadeniz", "İç Anadolu"], answer: "Karadeniz", difficulty: "easy", points: 10 },
   { id: 340, question: "Yüksek dağlarda yaşamaya uyum sağlamış bitkilere ne denir?", options: ["Hidrofitler", "Halofitler", "Alpin bitkiler", "Kserofitler"], answer: "Alpin bitkiler", difficulty: "easy", points: 10 },
-  { id: 341, question: "Bitkilerde fotosentez hangi organelde gerçekleşir?", options: ["Mitokondri", "Ribozom", "Kloroplast", "Golgi aygıtı"], answer: "Kloroplast", difficulty: "easy", points: 10 },
   { id: 342, question: "Çiçeğin renkli yapraklarına botanik'te ne denir?", options: ["Sepal", "Stamen", "Petal", "Pistil"], answer: "Petal", difficulty: "easy", points: 10 },
   { id: 343, question: "Defne bitkisi yemeklerde ne için kullanılır?", options: ["Renk vermek", "Tatlı yapmak", "Aroma vermek", "Kabartmak"], answer: "Aroma vermek", difficulty: "easy", points: 10 },
   { id: 344, question: "Kına bitkisi hangi amaçla kullanılır?", options: ["Doğal boyama", "Tıbbi tedavi", "Gıda üretimi", "Parfüm yapımı"], answer: "Doğal boyama", difficulty: "easy", points: 10 },

@@ -619,7 +619,7 @@ const ekonomiVeFinans1 = [
     id: 78,
     question: "Kripto para borsalarında, fiyat dalgalanmalarından korunmak amacıyla değeri genellikle 1 Amerikan Doları'na sabitlenmiş dijital varlıklara ne ad verilir?",
     options: ["Stabil Koin", "Altcoin", "Token", "Meme Koin"],
-    answer: "Stabil Koin (Stablecoin",
+    answer: "Stabil Koin",
     difficulty: "easy",
     points: 10
   },
@@ -2008,14 +2008,6 @@ const ekonomiVeFinans1 = [
     points: 10
   },
   {
-    id: 252,
-    question: "Borsada bir şirketin piyasa değerinin, şirketin muhasebe kayıtlarındaki net defter değerine bölünmesiyle elde edilen ünlü çarpan hangisidir?",
-    options: ["PD/DD Oranı", "F/K Oranı", "Cari Oran", "Kaldıraç Oranı"],
-    answer: "PD/DD Oranı",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 253,
     question: "Ekonomide, bir hükümetin bütçe açığını kapatmak için aşırı borçlanması sonucu faizlerin yükselmesi ve özel sektör yatırımlarının piyasadan silinmesi etkisine ne ad verilir?",
     options: ["Dışlama Etkisi", "Çarpan Etkisi", "Hızlandıran Etkisi", "Kelebek Etkisi"],
@@ -2030,22 +2022,6 @@ const ekonomiVeFinans1 = [
     answer: "Spekülatif Balon",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 255,
-    question: "Borsada bir şirketin net kârının, şirketin toplam özsermayesine bölünmesiyle elde edilen ve sermaye verimliliğini ölçen ünlü rasyo hangisidir?",
-    options: ["Özsermaye Kârlılığı", "Aktif Kârlılık", "Fiyat/Kazanç Oranı", "Defter Değeri"],
-    answer: "Özsermaye Kârlılığı",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 256,
-    question: "Merkez bankalarının para arzını artırmak amacıyla piyasadan doğrudan uzun vadeli devlet tahvili satın alarak piyasaya likidite enjekte etmesi stratejisine ne ad verilir?",
-    options: ["Parasal Genişleme", "Parasal Sıkılaşma", "Sterilizasyon", "Reeskont Politikası"],
-    answer: "Parasal Genişleme",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 257,
@@ -2064,52 +2040,12 @@ const ekonomiVeFinans1 = [
     points: 20
   },
   {
-    id: 259,
-    question: "Finansal piyasalarda, bir varlığın anlık spot fiyatı ile vadeli işlem fiyatı arasındaki matematiksel farkı ifade eden terim hangisidir?",
-    options: ["Basis", "Spread", "Parite", "Margin"],
-    answer: "Basis",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 260,
     question: "Merkez bankalarının piyasadan döviz satın alırken piyasadaki yerli para arzının değişmesini engellemek için ters yönde açık piyasa işlemi yapması eylemine ne ad verilir?",
     options: ["Sterilizasyon", "Reeskont", "Sözlü Yönlendirme", "Kaldıraçlı Finansman"],
     answer: "Sterilizasyon",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 261,
-    question: "Uluslararası ticarette, bir ülkenin ihraç ettiği toplam mal ve hizmet değerinin, ithal ettiği toplam değerden fazla olması durumunda oluşan pozitif tabloya ne ad verilir?",
-    options: ["Dış Ticaret Fazlası", "Dış Ticaret Açığı", "Cari Açık", "Bütçe Açığı"],
-    answer: "Dış Ticaret Fazlası",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 262,
-    question: "Kripto para borsalarında, kaldıraçlı işlem yapan bir yatırımcının zararının teminat limitini aşması sonucu pozisyonunun borsa tarafından otomatik kapatılması durumuna ne ad verilir?",
-    options: ["Likidasyon", "Staking", "Airdrop", "Arbitraj"],
-    answer: "Likidasyon",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 263,
-    question: "Ekonomide, kısa vadeli faiz oranlarının uzun vadeli faiz oranlarından daha yüksek olması durumunda oluşan ve genellikle yakın zamanda büyük bir ekonomik resesyon çıkacağını haber veren tahvil piyasası durumuna ne ad verilir?",
-    options: ["Ters Getiri Eğrisi", "Normal Getiri Eğrisi", "Likidite Tuzağı", "Mali Uçurum"],
-    answer: "Ters Getiri Eğrisi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 264,
-    question: "Borsada bir şirketin hisse senedi fiyatının, şirketin hisse başına düşen net kârına bölünmesiyle hesaplanan ve yatırımın amorti süresini gösteren rasyo hangisidir?",
-    options: ["F/K Oranı", "PD/DD Oranı", "Cari Oran", "Kaldıraç Çarpanı"],
-    answer: "F/K Oranı",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 265,
@@ -2160,14 +2096,6 @@ const ekonomiVeFinans1 = [
     points: 20
   },
   {
-    id: 271,
-    question: "Ekonomide, gelir dağılımındaki adaletsizliği Lorenz Eğrisi üzerinden matematiksel olarak hesaplayan ve 0 ile 1 arasında değer alan istatistiksel gösterge hangisidir?",
-    options: ["Gini Katsayısı", "Paasche Endeksi", "Laspeyres Katsayısı", "Deflatör Çarpanı"],
-    answer: "Gini Katsayısı",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 272,
     question: "Yatırımcıların borsa işlemlerinde haksız kazanç sağlayan manipülatörlere karşı korunması ve piyasanın denetlenmesi amacıyla Türkiye'de kurulan resmi üst kurul hangisidir?",
     options: ["Sermaye Piyasası Kurulu", "Merkez Bankası", "Borsa İstanbul Yönetimi", "BDDK"],
@@ -2200,76 +2128,12 @@ const ekonomiVeFinans1 = [
     points: 10
   },
   {
-    id: 276,
-    question: "Bir finansal varlığın pazar değerini kaybetmeden, çok hızlı ve kolay bir şekilde nakit paraya dönüştürülebilme yeteneğine ne ad verilir?",
-    options: ["Likidite", "Oynaklık", "Kaldıraç", "Arbitraj"],
-    answer: "Likidite",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 277,
     question: "Kripto para piyasalarında, bir akıllı sözleşmenin siber güvenlik açığı barındırıp barındırmadığını ölçmek amacıyla bağımsız yazılım şirketleri tarafından yapılan resmi kod denetimine ne ad verilir?",
     options: ["Smart Contract Audit", "Minting", "Forking", "Staking"],
     answer: "Smart Contract Audit",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 278,
-    question: "Bir devletin veya şirketin borç para bulmak amacıyla çıkardığı ve yatırımcısına belirli vadelerde faiz getirisi sağlayan borçlanma senetlerine ne ad verilir?",
-    options: ["Tahvil", "Hisse Senedi", "Varant", "Çek"],
-    answer: "Tahvil",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 279,
-    question: "Döviz bürolarında veya bankalarda, bir yabancı para biriminin alış fiyatı ile satış fiyatı arasında oluşan kur farkına finans literatüründe ne ad verilir?",
-    options: ["Spread", "Parite", "Kaldıraç", "Swap"],
-    answer: "Spread",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 280,
-    question: "Ekonomide, üretilen son birim malın tüketiciye sağladığı ekstra tatmin düzeyinin, o malın tüketim miktarı arttıkça kademeli olarak azalacağını savunan ünlü mikroskobik kural hangisidir?",
-    options: ["Azalan Marjinal Fayda Kanunu", "Engel Yasası", "Say Kanunu", "Gresham İlkeleri"],
-    answer: "Azalan Marjinal Fayda Kanunu",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 281,
-    question: "Uluslararası finans dünyasında, dünya genelinde en yaygın rezerv para birimi olarak kabul edilen resmi para birimi hangisidir?",
-    options: ["Amerikan Doları", "Euro", "İngiliz Sterlini", "Japon Yeni"],
-    answer: "Amerikan Doları",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 282,
-    question: "Para arzundaki artışın enflasyonun temel nedeni olduğunu savunan, serbest piyasa kapitalizminin ve 'Monetarizm' akımının en büyük öncüsü olan ABD'li iktisatçı kimdir?",
-    options: ["Milton Friedman", "John Maynard Keynes", "Joseph Schumpeter", "Paul Samuelson"],
-    answer: "Milton Friedman",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 283,
-    question: "Aynı finansal varlığın farklı piyasalardaki anlık fiyat farkından yararlanarak, ucuz olduğu piyasadan alınıp eş zamanlı olarak pahalı piyasada risksiz satılması işlemine ne ad verilir?",
-    options: ["Arbitraj", "Kaldıraç", "Hedging", "Açığa Satış"],
-    answer: "Arbitraj",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 284,
-    question: "Aydınlanma Dönemi'nde 1776 yılında yayımladığı 'Ulusların Zenginliği' adlı eseriyle modern ekonominin kurucusu ve serbest piyasa kapitalizminin babası kabul edilen İskoç iktisatçı kimdir?",
-    options: ["Adam Smith", "John Maynard Keynes", "Karl Marx", "David Ricardo"],
-    answer: "Adam Smith",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 285,
@@ -2280,44 +2144,12 @@ const ekonomiVeFinans1 = [
     points: 30
   },
   {
-    id: 286,
-    question: "Yatırım dünyasında, nakde çevrilmesi en kolay olan, piyasada doğrudan takas aracı olarak kullanılan altın ve döviz gibi varlıkların sahip olduğu bu genel avantaja ne ad verilir?",
-    options: ["Likidite", "Kaldıraç", "Vade", "Oynaklık"],
-    answer: "Likidite",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 287,
-    question: "Bir ülkenin belirli bir dönemde sınırları içerisinde ürettiği tüm nihai mal ve hizmetlerin parasal değerinin makroekonomik toplamına ne ad verilir?",
-    options: ["Gayri Safi Yurtiçi Hasıla", "Net Ulusal Gelir", "Cari Denge", "Enflasyon Sepeti"],
-    answer: "Gayri Safi Yurtiçi Hasıla",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 288,
-    question: "1930'lardaki Büyük Buhran'ı aşmak için devletin ekonomiye aktif müdahale etmesini, kamu harcamalarıyla toplam talebi artırmasını savunan ünlü İngiliz ekonomist kimdir?",
-    options: ["John Maynard Keynes", "Milton Friedman", "Friedrich Hayek", "Thomas Malthus"],
-    answer: "John Maynard Keynes",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 289,
     question: "Borsada fiyatların genel olarak düşüş trendinde olduğu, yatırımcıların geleceğe karamsar baktığı piyasa dönemini tanımlamak için hangi hayvan sembolü kullanılır?",
     options: ["Ayı", "Boğa", "Kurt", "Kartal"],
     answer: "Ayı",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 290,
-    question: "Bir devletin resmi para birimini basma, faiz oranlarını belirleme ve para politikası üzerinden makroekonomiyi yönetme yetkisine sahip olan en üst kuruma ne ad verilir?",
-    options: ["Merkez Bankası", "Hazine Bakanlığı", "Borsa Yönetimi", "Ticaret Odası"],
-    answer: "Merkez Bankası",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 291,

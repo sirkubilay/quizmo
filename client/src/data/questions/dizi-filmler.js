@@ -292,7 +292,7 @@ const questions = [
   {id:270,question:"Aziz dizisinde başrolü hangi oyuncu üstlenmiştir?",options:["Murat Yıldırım","Burak Özçivit","Kıvanç Tatlıtuğ","Çağatay Ulusoy"],answer:"Murat Yıldırım",difficulty:"medium",points:20},
 
   // ── TÜRK FİLMLERİ 2 ─────────────────────────────────────────────
-  {id:271,question:"Kelebeğin Rüyası filminin yönetmeni kimdir?",options:["Ferzan Özpetek","Yılmaz Erdoğan","Ulaş Inaç","Çağan Irmak"],answer:"Yılmaz Güney",difficulty:"hard",points:30},
+  {id:271,question:"Kelebeğin Rüyası filminin yönetmeni kimdir?",options:["Ferzan Özpetek","Yılmaz Erdoğan","Ulaş Inaç","Çağan Irmak"],answer:"Yılmaz Erdoğan",difficulty:"hard",points:30},
   {id:272,question:"Anlat İstanbul filminin senaryosunu kim yazmıştır?",options:["Ferzan Özpetek","Yılmaz Erdoğan","Selim Demirdelen","Çağan Irmak"],answer:"Ferzan Özpetek",difficulty:"hard",points:30},
   {id:273,question:"Işıklar Sönmesin filminde başrolü hangi oyuncu oynamıştır?",options:["Türkan Şoray","Hülya Avşar","Müjde Ar","Fatma Girik"],answer:"Türkan Şoray",difficulty:"medium",points:20},
   {id:274,question:"Nefes: Vatan Sağolsun filminin yönetmeni kimdir?",options:["Ferzan Özpetek","Levent Semerci","Yılmaz Güney","Çağan Irmak"],answer:"Levent Semerci",difficulty:"hard",points:30},

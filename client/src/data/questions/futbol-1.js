@@ -1274,19 +1274,6 @@ const futbol1 = [
     "points": 30
   },
   {
-    "id": "futbol-99",
-    "question": "Süper Lig tarihinde hem futbolcu hem de teknik direktör olarak şampiyonluk yaşayan ilk Türk spor adamı kimdir?",
-    "options": [
-      "Aykut Kocaman",
-      "Fatih Terim",
-      "Hamza Hamzaoğlu",
-      "Sergen Yalçın"
-    ],
-    "answer": "Aykut Kocaman",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "futbol-100",
     "question": "Meksika'da düzenlenen 1986 FIFA Dünya Kupası'nda Arjantin formasıyla çeyrek finalde İngiltere'ye elle gol atan futbolcu kimdir?",
     "options": [
@@ -1469,19 +1456,6 @@ const futbol1 = [
     "points": 20
   },
   {
-    "id": "futbol-114",
-    "question": "FIFA Dünya Kupası turnuvaları tarihinde toplamda 16 gol atarak turnuvanın en golcü futbolcusu unvanını elinde bulunduran Alman santrfor kimdir?",
-    "options": [
-      "Miroslav Klose",
-      "Gerd Müller",
-      "Ronaldo Nazário",
-      "Thomas Müller"
-    ],
-    "answer": "Miroslav Klose",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "futbol-115",
     "question": "Beşiktaş'ın 1980'li ve 90'lı yıllardaki kadrosunda yer alan ve taraftarlar tarafından isimleri bir arada bestelenen yerli hücum üçlüsü hangisidir?",
     "options": [
@@ -1506,19 +1480,6 @@ const futbol1 = [
     "answer": "Arsenal",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "futbol-117",
-    "question": "Süper Lig tarihinde bir sezonda attığı 39 golle 'bir sezonda en çok gol atan futbolcu' rekorunu elinde bulunduran isim kimdir?",
-    "options": [
-      "Tanju Çolak",
-      "Hakan Şükür",
-      "Metin Oktay",
-      "Burak Yılmaz"
-    ],
-    "answer": "Tanju Çolak",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "futbol-118",
@@ -1701,19 +1662,6 @@ const futbol1 = [
     "answer": "Lionel Messi",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "futbol-132",
-    "question": "Süper Lig tarihinde en uzun süre gol yememe rekorunu elinde bulunduran eski Trabzonsporlu kaleci kimdir?",
-    "options": [
-      "Şenol Güneş",
-      "Rüştü Reçber",
-      "Volkan Demirel",
-      "Hayrettin Demirbaş"
-    ],
-    "answer": "Şenol Güneş",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "futbol-133",
@@ -2301,19 +2249,6 @@ const futbol1 = [
     "points": 30
   },
   {
-    "id": "futbol-178",
-    "question": "Süper Lig tarihinde namağlup şampiyon olan ilk ve tek takım hangisidir?",
-    "options": [
-      "Beşiktaş",
-      "Galatasaray",
-      "Fenerbahçe",
-      "Trabzonspor"
-    ],
-    "answer": "Beşiktaş",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "futbol-179",
     "question": "Kariyeri boyunca Dünya Kupası, Şampiyonlar Ligi, Copa Libertadores ve Ballon d'Or ödüllerinin dördünü birden kazanan tarihteki tek Brezilyalı kimdir?",
     "options": [
@@ -2364,19 +2299,6 @@ const futbol1 = [
     "answer": "15",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "futbol-183",
-    "question": "Fenerbahçe forması giydiği dönemde gösterdiği performans ve oyun kıvraklığı nedeniyle 'Şeytan' lakabıyla anılan eski milli futbolcu kimdir?",
-    "options": [
-      "Rıdvan Dilmen",
-      "Oğuz Çetin",
-      "Aykut Kocaman",
-      "Cemil Turan"
-    ],
-    "answer": "Rıdvan Dilmen",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "futbol-184",
@@ -2756,19 +2678,6 @@ const futbol1 = [
     "points": 30
   },
   {
-    "id": "futbol-213",
-    "question": "Süper Lig tarihinde bir sezonda en çok gol atan yabancı futbolcu unvanına sahip olan Galatasaraylı eski forvet kimdir?",
-    "options": [
-      "Bafetimbi Gomis",
-      "Alex de Souza",
-      "Mbaye Diagne",
-      "Mario Jardel"
-    ],
-    "answer": "Bafetimbi Gomis",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "futbol-214",
     "question": "Okyanusya Futbol Konfederasyonu Uluslar Kupası'nı tarihinde en çok kazanan milli takım hangisidir?",
     "options": [
@@ -2938,19 +2847,6 @@ const futbol1 = [
     "points": 30
   },
   {
-    "id": "futbol-227",
-    "question": "Süper Lig tarihinde gol kralı olmayı başaran ilk yabancı futbolcu hangisidir?",
-    "options": [
-      "Tarık Hodzic",
-      "Alex de Souza",
-      "Shota Arveladze",
-      "Milan Baroš"
-    ],
-    "answer": "Tarık Hodzic",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "futbol-228",
     "question": "Kariyeri boyunca Dünya Kupası, Şampiyonlar Ligi, Copa Libertadores ve Ballon d'Or kazanan tek Brezilyalı futbolcu kimdir?",
     "options": [
@@ -2975,19 +2871,6 @@ const futbol1 = [
     "answer": "Feyyaz Uçar",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "futbol-230",
-    "question": "Fransa Ligue 1 tarihinde bir sezonda en çok gol atan futbolcu unvanını elinde bulunduran efsane isim kimdir?",
-    "options": [
-      "Josip Skoblar",
-      "Zlatan Ibrahimović",
-      "Kylian Mbappé",
-      "Jean-Pierre Papin"
-    ],
-    "answer": "Josip Skoblar",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "futbol-231",
@@ -4390,19 +4273,6 @@ const futbol1 = [
       "Rakibini ısırması"
     ],
     "answer": "Materazzi'ye kafa vurması",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-339",
-    "question": "Süper Lig tarihinde en çok şampiyonluk kazanan teknik direktör kimdir?",
-    "options": [
-      "Fatih Terim",
-      "Şenol Güneş",
-      "Mustafa Denizli",
-      "Mircea Lucescu"
-    ],
-    "answer": "Fatih Terim",
     "difficulty": "medium",
     "points": 20
   },
@@ -6515,7 +6385,6 @@ const futbol1 = [
   {"id":"futbol-510","question":"Kylian Mbappé 2018 Dünya Kupası'nda hangi rekorla tarihe geçti?","options":["En genç finalist","Finalde gol atan 2. genç oyuncu (Pele'den sonra)","En çok asist","En hızlı gol"],"answer":"Finalde gol atan 2. genç oyuncu (Pele'den sonra)","difficulty":"hard","points":30},
 
   // ŞAMPİYONLAR LİGİ - EK
-  {"id":"futbol-511","question":"Şampiyonlar Ligi tarihinde tek sezonda en fazla gol atan oyuncu kimdir?","options":["Lionel Messi","Cristiano Ronaldo","Robert Lewandowski","Ruud van Nistelrooy"],"answer":"Cristiano Ronaldo","difficulty":"medium","points":20},
   {"id":"futbol-512","question":"Şampiyonlar Ligi finalini oynanan ülke dışındaki bir takımın kaybettiği ilk final hangisidir?","options":["2019 Madrid finali","2005 İstanbul finali","2013 Wembley finali","2016 Milano finali"],"answer":"2019 Madrid finali","difficulty":"hard","points":30},
   {"id":"futbol-513","question":"Şampiyonlar Ligi'nin en büyük galibiyetiyle sonuçlanan maç hangisidir?","options":["Real Madrid 8-0 Malmö","Liverpool 8-0 Besiktas","Borussia Dortmund 8-4 Legia","Barcelona 7-0 Celtic"],"answer":"Liverpool 8-0 Besiktas","difficulty":"hard","points":30},
   {"id":"futbol-514","question":"Şampiyonlar Ligi finalinde en fazla gol atan oyuncu kimdir?","options":["Cristiano Ronaldo","Raúl","Sergio Ramos","Gareth Bale"],"answer":"Cristiano Ronaldo","difficulty":"medium","points":20},
@@ -6570,7 +6439,6 @@ const futbol1 = [
   {"id":"futbol-557","question":"Türkiye'nin Euro 2024'te gruptan çıkmayı başarıp başarmadığı nedir?","options":["Evet, çeyrek finale çıktı","Evet, yarı finale çıktı","Hayır, gruptan çıkamadı","Evet ama son 16'da elendi"],"answer":"Evet, çeyrek finale çıktı","difficulty":"easy","points":10},
   {"id":"futbol-558","question":"Türkiye Euro 2024 çeyrek finalinde hangi takıma yenildi?","options":["İspanya","Hollanda","Fransa","İngiltere"],"answer":"Hollanda","difficulty":"easy","points":10},
   {"id":"futbol-559","question":"Hakan Çalhanoğlu hangi kulübe transfer olarak kariyerine devam etmektedir?","options":["AC Milan","Inter Milan","Juventus","Napoli"],"answer":"Inter Milan","difficulty":"easy","points":10},
-  {"id":"futbol-560","question":"Arda Güler hangi kulübe transfer olmuştur?","options":["Barcelona","Atletico Madrid","Real Madrid","Juventus"],"answer":"Real Madrid","difficulty":"easy","points":10},
   {"id":"futbol-561","question":"Arda Güler Euro 2024'te hangi takıma karşı ilk golünü attı?","options":["Avusturya","Çekya","Gürcistan","Portekiz"],"answer":"Gürcistan","difficulty":"medium","points":20},
   {"id":"futbol-562","question":"Süper Lig'de en çok Türk oyuncu yetiştiren kulüp hangisidir?","options":["Trabzonspor","Fenerbahçe","Galatasaray","Beşiktaş"],"answer":"Trabzonspor","difficulty":"medium","points":20},
   {"id":"futbol-563","question":"Türkiye Milli Takımı'nın Euro 2024'teki teknik direktörü kimdi?","options":["Şenol Güneş","Abdullah Avcı","Hamza Hamzaoğlu","Vincenzo Montella"],"answer":"Vincenzo Montella","difficulty":"easy","points":10},
@@ -6631,7 +6499,7 @@ const futbol1 = [
   {"id":"futbol-608","question":"Kylian Mbappé Real Madrid'e serbest olarak mı transfer oldu, yoksa ücretli mi?","options":["222 milyon Euro","Serbest transfer","150 milyon Euro","100 milyon Euro"],"answer":"Serbest transfer","difficulty":"easy","points":10},
   {"id":"futbol-609","question":"Premier Lig'in en pahalı transferi hangi oyuncu için yapılmıştır (2024 itibarıyla)?","options":["Declan Rice","Antony","Jack Grealish","Enzo Fernandez"],"answer":"Declan Rice","difficulty":"medium","points":20},
   {"id":"futbol-610","question":"Declan Rice Arsenal'a kaç milyon pound'a transfer olmuştur?","options":["90","100","105","115"],"answer":"105","difficulty":"hard","points":30},
-  {"id":"futbol-611","question":"Jude Bellingham Real Madrid'e kaç milyon Euro'ya transfer olmuştur?","options":["100","120","130","150"],"answer":"103","difficulty":"hard","points":30},
+  {"id":"futbol-611","question":"Jude Bellingham Real Madrid'e kaç milyon Euro'ya transfer olmuştur?","options":["103","120","130","150"],"answer":"103","difficulty":"hard","points":30},
   {"id":"futbol-612","question":"Arda Güler Fenerbahçe'den Real Madrid'e kaç Euro'ya transfer olmuştur?","options":["30M","35M","40M","50M"],"answer":"30M","difficulty":"medium","points":20},
   {"id":"futbol-613","question":"2023 yaz transfer döneminin toplam harcaması hangi rekoru kırmıştır?","options":["5 milyar Euro","6 milyar Euro","7 milyar Euro","8 milyar Euro"],"answer":"6 milyar Euro","difficulty":"hard","points":30},
   {"id":"futbol-614","question":"Saudi Pro League hangi yıl büyük yatırımlarla dikkat çekmeye başladı?","options":["2020","2021","2022","2023"],"answer":"2023","difficulty":"easy","points":10},
@@ -6669,7 +6537,7 @@ const futbol1 = [
   {"id":"futbol-640","question":"Senegal Dünya Kupası tarihinde en fazla hangi turu geçmiştir?","options":["Grup aşaması","Son 16","Çeyrek final","Yarı final"],"answer":"Çeyrek final","difficulty":"medium","points":20},
 
   // STAT & ALTYAPI
-  {"id":"futbol-641","question":"Dünyanın en büyük futbol stadyumu hangisidir?","options":["Camp Nou","Wembley","Maracanã","Narendra Modi Stadyumu"],"answer":"Rungrado May Day (Pyongyang)","difficulty":"hard","points":30},
+  {"id":"futbol-641","question":"Dünyanın en büyük futbol stadyumu hangisidir?","options":["Camp Nou","Wembley","Maracanã","Rungrado May Day (Pyongyang)"],"answer":"Rungrado May Day (Pyongyang)","difficulty":"hard","points":30},
   {"id":"futbol-642","question":"Camp Nou'nun kapasitesi yaklaşık kaçtır?","options":["80.000","90.000","98.000","105.000"],"answer":"98.000","difficulty":"medium","points":20},
   {"id":"futbol-643","question":"Atatürk Olimpiyat Stadyumu'nun kapasitesi kaçtır?","options":["60.000","72.000","76.000","80.000"],"answer":"76.000","difficulty":"medium","points":20},
   {"id":"futbol-644","question":"Allianz Arena'nın renk değişen dış kaplaması neyi sembolize eder?","options":["Bavyera yöresini","Kırmızı=Bayern, Mavi=1860, Beyaz=Almanya Milli Takımı","Ay ışığını","Bayern tarihini"],"answer":"Kırmızı=Bayern, Mavi=1860, Beyaz=Almanya Milli Takımı","difficulty":"hard","points":30},
@@ -6688,8 +6556,6 @@ const futbol1 = [
   {"id":"futbol-653","question":"Futbolda 'free kick' verildiğinde duvar minimum kaç metre uzakta olmak zorundadır?","options":["7,32 m","9,15 m","10 m","11 m"],"answer":"9,15 m","difficulty":"medium","points":20},
   {"id":"futbol-654","question":"Penaltı atışı yapılan nokta kale çizgisinden kaç metre uzaklıktadır?","options":["9 m","10 m","11 m","12 m"],"answer":"11 m","difficulty":"easy","points":10},
   {"id":"futbol-655","question":"FIFA Kulüpler Dünya Kupası'nı en fazla kazanan kulüp hangisidir?","options":["Barcelona","Real Madrid","Bayern Münih","AC Milan"],"answer":"Real Madrid","difficulty":"medium","points":20},
-  {"id":"futbol-656","question":"FIFA'nın merkezi hangi şehirde bulunmaktadır?","options":["Cenevre","Lozan","Bern","Zürih"],"answer":"Zürih","difficulty":"easy","points":10},
-  {"id":"futbol-657","question":"UEFA'nın merkezi hangi şehirdedir?","options":["Zürih","Cenevre","Nyon","Bern"],"answer":"Nyon","difficulty":"medium","points":20},
   {"id":"futbol-658","question":"'Tiki-taka' kavramı futbol literatürüne hangi dönemde girmiştir?","options":["1990'lar","2000'ler","2006-2010 arası","1980'ler"],"answer":"2006-2010 arası","difficulty":"hard","points":30},
   {"id":"futbol-659","question":"'Regista' kavramı futbolda hangi pozisyonu tanımlar?","options":["Santrafor","Bölge lideri / derin yatan oyun kurucu","Kanat oyuncusu","Kaleci"],"answer":"Bölge lideri / derin yatan oyun kurucu","difficulty":"hard","points":30},
   {"id":"futbol-660","question":"'False 9' taktik kavramını modern futbola kazandıran Guardiola Barcelona'sında bu rolü en başarılı hangi oyuncu oynadı?","options":["David Villa","Pedro","Lionel Messi","Thierry Henry"],"answer":"Lionel Messi","difficulty":"medium","points":20},

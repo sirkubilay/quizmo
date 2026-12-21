@@ -1531,7 +1531,7 @@ const turkEdebiyati1 = [
     id: 192,
     question: "Türk edebiyatında Cumhuriyet döneminin ilk kadın roman yazarı olarak öne çıkan isim kimdir?",
     options: ["Halide Edib Adıvar", "Fatma Aliye Hanım", "Müfide Ferit Tek", "Güzide Sabri"],
-    answer: "Fatma Aliye Hanım / Halide Edib Cumhuriyette",
+    answer: "Halide Edib Adıvar",
     difficulty: "hard",
     points: 30
   },
@@ -2672,14 +2672,6 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 335,
-    question: "Türk edebiyatında 'distopya' türünde ilk akla gelen ve otoriter rejimi hicveden roman hangisidir?",
-    options: ["Sinekli Bakkal'ın siyasi taşlamaları değil — Bu türde öne çıkan: Devlet Ana'daki otorite eleştirisi", "Tutunamayanlar", "Kar — Orhan Pamuk", "Devlet Ana"],
-    answer: "Kar — Orhan Pamuk",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 336,
     question: "Hüseyin Rahmi Gürpınar'ın Türk toplumunun batıl inançlarını ve geri kalmışlığını hicvettiği romanı hangisidir?",
     options: ["Şıpsevdi", "Kuyruklu Yıldız Altında Bir İzdivaç", "Mürebbiye", "Gulyabani"],
@@ -2746,7 +2738,7 @@ const turkEdebiyati1 = [
   {
     id: 344,
     question: "Türk edebiyatında 'fıkra' yazarlığının en usta kalemi olarak Cumhuriyet döneminde öne çıkan isim kimdir?",
-    options: ["Refik Şevki Eğilmez değil — en ünlü: Ahmet Rasim", "Aziz Nesin", "Rıfat Ilgaz", "Çetin Altan"],
+    options: ["Ahmet Rasim", "Aziz Nesin", "Rıfat Ilgaz", "Çetin Altan"],
     answer: "Ahmet Rasim",
     difficulty: "hard",
     points: 30
@@ -3448,36 +3440,12 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 432,
-    question: "Türk edebiyatında 'Fuad Köprülü'nün en önemli katkısı' nedir?",
-    options: ["Türk edebiyatı tarihini bilimsel yöntemle yazmak", "Divan edebiyatını canlandırmak", "Halk şiirini modern şiire uyarlamak", "Batı edebiyatını çevirmek"],
-    answer: "Türk edebiyatı tarihini bilimsel yöntemle yazmak",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 433,
     question: "Türk edebiyatında 'Berna Moran'ın Türk romanını ele aldığı kitabı' hangisidir?",
     options: ["Türk Romanına Eleştirel Bir Bakış", "Türk Edebiyatı Tarihi", "Roman Sanatı", "Edebiyat Kuramları ve Eleştiri"],
     answer: "Türk Romanına Eleştirel Bir Bakış",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 434,
-    question: "Türk edebiyatında 'Garip manifestosunun yayımlandığı yıl' hangisidir?",
-    options: ["1941", "1945", "1938", "1950"],
-    answer: "1941",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 435,
-    question: "Türk edebiyatında 'mani'nin kafiye düzeni' nasıldır?",
-    options: ["xaxa — 1. ve 3. dize serbest, 2. ve 4. kafiyeli", "aaaa", "abab", "aabb"],
-    answer: "xaxa — 1. ve 3. dize serbest, 2. ve 4. kafiyeli",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 436,
@@ -3580,14 +3548,6 @@ const turkEdebiyati1 = [
     question: "Türk edebiyatında 'Bilge Karasu'nun Gece romanı'nın anlatım özelliği' nedir?",
     options: ["Belirsiz zaman-mekân, baskı karşısındaki direniş, minimalist yoğunluk", "Destansı genişlik", "Gerçekçi gözlem", "Köy yaşamı tasviri"],
     answer: "Belirsiz zaman-mekân, baskı karşısındaki direniş, minimalist yoğunluk",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 449,
-    question: "Türk edebiyatında 'üst kurmaca' kullanan ilk önemli roman hangisidir?",
-    options: ["Tutunamayanlar — Oğuz Atay", "Kara Kitap — Orhan Pamuk", "Benim Adım Kırmızı", "Puslu Kıtalar Atlası"],
-    answer: "Tutunamayanlar — Oğuz Atay",
     difficulty: "hard",
     points: 30
   },
@@ -3768,14 +3728,6 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 472,
-    question: "Türk edebiyatında 'Genç Kalemler dergisinin yayımlandığı şehir' neresidir?",
-    options: ["Selanik", "İstanbul", "Ankara", "İzmir"],
-    answer: "Selanik",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 473,
     question: "Türk edebiyatında 'Necip Fazıl Kısakürek'in Kaldırımlar şiiri' hangi temayla bilinir?",
     options: ["Metafizik sıkıntı ve kentsel yalnızlık", "Milliyetçi coşku", "Dini teslimiyet", "Aşk acısı"],
@@ -3824,14 +3776,6 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 479,
-    question: "Türk edebiyatında 'Köy Enstitüsü çıkışlı yazarların ortak özelliği' nedir?",
-    options: ["Köy yaşamını içeriden ve gerçekçi biçimde anlatmak", "Şehir hayatını eleştirmek", "Divan edebiyatını canlandırmak", "Batı edebiyatını taklit etmek"],
-    answer: "Köy yaşamını içeriden ve gerçekçi biçimde anlatmak",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 480,
     question: "Türk edebiyatında 'Reşat Nuri Güntekin'in Yeşil Gece romanı' hangi çatışmayı ele alır?",
     options: ["Yobazlık ile cumhuriyet aydınlanması çatışması", "Aşk ve ayrılık", "Göç ve yoksulluk", "Savaş yılları"],
@@ -3876,14 +3820,6 @@ const turkEdebiyati1 = [
     question: "Türk edebiyatında 'Servet-i Fünun şiirinde kullanılan sone nazım biçiminin' kaç dizeden oluştuğu bilinir?",
     options: ["14 dize", "12 dize", "16 dize", "10 dize"],
     answer: "14 dize",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 486,
-    question: "Türk edebiyatında 'Yahya Kemal Beyatlı'nın şiirlerini topladığı tek kitabının adı' nedir?",
-    options: ["Kendi Gök Kubbemiz", "Eski Şiirin Rüzgârıyla", "Aziz İstanbul", "Rubailer"],
-    answer: "Kendi Gök Kubbemiz",
     difficulty: "medium",
     points: 20
   },

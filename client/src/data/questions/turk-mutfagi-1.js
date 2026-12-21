@@ -576,14 +576,6 @@ const turkMutfagi1 = [
     points: 10
   },
   {
-    id: 73,
-    question: "Güneydoğu Anadolu mutfağında çok sevilen, kuzu sakatatının pirinç, kıyma, soğan ve bolca baharatla doldurulup dikilerek haşlanmasıyla yapılan Adana'nın meşhur sokak lezzeti hangisidir?",
-    options: ["Şırdan Dolması", "Mumbar Dolması", "Kokoreç", "Kelle Paça"],
-    answer: "Şırdan Dolması",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 74,
     question: "Samsun'un Çarşamba ve Bafra ilçelerinde çok popüler olan, hamurun içine kıymalı, soğanlı ve bol karabiberli iç harç konularak uzunlamasına kapatılıp taş fırında odun ateşinde pişirilen tescilli pide türü hangisidir?",
     options: ["Bafra Pidesi", "Görele Pidesi", "Karadeniz Kıymalısı", "Sürmene Pidesi"],
@@ -1064,14 +1056,6 @@ const turkMutfagi1 = [
     points: 30
   },
   {
-    id: 134,
-    question: "Türk mutfağında un, tereyağı ve şekerin kavrulmasıyla yapılan, özellikle kandil gecelerinde, cenazelerde veya mutlu günlerde komşulara dağıtılan en köklü ve geleneksel tatlı hangisidir?",
-    options: ["Un Helvası", "İrmik Helvası", "Revani", "Sütlaç"],
-    answer: "Un Helvası",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 135,
     question: "Diyarbakır ve Elazığ mutfağında çok sevilen, kuzu bağırsaklarının temizlenip içine baharatlı pirinç ve kıyma doldurularak salçalı suda haşlanmasıyla yapılan geleneksel sakatat yemeği hangisidir?",
     options: ["Mumbar Dolması", "Şırdan Dolması", "Kırkat", "Kokoreç"],
@@ -1352,14 +1336,6 @@ const turkMutfagi1 = [
     points: 10
   },
   {
-    id: 170,
-    question: "Eskişehir mutfağına Kırım Tatar kültüründen miras kalan, kıymalı harcın yarım ay şeklinde kapatılıp kızgın yağda kızartıldığı börek hangisidir?",
-    options: ["Çibörek", "Puf Böreği", "Kolaç", "Suböreği"],
-    answer: "Çibörek",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 171,
     question: "Isparta yöresine ait, kuzu etinin hiç su konulmadan sadece kendi yağında saatlerce odun ateşinde pişirildiği kebap hangisidir?",
     options: ["Isparta Fırın Kebabı", "Tandır Kebabı", "Kuyu Kebabı", "Kelecoş"],
@@ -1480,14 +1456,6 @@ const turkMutfagi1 = [
     points: 20
   },
   {
-    id: 186,
-    question: "Antakya mutfağına özgü, zahter, pul biber, susam ve zeytinyağı karışımının hamur üzerine sürülüp fırınlanmasıyla yapılan pide hangisidir?",
-    options: ["Biberli Ekmek", "Kaytaz Böreği", "Sıkma", "Semsek"],
-    answer: "Biberli Ekmek",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 187,
     question: "Fermente edilmiş darı veya mısırdan yapılan, üzerine tarçın ve leblebi dökülerek içilen kış içeceği hangisidir?",
     options: ["Boza", "Leblebi", "Salep", "Kefir"],
@@ -1600,94 +1568,6 @@ const turkMutfagi1 = [
     points: 20
   },
   {
-    id: 201,
-    question: "Türk mutfağında un, tereyağı ve şekerin kavrulmasıyla yapılan, kandillerde ve cenazelerde komşulara dağıtılan geleneksel tatlı hangisidir?",
-    options: ["Un Helvası", "İrmik Helvası", "Revani", "Sütlaç"],
-    answer: "Un Helvası",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 202,
-    question: "Gaziantep mutfağında bayram sabahları içilen, kuzu eti, pirinç ve bolca sarımsaklı et suyunun pişirilmesiyle yapılan çorba-kebap karması lezzet hangisidir?",
-    options: ["Beyran", "Şiveydiz", "Lebeniye", "Alaca Çorbası"],
-    answer: "Beyran",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 203,
-    question: "Giresun ve Ordu mutfağına has olan, fındık dallarının altında yetişen bir tür yabani mantarın soğan ve tereyağı ile kavrulmasıyla yapılan nefis Karadeniz yemeği hangisidir?",
-    options: ["Tirmit Kavurması", "Mendek Çorbası", "Galdirik Kavurması", "Pezik Salatası"],
-    answer: "Tirmit Kavurması",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 204,
-    question: "Türk yemek kültüründe yemek sonrasında sunulan, ince belli cam bardaklarda demli ve tavşan kanı olarak servis edilen en popüler sıcak içecek hangisidir?",
-    options: ["Çay", "Adaçayı", "Ihlamur", "Sahlep"],
-    answer: "Çay",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 205,
-    question: "Balıkesir'in Ayvalık ilçesiyle özdeşleşen, sosis, salam, kaşar peyniri, turşu ve Rus salatası barındıran o meşhur büyük ekmek arası tost çeşidi hangisidir?",
-    options: ["Ayvalık Tostu", "Yengen Tostu", "Susurluk Tostu", "Kumru"],
-    answer: "Ayvalık Tostu",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 206,
-    question: "Genellikle kıymalı, peynirli veya patatesli iç harçların kat kat yufka arasına konularak fırınlanmasıyla yapılan, çay saatlerinin en popüler hamur işi hangisidir?",
-    options: ["Börek", "Poğaça", "Kek", "Açma"],
-    answer: "Börek",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 207,
-    question: "Afyonkarahisar yöresine ait olan, manda sütünden elde edilen ve özellikle ekmek kadayıfı veya ballı kahvaltıların yanında tüketilen o meşhur tescilli ürün hangisidir?",
-    options: ["Afyon Kaymağı", "Manda Yoğurdu", "Çökelek", "Süzme Krem"],
-    answer: "Afyon Kaymağı",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 208,
-    question: "Kütahya ve Uşak mutfağına ait olan, sıkılmış hamur parçalarının parça tavuk eti ve tavuk suyuyla buluşturulup üzerine kızgın tereyağlı biber dökülmesiyle yapılan geleneksel çorba-yemek hangisidir?",
-    options: ["Sıkıcık Çorbası", "Miyane Çorbası", "Tutmaç Çorbası", "Höşmerim"],
-    answer: "Sıkıcık Çorbası",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 209,
-    question: "İzmir'in en popüler sokak lezzetlerinden olan, nohut mayalı özel sandviç ekmeğinin içine kaşar peyniri, sucuk ve salam konularak kömür ızgarasında basılmasıyla yapılan yiyecek hangisidir?",
-    options: ["Kumru", "Ayvalık Tostu", "Gevrek", "Boyoz"],
-    answer: "Kumru",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 210,
-    question: "Balıkesir ve Çanakkale yöresine ait olan, fırınlanmış tuzsuz taze peynirin un, irmik ve şekerle kazanlarda kavrulmasıyla yapılan sarı renkli meşhur peynir tatlısı hangisidir?",
-    options: ["Höşmerim", "Peynir Helvası", "Kemalpaşa Tatlısı", "Hayrabolu Tatlısı"],
-    answer: "Höşmerim",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 211,
-    question: "Gaziantep mutfağında bayramların ve düğünlerin baş tacı olan, pirincin haşlanıp şeker, safran veya zerdeçalla pişirilmesiyle yapılan, sarı renkli, geleneksel jölemsi tatlı hangisidir?",
-    options: ["Zerde", "Paluze", "Astarlı Sütlaç", "Su Muhallebisi"],
-    answer: "Zerde",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 212,
     question: "İzmir'in Konak Meydanı'nda yer alan, 1901 yılında Sultan II. Abdülhamid'in tahta çıkışının 25. yılı anısına inşa edilen şehrin tarihi simgesi hangisidir?",
     options: ["İzmir Saat Kulesi", "Asansör", "Kadifekale", "Konak Yalı Camii"],
@@ -1704,36 +1584,12 @@ const turkMutfagi1 = [
     points: 20
   },
   {
-    id: 214,
-    question: "Antakya mutfağına özgü, zahter, pul biber, susam ve zeytinyağı karışımının hamur üzerine sürülüp fırınlanmasıyla yapılan yöresel kahvaltılık pide hangisidir?",
-    options: ["Biberli Ekmek", "Kaytaz Böreği", "Sıkma", "Semsek"],
-    answer: "Biberli Ekmek",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 215,
-    question: "Şanlıurfa ve Adıyaman yöresine ait olan, yağsız kıymanın ince bulgur, isot, salça ve taze otlarla yoğrulmasıyla yapılan o meşhur etli veya etsiz lezzet hangisidir?",
-    options: ["Çiğ Köfte", "İçli Köfte", "Fellah Köftesi", "Sıkma"],
-    answer: "Çiğ Köfte",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 216,
     question: "Diyarbakır mutfağına ait olan, kuzu kaburgasının içinin baharatlı pirinç ve bademle doldurulup dikildikten sonra fırında saatlerce pişirilmesiyle yapılan şölen yemeği hangisidir?",
     options: ["Kaburga Dolması", "Meftune", "Sac Tava", "Kavurma Kebabı"],
     answer: "Kaburga Dolması",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 217,
-    question: "İzmir mutfağına özgü, az yağlı kıyma, ekmek içi ve kimyonla yoğrulan köftelerin, domates ve biber sosuyla fırınlanmasıyla yapılan yemek hangisidir?",
-    options: ["İzmir Köfte", "Akçaabat Köfte", "Kadınbudu Köfte", "İnegöl Köfte"],
-    answer: "İzmir Köfte",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 218,
@@ -1750,14 +1606,6 @@ const turkMutfagi1 = [
     answer: "Cacık",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 220,
-    question: "Adana ve Mersin yöresinde çok popüler olan, incecik kıyılmış etlerin pamuk yağı ve toz biberle kavrulup sumaklı soğanla lavaşa sarılmasıyla yapılan lezzet hangisidir?",
-    options: ["Tantuni", "Ciğer Şiş", "Kokoreç", "Şırdan"],
-    answer: "Tantuni",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 221,
@@ -1792,14 +1640,6 @@ const turkMutfagi1 = [
     points: 30
   },
   {
-    id: 225,
-    question: "Kurutulmuş tarhana ununun su ile kaynatılıp üzerine tereyağlı nane sosu dökülerek yapılan çorba hangisidir?",
-    options: ["Tarhana Çorbası", "Mercimek Çorbası", "Yayla Çorbası", "Düğün Çorbası"],
-    answer: "Tarhana Çorbası",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 226,
     question: "Konya mutfağına has olan, ince hamurun üzerine satır kıyması yayılarak fırınlanan pide benzeri yemek hangisidir?",
     options: ["Etli Ekmek", "Bıçak Arası", "Mevlana Pidesi", "Cantık"],
@@ -1816,52 +1656,12 @@ const turkMutfagi1 = [
     points: 30
   },
   {
-    id: 228,
-    question: "Türk mutfağının en sevilen geleneksel hafif sütlü tatlısı olan, fırınlanarak üzeri kızartılan tatlı hangisidir?",
-    options: ["Sütlaç", "Kazandibi", "Muhallebi", "Keşkül"],
-    answer: "Sütlaç",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 229,
-    question: "Eskişehir mutfağına Tatar kültüründen miras kalan, kıymalı harcın yarım ay şeklinde kapatılıp kızgın yağda kızartıldığı börek hangisidir?",
-    options: ["Çibörek", "Puf Böreği", "Kolaç", "Suböreği"],
-    answer: "Çibörek",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 230,
-    question: "Isparta yöresine ait olan, kuzu etinin hiç su konulmadan sadece kendi suyuyla odun ateşinde pişirildiği kebap hangisidir?",
-    options: ["Isparta Fırın Kebabı", "Tandır Kebabı", "Kuyu Kebabı", "Kelecoş"],
-    answer: "Isparta Fırın Kebabı",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 231,
     question: "İzmir'in popüler sokak lezzetlerinden olan, nohut mayalı ekmeğin içine peynir, sucuk konularak kömür ızgarasında basılan yiyecek hangisidir?",
     options: ["Kumru", "Ayvalık Tostu", "Gevrek", "Boyoz"],
     answer: "Kumru",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 232,
-    question: "Balıkesir ve Çanakkale yöresine ait olan, fırınlanmış tuzsuz taze peynirin un, irmik ve şekerle kavrulmasıyla yapılan sarı renkli tatlı hangisidir?",
-    options: ["Höşmerim", "Peynir Helvası", "Kemalpaşa Tatlısı", "Hayrabolu Tatlısı"],
-    answer: "Höşmerim",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 233,
-    question: "Antakya mutfağına özgü, haşlanmış kuru fasulyenin tahin, zeytinyağı, limon ve sarımsakla ezilerek servis edildiği meze hangisidir?",
-    options: ["Humus", "Babagannuş", "Muhammara", "Mütebbel"],
-    answer: "Humus",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 234,
@@ -1886,22 +1686,6 @@ const turkMutfagi1 = [
     answer: "Mumbar Dolması",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 237,
-    question: "Un, tereyağı ve şekerin kavrulmasıyla yapılan, kandillerde dağıtılan geleneksel tatlı hangisidir?",
-    options: ["Un Helvası", "İrmik Helvası", "Revani", "Sütlaç"],
-    answer: "Un Helvası",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 238,
-    question: "İzmir köfteye benzeyen, pirinç ve kimyonla yoğrulan köftelerin, domates sosuyla fırınlanmasıyla yapılan yemek hangisidir?",
-    options: ["İzmir Köfte", "Akçaabat Köfte", "Kadınbudu Köfte", "İnegöl Köfte"],
-    answer: "İzmir Köfte",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 239,
@@ -2017,8 +1801,8 @@ const turkMutfagi1 = [
   },
   {
     id: 253,
-    question: "Bursa'ya özgü, içli fıstıklı ve şerbetli hamur tatlısının adı nedir?",
-    options: ["İnegöl köfte değil — Bursa'nın tatlısı: Kemalpaşa", "Kemalpaşa", "Şekerpare", "Dilber dudağı"],
+    question: "Adını Bursa'nın bir ilçesinden alan, peynirli hamurdan yapılan şerbetli tatlı hangisidir?",
+    options: ["Künefe","Kemalpaşa","Şekerpare","Dilber dudağı"],
     answer: "Kemalpaşa",
     difficulty: "hard",
     points: 30

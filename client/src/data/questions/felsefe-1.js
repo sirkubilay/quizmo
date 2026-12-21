@@ -3622,7 +3622,7 @@ const felsefe1 = [
       "Zanaatkarlar",
       "Tüccarlar"
     ],
-    "answer": "Yöneticiler and Koruyucular",
+    "answer": "Yöneticiler ve Koruyucular",
     "difficulty": "medium",
     "points": 20
   },

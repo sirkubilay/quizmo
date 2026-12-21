@@ -272,14 +272,6 @@ const dunyaEdebiyati1 = [
     points: 10
   },
   {
-    id: 35,
-    question: "İnce Memed'in yazarı kimdir?",
-    options: ["Yaşar Kemal", "Orhan Pamuk", "Ahmet Hamdi Tanpınar", "Sabahattin Ali"],
-    answer: "Yaşar Kemal",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 36,
     question: "Kayıp Zamanın İzinde'nin yazarı kimdir?",
     options: ["Marcel Proust", "Gustave Flaubert", "Victor Hugo", "Emile Zola"],
@@ -848,14 +840,6 @@ const dunyaEdebiyati1 = [
     points: 30
   },
   {
-    id: 107,
-    question: "Jules Verne'in 'Denizler Altında 20.000 Fersah' kitabındaki geminin adı nedir?",
-    options: ["Nautilus", "Titanik", "Pequod", "Discovery"],
-    answer: "Nautilus",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 108,
     question: "Emily Bronte'nin 'Uğultulu Tepeler' romanının başkarakteri Heathcliff'in evi neresidir?",
     options: ["Wuthering Heights", "Thornfield Hall", "Pemberley", "Lowood"],
@@ -1024,22 +1008,6 @@ const dunyaEdebiyati1 = [
     points: 20
   },
   {
-    id: 129,
-    question: "Charles Dickens'ın Pip'in koruyucusu kimdir?",
-    options: ["Magwitch", "Havisham", "Joe", "Estella"],
-    answer: "Magwitch",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 130,
-    question: "Paulo Coelho hangi milletten yazardır?",
-    options: ["Brezilyalı", "Portekizli", "İspanyol", "İtalyan"],
-    answer: "Brezilyalı",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 131,
     question: "Tolstoy'un Anna'sının kocası kimdir?",
     options: ["Karenin", "Vronski", "Levin", "Oblonski"],
@@ -1060,30 +1028,6 @@ const dunyaEdebiyati1 = [
     question: "Raskolnikov'u kim kurtarır?",
     options: ["Sonya", "Annesi", "Dunya", "Razumihin"],
     answer: "Sonya",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 134,
-    question: "Dorian'ın portresini kim yapar?",
-    options: ["Basil Hallward", "Lord Henry", "Dorian", "Sibyl"],
-    answer: "Basil Hallward",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 135,
-    question: "Faulkner'ın 'Ses ve Öfke'sindeki Benjy'nin özelliği?",
-    options: ["Zihinsel engelli", "Kör", "Sakat", "Dilsiz"],
-    answer: "Zihinsel engelli",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 136,
-    question: "Hermann Hesse'nin Siddhartha'sı hangi dindedir?",
-    options: ["Budizm", "Hristiyanlık", "İslam", "Hinduizm"],
-    answer: "Budizm",
     difficulty: "easy",
     points: 10
   },
@@ -1118,22 +1062,6 @@ const dunyaEdebiyati1 = [
     answer: "Rüya mantığıyla",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 141,
-    question: "Oscar Wilde'ın en bilinen oyunu?",
-    options: ["Ciddi Olmanın Önemi", "Salome", "Dorian Gray", "Lady Windermere"],
-    answer: "Ciddi Olmanın Önemi",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 142,
-    question: "Austen romanlarının teması?",
-    options: ["Evlilik", "Savaş", "Polisiye", "Korku"],
-    answer: "Evlilik",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 143,
@@ -1174,14 +1102,6 @@ const dunyaEdebiyati1 = [
     answer: "Nemo",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 148,
-    question: "Dostoyevski'nin Yeraltından Notlar'ındaki anlatıcı?",
-    options: ["Kinci", "İyimser", "Sosyal", "Cesur"],
-    answer: "Kinci",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 149,
@@ -1232,14 +1152,6 @@ const dunyaEdebiyati1 = [
     points: 30
   },
   {
-    id: 155,
-    question: "Jules Verne'in 'Denizler Altında 20.000 Fersah' kitabındaki denizaltı hangisidir?",
-    options: ["Nautilus", "Titanik", "Bismarck", "Pequod"],
-    answer: "Nautilus",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 156,
     question: "Emily Bronte'nin 'Uğultulu Tepeler'inde başkarakter Heathcliff'in yaşadığı yer neresidir?",
     options: ["Wuthering Heights", "Thornfield Hall", "Pemberley", "Gateshead"],
@@ -1272,14 +1184,6 @@ const dunyaEdebiyati1 = [
     points: 20
   },
   {
-    id: 160,
-    question: "William Faulkner'ın 'Döşeğimde Ölürken' romanındaki ana anlatım tekniği nedir?",
-    options: ["Bilinç akışı", "Doğrusal anlatım", "Mektup tarzı", "Üçüncü şahıs"],
-    answer: "Bilinç akışı",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 161,
     question: "Stefan Zweig'ın 'Satranç'ında karakterin oyunla ilişkisi nedir?",
     options: ["Akıl sağlığını koruma aracı", "Zengin olma yolu", "Bir tutku", "Bir meslek"],
@@ -1310,14 +1214,6 @@ const dunyaEdebiyati1 = [
     answer: "Totaliter yönetim",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 165,
-    question: "Woolf'un 'Deniz Feneri'ne' romanında anlatılan süre nedir?",
-    options: ["Bir gün ve sonrası", "Bir hafta", "On yıl", "Bir ömür"],
-    answer: "Bir gün ve sonrası",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 166,
@@ -1402,18 +1298,10 @@ const dunyaEdebiyati1 = [
   {
     id: 176,
     question: "Dickens'ın Büyük Beklentiler'indeki Pip'in sevdiği kız?",
-    options: ["Estella", "Biddy", "Havisham", "Biddy"],
+    options: ["Estella","Biddy","Havisham","Clara"],
     answer: "Estella",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 177,
-    question: "Paulo Coelho'nun milleti?",
-    options: ["Brezilyalı", "Portekizli", "İspanyol", "İtalyan"],
-    answer: "Brezilyalı",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 178,
@@ -1424,17 +1312,9 @@ const dunyaEdebiyati1 = [
     points: 20
   },
   {
-    id: 179,
-    question: "Dublinliler türü?",
-    options: ["Öykü", "Roman", "Oyun", "Anı"],
-    answer: "Öykü",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 180,
-    question: "Suç ve Ceza'da Sonya nedir?",
-    options: ["Kurtarıcı", "Annesi", "Dunya", "Razumihin"],
+    question: "Suç ve Ceza'da Raskolnikov'un suçunu itiraf etmesinde ve manevi dönüşümünde etkili olan kadın karakter kimdir?",
+    options: ["Sonya", "Alyona İvanovna", "Dunya", "Pulheriya"],
     answer: "Sonya",
     difficulty: "easy",
     points: 10
@@ -1460,22 +1340,6 @@ const dunyaEdebiyati1 = [
     question: "Siddhartha'nın dini?",
     options: ["Budizm", "Hristiyanlık", "İslam", "Hinduizm"],
     answer: "Budizm",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 184,
-    question: "Karamazov Kardeşler'in yazarı?",
-    options: ["Dostoyevski", "Tolstoy", "Çehov", "Turgenyev"],
-    answer: "Dostoyevski",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 185,
-    question: "Shakespeare'in oyunu?",
-    options: ["Hamlet", "Macbeth", "Othello", "Kral Lear"],
-    answer: "Hamlet",
     difficulty: "easy",
     points: 10
   },
@@ -1512,66 +1376,10 @@ const dunyaEdebiyati1 = [
     points: 10
   },
   {
-    id: 190,
-    question: "Siddhartha'nın teması?",
-    options: ["Aydınlanma", "Aşk", "Para", "Savaş"],
-    answer: "Aydınlanma",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 191,
-    question: "Heathcliff'in evi?",
-    options: ["Wuthering Heights", "Thornfield", "Pemberley", "Lowood"],
-    answer: "Wuthering Heights",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 192,
-    question: "20.000 Fersah kaptanı?",
-    options: ["Nemo", "Ahab", "Hook", "Sparrow"],
-    answer: "Nemo",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 193,
-    question: "Yeraltından Notlar'daki anlatıcı?",
-    options: ["Kinci", "İyimser", "Sosyal", "Cesur"],
-    answer: "Kinci",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 194,
-    question: "Dostoyevski'nin 'Suç ve Ceza' romanında Raskolnikov'un işlediği cinayetin kurbanı kimdir?",
-    options: ["Tefeci kadın", "Kendi annesi", "Polis memuru", "Sokak çocuğu"],
-    answer: "Tefeci kadın",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 195,
-    question: "Tolstoy'un 'Anna Karenina' romanında ana izlek nedir?",
-    options: ["Evlilik ve toplumsal normlar", "Savaş ve barış", "Dini inançlar", "Devrimci mücadele"],
-    answer: "Evlilik ve toplumsal normlar",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 196,
     question: "Virginia Woolf'un 'Deniz Feneri'ne' romanında anlatılan süre nedir?",
     options: ["Bir gün ve sonrası", "Bir hafta", "On yıl", "Bir ömür"],
     answer: "Bir gün ve sonrası",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 197,
-    question: "Proust'un eserinde zamanı hatırlatan 'Madeleine' keki nedir?",
-    options: ["Duyusal bir uyarıcı", "Bir yiyecek", "Bir anı", "Bir tarih"],
-    answer: "Duyusal bir uyarıcı",
     difficulty: "hard",
     points: 30
   },
@@ -1646,14 +1454,6 @@ const dunyaEdebiyati1 = [
     answer: "Aydınlanma",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 207,
-    question: "20.000 Fersah'ın kaptanı kimdir?",
-    options: ["Nemo", "Ahab", "Hook", "Sparrow"],
-    answer: "Nemo",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 208,
@@ -2176,14 +1976,6 @@ const dunyaEdebiyati1 = [
     points: 10
   },
   {
-    id: 273,
-    question: "Antoine de Saint-Exupéry'nin 'Küçük Prens'i hangi gezegende yaşar?",
-    options: ["B-612 asteroidinde", "Mars'ta", "Ay'da", "Güneş'te"],
-    answer: "B-612 asteroidinde",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 274,
     question: "J.R.R. Tolkien'in 'Yüzüklerin Efendisi'nden önce aynı evrende geçen ilk romanı hangisidir?",
     options: ["Hobbit", "Silmarillion", "Beren ve Lúthien", "Çocuklar ve Hürin"],
@@ -2443,7 +2235,6 @@ const dunyaEdebiyati1 = [
   { id: 342, question: "Boris Pasternak'ın Rus Devrimini anlattığı Nobel ödüllü romanı nedir?", options: ["Doktor Jivago", "Güvenli Geçiş", "Sibirya Teyze", "Kuşatılmış Şehir"], answer: "Doktor Jivago", difficulty: "easy", points: 10 },
   { id: 343, question: "İlk modern roman olarak kabul edilen Japonca eser nedir?", options: ["Genji Monogatari", "Pillow Book", "Heike Monogatari", "Tales of Ise"], answer: "Genji Monogatari", difficulty: "easy", points: 10 },
   { id: 344, question: "Aldous Huxley'in distopya romanı nedir?", options: ["Güzel Yeni Dünya", "Karşı Nokta", "Kor Akşam", "Adaya Gelince"], answer: "Güzel Yeni Dünya", difficulty: "easy", points: 10 },
-  { id: 345, question: "Virginia Woolf'un feminist deneme kitabı nedir?", options: ["Kendine Ait Bir Oda", "Mrs. Dalloway", "Dalgalar", "Bir Yazarın Günlüğü"], answer: "Kendine Ait Bir Oda", difficulty: "easy", points: 10 },
   { id: 346, question: "Nobel ödüllü Toni Morrison'ın hangi ülkenin yazarıdır?", options: ["Amerika Birleşik Devletleri", "Jamaika", "Nijerya", "Güney Afrika"], answer: "Amerika Birleşik Devletleri", difficulty: "easy", points: 10 },
   { id: 347, question: "Haruki Murakami'nin aşk ve kayıp temalı romanı nedir?", options: ["Norveç Ormanı", "Sputnik Sevgilim", "Kafka Sahilde", "1Q84"], answer: "Norveç Ormanı", difficulty: "easy", points: 10 },
   { id: 348, question: "Birinci Dünya Savaşı'nı anlatan Remarque'ın ünlü romanı nedir?", options: ["Batı Cephesinde Yeni Bir Şey Yok", "Üç Yoldaş", "Sevdim Seni Sevdim", "Sığınak"], answer: "Batı Cephesinde Yeni Bir Şey Yok", difficulty: "easy", points: 10 },

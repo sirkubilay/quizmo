@@ -1365,19 +1365,6 @@ const fizik1 = [
     "points": 20
   },
   {
-    "id": "fizik-106",
-    "question": "Kuantum mekaniğinde, bir mikroskobik parçacığın konumu ve momentumunun aynı anda kusursuz bir kesinlikle ölçülemeyeceğini belirten yasa hangisidir?",
-    "options": [
-      "Heisenberg Belirsizlik İlkesi",
-      "Pauli Dışarlama İlkesi",
-      "Schrödinger Denklemi",
-      "Planck Hipotezi"
-    ],
-    "answer": "Heisenberg Belirsizlik İlkesi",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "fizik-107",
     "question": "Ses dalgalarının yayılma hızı aşağıdaki ortamlardan hangisinde en yüksektir?",
     "options": [
@@ -1521,19 +1508,6 @@ const fizik1 = [
     "points": 10
   },
   {
-    "id": "fizik-118",
-    "question": "Fizikte bir cisme uygulanan net kuvvet ile kuvvetin uygulama süresinin çarpımına ne ad verilir?",
-    "options": [
-      "İtme",
-      "Çizgisel Momentum",
-      "İş",
-      "Güç"
-    ],
-    "answer": "İtme",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "fizik-119",
     "question": "Evrendeki dört temel kuvvetten biri olan ve atom çekirdeğindeki kuarkları bir arada tutan en güçlü kuvvet hangisidir?",
     "options": [
@@ -1625,45 +1599,6 @@ const fizik1 = [
     "points": 30
   },
   {
-    "id": "fizik-126",
-    "question": "Maddelerin hareket durumlarını koruma eğilimine ve hız değişimine karşı gösterdiği dirence ne ad verilir?",
-    "options": [
-      "Eylemsizlik",
-      "Kuvvet",
-      "Sürtünme",
-      "Ağırlık"
-    ],
-    "answer": "Eylemsizlik",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "fizik-127",
-    "question": "Bir iletkenin uçları arasındaki potansiyel farkın devreden geçen akıma oranının sabit bir direnç verdiğini belirten yasa hangisidir?",
-    "options": [
-      "Ohm Yasası",
-      "Coulomb Yasası",
-      "Kirchhoff Yasası",
-      "Faraday Yasası"
-    ],
-    "answer": "Ohm Yasası",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "fizik-128",
-    "question": "Özel Görelilik Teorisi'ne göre, ışık hızına yakın hızla hareket eden bir gözlemci için zamanın durgun gözlemciye göre daha yavaş akması olayına ne denir?",
-    "options": [
-      "Zaman Genişlemesi",
-      "Boy Kısalması",
-      "Kütle Artışı",
-      "Kırmızıya Kayma"
-    ],
-    "answer": "Zaman Genişlemesi",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "fizik-129",
     "question": "Sıcaklıkları farklı iki madde temas ettiğinde, aralarında sıcaklığı yüksek olandan düşük olana aktarılan enerji türü nedir?",
     "options": [
@@ -1703,19 +1638,6 @@ const fizik1 = [
     "points": 20
   },
   {
-    "id": "fizik-132",
-    "question": "Kuantum teorisinde, elektromanyetik radyasyonun paketçikler halindeki en küçük enerji birimine ne ad verilir?",
-    "options": [
-      "Foton",
-      "Elektron",
-      "Kuark",
-      "Nötrino"
-    ],
-    "answer": "Foton",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "fizik-133",
     "question": "Yerin kütleçekim kuvveti nedeniyle cisimlere uyguladığı düşey yönlü kuvvete ne ad verilir?",
     "options": [
@@ -1740,19 +1662,6 @@ const fizik1 = [
     "answer": "Isı Sığası",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "fizik-135",
-    "question": "Düzgün dairesel hareket yapan bir cismin çizgisel momentumunun dönme merkezine göre momentine ne ad verilir?",
-    "options": [
-      "Açısal Momentum",
-      "Eylemsizlik Momenti",
-      "Merkezcil Kuvvet",
-      "Tork"
-    ],
-    "answer": "Açısal Momentum",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "fizik-136",
@@ -1794,19 +1703,6 @@ const fizik1 = [
     "points": 20
   },
   {
-    "id": "fizik-139",
-    "question": "Hafif atom çekirdeklerinin çok yüksek sıcaklıklarda birleşerek daha ağır bir çekirdek oluşturması reaksiyonuna ne ad verilir?",
-    "options": [
-      "Nükleer Füzyon",
-      "Nükleer Fizyon",
-      "Gama Bozunumu",
-      "Beta Reaksiyonu"
-    ],
-    "answer": "Nükleer Füzyon",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "fizik-140",
     "question": "Aşağıdaki dalgalardan hangisi boyuna bir dalga olup, yayılabilmesi için mutlak maddesel bir ortama ihtiyaç duyar?",
     "options": [
@@ -1836,12 +1732,12 @@ const fizik1 = [
     "id": "fizik-142",
     "question": "Newton'ın hareket yasalarından hangisi, 'Bir cisme uygulanan net kuvvet, cismin kütlesi ile ivmesinin çarpımına eşittir' şeklinde ifade edilir?",
     "options": [
-      "Dinamikliğin Temel Yasası",
+      "Dinamiğin Temel Yasası",
       "Eylemsizlik Yasası",
       "Etki-Tepki Yasası",
       "Kütle Çekim Kanunu"
     ],
-    "answer": "Dinamikliğin Temel Yasası",
+    "answer": "Dinamiğin Temel Yasası",
     "difficulty": "hard",
     "points": 30
   },
@@ -1857,110 +1753,6 @@ const fizik1 = [
     "answer": "Saniye",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "fizik-144",
-    "question": "Akışkanların iç sürtünmelerinden dolayı akmaya karşı gösterdiği dirence akışkanlar mekaniğinde ne ad verilir?",
-    "options": [
-      "Viskozite",
-      "Kılcallık",
-      "Yüzey Gerilimi",
-      "Türbülans"
-    ],
-    "answer": "Viskozite",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "fizik-145",
-    "question": "Fizikte gücü hesaplamak için yapılan iş, aşağıdaki niceliklerden hangisine bölünür?",
-    "options": [
-      "Zaman",
-      "Kuvvet",
-      "Hız",
-      "Kütle"
-    ],
-    "answer": "Zaman",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "fizik-146",
-    "question": "Işığın çift yarıkta kırınımı ve girişimini inceleyen Young Deneyi, ışığın hangi doğaya sahip olduğunu kesin olarak kanıtlamıştır?",
-    "options": [
-      "Dalga Doğası",
-      "Tanecik Doğası",
-      "Kütle Doğası",
-      "Plazma Doğası"
-    ],
-    "answer": "Dalga Doğası",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "fizik-147",
-    "question": "SI birim sisteminde elektrik akım şiddetinin temel birimi aşağıdakilerden hangisidir?",
-    "options": [
-      "Amper",
-      "Volt",
-      "Ohm",
-      "Watt"
-    ],
-    "answer": "Amper",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "fizik-148",
-    "question": "Sıvıların yüzey alanını minimuma indirme eğilimine ve bazı böceklerin su üzerinde batmadan yürümesini sağlayan kuvvete ne ad verilir?",
-    "options": [
-      "Yüzey Gerilimi",
-      "Kılcallık",
-      "Viskozite",
-      "Kaldırma Kuvveti"
-    ],
-    "answer": "Yüzey Gerilimi",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "fizik-149",
-    "question": "Kuantum mekaniğinde, bir parçacığın konumunun ve momentumunun aynı anda kusursuz bir kesinlikle ölçülemeyeceğini belirten ünlü ilke hangisidir?",
-    "options": [
-      "Heisenberg Belirsizlik İlkesi",
-      "Pauli Dışarlama İlkesi",
-      "Schrödinger Denklemi",
-      "Fotoelektrik Teoremi"
-    ],
-    "answer": "Heisenberg Belirsizlik İlkesi",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "fizik-150",
-    "question": "Sıcaklıkları farklı iki madde etkileşime girdiğinde, aralarında transfer edilen termal enerji türüne ne ad verilir?",
-    "options": [
-      "Isı",
-      "Sıcaklık",
-      "İç Enerji",
-      "Entalpi"
-    ],
-    "answer": "Isı",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "fizik-151",
-    "question": "Elektromanyetizmada, durgun elektrik yüklerinin oluşturduğu elektrik alanı ve yükler arasındaki kuvvetleri inceleyen fizik alt dalı hangisidir?",
-    "options": [
-      "Elektrostatik",
-      "Manyetizma",
-      "Optik",
-      "Plazma Fiziği"
-    ],
-    "answer": "Elektrostatik",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "fizik-152",
@@ -2301,19 +2093,6 @@ const fizik1 = [
     "points": 10
   },
   {
-    "id": "fizik-178",
-    "question": "Sıvıların borularda veya kılcal kesitlerde yerçekimine zıt yönde kendiliğinden yükselmesi veya alçalması durumuna ne denir?",
-    "options": [
-      "Kılcallık",
-      "Viskozite",
-      "Yüzey Gerilimi",
-      "Kaldırma Kuvveti"
-    ],
-    "answer": "Kılcallık",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "fizik-179",
     "question": "Yüksek frekanslı bir fotonun durmakta olan serbest bir elektronla çarpışarak saçılması ve enerji kaybetmesi olayına ne denir?",
     "options": [
@@ -2338,32 +2117,6 @@ const fizik1 = [
     "answer": "Süblimleşme",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "fizik-181",
-    "question": "SI birim sisteminde zamanın temel ölçü birimi aşağıdakilerden hangisidir?",
-    "options": [
-      "Saniye",
-      "Dakika",
-      "Saat",
-      "Salise"
-    ],
-    "answer": "Saniye",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "fizik-182",
-    "question": "Bir iletkenin uçları arasındaki potansiyel farkın, devreden geçen akıma oranının sabit bir direnç değerini verdiğini kanıtlayan yasa hangisidir?",
-    "options": [
-      "Ohm Yasası",
-      "Coulomb Yasası",
-      "Faraday Yasası",
-      "Lenz Yasası"
-    ],
-    "answer": "Ohm Yasası",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "fizik-183",
@@ -2405,19 +2158,6 @@ const fizik1 = [
     "points": 20
   },
   {
-    "id": "fizik-186",
-    "question": "Newton'ın hareket yasalarından hangisi, 'Bir cisme uygulanan net kuvvet, cismin kütlesi ile ivmesinin çarpımına eşittir' formülünü tanımlar?",
-    "options": [
-      "Dinamikliğin Temel Yasası",
-      "Eylemsizlik Yasası",
-      "Etki-Tepki Yasası",
-      "Kütle Çekim Kanunu"
-    ],
-    "answer": "Dinamikliğin Temel Yasası",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "fizik-187",
     "question": "SI birim sisteminde kuvvet niceliğinin ölçü birimi aşağıdakilerden hangisidir?",
     "options": [
@@ -2429,45 +2169,6 @@ const fizik1 = [
     "answer": "Newton",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "fizik-188",
-    "question": "Akışkanların iç sürtünmelerinden dolayı akmaya karşı gösterdikleri direnç özelliğine ne ad verilir?",
-    "options": [
-      "Viskozite",
-      "Kılcallık",
-      "Yüzey Gerilimi",
-      "Türbülans"
-    ],
-    "answer": "Viskozite",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "fizik-189",
-    "question": "İndüklenmiş elektrik akımının yönünün, kendisini oluşturan manyetik akı değişimine her zaman karşı koyacak yönde olduğunu belirten yasa hangisidir?",
-    "options": [
-      "Lenz Yasası",
-      "Faraday Yasası",
-      "Ampere Yasası",
-      "Coulomb Yasası"
-    ],
-    "answer": "Lenz Yasası",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "fizik-190",
-    "question": "Fizikte bir cismin hareketinden dolayı sahip olduğu mekanik enerji türüne ne ad verilir?",
-    "options": [
-      "Kinetik Enerji",
-      "Potansiyel Enerji",
-      "Isı Enerjisi",
-      "Kimyasal Enerji"
-    ],
-    "answer": "Kinetik Enerji",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "fizik-191",
@@ -2938,19 +2639,6 @@ const fizik1 = [
     "points": 30
   },
   {
-    "id": "fizik-227",
-    "question": "SI birim sisteminde elektriksel potansiyel farkın ölçü birimi aşağıdakilerden hangisidir?",
-    "options": [
-      "Volt",
-      "Amper",
-      "Ohm",
-      "Watt"
-    ],
-    "answer": "Volt",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "fizik-228",
     "question": "Aynı tür atom veya moleküllerin birbirini tutmasını sağlayan çekim kuvvetine kohezyon denirken, cıva damlasının küresel durmasını sağlayan temel etken hangisidir?",
     "options": [
@@ -3108,71 +2796,6 @@ const fizik1 = [
   },
   {
     "id": "fizik-240",
-    "question": "Katı bir cismin birim sıcaklığını artırmak için gerekli olan ısı miktarının cismin kütlesine bölünmesiyle elde edilen ayırt edici özellik hangisidir?",
-    "options": [
-      "Öz Isı",
-      "Isı Sığası",
-      "Gizli Isı",
-      "Erime Isısı"
-    ],
-    "answer": "Öz Isı",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "fizik-241",
-    "question": "Gazların ve kapalı kaplardaki gas basıncını ölçmek amacıyla laboratuvarlarda kullanılan cihaz hangisidir?",
-    "options": [
-      "Manometre",
-      "Barometre",
-      "Termometre",
-      "Altimetre"
-    ],
-    "answer": "Manometre",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "fizik-242",
-    "question": "Bir boru hattındaki akışkanın hızı arttıkça, boru çeperlerine uyguladığı statik basınç değerinin düşeceğini kanıtlayan hidrodinamik ilkesi hangisidir?",
-    "options": [
-      "Bernoulli İlkesi",
-      "Pascal Prensibi",
-      "Archimedes İlkesi",
-      "Toricelli Yasası"
-    ],
-    "answer": "Bernoulli İlkesi",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "fizik-243",
-    "question": "Trigonometrik dalgalarda veya su dalgalarında, dalga boyu ile frekansın çarpımı aşağıdakilerden hangisini verir?",
-    "options": [
-      "Dalganın yayılma hızını",
-      "Dalganın periyodunu",
-      "Dalganın genliğini",
-      "Enerjisini"
-    ],
-    "answer": "Dalganın yayılma hızını",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "fizik-244",
-    "question": "Deniz seviyesindeki açık hava basıncını cıva sütunu kullanarak ilk kez santimetre cinsinden ölçen bilim insanı kimdir?",
-    "options": [
-      "Torricelli",
-      "Pascal",
-      "Newton",
-      "Galileo"
-    ],
-    "answer": "Torricelli",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "fizik-245",
     "question": "Katı bir cismin birim sıcaklığını artırmak için gerekli olan ısı miktarının cismin kütlesine bölünmesiyle elde edilen ayırt edici özellik hangisidir?",
     "options": [
       "Öz Isı",
@@ -3523,19 +3146,6 @@ const fizik1 = [
     "points": 20
   },
   {
-    "id": "fizik-272",
-    "question": "Göz merceğinin ışığı retinanın arkasına odaklaması sonucu oluşan, yakını görememe kusuruna ne denir?",
-    "options": [
-      "Hipermetropi",
-      "Miyopi",
-      "Astigmatizm",
-      "Presbitlik"
-    ],
-    "answer": "Hipermetropi",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "fizik-273",
     "question": "Sesin havada yaklaşık hızı kaç m/s'dir?",
     "options": [
@@ -3617,12 +3227,12 @@ const fizik1 = [
     "id": "fizik-279",
     "question": "Bir bobin üzerindeki gerilim, akımın zamana göre türevine orantılıdır. Bu ilişkiyi veren formül hangisidir?",
     "options": [
-      "V = L ×",
+      "V = L × (dI/dt)",
       "V = L × I",
       "V = I / L",
-      "V = L²× I"
+      "V = L² × I"
     ],
-    "answer": "V = L ×",
+    "answer": "V = L × (dI/dt)",
     "difficulty": "hard",
     "points": 30
   },
@@ -3708,12 +3318,12 @@ const fizik1 = [
     "id": "fizik-286",
     "question": "De Broglie hipotezine göre, kütlesi m olan ve v hızıyla hareket eden bir parçacığın dalga boyu formülü hangisidir?",
     "options": [
-      "λ = h /",
-      "λ = mv / h",
-      "λ = h × mv",
-      "λ = h² / mv"
+      "λ = h / (m × v)",
+      "λ = (m × v) / h",
+      "λ = h × m × v",
+      "λ = h² / (m × v)"
     ],
-    "answer": "λ = h /",
+    "answer": "λ = h / (m × v)",
     "difficulty": "hard",
     "points": 30
   },
@@ -3864,12 +3474,12 @@ const fizik1 = [
     "id": "fizik-298",
     "question": "Toricelli Yasası'na göre, bir sıvı deposunun tabanındaki küçük bir delikten çıkan sıvının hızı hangi formülle verilir?",
     "options": [
-      "v = √",
+      "v = √(2gh)",
       "v = 2gh",
       "v = gh",
-      "v = √"
+      "v = √(gh)"
     ],
-    "answer": "v = √",
+    "answer": "v = √(2gh)",
     "difficulty": "hard",
     "points": 30
   },

@@ -1072,22 +1072,6 @@ const dunyaTarihi1 = [
     points: 10
   },
   {
-    id: 135,
-    question: "Soğuk Savaş döneminde, ABD'nin liderliğindeki Batı Bloku'na karşı Doğu Bloku komünist ülkelerinin 1955'te kurduğu askeri savunma ittifakı hangisidir?",
-    options: ["Varşova Paktı", "NATO", "Kominform", "Sadabat Paktı"],
-    answer: "Varşova Paktı",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 136,
-    question: "1947 yılında yayımlanan ve ABD'nin komünizm tehdidi altındaki devletlere nükleer ve mali destek vermesini öngören dış politika doktrini hangisidir?",
-    options: ["Truman Doktrini", "Marshall Planı", "Monroe Doktrini", "Eisenhower Planı"],
-    answer: "Truman Doktrini",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 137,
     question: "İkinci Dünya Savaşı'nın dönüm noktası kabul edilen, Müttefik ordularının 1944 yılında Fransa'yı Nazilerden kurtarmak için düzenlediği devasa deniz operasyonu hangisidir?",
     options: ["Normandiya Çıkarması", "Barbarossa Harekatı", "Stalingrad Taarruzu", "Pearl Harbor Baskını"],
@@ -1384,14 +1368,6 @@ const dunyaTarihi1 = [
     points: 10
   },
   {
-    id: 174,
-    question: "1929 yılında New York Borsası'nın çökmesiyle başlayan, tüm sanayi ülkelerini vurarak milyonlarca insanı işsiz bırakan küresel ekonomik krizin adı nedir?",
-    options: ["Büyük Buhran", "Hiperenflasyon Şoku", "Mali İflas", "Kara Cuma Enflasyonu"],
-    answer: "Büyük Buhran",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 175,
     question: "İkinci Dünya Savaşı sırasında Nazi Almanyası'nın işgal ettiği Fransa'da kurulan ve işgalcilerle işbirliği yapan, başbakanlığını Philippe Pétain'in yürüttüğü hükümet hangisidir?",
     options: ["Vichy Hükümeti", "Özgür Fransa Cephesi", "Direniş Hükümeti", "Paris Rejimi"],
@@ -1424,30 +1400,6 @@ const dunyaTarihi1 = [
     points: 20
   },
   {
-    id: 179,
-    question: "MÖ 3. yüzyılda Kartaca'nın efsanevi generali Hannibal'ın fillerle Alp Dağları'nı aşarak Roma Cumhuriyeti topraklarını işgal ettiği ünlü antik savaşların adı nedir?",
-    options: ["Pön Savaşları", "Peloponnes Savaşları", "Pers Savaşları", "Galya Savaşları"],
-    answer: "Pön Savaşları",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 180,
-    question: "Rönesans döneminin zirvesinde İtalya'da yapılan, anatomi ve estetik harikası kabul edilen dünyaca ünlü 'Davud' heykelinin heykeltıraşı kimdir?",
-    options: ["Michelangelo", "Leonardo da Vinci", "Donatello", "Rafael"],
-    answer: "Michelangelo",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 181,
-    question: "1950-1953 yılları arasında yaşanan, Türkiye'nin de NATO ittifakına üye olabilmek amacıyla asker göndererek katıldığı Uzak Doğu savaşı hangisidir?",
-    options: ["Kore Savaşı", "Vietnam Savaşı", "Kamboçya Savaşı", "Körfez Savaşı"],
-    answer: "Kore Savaşı",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 182,
     question: "Orta Çağ boyunca Çin'den başlayarak Orta Asya üzerinden Akdeniz limanlarına kadar uzanan, ipek ve porselen ticaretinin yapıldığı tarihi kervan yolu hangisidir?",
     options: ["İpek Yolu", "Baharat Yolu", "Kral Yolu", "Kürk Yolu"],
@@ -1462,14 +1414,6 @@ const dunyaTarihi1 = [
     answer: "Vestfalya Antlaşması",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 184,
-    question: "MÖ 13. yüzyılda gerçekleşen, Truva atı efsanesiyle bilinen ve Homeros'un ünlü İlyada destanına konu olan savaş hangisidir?",
-    options: ["Truva Savaşı", "Pers Savaşı", "Peloponnes Savaşı", "Pön Savaşları"],
-    answer: "Truva Savaşı",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 185,
@@ -1496,14 +1440,6 @@ const dunyaTarihi1 = [
     points: 10
   },
   {
-    id: 188,
-    question: "Tarihte 'Güneş Batmayan İmparatorluk' unvanıyla anılan, dünyanın dört bir yanında sömürgelere sahip olmuş Avrupalı kolonyal güç hangisidir?",
-    options: ["Büyük Britanya", "Fransa", "İspanya", "Hollanda"],
-    answer: "Büyük Britanya",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 189,
     question: "1980'li yıllarda SSCB lideri Gorbaçov tarafından uygulanan ve Sovyet sistemini ekonomik olarak yeniden yapılandırmayı hedefleyen ilkenin adı nedir?",
     options: ["Perestroyka", "Glasnost", "Kominform", "Comecon"],
@@ -1512,28 +1448,12 @@ const dunyaTarihi1 = [
     points: 30
   },
   {
-    id: 190,
-    question: "Birinci Dünya Savaşı'nın ardından ABD Başkanı Woodrow Wilson tarafından yayımlanan ve ulusların kendi kaderini tayin etmesini öngören ilkelerin adı nedir?",
-    options: ["Wilson İlkeleri", "Marshall Planı", "Balfour Deklarasyonu", "Monroe Doktrini"],
-    answer: "Wilson İlkeleri",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 191,
     question: "İkinci Dünya Savaşı'nda müttefik devletlerin zaferiyle sonuçlanan sürecin ardından, küresel barışı korumak amacıyla 1945'te kurulan en büyük uluslararası örgüt hangisidir?",
     options: ["Birleşmiş Milletler", "Milletler Cemiyeti", "Avrupa Birliği", "NATO"],
     answer: "Birleşmiş Milletler",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 192,
-    question: "Tarihte ilk yazılı antlaşma olarak bilinen, MÖ 1274'te Hitit İmparatorluğu ile Antik Mısır arasında imzalanan barış antlaşması hangisidir?",
-    options: ["Kadeş Antlaşması", "Babil Sözleşmesi", "Ninova Antlaşması", "Asur Barışı"],
-    answer: "Kadeş Antlaşması",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 193,
@@ -1840,14 +1760,6 @@ const dunyaTarihi1 = [
     points: 20
   },
   {
-    id: 231,
-    question: "1914 yılında I. Dünya Savaşı başladığında; İngiltere, Fransa ve Rusya'nın oluşturduğu askeri bloğun adı nedir?",
-    options: ["İtilaf Devletleri", "İttifak Devletleri", "Mihver Devletleri", "Müttefik Devletler"],
-    answer: "İtilaf Devletleri",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 232,
     question: "Tarihte ilk kez atom bombasının kullanıldığı ve İkinci Dünya Savaşı'nın Pasifik cephesini kapatan askeri saldırı hangi ülkeye yapılmıştır?",
     options: ["Japonya", "Almanya", "İtalya", "Çin"],
@@ -1886,14 +1798,6 @@ const dunyaTarihi1 = [
     answer: "Kral Sargon",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 237,
-    question: "1950-1953 yılları arasında yaşanan ve Türkiye'nin de NATO'ya üye olabilmek amacıyla tugay seviyesinde asker gönderdiği Soğuk Savaş dönemi sıcak çatışması hangisidir?",
-    options: ["Kore Savaşı", "Vietnam Savaşı", "Süveyş Krizi", "Körfez Savaşı"],
-    answer: "Kore Savaşı",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 238,
@@ -2010,7 +1914,7 @@ const dunyaTarihi1 = [
   {
     id: 252,
     question: "Fransız İhtilali'nin simgesi olan ve ihtilal döneminde Kral XVI. Louis dahil binlerce kişinin idam edilmesinde kullanılan mekanik infaz aracının adı nedir?",
-    options: ["Giyotini", "Darağacı", "Engizisyon Tezgahı", "Elektrikli Sandalye"],
+    options: ["Giyotin", "Darağacı", "Engizisyon Tezgahı", "Elektrikli Sandalye"],
     answer: "Giyotin",
     difficulty: "easy",
     points: 10
@@ -2128,14 +2032,6 @@ const dunyaTarihi1 = [
     points: 30
   },
   {
-    id: 267,
-    question: "1945 yılında kurulan Birleşmiş Milletler'in dünya barışını korumakla görevli, 5 daimi üyenin veto yetkisine sahip olduğu en yetkili organı hangisidir?",
-    options: ["BM Güvenlik Konseyi", "BM Genel Kurulu", "Uluslararası Adalet Divanı", "BM Ekonomik Konseyi"],
-    answer: "BM Güvenlik Konseyi",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 268,
     question: "Soğuk Savaş döneminde, nükleer savaş riskini en üst seviyeye çıkaran, ABD ve SSCB'yi doğrudan karşı karşıya getiren 1962 tarihli küresel kriz hangisidir?",
     options: ["Küba Füze Krizi", "Berlin Ablukası", "Süveyş Krizi", "U-2 Casus Uçak Krizi"],
@@ -2160,14 +2056,6 @@ const dunyaTarihi1 = [
     points: 10
   },
   {
-    id: 271,
-    question: "1980'li yılların sonunda SSCB lideri Gorbaçov tarafından uygulanan, Sovyet sistemini dışa açmayı ve şeffaflığı hedefleyen reform politikasının adı nedir?",
-    options: ["Glasnost", "Perestroyka", "Détente", "Kominform"],
-    answer: "Glasnost",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 272,
     question: "Güney Afrika Cumhuriyeti'nde onlarca yıl uygulanan ırkçı Apartayd rejimini yıkarak ülkenin ilk siyahi devlet başkanı seçilen efsanevi özgürlük lideri kimdir?",
     options: ["Nelson Mandela", "Desmond Tutu", "Kofi Annan", "Steve Biko"],
@@ -2182,14 +2070,6 @@ const dunyaTarihi1 = [
     answer: "Kristof Kolomb",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 274,
-    question: "İlk Çağ ve Orta Çağ boyunca Çin'den başlayarak Orta Asya üzerinden Akdeniz limanlarına uzanan, ipek ve porselen ticaretinin yapıldığı kervan yolu hangisidir?",
-    options: ["İpek Yolu", "Baharat Yolu", "Kral Yolu", "Kürk Yolu"],
-    answer: "İpek Yolu",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 275,
@@ -2224,44 +2104,12 @@ const dunyaTarihi1 = [
     points: 30
   },
   {
-    id: 279,
-    question: "1969 yılında Apollo 11 misyonu kapsamında Ay yüzeyine ayak basan ilk insan olarak dünya tarihine geçen Amerikalı astronot kimdir?",
-    options: ["Neil Armstrong", "Buzz Aldrin", "Yuri Gagarin", "Michael Collins"],
-    answer: "Neil Armstrong",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 280,
-    question: "Soğuk Savaş döneminde, ABD liderliğindeki Batı ittifakına karşı Doğu Bloku komünist ülkelerinin 1955'te kurduğu askeri savunma paktı hangisidir?",
-    options: ["Varşova Paktı", "NATO", "Balkan Paktı", "Sadabat Paktı"],
-    answer: "Varşova Paktı",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 281,
     question: "1914 yılında I. Dünya Savaşı patlak verdiğinde; İngiltere, Fransa ve Rusya İmparatorluğu'nun oluşturduğu askeri ittifak bloğunun adı nedir?",
     options: ["İtilaf Devletleri", "İttifak Devletleri", "Mihver Devletler", "Müttefikler"],
     answer: "İtilaf Devletleri",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 282,
-    question: "İkinci Dünya Savaşı'nın Pasifik cephesini kapatan, dünya tarihinde ilk kez atom bombasının kullanıldığı askeri saldırı hangi ülkeye düzenlenmiştir?",
-    options: ["Japonya", "Almanya", "İtalya", "Çin"],
-    answer: "Japonya",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 283,
-    question: "İtalyan Rönesansı'nın en tanınan başyapıtları olan 'Mona Lisa' ve 'Son Akşam Yemeği' tablolarının yaratıcısı olan dahi sanatçı kimdir?",
-    options: ["Leonardo da Vinci", "Michelangelo", "Raphael", "Donatello"],
-    answer: "Leonardo da Vinci",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 284,
@@ -2272,28 +2120,12 @@ const dunyaTarihi1 = [
     points: 30
   },
   {
-    id: 285,
-    question: "MÖ 4. yüzyılda tahta geçerek Yunanistan'dan Hindistan sınırına kadar uzanan devasa bir imparatorluk kuran ve Helenistik dönemi başlatan Makedon kral kimdir?",
-    options: ["Büyük İskender", "II. Filippos", "Julius Sezar", "Darius"],
-    answer: "Büyük İskender",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 286,
     question: "Tarihte ilk düzenli orduları kurarak Mezopotamya'da tarihin ilk merkezi imparatorluğunu inşa eden kadim kral kimdir?",
     options: ["Kral Sargon", "Hammurabi", "Asurbanipal", "I. Kiros"],
     answer: "Kral Sargon",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 287,
-    question: "1950-1953 yılları arasında yaşanan ve Türkiye'nin de NATO'ya üye olabilmek amacıyla tugay düzeyinde asker gönderdiği Soğuk Savaş dönemi sıcak çatışması hangisidir?",
-    options: ["Kore Savaşı", "Vietnam Savaşı", "Süveyş Krizi", "Körfez Savaşı"],
-    answer: "Kore Savaşı",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 288,
@@ -2326,14 +2158,6 @@ const dunyaTarihi1 = [
     answer: "Büyük Britanya",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 292,
-    question: "1957 yılında fırlatılan ve uzaya gönderilen insan yapımı ilk yapay uydu olma özelliğini taşıyan Sovyet uydusunun adı nedir?",
-    options: ["Sputnik 1", "Vostok 1", "Explorer 1", "Apollo 11"],
-    answer: "Sputnik 1",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 293,
@@ -2407,7 +2231,6 @@ const dunyaTarihi1 = [
   {id:306,question:"Sanayi Devrimi hangi ülkede başlamıştır?",options:["Fransa","Almanya","ABD","İngiltere"],answer:"İngiltere",difficulty:"easy",points:10},
   {id:307,question:"Buhar makinesini pratiğe döken mucit kimdir?",options:["Thomas Edison","James Watt","George Stephenson","Nikola Tesla"],answer:"James Watt",difficulty:"easy",points:10},
   {id:308,question:"İlk demiryolu hattı hangi ülkede açılmıştır?",options:["Fransa","Almanya","ABD","İngiltere"],answer:"İngiltere",difficulty:"medium",points:20},
-  {id:309,question:"Amerika Birleşik Devletleri'nin bağımsızlık bildirisi hangi yılda ilan edilmiştir?",options:["1773","1775","1776","1783"],answer:"1776",difficulty:"easy",points:10},
   {id:310,question:"ABD'nin ilk başkanı kimdir?",options:["Thomas Jefferson","John Adams","Benjamin Franklin","George Washington"],answer:"George Washington",difficulty:"easy",points:10},
   {id:311,question:"Abraham Lincoln hangi savaş döneminde başkanlık yapmıştır?",options:["1812 Savaşı","Meksika-Amerika Savaşı","Amerikan İç Savaşı","I. Dünya Savaşı"],answer:"Amerikan İç Savaşı",difficulty:"easy",points:10},
   {id:312,question:"Amerikan İç Savaşı hangi yıllar arasında yaşanmıştır?",options:["1848-1852","1854-1858","1861-1865","1870-1875"],answer:"1861-1865",difficulty:"medium",points:20},
@@ -2542,7 +2365,7 @@ const dunyaTarihi1 = [
   {id:441,question:"Otuz Yıl Savaşları hangi dönemde yaşanmıştır?",options:["1568-1598","1618-1648","1668-1698","1700-1730"],answer:"1618-1648",difficulty:"medium",points:20},
   {id:442,question:"Westfalya Barışı (1648) hangi açıdan tarih açısından önemlidir?",options:["İlk BM antlaşması","Modern ulus-devlet sisteminin temelini attı","İlk kölelik yasağı","Haçlı Seferlerini sona erdirdi"],answer:"Modern ulus-devlet sisteminin temelini attı",difficulty:"hard",points:30},
   {id:443,question:"Osmanlı'nın Viyana'yı ikinci kez kuşattığı yıl hangisidir?",options:["1529","1571","1683","1718"],answer:"1683",difficulty:"medium",points:20},
-  {id:444,question:"Peter the Great Rusya'yı modernleştirmeye hangi yüzyılda başlamıştır?",options:["16. yüzyıl","17. yüzyıl","18. yüzyıl","19. yüzyıl"],answer:"17-18. yüzyıl (geçiş)","difficulty":"medium","points":20},
+  {id:444,question:"Peter the Great Rusya'yı modernleştirmeye hangi yüzyılda başlamıştır?",options:["15-16. yüzyıl","16-17. yüzyıl","17-18. yüzyıl","18-19. yüzyıl"],answer:"17-18. yüzyıl","difficulty":"medium","points":20},
   {id:445,question:"Amerikan Bağımsızlık Savaşı hangi ülkeye karşı verilmiştir?",options:["Fransa","İspanya","Hollanda","İngiltere"],answer:"İngiltere",difficulty:"easy",points:10},
   {id:446,question:"Boston Çay Partisi (1773) neyi simgelemektedir?",options:["İngiliz ticaret ambargosunu","'Temsilsiz vergi olmaz' diyen koloni protestosunu","İlk savaş eylemi","Bağımsızlık ilanını"],answer:"'Temsilsiz vergi olmaz' diyen koloni protestosunu",difficulty:"medium",points:20},
   {id:447,question:"Fransız Devrimi'nin ardından yönetime gelen 'Direktuvar' kaç yıl sürmüştür?",options:["2","3","4","5"],answer:"4",difficulty:"hard",points:30},

@@ -840,14 +840,6 @@ const tipVeSaglik1 = [
     points: 30
   },
   {
-    id: 106,
-    question: "Akciğerlerde gaz değişiminin gerçekleştiği en küçük hava keseciklerine ne ad verilir?",
-    options: ["Alveol", "Bronş", "Trakea", "Nefron"],
-    answer: "Alveol",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 107,
     question: "Aşağıdakilerden hangisi merkezi sinir sisteminin temel bir parçası değildir?",
     options: ["Sinir düğümleri", "Beyin", "Omurilik", "Beyincik"],
@@ -870,14 +862,6 @@ const tipVeSaglik1 = [
     answer: "Alyuvar",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 110,
-    question: "Aşağıdakilerden hangisi bir bulaşıcı hastalıktır?",
-    options: ["Grip", "Diyabet", "Hipertansiyon", "Anemi"],
-    answer: "Grip",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 111,
@@ -952,14 +936,6 @@ const tipVeSaglik1 = [
     points: 10
   },
   {
-    id: 120,
-    question: "Hangi hastalık 'insülin direnci' ile karakterize edilen bir endokrin bozukluktur?",
-    options: ["Diyabet", "Hipertansiyon", "Astım", "Gastrit"],
-    answer: "Diyabet",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 121,
     question: "İnsan vücudunda su ve elektrolit dengesini koruyan en önemli boşaltım organı hangisidir?",
     options: ["Böbrek", "Karaciğer", "Akciğer", "Kalp"],
@@ -996,14 +972,6 @@ const tipVeSaglik1 = [
     question: "Yetişkin bir insanın normal kan basıncı değeri yaklaşık olarak kaçtır?",
     options: ["120/80 mmHg", "80/60 mmHg", "150/100 mmHg", "100/50 mmHg"],
     answer: "120/80 mmHg",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 126,
-    question: "İnsan vücudundaki en küçük kemikler nerede bulunur?",
-    options: ["Kulak", "Burun", "El", "Ayak"],
-    answer: "Kulak",
     difficulty: "easy",
     points: 10
   },
@@ -1046,14 +1014,6 @@ const tipVeSaglik1 = [
     answer: "B lenfositler",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 132,
-    question: "Vücut ısısını düşürmek için deride meydana gelen fizyolojik tepki nedir?",
-    options: ["Terleme", "Titreme", "Damar büzülmesi", "Kasılma"],
-    answer: "Terleme",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 133,
@@ -1488,28 +1448,12 @@ const tipVeSaglik1 = [
     points: 30
   },
   {
-    id: 187,
-    question: "İnsan vücudunun en büyük iç organı nedir?",
-    options: ["Karaciğer", "Akciğer", "Kalp", "Mide"],
-    answer: "Karaciğer",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 188,
     question: "Hangi kan hücresi pıhtılaşmada görevlidir?",
     options: ["Trombosit", "Alyuvar", "Akyuvar", "Plazma"],
     answer: "Trombosit",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 189,
-    question: "İnsan vücudunun en uzun ve en güçlü kemiği nedir?",
-    options: ["Femur", "Humerus", "Kaval kemiği", "Radius"],
-    answer: "Femur",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 190,
@@ -1536,14 +1480,6 @@ const tipVeSaglik1 = [
     points: 20
   },
   {
-    id: 193,
-    question: "Hücresel solunum sonucunda üretilen enerji nedir?",
-    options: ["ATP", "Glikoz", "DNA", "RNA"],
-    answer: "ATP",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 194,
     question: "Hangi hastalık bulaşıcı değildir?",
     options: ["Diyabet", "Grip", "Verem", "Su çiçeği"],
@@ -1568,36 +1504,12 @@ const tipVeSaglik1 = [
     points: 30
   },
   {
-    id: 197,
-    question: "Vücut ısısını düşürmek için deride hangi tepki oluşur?",
-    options: ["Terleme", "Titreme", "Damar büzülmesi", "Kasılma"],
-    answer: "Terleme",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 198,
-    question: "En büyük lenf düğümü organı hangisidir?",
-    options: ["Dalak", "Timus", "Karaciğer", "Akciğer"],
-    answer: "Dalak",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 199,
     question: "İnsan beynindeki hafıza merkezi hangisidir?",
     options: ["Hipokampus", "Talamus", "Hipotalamus", "Beyincik"],
     answer: "Hipokampus",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 200,
-    question: "Hangi vitamin kanın pıhtılaşmasında gereklidir?",
-    options: ["K Vitamini", "A Vitamini", "C Vitamini", "D Vitamini"],
-    answer: "K Vitamini",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 201,
@@ -1662,14 +1574,6 @@ const tipVeSaglik1 = [
     answer: "Kalsiyum",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 209,
-    question: "İnsan vücudunda kanın pıhtılaşmasını başlatan proteinin öncüsü nedir?",
-    options: ["Fibrinojen", "İnsülin", "Hemoglobin", "Kolajen"],
-    answer: "Fibrinojen",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 210,
@@ -1944,14 +1848,6 @@ const tipVeSaglik1 = [
     points: 30
   },
   {
-    id: 244,
-    question: "İnsan vücudunun en uzun kemiği hangisidir?",
-    options: ["Femur", "Humerus", "Kafatası", "Leğen kemiği"],
-    answer: "Femur",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 245,
     question: "Hangi hormon kan şekerini düşürür?",
     options: ["İnsülin", "Adrenalin", "Glukagon", "Tiroksin"],
@@ -1960,28 +1856,12 @@ const tipVeSaglik1 = [
     points: 20
   },
   {
-    id: 246,
-    question: "İnsan vücudunda proteinlerin sindirimini hangi enzim başlatır?",
-    options: ["Pepsin", "Amilaz", "Lipaz", "Tripsin"],
-    answer: "Pepsin",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 247,
     question: "Enfeksiyonlara karşı vücudu koruyan hücre nedir?",
     options: ["Akyuvar", "Alyuvar", "Trombosit", "Plazma"],
     answer: "Akyuvar",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 248,
-    question: "Hücre bölünmesinde kromozomların zıt kutuplara çekildiği evre hangisidir?",
-    options: ["Anafaz", "Profaz", "Metafaz", "Telofaz"],
-    answer: "Anafaz",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 249,
@@ -2008,14 +1888,6 @@ const tipVeSaglik1 = [
     points: 20
   },
   {
-    id: 252,
-    question: "Vücudun en uzun kemiği hangisidir?",
-    options: ["Femur", "Tibia", "Humerus", "Radius"],
-    answer: "Femur",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 253,
     question: "İnsanda kaç çift kranial siniri bulunur?",
     options: ["12", "8", "10", "14"],
@@ -2030,14 +1902,6 @@ const tipVeSaglik1 = [
     answer: "Oksipital lob",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 255,
-    question: "İnsan vücudunda en fazla bulunan mineral hangisidir?",
-    options: ["Kalsiyum", "Demir", "Fosfor", "Magnezyum"],
-    answer: "Kalsiyum",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 256,
@@ -2118,14 +1982,6 @@ const tipVeSaglik1 = [
     answer: "Beta-amiloid plakları ve tau proteinleri",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 266,
-    question: "Hangi vitamin eksikliği 'raşitizm' hastalığına yol açar?",
-    options: ["D vitamini", "C vitamini", "B12 vitamini", "A vitamini"],
-    answer: "D vitamini",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 267,

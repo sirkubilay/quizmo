@@ -135,7 +135,7 @@ const questions = [
   {id:117,question:"Türkiye kaç komşu ülkeyle sınır paylaşır?",options:["6","7","8","9"],answer:"8",difficulty:"medium",points:20},
   {id:118,question:"Türkiye'nin para birimi nedir?",options:["Euro","Lira","Dinar","Drachma"],answer:"Lira",difficulty:"easy",points:10},
   {id:119,question:"Efes Antik Kenti hangi ilimizde bulunmaktadır?",options:["Antalya","Muğla","İzmir","Aydın"],answer:"İzmir",difficulty:"medium",points:20},
-  {id:120,question:"Türkiye UEFA Avrupa Şampiyonası'na hangi yılda ev sahipliği yapmıştır?",options:["1996","2000","2004","2008"],answer:"Hiçbir zaman yapmadı",difficulty:"hard",points:30},
+  {id:120,question:"Türkiye UEFA Avrupa Şampiyonası'na hangi yılda ev sahipliği yapmıştır?",options:["1996","Hiçbir zaman yapmadı","2004","2008"],answer:"Hiçbir zaman yapmadı",difficulty:"hard",points:30},
 
   // ── BİLİM İNSANLARI ──────────────────────────────────────────────
   {id:121,question:"Radyoaktiviteyi kim keşfetmiştir?",options:["Marie Curie","Henri Becquerel","Pierre Curie","Ernest Rutherford"],answer:"Henri Becquerel",difficulty:"hard",points:30},
@@ -733,7 +733,7 @@ const questions = [
   {id:640,question:"Dünya'nın en eski medeniyeti olarak kabul edilen uygarlık hangisidir?",options:["Mısır","Mezopotamya/Sümer","İndüs","Çin"],answer:"Mezopotamya/Sümer",difficulty:"medium",points:20},
 
   // ── ULUSLARARASI İLİŞKİLER ───────────────────────────────────────
-  {id:641,question:"G20 kaç ülkeden oluşmaktadır?",options:["18","19","20","21"],answer:"19+AB=20",difficulty:"medium",points:20},
+  {id:641,question:"G20 kaç ülkeden oluşmaktadır?",options:["18","19","20","21"],answer:"19",difficulty:"medium",points:20},
   {id:642,question:"Türkiye G20 üyesi midir?",options:["Evet","Hayır"],answer:"Evet",difficulty:"easy",points:10},
   {id:643,question:"Hangisi Avrupa Birliği üyesi değildir?",options:["Norveç","Fransa","Almanya","İspanya"],answer:"Norveç",difficulty:"easy",points:10},
   {id:644,question:"Şanghay İşbirliği Örgütü'nün genel merkezi nerededir?",options:["Moskova","Pekin","Şanghay","Astana"],answer:"Pekin",difficulty:"hard",points:30},
@@ -803,7 +803,6 @@ const questions = [
   {id:698,question:"Hangi gezegen Güneş'e en uzak olanıdır?",options:["Satürn","Uranüs","Jüpiter","Neptün"],answer:"Neptün",difficulty:"easy",points:10},
   {id:699,question:"Hangi ülke en fazla patent başvurusu yapar?",options:["ABD","Japonya","Almanya","Çin"],answer:"Çin",difficulty:"medium",points:20},
   {id:700,question:"Hangi ülke 2024 Paris Olimpiyatlarına ev sahipliği yapmıştır?",options:["İngiltere","Fransa","İtalya","Japonya"],answer:"Fransa",difficulty:"easy",points:10},
-  {id:701,question:"Hangi şehir hem Avrupa hem Asya kıtasında yer alır?",options:["Ankara","Atina","İstanbul","Moskova"],answer:"İstanbul",difficulty:"easy",points:10},
   {id:702,question:"Dünyada konuşulan dil sayısı yaklaşık kaçtır?",options:["3.000","5.000","7.000","10.000"],answer:"7.000",difficulty:"medium",points:20},
   {id:703,question:"İlk baskılı gazete hangi ülkede yayımlanmıştır?",options:["İngiltere","Almanya","Fransa","Hollanda"],answer:"Almanya",difficulty:"hard",points:30},
   {id:704,question:"Hangi madde suyun üzerinde yüzer?",options:["Demir","Kurşun","Buz","Bakır"],answer:"Buz",difficulty:"easy",points:10},

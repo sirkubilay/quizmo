@@ -1528,22 +1528,6 @@ const modaVeTasarim1 = [
     points: 20
   },
   {
-    id: 192,
-    question: "2010'lu yılların en popüler lüks sokak giyim markası 'Off-White'ı kuran, aynı zamanda Louis Vuitton'un erkek giyim kreatif direktörlüğünü yürüten ve 2021'de vefat eden vizyoner tasarımcı kimdir?",
-    options: ["Virgil Abloh", "Shayne Oliver", "Telfar Clemens", "Jerry Lorenzo"],
-    answer: "Virgil Abloh",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 193,
-    question: "Yaz aylarında gözleri güneşin zararlı ultraviyole ışınlarından korumak amacıyla takılan, koyu renkli camlara sahip şık aksesuara ne ad verilir?",
-    options: ["Güneş Gözlüğü", "Vizör", "Şapka", "Maske"],
-    answer: "Güneş Gözlüğü",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 194,
     question: "Moda dünyasında abartılı logoların, gösterişli renklerin tam aksine sadeliği lüks kumaş kalitesiyle harmanlayan 'Minimalist Akım'ın dünyadaki en büyük temsilcisi Alman marka hangisidir?",
     options: ["Jil Sander", "Moschino", "Balmain", "Versace"],
@@ -1568,36 +1552,12 @@ const modaVeTasarim1 = [
     points: 10
   },
   {
-    id: 197,
-    question: "Özellikle binicilik sporundan ilham alan, diz kapaklarına kadar uzanan, düz tabanlı, sert hatlı deri çizme modeline ne ad verilir?",
-    options: ["Binici Çizmesi", "Kovboy Çizmesi", "Postal", "Ugg"],
-    answer: "Binici Çizmesi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 198,
     question: "Tekstil mühendisliğinde, Himalayalar'da yaşayan özel keçi türlerinin yünlerinden elde edilen, dünyadaki en yumuşak, hafif ve ısı yalıtımı en yüksek lüks kumaş hammaddesi hangisidir?",
     options: ["Kaşmir", "Tiftik", "Angora", "Merinos"],
     answer: "Kaşmir",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 199,
-    question: "Pantolonların belden düşmesini engellemek amacıyla bel köprülerinden geçirilen, genellikle deriden yapılan tokalı kemer aksesuarlarına ne ad verilir?",
-    options: ["Kemer", "Askı", "Korse", "Fular"],
-    answer: "Kemer",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 200,
-    question: "Lüks çanta dünyasında, adını Monaco Prensesi Grace Kelly'den alan, Hermès moda evinin o efsanevi sert hatlı trapez modelinin adı nedir?",
-    options: ["Kelly Bag", "Birkin Bag", "Constance", "Evelyne"],
-    answer: "Kelly Bag",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 201,
@@ -1648,30 +1608,6 @@ const modaVeTasarim1 = [
     points: 30
   },
   {
-    id: 207,
-    question: "Takım elbiselerde ceket altına giyilen, kolları bulunmayan, önü genellikle düğmeli olan şık ara giyim parçasına ne ad verilir?",
-    options: ["Yelek", "Süveter", "Hırka", "Bluz"],
-    answer: "Yelek",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 208,
-    question: "Ayakkabı dünyasında, herhangi bir bağcığı veya tokası bulunmayan, ayağın doğrudan kaydırılarak giyildiği şık makosen modeline ne ad verilir?",
-    options: ["Loafer", "Oxford", "Brogue", "Chelsea"],
-    answer: "Loafer",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 209,
-    question: "1960'larda Paris podyumlarında vinil, plastik ve metal plakaları birbirine bağlayarak 'Uzay Çağı' modasını başlatan fütüristik Fransız tasarımcı kimdir?",
-    options: ["Paco Rabanne", "André Courrèges", "Pierre Cardin", "Ted Lapidus"],
-    answer: "Paco Rabanne",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 210,
     question: "Moda dünyasında her yıl büyük bir coşkuyla takip edilen defilelerin düzenlendiği 'Dört Büyükler' zincirinin İtalya ayağını oluşturan şehir hangisidir?",
     options: ["Milano", "Roma", "Floransa", "Venedik"],
@@ -1696,22 +1632,6 @@ const modaVeTasarim1 = [
     points: 30
   },
   {
-    id: 213,
-    question: "Genellikle yaz aylarında sıcak havalarda giyilen, parmak arasından geçen ince bir şeritle ayağa tutunan hafif plastik veya deri terlik tarzına ne ad verilir?",
-    options: ["Parmak Arası Terlik", "Sandalet", "Sabot", "Babet"],
-    answer: "Parmak Arası Terlik",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 214,
-    question: "Özellikle 1970'li yıllarda hippi akımıyla popülerleşen, diz kapaklarından aşağıya doğru bir yelpaze gibi genişleyen pantolon paçası modeline ne ad verilir?",
-    options: ["İspanyol Paça", "Boru Paça Paça", "Havuç Paça", "Duble Paça"],
-    answer: "İspanyol Paça",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 215,
     question: "Moda dünyasında, bir tasarımcının ana sezon koleksiyonlarından bağımsız olarak, zengin müşterilerin tatil dönemleri için hazırladığı lüks ve hafif ara koleksiyonlara ne ad verilir?",
     options: ["Resort / Cruise", "Haute Couture", "Pre-Fall", "Kapsül"],
@@ -1720,28 +1640,12 @@ const modaVeTasarim1 = [
     points: 30
   },
   {
-    id: 216,
-    question: "Gömleklerin ön kısmında düğmelerin iliklendiği, kumaşın üst üste katlanmasıyla oluşturulan dikey şeride ne ad verilir?",
-    options: ["Pat", "Manşet", "Roba", "Yaka"],
-    answer: "Pat",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 217,
     question: "Kumaş dikişinde, esneklik sağlaması amacıyla kumaşın iplik yönünün aksine, çaprazlama kesilerek yapılan kesim tekniğine ne ad verilir?",
     options: ["Verev Kesim", "Düz Kesim", "Kloş Kesim", "Asimetrik Kesim"],
     answer: "Verev Kesim",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 218,
-    question: "1990'larda lüks el çantası dünyasında bir devrim yaratarak, su geçirmez siyah naylon kumaştan ürettiği minimalist sırt ve el çantalarıyla Prada markasını küresel zirveye taşıyan kadın tasarımcı kimdir?",
-    options: ["Miuccia Prada", "Donatella Versace", "Jil Sander", "Sonia Rykiel"],
-    answer: "Miuccia Prada",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 219,
@@ -1768,78 +1672,6 @@ const modaVeTasarim1 = [
     points: 30
   },
   {
-    id: 222,
-    question: "Genellikle kış aylarında başı, kulakları soğuktan korumak amacıyla kafaya takılan esnek örgü veya yün aksesuara ne ad verilir?",
-    options: ["Bere", "Fötr", "Kasket", "Fes"],
-    answer: "Bere",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 223,
-    question: "Kumaş dokumacılığında, mat zemin üzerine parlak ipliklerle işlenen, çift taraflı kullanılabilen ve adını Suriye'nin Şam şehrinden alan lüks desenli kumaş türü hangisidir?",
-    options: ["Damask", "Brokar", "Şifon", "Tafta"],
-    answer: "Damask",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 224,
-    question: "2010'lu yılların en popüler sokak modası markası 'Off-White'ı kuran, aynı zamanda Louis Vuitton'un erkek giyim kreatif direktörlüğünü üstlenen ve 2021'de vefat eden vizyoner tasarımcı kimdir?",
-    options: ["Virgil Abloh", "Shayne Oliver", "Telfar Clemens", "Jerry Lorenzo"],
-    answer: "Virgil Abloh",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 225,
-    question: "Gömleklerin kol manşetlerini birbirine şık ve dekoratif bir şekilde bağlamak amacıyla düğme yerine kullanılan metal takılara ne ad verilir?",
-    options: ["Kol Düğmesi", "Broş", "Kravat İğnesi", "Klips"],
-    answer: "Kol Düğmesi",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 226,
-    question: "Moda dünyasında abartılı renklerin ve büyük logoların tam aksine sadeliği lüks kumaş kalitesiyle harmanlayan 'Minimalist Akım'ın dünyadaki en büyük temsilcisi Alman marka hangisidir?",
-    options: ["Jil Sander", "Moschino", "Balmain", "Versace"],
-    answer: "Jil Sander",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 227,
-    question: "Lüks çanta dünyasında, adını ünlü aktris ve Monaco Prensesi Grace Kelly'den alan, Hermès moda evinin o efsanevi sert hatlı trapez modelinin adı nedir?",
-    options: ["Kelly Bag", "Birkin Bag", "Constance", "Evelyne"],
-    answer: "Kelly Bag",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 228,
-    question: "Genellikle takım elbiselerde ceket veya yelek ceplerine estetik amaçlı konulan renkli ve desenli küçük kumaş mendile ne ad verilir?",
-    options: ["Pochett", "Fular", "Kravat", "Broş"],
-    answer: "Pochett",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 229,
-    question: "Moda takviminde her yıl defilelerin düzenlendiği 'Dört Büyükler' şehir zincirinin ilk halkası olan ABD şehri hangisidir?",
-    options: ["New York", "Los Angeles", "Miami", "Chicago"],
-    answer: "New York",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 230,
-    question: "İskoçya'nın sert iklimine dayanıklı olarak üretilen, pürüzlü yüzeyi ve kırçıllı renk geçişleriyle bilinen, özellikle kışlık ceketlerde kullanılan yünlü kumaş hangisidir?",
-    options: ["Tüvit", "Kaşmir", "Flanel", "Gabaridin"],
-    answer: "Tüvit",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 231,
     question: "Genellikle yaz aylarında giyilen, omuzları açıkta bırakan, ince askılı veya askısız kadın bluz ve elbise model üst kesimine ne ad verilir?",
     options: ["Büstiyer", "Tunik", "Kardigan", "Gömlek"],
@@ -1864,30 +1696,6 @@ const modaVeTasarim1 = [
     points: 20
   },
   {
-    id: 234,
-    question: "1960'larda 'Optik Sanat' akımını kumaşlara uygulayarak siyah-beyaz illüzyonlu elbiseleriyle podyumda çığır açan ünlü fütürist Fransız tasarımcı kimdir?",
-    options: ["Pierre Cardin", "André Courrèges", "Emanuel Ungaro", "Paco Rabanne"],
-    answer: "Pierre Cardin",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 235,
-    question: "Yağmurlu, karlı ve rüzgarlı havalarda başı korumak amacıyla montların veya hırkaların arkasına dikilen kumaş başlığa ne ad verilir?",
-    options: ["Kapüşon", "Kasket", "Fes", "Bere"],
-    answer: "Kapüşon",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 236,
-    question: "Yüksek ökçeli, ince ve hançer benzeri keskin topuk yapısıyla bilinen, adını İtalyanca ince bir bıçak türünden alan ikonik kadın ayakkabısı hangisidir?",
-    options: ["Stiletto", "Mabet", "Platform", "Babet"],
-    answer: "Stiletto",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 237,
     question: "1980'lerde ve 90'larda podyumları domine eden; Naomi Campbell, Cindy Crawford ve Linda Evangelista gibi isimlerden oluşan ikonik gruba moda tarihinde verilen genel ad nedir?",
     options: ["The Big Four", "Runway Queens", "Vogue Angels", "Fashion Icons"],
@@ -1908,30 +1716,6 @@ const modaVeTasarim1 = [
     question: "Giyim kuşamda, abartılı logolardan, canlı renklerden uzak duran, logoyu gizleyen ama kumaş kalitesiyle ultra lüksü hissettiren felsefeye ne ad verilir?",
     options: ["Quiet Luxury", "Normcore", "Fast Fashion", "Cyberpunk"],
     answer: "Quiet Luxury",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 240,
-    question: "2010'lu yılların başında popülerleşen, spor kıyafetlerin şık ve resmi parçalarla birleştirilerek günlük ofis modasına taşınması akımına ne ad verilir?",
-    options: ["Athleisure", "Streetwear", "Normcore", "Gorpcore"],
-    answer: "Athleisure",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 241,
-    question: "Sahne şovlarında veya saray gelinliklerinde elbiselerin arkasından yere doğru uzanan ve yürürken arkadan sürüklenen şık kumaş kuyruk bölümüne ne ad verilir?",
-    options: ["Kuyruk", "Pelerin", "Drape", "Volan"],
-    answer: "Kuyruk",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 242,
-    question: "Özellikle binicilik sporundan ilham alan, diz kapaklarına kadar uzanan, düz tabanlı, sert hatlı deri çizme modeline genel olarak ne ad verilir?",
-    options: ["Binici Çizmesi", "Kovboy Çizmesi", "Postal", "Ugg"],
-    answer: "Binici Çizmesi",
     difficulty: "medium",
     points: 20
   },
@@ -1968,22 +1752,6 @@ const modaVeTasarim1 = [
     points: 30
   },
   {
-    id: 247,
-    question: "Moda dünyasında, bir tasarımcının moda evinden ayrılmadan veya vefat etmeden önce hazırladığı, markanın geçmiş arşiv niteliğindeki en ikonik parçalarını içeren özel derleme koleksiyonlara ne ad verilir?",
-    options: ["Retrospektif Koleksiyon", "Kapsül Koleksiyon", "Resort Koleksiyon", "Cruise Koleksiyon"],
-    answer: "Retrospektif Koleksiyon",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 248,
-    question: "Kumaş desenlerinde sıkça kullanılan, yan yana dizilmiş kıvrık dallar veya gözyaşı damlasına benzeyen Pers ve Hindistan kökenli otantik motifin adı nedir?",
-    options: ["Şal Deseni", "Kazayağı", "Pötikare", "Damask"],
-    answer: "Şal Deseni",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 249,
     question: "Kuyruklu piyanoyu andıran üçgen kesimli, arkası uzun önü kısa olan, erkeklerin resmi tören ve düğünlerde giydiği ceket tarzı hangisidir?",
     options: ["Frak", "Smokin", "Blazer", "Kaban"],
@@ -1998,14 +1766,6 @@ const modaVeTasarim1 = [
     answer: "Elastan",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 251,
-    question: "1990'ların ortasında podyumları sarsan, salaş hırkaları ve yırtık kotları yüksek modaya taşıyarak 'Grunge Modası' akımını başlatan ve Marc Jacobs'a ilham veren dünyaca ünlü müzik grubu hangisidir?",
-    options: ["Nirvana", "Pearl Jam", "Soundgarden", "Alice in Chains"],
-    answer: "Nirvana",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 252,
@@ -2028,54 +1788,6 @@ const modaVeTasarim1 = [
     question: "1997 yılında Miami'deki malikanesinin önünde uğradığı suikast sonucu dünyayı şoke eden, Versace markasının efsanevi kurucusu dahi İtalyan tasarımcı kimdir?",
     options: ["Gianni Versace", "Donatella Versace", "Santo Versace", "Allegra Versace"],
     answer: "Gianni Versace",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 255,
-    question: "Takım elbiselerde yelek veya ceket cebine estetik amaçlı konulan renkli, geometrik veya desenli küçük kumaş mendile ne ad verilir?",
-    options: ["Pochett", "Fular", "Kravat", "Broş"],
-    answer: "Pochett",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 256,
-    question: "Ayakkabı dünyasında, herhangi bir bağcığı bulunmayan, ayağın doğrudan kaydırılarak giyildiği, genellikle süet veya deriden yapılan şık makosen tarzına ne ad verilir?",
-    options: ["Loafer", "Oxford", "Brogue", "Monk Strap"],
-    answer: "Loafer",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 257,
-    question: "1910'lu yıllarda kadınları sert korselerin esaretinden kurtararak dökümlü Doğu tarzı elbiseleri ve 'Sultan pantolonlarını' batı yüksek modasına kazandıran efsanevi Fransız modacı kimdir?",
-    options: ["Paul Poiret", "Charles Worth", "Jean Patou", "Edward Molyneux"],
-    answer: "Paul Poiret",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 258,
-    question: "Gömleklerin veya ceketlerin kol uçlarında bulunan, düğme veya şık kol düğmesi takılan sertleştirilmiş kumaş bölüme ne ad verilir?",
-    options: ["Manşet", "Astar", "Yaka", "Roba"],
-    answer: "Manşet",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 259,
-    question: "Kıyafet dikiminde, yaka, manşet veya cep kapaklarının dik, sert ve düzgün durmasını sağlamak amacıyla kumaşın arkasına ütüyle yapıştırılan özel koruyucu katmana ne ad verilir?",
-    options: ["Tela", "Astar", "Roba", "Klapet"],
-    answer: "Tela",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 260,
-    question: "2010'lu yılların ortasında yüksek moda dünyasında 'Normcore' akımını ve sokak kültürünü birleştirerek dev logolu tasarımlarla çığır açan, Balenciaga'nın dahi kreatif direktörü Gürcü tasarımcı kimdir?",
-    options: ["Demna Gvasalia", "Gosha Rubchinskiy", "Virgil Abloh", "Alessandro Michele"],
-    answer: "Demna Gvasalia",
     difficulty: "hard",
     points: 30
   },
@@ -2112,28 +1824,12 @@ const modaVeTasarim1 = [
     points: 20
   },
   {
-    id: 265,
-    question: "Özellikle kış aylarında sıcak tutması amacıyla koyun, keçi veya merinos gibi hayvanların kırkılan tüylerinden elde edilen doğal iplik/tekstil türü hangisidir?",
-    options: ["Yün", "Pamuk", "Keten", "Akrilik"],
-    answer: "Yün",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 266,
     question: "Kıyafet kalıbı dikişinde, göğüs ve bel hatlarının kıyafete potluk yapmadan kusursuz oturması amacıyla kumaşın iç kısımdan üçgen katlanarak dikildiği dikiş tekniğine ne ad verilir?",
     options: ["Pens", "Pilet", "Büzgü", "Overlok"],
     answer: "Pens",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 267,
-    question: "Genellikle yaz aylarında gözleri güneşin zararlı ultraviyole ışınlarından korumak amacıyla takılan koyu renkli camlı şık aksesuara ne ad verilir?",
-    options: ["Güneş Gözlüğü", "Vizör", "Şapka", "Maske"],
-    answer: "Güneş Gözlüğü",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 268,
@@ -2152,36 +1848,12 @@ const modaVeTasarim1 = [
     points: 30
   },
   {
-    id: 270,
-    question: "Kıyafetlerin omuz kısımlarını daha dik, geniş, dolgulu ve kalıplı göstermek amacıyla ceket veya palto omuzlarının iç kısmına dikilen sünger dolgulara ne ad verilir?",
-    options: ["Vatka", "Tela", "Astar", "Klapet"],
-    answer: "Vatka",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 271,
     question: "Özellikle havacı askeri pilotların montlarından ilham alan, bel ve kol uçları esnek lastikli örgüyle kaplı, hafif kabarık spor mont modeline genel olarak ne ad verilir?",
     options: ["Bomber Jacket", "Trençkot", "Parka", "Blazer"],
     answer: "Bomber Jacket",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 272,
-    question: "Lüks çanta dünyasında, adını efsanevi oyuncu ve Monaco Prensesi Grace Kelly'den alan, Hermès moda evinin o trapez hatlı meşhur sert modelinin adı nedir?",
-    options: ["Kelly Bag", "Birkin Bag", "Constance", "Evelyne"],
-    answer: "Kelly Bag",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 273,
-    question: "Gömleklerin kol manşetlerini birbirine şık ve dekoratif bir şekilde bağlamak amacıyla düğme yerine kullanılan takı aksesuarlarına ne ad verilir?",
-    options: ["Kol Düğmesi", "Broş", "Kravat İğnesi", "Klips"],
-    answer: "Kol Düğmesi",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 274,
@@ -2198,14 +1870,6 @@ const modaVeTasarim1 = [
     answer: "Hubert de Givenchy",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 276,
-    question: "Kombin yaparken pantolon veya eteklerin belden düşmesini engellemek amacıyla köprülerden geçirilen, tokalı deri veya kumaş aksesuara ne ad verilir?",
-    options: ["Kemer", "Askı", "Korse", "Fular"],
-    answer: "Kemer",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 277,

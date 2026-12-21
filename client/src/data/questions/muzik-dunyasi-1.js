@@ -600,14 +600,6 @@ const muzikDunyasi1 = [
     points: 20
   },
   {
-    id: 76,
-    question: "Müzik parçalarında önüne geldiği notayı yarım ses kalınlaştıran değiştirici işaret hangisidir?",
-    options: ["Bemol", "Diyez", "Natürel", "Koma"],
-    answer: "Bemol",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 77,
     question: "Keman, çello ve viyola gibi çalgıların tellerine sürtülerek ses çıkarılmasını sağlayan, at kılından yapılan araca ne denir?",
     options: ["Yay", "Mızrap", "Pena", "Kapo"],
@@ -760,14 +752,6 @@ const muzikDunyasi1 = [
     points: 20
   },
   {
-    id: 96,
-    question: "Müzikte iki veya daha fazla sesin aynı anda tınlamasıyla oluşan ses uyumuna veya dikey kombinasyonuna ne ad verilir?",
-    options: ["Akor", "Melodi", "Ritim", "Gam"],
-    answer: "Akor",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 97,
     question: "Müzikte seslerin kalınlığına veya inceliğine ne ad verilir?",
     options: ["Perde", "Ritim", "Tını", "Gürlük"],
@@ -824,14 +808,6 @@ const muzikDunyasi1 = [
     points: 10
   },
   {
-    id: 104,
-    question: "Efsanevi heavy metal grubu Metallica'nın ritim gitaristi ve ana vokalisti kimdir?",
-    options: ["James Hetfield", "Lars Ulrich", "Kirk Hammett", "Slash"],
-    answer: "James Hetfield",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 105,
     question: "Henüz çocuk yaşta besteler yapmaya başlayan, 'Sihirli Flüt' ve 'Türk Marşı' gibi eserlerin sahibi Avusturyalı klasik müzik dehası kimdir?",
     options: ["Wolfgang Amadeus Mozart", "Johann Sebastian Bach", "Ludwig van Beethoven", "Franz Schubert"],
@@ -864,14 +840,6 @@ const muzikDunyasi1 = [
     points: 20
   },
   {
-    id: 109,
-    question: "Notaların birbirine bağlanmadan, kesik kesik ve canlı bir şekilde çalınması tekniğine ne ad verilir?",
-    options: ["Staccato", "Legato", "Arpej", "Glissando"],
-    answer: "Staccato",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 110,
     question: "Bir müzik parçasında seslerin uzunluklarına veya kısalıklarına göre düzenlenmesinden doğan ritmik yapıya ne denir?",
     options: ["Ritim", "Tını", "Melodi", "Solfej"],
@@ -888,14 +856,6 @@ const muzikDunyasi1 = [
     points: 20
   },
   {
-    id: 112,
-    question: "Caz müziğinin doğduğu yer ve bu türün tarihsel başkenti olarak kabul edilen Amerika şehri hangisidir?",
-    options: ["New Orleans", "New York", "Chicago", "Los Angeles"],
-    answer: "New Orleans",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 113,
     question: "Flüt, klarnet ve saksofon gibi enstrümanlar hangi çalgı ailesine aittir?",
     options: ["Nefesli Çalgılar", "Vurmalı Çalgılar", "Yaylı Çalgılar", "Telli Çalgılar"],
@@ -910,14 +870,6 @@ const muzikDunyasi1 = [
     answer: "The Beatles",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 115,
-    question: "Önüne geldiği notayı yarım ses kalınlaştıran müzik terimi ve değiştirici işareti hangisidir?",
-    options: ["Bemol", "Diyez", "Natürel", "Koma"],
-    answer: "Bemol",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 116,
@@ -990,14 +942,6 @@ const muzikDunyasi1 = [
     answer: "Avicii",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 125,
-    question: "Bir akorun içindeki seslerin aynı anda değil de sırayla, birbiri ardına hızlıca çalınması tekniğine ne denir?",
-    options: ["Arpej", "Legato", "Tril", "Glissando"],
-    answer: "Arpej",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 126,
@@ -1360,14 +1304,6 @@ const muzikDunyasi1 = [
     points: 20
   },
   {
-    id: 171,
-    question: "Müzik teorisinde önüne geldiği notayı yarım ses kalınlaştıran değiştirici işaret hangisidir?",
-    options: ["Bemol", "Diyez", "Natürel", "Koma"],
-    answer: "Bemol",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 172,
     question: "Keman ailesinin kemandan biraz daha büyük olan, daha koyu ve pes ses çıkaran orta tonlu üyesi hangisidir?",
     options: ["Viyola", "Çello", "Kontrbas", "Mandolin"],
@@ -1414,14 +1350,6 @@ const muzikDunyasi1 = [
     answer: "Hybrid Theory",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 178,
-    question: "Müzikte daha önce diyez veya bemol alarak yapısı değişmiş bir notayı tekrar orijinal, doğal ses haline döndüren işaret hangisidir?",
-    options: ["Natürel", "Çift Diyez", "Çift Bemol", "Koma"],
-    answer: "Natürel",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 179,
@@ -1520,14 +1448,6 @@ const muzikDunyasi1 = [
     points: 20
   },
   {
-    id: 191,
-    question: "Müzikte en az iki veya daha fazla sesin aynı anda tınlamasıyla oluşan, dikey ses uyumuna ne ad verilir?",
-    options: ["Akor", "Melodi", "Ritim", "Gam"],
-    answer: "Akor",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 192,
     question: "Elektro gitarlarda ses sinyalini yükselterek dışarıya güçlü bir şekilde veren kabinli cihazlara ne ad verilir?",
     options: ["Amfi", "Mikser", "Efekt Pedalı", "Prosesör"],
@@ -1542,14 +1462,6 @@ const muzikDunyasi1 = [
     answer: "Get Lucky",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 194,
-    question: "Müzik teorisinde önüne geldiği notayı yarım ses inceleştiren değiştirici işaret hangisidir?",
-    options: ["Diyez", "Bemol", "Natürel", "Koma"],
-    answer: "Diyez",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 195,
@@ -1864,14 +1776,6 @@ const muzikDunyasi1 = [
     points: 20
   },
   {
-    id: 234,
-    question: "Müzik yazımında önüne yerleştirildiği notayı yarım ses inceleştiren değiştirici işaret hangisidir?",
-    options: ["Diyez", "Bemol", "Natürel", "Bekar"],
-    answer: "Diyez",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 235,
     question: "Efsanevi rock grubu Pink Floyd'un, eğitim sistemini ve totaliter toplum yapısını eleştiren, duvar metaforuyla ünlü konsept albümü hangisidir?",
     options: ["The Wall", "The Dark Side of the Moon", "Wish You Were Here", "Animals"],
@@ -1880,28 +1784,12 @@ const muzikDunyasi1 = [
     points: 20
   },
   {
-    id: 236,
-    question: "Her yıl Amerika'da düzenlenen, müzik dünyasının en prestijli ödülleri olarak kabul edilen uluslararası etkinlik hangisidir?",
-    options: ["Grammy Ödülleri", "Oscar Ödülleri", "Emmy Ödülleri", "Altın Küre"],
-    answer: "Grammy Ödülleri",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 237,
     question: "İngiliz soul/caz sanatçısı Amy Winehouse'un, bağımlılık tedavisi görmeyi reddedişini konu alan dünyaca ünlü ikonik şarkısı hangisidir?",
     options: ["Rehab", "Back to Black", "You Know I'm No Good", "Valerie"],
     answer: "Rehab",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 238,
-    question: "Müzikte bir parçanın 'oldukça hızlı, canlı ve coşkulu' bir tempoda çalınacağını belirten İtalyanca terim hangisidir?",
-    options: ["Vivace", "Adagio", "Largo", "Andante"],
-    answer: "Vivace",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 239,
@@ -2008,14 +1896,6 @@ const muzikDunyasi1 = [
     points: 30
   },
   {
-    id: 252,
-    question: "Keman, çello ve viyola gibi enstrümanların tellerine sürtülerek ses elde edilmesini sağlayan, at kılından yapılan araca ne denir?",
-    options: ["Yay", "Mızrap", "Pena", "Kapo"],
-    answer: "Yay",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 253,
     question: "1990'lı yıllarda grunge rock akımının öncüsü olan Nirvana grubunun trajik bir şekilde hayata veda eden efsanevi solisti kimdir?",
     options: ["Kurt Cobain", "Eddie Vedder", "Chris Cornell", "Layne Staley"],
@@ -2072,14 +1952,6 @@ const muzikDunyasi1 = [
     points: 10
   },
   {
-    id: 260,
-    question: "İngiliz pop/rock grubu Coldplay'in, video klibi tamamen geriye doğru oynatılarak çekilen ve solistinin sözleri tersten ezberlediği ünlü hiti hangisidir?",
-    options: ["The Scientist", "Yellow", "Fix You", "Viva la Vida"],
-    answer: "The Scientist",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 261,
     question: "Müzik teorisinde, bir ana sesin frekans değerinin tam iki katına ulaştığı, aynı isimdeki bir üst sese olan uzaklığına ne denir?",
     options: ["Oktav", "Aralık", "Gam", "Ton"],
@@ -2088,98 +1960,10 @@ const muzikDunyasi1 = [
     points: 30
   },
   {
-    id: 262,
-    question: "Elektro gitarlardan çıkan zayıf elektrik sinyalini güçlendirerek dışarıya net ses veren kabinli cihazlara ne ad verilir?",
-    options: ["Amfi", "Mikser", "Efekt Pedalı", "Prosesör"],
-    answer: "Amfi",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 263,
-    question: "Her yıl Amerika'da düzenlenen ve müzik dünyasının en prestijli ödülleri kabul edilen uluslararası etkinlik hangisidir?",
-    options: ["Grammy Ödülleri", "Oscar Ödülleri", "Emmy Ödülleri", "Altın Küre"],
-    answer: "Grammy Ödülleri",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 264,
-    question: "Efsanevi rock grubu Pink Floyd'un eğitim sistemini ve totaliter yapıyı eleştiren, duvar metaforuyla ünlü konsept albümü hangisidir?",
-    options: ["The Wall", "The Dark Side of the Moon", "Animals", "Wish You Were Here"],
-    answer: "The Wall",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 265,
-    question: "Pop müziğin kraliçesi Madonna'nın, 2000'li yıllarda ABBA'nın örneklerini kullanarak çıkardığı ve disko tarzıyla listeleri sallayan hiti hangisidir?",
-    options: ["Hung Up", "Vogue", "Like a Prayer", "Music"],
-    answer: "Hung Up",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 266,
-    question: "Müzikte en az iki veya daha fazla sesin aynı onda tınlamasıyla oluşan, müzikal dikey uyuma ne ad verilir?",
-    options: ["Akor", "Melodi", "Ritim", "Gam"],
-    answer: "Akor",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 267,
     question: "Klasik dönem ile romantik dönem arasında köprü görevi gören, işitme engeline rağmen '9. Senfoni'yi besteleyen Alman müzik dehası kimdir?",
     options: ["Ludwig van Beethoven", "Wolfgang Amadeus Mozart", "Johann Sebastian Bach", "Franz Schubert"],
     answer: "Ludwig van Beethoven",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 268,
-    question: "Müzikte seslerin dalga genliğini, yani sesin insan kulağı tarafından duyulan gürlük miktarını ölçmek için kullanılan fiziksel birim hangisidir?",
-    options: ["Desibel", "Hertz", "Oktav", "Frekans"],
-    answer: "Desibel",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 269,
-    question: "Gövdesi armut şeklinde olan, tezene adı verilen mızrapla çalınan ve Türk halk müziğinin en temel telli çalgısı kabul edilen enstrüman hangisidir?",
-    options: ["Bağlama", "Ud", "Kanun", "Kitar"],
-    answer: "Bağlama",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 270,
-    question: "Efsanevi gitarist Jimi Hendrix'in, 1969 yılındaki ünlü Woodstock Festivali'nde elektro gitarıyla sıra dışı bir şekilde yorumladığı marş hangisidir?",
-    options: ["Amerikan Ulusal Marşı", "Purple Haze", "Voodoo Child", "Hey Joe"],
-    answer: "Amerikan Ulusal Marşı",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 271,
-    question: "Efsanevi heavy metal grubu Iron Maiden'ın maskotu haline gelen ve hemen her albüm kapağında yer alan ikonik karakterin adı nedir?",
-    options: ["Eddie", "Vic", "Snaggletooth", "Murray"],
-    answer: "Eddie",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 272,
-    question: "Müzikte bir akorun seslerinin aynı anda değil de belirli bir ritmik düzenle sırayla ardı ardına çalınması tekniğine ne ad verilir?",
-    options: ["Arpej", "Tremolo", "Glissando", "Pizzicato"],
-    answer: "Arpej",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 273,
-    question: "Dünyanın en popüler elektro gitar modellerinden olan 'Stratocaster' serisini üreten efsanevi müzik şirketi hangisidir?",
-    options: ["Fender", "Gibson", "Ibanez", "Yamaha"],
-    answer: "Fender",
     difficulty: "medium",
     points: 20
   },

@@ -560,14 +560,6 @@ const okyanuslarVeDenizler1 = [
     points: 30
   },
   {
-    id: 71,
-    question: "Deniz suyu nasıl tuzludur?",
-    options: ["Minerallerden", "Balıklardan", "Planktonlardan", "Kumdan"],
-    answer: "Minerallerden",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 72,
     question: "Mercanlar nasıl çoğalır?",
     options: ["Poliplerle", "Kumla", "Taşla", "Suyla"],
@@ -638,14 +630,6 @@ const okyanuslarVeDenizler1 = [
     answer: "Derinlik ölçer",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 81,
-    question: "Amerika ve Afrika arasındaki okyanus hangisidir?",
-    options: ["Atlas", "Pasifik", "Hint", "Arktik"],
-    answer: "Atlas",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 82,
@@ -792,28 +776,12 @@ const okyanuslarVeDenizler1 = [
     points: 30
   },
   {
-    id: 100,
-    question: "Gulf Stream hangi okyanusta yer alır?",
-    options: ["Atlas Okyanusu", "Pasifik Okyanusu", "Hint Okyanusu", "Güney Okyanusu"],
-    answer: "Atlas Okyanusu",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 101,
     question: "Mercanlar aslında nedir?",
     options: ["Hayvan", "Bitki", "Taş", "Bakteri"],
     answer: "Hayvan",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 102,
-    question: "Okyanusların asitlenmesi neyi yok eder?",
-    options: ["Mercanları", "Balıkları", "Planktonları", "Kumları"],
-    answer: "Mercanları",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 103,
@@ -856,34 +824,10 @@ const okyanuslarVeDenizler1 = [
     points: 10
   },
   {
-    id: 108,
-    question: "Karbondioksit okyanusu nasıl etkiler?",
-    options: ["Asitlendirir", "Tuzlandırır", "Soğutur", "Isıtır"],
-    answer: "Asitlendirir",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 109,
-    question: "Marmara denizi nerede?",
-    options: ["Türkiye", "Pasifik", "Hint", "Arktik"],
-    answer: "Türkiye",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 110,
     question: "Deniz kirliliği neyi bozar?",
     options: ["Ekosistemi", "Görünümü", "Kumu", "Isıyı"],
     answer: "Ekosistemi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 111,
-    question: "Amerika ve Afrika arasındaki okyanus nedir?",
-    options: ["Atlas", "Pasifik", "Hint", "Arktik"],
-    answer: "Atlas",
     difficulty: "medium",
     points: 20
   },
@@ -902,14 +846,6 @@ const okyanuslarVeDenizler1 = [
     answer: "Rüzgar",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 114,
-    question: "CO2 okyanusu nasıl etkiler?",
-    options: ["Asitlendirir", "Tuzlandırır", "Soğutur", "Isıtır"],
-    answer: "Asitlendirir",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 115,
@@ -1320,14 +1256,6 @@ const okyanuslarVeDenizler1 = [
     points: 20
   },
   {
-    id: 166,
-    question: "Okyanus tabanındaki plakaların birbirinden ayrıldığı bölgelerde oluşan yapıya ne denir?",
-    options: ["Okyanus Ortası Sırtı", "Derin Deniz Çukuru", "Kıtasal Yamaç", "Abisal Düzlük"],
-    answer: "Okyanus Ortası Sırtı",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 167,
     question: "Marmara Denizi, hangi iki boğaz arasında yer alır?",
     options: ["İstanbul ve Çanakkale", "Cebelitarık ve Süveyş", "Hürmüz ve Babülmendep", "Bosfor ve Kerç"],
@@ -1518,14 +1446,6 @@ const okyanuslarVeDenizler1 = [
     answer: "Besin ilişkisi",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 191,
-    question: "Hamsi nerelidir?",
-    options: ["Karadeniz", "Pasifik", "Hint", "Atlas"],
-    answer: "Karadeniz",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 192,

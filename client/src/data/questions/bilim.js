@@ -239,7 +239,7 @@ const questions = [
   {id:215,question:"Moore Yasası nedir?",options:["İşlemci fiyatları 18 ayda yarılanır","Transistör sayısı her 2 yılda iki katına çıkar","Bellek kapasitesi yılda üç katına çıkar","İnternet hızı yılda iki katına çıkar"],answer:"Transistör sayısı her 2 yılda iki katına çıkar",difficulty:"medium",points:20},
   {id:216,question:"GPS sistemi kaç uydudan oluşur?",options:["18","24","30","36"],answer:"24",difficulty:"medium",points:20},
   {id:217,question:"GPS sistemi hangi ülke tarafından işletilmektedir?",options:["Rusya","Çin","Avrupa","ABD"],answer:"ABD",difficulty:"easy",points:10},
-  {id:218,question:"'Bulut bilişim' nedir?",options:["Meteorolojik bilgisayar","İnternet üzerinden depolama ve işlem hizmetleri","Yerel ağ sistemi","Süper bilgisayar",""],answer:"İnternet üzerinden depolama ve işlem hizmetleri",difficulty:"easy",points:10},
+  {id:218,question:"'Bulut bilişim' nedir?",options:["Meteorolojik bilgisayar","İnternet üzerinden depolama ve işlem hizmetleri","Yerel ağ sistemi","Süper bilgisayar"],answer:"İnternet üzerinden depolama ve işlem hizmetleri",difficulty:"easy",points:10},
   {id:219,question:"Kuantum bilgisayarların temel birimi nedir?",options:["Bit","Byte","Qubit","Nibble"],answer:"Qubit",difficulty:"medium",points:20},
   {id:220,question:"'Makine öğrenmesi' nedir?",options:["Robotların fiziksel öğrenmesi","Bilgisayarların veriden öğrenerek tahmin yapması","Program yazma otomasyonu","Donanım güncelleme süreci"],answer:"Bilgisayarların veriden öğrenerek tahmin yapması",difficulty:"easy",points:10},
 
@@ -396,7 +396,7 @@ const questions = [
   {id:357,question:"'SETI' nedir?",options:["Uzay ajansı","Uzaylı zekasını arama projesi","Güneş gözlem programı","Asteroid tespiti"],answer:"Uzaylı zekasını arama projesi",difficulty:"easy",points:10},
   {id:358,question:"Voyager 1 ne zaman güneş sistemini terk etmiştir?",options:["2000","2004","2012","2020"],answer:"2012",difficulty:"medium",points:20},
   {id:359,question:"Voyager 1 ne zaman fırlatılmıştır?",options:["1970","1975","1977","1980"],answer:"1977",difficulty:"medium",points:20},
-  {id:360,question:"ISS neden 'düşmez'?",options:["Motorları var","Dünya etrafında yeterli hızda dönerek sürekli düşüyor","Manyetik kuvvet tutuyor","Atmosfer dışında",""],answer:"Dünya etrafında yeterli hızda dönerek sürekli düşüyor",difficulty:"medium",points:20},
+  {id:360,question:"ISS neden 'düşmez'?",options:["Motorları var","Dünya etrafında yeterli hızda dönerek sürekli düşüyor","Manyetik kuvvet tutuyor","Atmosfer dışında"],answer:"Dünya etrafında yeterli hızda dönerek sürekli düşüyor",difficulty:"medium",points:20},
 
   // BİLİM VE TEKNOLOJİ
   {id:361,question:"3D yazıcı nasıl çalışır?",options:["Lazer kesiyor","Katman katman malzeme ekleyerek nesne üretiyor","Döküm yapıyor","CNC torna ile kesiyor"],answer:"Katman katman malzeme ekleyerek nesne üretiyor",difficulty:"easy",points:10},
@@ -476,7 +476,6 @@ const questions = [
   {id:423,question:"'Meta-analiz' nedir?",options:["Tekil deneyin analizi","Birden çok çalışmanın istatistiksel olarak birleştirilmesi","Büyük ölçekli deney","Nitel araştırma"],answer:"Birden çok çalışmanın istatistiksel olarak birleştirilmesi",difficulty:"hard",points:30},
   {id:424,question:"'Hakem denetimi' nedir?",options:["Devlet kontrolü","Uzman bilim insanlarının araştırmayı değerlendirmesi","Yayın bedeli ödeme","Kaynak kontrolü"],answer:"Uzman bilim insanlarının araştırmayı değerlendirmesi",difficulty:"easy",points:10},
   {id:425,question:"'Yanlılık' bilimsel araştırmada neden sorun oluşturur?",options:["Maliyeti artırır","Sonuçları sistematik olarak çarpıtır","Zaman alır","Veri miktarını azaltır"],answer:"Sonuçları sistematik olarak çarpıtır",difficulty:"medium",points:20},
-  {id:426,question:"'Korelasyon nedensellik değildir' ne anlama gelir?",options:["İki değişken ilişkisi kanıt değildir","Korelasyon anlamsızdır","Deneyler yanlıştır","İstatistik çalışmaz"],answer:"İki değişken ilişkisi kanıt değildir",difficulty:"medium",points:20},
   {id:427,question:"Büyük veri analizi için en çok kullanılan istatistik yöntemi hangisidir?",options:["Regresyon analizi","Fourier analizi","Varyans analizi","Permütasyon"],answer:"Regresyon analizi",difficulty:"medium",points:20},
   {id:428,question:"'Bayes teoremi' neyle ilgilidir?",options:["Üstel fonksiyonlar","Yeni kanıtlarla olasılıkları güncelleme","Diferansiyel denklemler","Matris hesabı"],answer:"Yeni kanıtlarla olasılıkları güncelleme",difficulty:"hard",points:30},
   {id:429,question:"'Occam'ın Usturası' prensibi nedir?",options:["En karmaşık açıklama doğrudur","En basit açıklama tercih edilmelidir","Deneysel kanıt şarttır","Matematiksel ispat zorunlu"],answer:"En basit açıklama tercih edilmelidir",difficulty:"medium",points:20},
@@ -588,7 +587,7 @@ const questions = [
   {id:520,question:"Doğal polimerlere örnek nedir?",options:["Naylon, plastik","DNA, protein, selüloz","Cam, seramik","Çelik, alüminyum"],answer:"DNA, protein, selüloz",difficulty:"easy",points:10},
   {id:521,question:"'Aerojel' nedir?",options:["Gaz türü","En düşük yoğunluklu katı maddelerden biri","Süperiletken","Nano malzeme"],answer:"En düşük yoğunluklu katı maddelerden biri",difficulty:"hard",points:30},
   {id:522,question:"'Karbon nanotüp' nedir?",options:["Grafenin rulo hali","Karbon atomlarından oluşan silindirik nano yapı","Karbon fiber","Grafitti"],answer:"Karbon atomlarından oluşan silindirik nano yapı",difficulty:"medium",points:20},
-  {id:523,question:"'Metamaterial' nedir?",options:["Çok sert malzeme","Doğada bulunmayan, özel elektromanyetik özelliklere sahip malzeme","Nano boyutlu malzeme","Biyolojik malzeme"],answer:"Doğada bulunmayan, özel elektromanyetik özellikleri sahip malzeme",difficulty:"hard",points:30},
+  {id:523,question:"'Metamaterial' nedir?",options:["Çok sert malzeme","Doğada bulunmayan, özel elektromanyetik özelliklere sahip malzeme","Nano boyutlu malzeme","Biyolojik malzeme"],answer:"Doğada bulunmayan, özel elektromanyetik özelliklere sahip malzeme",difficulty:"hard",points:30},
   {id:524,question:"'Görünmezlik pelerini' hangi malzeme türüyle araştırılmaktadır?",options:["Grafen","Aerojel","Metamaterial","Karbon nanotüp"],answer:"Metamaterial",difficulty:"medium",points:20},
   {id:525,question:"'Kuantum nokta' nedir?",options:["Atom boyutlu kristal yarı iletken parçacık","Kuantum bilgisayar birimi","Atom çekirdeği parçası","Foton deposu"],answer:"Atom boyutlu kristal yarı iletken parçacık",difficulty:"hard",points:30},
 
@@ -655,7 +654,6 @@ const questions = [
   {id:577,question:"'Biyoyakıt' nedir?",options:["Nükleer yakıt","Biyokütle kaynaklı yakıt","Güneş enerjisi","Jeotermal enerji"],answer:"Biyokütle kaynaklı yakıt",difficulty:"easy",points:10},
   {id:578,question:"'Gri hidrojen' nedir?",options:["Temiz hidrojen","Doğal gazdan üretilen, CO₂ yayan hidrojen","Yenilenebilir hidrojen","Nükleer hidrojen"],answer:"Doğal gazdan üretilen, CO₂ yayan hidrojen",difficulty:"hard",points:30},
   {id:579,question:"'Yeşil hidrojen' nedir?",options:["Yeşil boyalı depolama","Yenilenebilir enerjiyle elektrolizle üretilen sıfır emisyonlu hidrojen","Biyokütle hidrojeni","Nükleer enerjiyle üretilen"],answer:"Yenilenebilir enerjiyle elektrolizle üretilen sıfır emisyonlu hidrojen",difficulty:"medium",points:20},
-  {id:580,question:"'Elektroliz' nedir?",options:["Kimyasal yanma","Elektrik akımıyla suyu H₂ ve O₂'ye ayırma","Fosil yakıt işleme","Nükleer reaksiyon"],answer:"Elektrik akımıyla suyu H₂ ve O₂'ye ayırma",difficulty:"medium",points:20},
 
   // TIP VE BİYOMEDİKAL BİLİM
   {id:581,question:"'Proteomik' nedir?",options:["Gen haritası","Bir hücre veya organizmanın tüm proteinlerini inceleyen bilim","Enzim çalışması","Metabolizma araştırması"],answer:"Bir hücre veya organizmanın tüm proteinlerini inceleyen bilim",difficulty:"hard",points:30},
@@ -856,7 +854,6 @@ const questions = [
   {id:752,question:"'Cogito ergo sum' (Düşünüyorum, öyleyse varım) sözü hangi filozofa aittir?",options:["Isaac Newton","René Descartes","Blaise Pascal","Gottfried Leibniz"],answer:"René Descartes",difficulty:"medium",points:20},
   {id:753,question:"Radyoaktiviteyi keşfeden bilim insanı kimdir?",options:["Marie Curie","Pierre Curie","Henri Becquerel","Ernest Rutherford"],answer:"Henri Becquerel",difficulty:"medium",points:20},
   {id:754,question:"Marie Curie hangi iki element için Nobel aldı?",options:["Polonyum ve Radyum","Uranyum ve Radyum","Plütonyum ve Polonyum","Toryum ve Radyum"],answer:"Polonyum ve Radyum",difficulty:"medium",points:20},
-  {id:755,question:"DNA'nın çift sarmal yapısını keşfeden bilim insanları kimlerdir?",options:["Mendel ve Darwin","Watson ve Crick","Franklin ve Wilkins","Pauling ve Corey"],answer:"Watson ve Crick",difficulty:"easy",points:10},
   {id:756,question:"Elektromanyetik indüksiyonu keşfeden bilim insanı kimdir?",options:["James Clerk Maxwell","Michael Faraday","Heinrich Hertz","Georg Ohm"],answer:"Michael Faraday",difficulty:"medium",points:20},
   {id:757,question:"'Dünya güneş etrafında döner' fikrini savunan ilk modern bilim insanı kimdir?",options:["Galileo Galilei","Johannes Kepler","Tycho Brahe","Nicolaus Copernicus"],answer:"Nicolaus Copernicus",difficulty:"easy",points:10},
   {id:758,question:"İlk aşıyı (çiçek hastalığı) geliştiren bilim insanı kimdir?",options:["Louis Pasteur","Robert Koch","Edward Jenner","Alexander Fleming"],answer:"Edward Jenner",difficulty:"medium",points:20},
@@ -912,7 +909,6 @@ const questions = [
   {id:802,question:"Hangi kan grubu 'evrensel verici' olarak bilinir?",options:["A+","B-","AB+","0-"],answer:"0-",difficulty:"easy",points:10},
   {id:803,question:"İnsan genomu yaklaşık kaç protein kodlayan gen içerir?",options:["10.000","20.000-25.000","50.000","100.000"],answer:"20.000-25.000",difficulty:"medium",points:20},
   {id:804,question:"'Homeostaz' ne anlama gelir?",options:["Hücre bölünmesi","Organizmanın iç ortamını dengede tutması","Büyüme hormonu","Metabolizma hızı"],answer:"Organizmanın iç ortamını dengede tutması",difficulty:"medium",points:20},
-  {id:805,question:"Bitkilerde fotosentez hangi organelde gerçekleşir?",options:["Mitokondri","Ribozom","Kloroplast","Endoplazmik retikulum"],answer:"Kloroplast",difficulty:"easy",points:10},
   {id:806,question:"Hücresel solunum hangi organelde gerçekleşir?",options:["Kloroplast","Çekirdek","Ribozom","Mitokondri"],answer:"Mitokondri",difficulty:"easy",points:10},
   {id:807,question:"'Apoptoz' nedir?",options:["Hücre bölünmesi","Programlanmış hücre ölümü","Kanser oluşumu","Gen mutasyonu"],answer:"Programlanmış hücre ölümü",difficulty:"medium",points:20},
   {id:808,question:"İnsan vücudundaki en uzun kemik hangisidir?",options:["Omurga","Humerus (kolun üst kemiği)","Radius","Femur (uyluk kemiği)"],answer:"Femur (uyluk kemiği)",difficulty:"easy",points:10},
@@ -954,9 +950,7 @@ const questions = [
   {id:840,question:"Ormanlar neden 'akciğer' olarak adlandırılır?",options:["Yalnızca estetik","Büyük miktarda CO₂ emer ve O₂ üretir","Nem tutar","Su filtreler"],answer:"Büyük miktarda CO₂ emer ve O₂ üretir",difficulty:"easy",points:10},
 
   // MATEMATİK & MANTIK
-  {id:841,question:"Pi sayısı (π) yaklaşık kaçtır?",options:["2,71","3,14","1,41","1,73"],answer:"3,14",difficulty:"easy",points:10},
   {id:842,question:"e (Euler) sayısı yaklaşık kaçtır?",options:["2,71","3,14","1,61","1,41"],answer:"2,71",difficulty:"medium",points:20},
-  {id:843,question:"'Altın oran' (φ) yaklaşık kaçtır?",options:["1,41","1,61","1,73","2,00"],answer:"1,61",difficulty:"medium",points:20},
   {id:844,question:"Fibonacci dizisinde her sayı nasıl elde edilir?",options:["Bir öncekinin karesi","Önceki iki sayının toplamı","Bir öncekinin iki katı","Rastgele"],answer:"Önceki iki sayının toplamı",difficulty:"easy",points:10},
   {id:845,question:"Fermat'ın son teoremi kaç yılda çözülmüştür?",options:["150 yıl","250 yıl","357 yıl","500 yıl"],answer:"357 yıl",difficulty:"hard",points:30},
   {id:846,question:"'Sonsuzluk' kavramını matematiğe kazandıran ilk matematikçi kimdir?",options:["Georg Cantor","Leonhard Euler","Carl Gauss","Bernhard Riemann"],answer:"Georg Cantor",difficulty:"hard",points:30},
@@ -978,7 +972,6 @@ const questions = [
   {id:860,question:"'Yapay zeka' ile 'makine öğrenmesi' arasındaki ilişki nedir?",options:["Aynı şeydir","Makine öğrenmesi yapay zekanın bir alt dalıdır","Yapay zeka makine öğrenmesinin alt dalıdır","Birbirinden bağımsız alanlardır"],answer:"Makine öğrenmesi yapay zekanın bir alt dalıdır",difficulty:"easy",points:10},
 
   // NÖROBİLİM & PSİKOLOJİ BİLİMİ
-  {id:861,question:"İnsan beyninde yaklaşık kaç nöron bulunmaktadır?",options:["1 milyar","86 milyar","500 milyon","200 milyar"],answer:"86 milyar",difficulty:"medium",points:20},
   {id:862,question:"'Sinaps' ne anlama gelir?",options:["Beyin zarı","Nöronlar arasındaki bağlantı noktası","Nörotransmitter","Beyin dalgası"],answer:"Nöronlar arasındaki bağlantı noktası",difficulty:"easy",points:10},
   {id:863,question:"'Nöroplastisite' ne anlama gelir?",options:["Beyin hasarı","Beynin deneyimlere göre yapısını ve bağlantılarını değiştirme kapasitesi","Beyin tümörü","Sinir iletimi"],answer:"Beynin deneyimlere göre yapısını ve bağlantılarını değiştirme kapasitesi",difficulty:"medium",points:20},
   {id:864,question:"'Dopamin' hangi davranışlarla ilişkilidir?",options:["Uyku","Ödül, motivasyon ve zevk","Korku","Açlık"],answer:"Ödül, motivasyon ve zevk",difficulty:"easy",points:10},
@@ -992,7 +985,6 @@ const questions = [
   // UZAY BİLİMİ - EK
   {id:871,question:"Güneş'ten sonra Dünya'ya en yakın yıldız hangisidir?",options:["Sirius","Betelgeuse","Proxima Centauri","Vega"],answer:"Proxima Centauri",difficulty:"easy",points:10},
   {id:872,question:"Proxima Centauri Dünya'ya kaç ışık yılı uzaklıktadır?",options:["1,2","2,5","4,2","10"],answer:"4,2",difficulty:"medium",points:20},
-  {id:873,question:"Samanyolu galaksisinin çapı yaklaşık kaçtır?",options:["10.000 ışık yılı","50.000 ışık yılı","100.000 ışık yılı","1 milyon ışık yılı"],answer:"100.000 ışık yılı",difficulty:"medium",points:20},
   {id:874,question:"'Nötron yıldızı' nedir?",options:["Genç bir yıldız","Süpernova patlaması sonrası kalan son derece yoğun yıldız","Gezegen türü","Beyaz cüce"],answer:"Süpernova patlaması sonrası kalan son derece yoğun yıldız",difficulty:"medium",points:20},
   {id:875,question:"'Pulsar' nedir?",options:["Kara delik türü","Düzenli radyo dalgaları yayan dönen nötron yıldızı","Gezegenimsi nebula","Asteroit"],answer:"Düzenli radyo dalgaları yayan dönen nötron yıldızı",difficulty:"medium",points:20},
   {id:876,question:"Güneş sistemindeki en büyük gezegen hangisidir?",options:["Satürn","Neptün","Jüpiter","Uranüs"],answer:"Jüpiter",difficulty:"easy",points:10},
@@ -1002,14 +994,11 @@ const questions = [
   {id:880,question:"Hangi Türk astronot uzaya gönderilmiştir?",options:["Selahattin Altun","Alper Gezeravcı","Mehmet Yılmaz","Kemal Demir"],answer:"Alper Gezeravcı",difficulty:"easy",points:10},
 
   // TIP & SAĞLIK BİLİMİ
-  {id:881,question:"İnsan vücudunun en büyük organı hangisidir?",options:["Karaciğer","Akciğer","Beyin","Deri"],answer:"Deri",difficulty:"easy",points:10},
   {id:882,question:"Kalbin bir dakikada yaklaşık kaç kez attığı kabul edilir (istirahat halinde)?",options:["40-50","60-100","110-130","30-40"],answer:"60-100",difficulty:"easy",points:10},
   {id:883,question:"'İmmün sistem' ne işe yarar?",options:["Enerji üretir","Organizmanın hastalık etkenlerine karşı savunmasını sağlar","Hormon üretir","Sinir iletisi"],answer:"Organizmanın hastalık etkenlerine karşı savunmasını sağlar",difficulty:"easy",points:10},
   {id:884,question:"'Antikor' nedir?",options:["Bakteri türü","Bağışıklık sistemi tarafından üretilen, antijenleri tanıyan protein","Virüs parçacığı","Enzim"],answer:"Bağışıklık sistemi tarafından üretilen, antijenleri tanıyan protein",difficulty:"medium",points:20},
   {id:885,question:"'DNA replikasyonu' ne anlama gelir?",options:["DNA hasarı","DNA'nın kendini kopyalaması","Protein sentezi","Gen ekspresyonu"],answer:"DNA'nın kendini kopyalaması",difficulty:"medium",points:20},
-  {id:886,question:"İnsan vücudundaki en küçük kemik hangisidir?",options:["Parmak kemiği","Kulak kemiklerinden üzengi (stapes)","Boyun kemiği","Göz yuvası kemiği"],answer:"Kulak kemiklerinden üzengi (stapes)",difficulty:"medium",points:20},
   {id:887,question:"'Homeotermik' canlılar ne anlama gelir?",options:["Soğukkanlı","Vücut sıcaklığını sabit tutan sıcakkanlı canlılar","Çevre sıcaklığına göre değişen","Yalnızca memeliler"],answer:"Vücut sıcaklığını sabit tutan sıcakkanlı canlılar",difficulty:"medium",points:20},
-  {id:888,question:"'Osmoz' nedir?",options:["Aktif taşıma","Suyun yarı geçirgen zardan yüksek konsantrasyona doğru geçişi","Difüzyon türü","Enzim aktivitesi"],answer:"Suyun yarı geçirgen zardan yüksek konsantrasyona doğru geçişi",difficulty:"medium",points:20},
   {id:889,question:"Aşıların çalışma prensibi nedir?",options:["Virüsü doğrudan öldürme","Bağışıklık sistemini zayıf antijene alıştırarak hafıza oluşturma","Ağrı kesici","Vitamin takviyesi"],answer:"Bağışıklık sistemini zayıf antijene alıştırarak hafıza oluşturma",difficulty:"easy",points:10},
   {id:890,question:"'Antibiyotik' hangi tür enfeksiyonlara karşı etkilidir?",options:["Viral enfeksiyonlar","Bakteri enfeksiyonları","Mantar enfeksiyonları","Parazit enfeksiyonları"],answer:"Bakteri enfeksiyonları",difficulty:"easy",points:10},
 
@@ -1052,14 +1041,12 @@ const questions = [
   // BİYOLOJİ - EKOLOJİ & EVRİM
   {id:921,question:"'Besin zinciri' nedir?",options:["Beslenme programı","Bir ekosistemde enerji akışını gösteren üretici-tüketici dizisi","Vitamin takviyesi","Gıda maddesi sınıflandırması"],answer:"Bir ekosistemde enerji akışını gösteren üretici-tüketici dizisi",difficulty:"easy",points:10},
   {id:922,question:"'Biyom' nedir?",options:["Biyoloji dalı","Benzer iklim ve canlılara sahip büyük ekolojik bölge","Bakteri kolonisi","Ekosistem türü"],answer:"Benzer iklim ve canlılara sahip büyük ekolojik bölge",difficulty:"easy",points:10},
-  {id:923,question:"'Simbiyoz' nedir?",options:["Rekabet","İki türün birlikte yaşaması","Avcı-av ilişkisi","Parazitizm türü"],answer:"İki türün birlikte yaşaması",difficulty:"easy",points:10},
   {id:924,question:"Mutasyonların evrimdeki rolü nedir?",options:["Yalnızca zararlıdır","Genetik çeşitliliği sağlayarak doğal seçilime ham madde sunar","Evrimi durdurur","Yalnızca yararlıdır"],answer:"Genetik çeşitliliği sağlayarak doğal seçilime ham madde sunar",difficulty:"medium",points:20},
   {id:925,question:"'Doğal seçilim' nasıl çalışır?",options:["Rastgele","Çevreye uyumlu bireyler hayatta kalır ve çoğalır","Güçlü olanlar seçilir","Büyük olanlar seçilir"],answer:"Çevreye uyumlu bireyler hayatta kalır ve çoğalır",difficulty:"easy",points:10},
   {id:926,question:"'Fosil' neyin kalıntısıdır?",options:["Meteorit","Eski canlıların mineralleşmiş kalıntı veya izleri","Antik kaya","Toprak katmanı"],answer:"Eski canlıların mineralleşmiş kalıntı veya izleri",difficulty:"easy",points:10},
   {id:927,question:"'Biyolojik çeşitlilik noktaları' (biodiversity hotspots) neden önemlidir?",options:["Turizm için","Yüksek endemik tür yoğunluğu ve tehdit altındaki bölgeler","Tarihsel alan","Araştırma merkezi"],answer:"Yüksek endemik tür yoğunluğu ve tehdit altındaki bölgeler",difficulty:"medium",points:20},
   {id:928,question:"Dünya'daki okyanuslar toplam yüzey alanının yaklaşık kaçını kaplar?",options:["%50","%61","%71","%80"],answer:"%71",difficulty:"easy",points:10},
   {id:929,question:"'Fotoperiodizm' bitkilerde ne anlama gelir?",options:["Fotosentez hızı","Bitkilerin günlük ışık süresine göre tepki göstermesi (çiçeklenme gibi)","Yaprak rengi","Kök büyümesi"],answer:"Bitkilerin günlük ışık süresine göre tepki göstermesi (çiçeklenme gibi)",difficulty:"medium",points:20},
-  {id:930,question:"'Endemik tür' ne anlama gelir?",options:["Nesli tükenmiş tür","Yalnızca belirli bir coğrafi bölgede doğal olarak yaşayan tür","Göçmen tür","Evcilleştirilmiş tür"],answer:"Yalnızca belirli bir coğrafi bölgede doğal olarak yaşayan tür",difficulty:"easy",points:10},
 
   // BİLİM - GENEL KÜLTÜR & KAPANIŞ
   {id:931,question:"Nobel ödülleri kaç yılından beri verilmektedir?",options:["1895","1901","1910","1920"],answer:"1901",difficulty:"medium",points:20},
@@ -1068,14 +1055,12 @@ const questions = [
   {id:934,question:"'Kontrol grubu' deneyde neden kullanılır?",options:["Sonuçları karıştırmak için","Deney değişkeninin etkisini karşılaştırmak için referans sağlamak","Maliyet azaltmak","Hızlandırmak"],answer:"Deney değişkeninin etkisini karşılaştırmak için referans sağlamak",difficulty:"easy",points:10},
   {id:935,question:"'Hakemli dergi' nedir?",options:["Popüler bilim dergisi","Makalelerin yayınlanmadan önce uzman bilim insanlarınca değerlendirildiği dergi","Ulusal gazete","Bilim haberleri sitesi"],answer:"Makalelerin yayınlanmadan önce uzman bilim insanlarınca değerlendirildiği dergi",difficulty:"medium",points:20},
   {id:936,question:"'Korelasyon nedensellik değildir' ne anlama gelir?",options:["İki şeyin birlikte değişmesi biri diğerine neden olduğunu kanıtlamaz","İstatistik yanlıştır","Her korelasyon yanlıştır","Deney gerekmez"],answer:"İki şeyin birlikte değişmesi biri diğerine neden olduğunu kanıtlamaz",difficulty:"medium",points:20},
-  {id:937,question:"'Plasebo etkisi' nedir?",options:["İlaç yan etkisi","Gerçek bir tedavi olmaksızın sırf inanç ve beklentiyle düzelme","Yanlış teşhis","Ağrı kesici türü"],answer:"Gerçek bir tedavi olmaksızın sırf inanç ve beklentiyle düzelme",difficulty:"easy",points:10},
   {id:938,question:"'Çift kör deney' neden yapılır?",options:["Daha fazla denek","Ne katılımcı ne araştırmacı, kimin tedavi aldığını bilmez; önyargıyı engeller","Hızlı sonuç","Daha ucuz"],answer:"Ne katılımcı ne araştırmacı, kimin tedavi aldığını bilmez; önyargıyı engeller",difficulty:"medium",points:20},
   {id:939,question:"İlk yapay uydu 'Sputnik' hangi yılda fırlatıldı?",options:["1955","1957","1960","1963"],answer:"1957",difficulty:"easy",points:10},
   {id:940,question:"'Ekolojik ayak izi' neyi ölçer?",options:["Karbon salımını","İnsan faaliyetlerinin doğal kaynaklar üzerindeki talebini","Su tüketimini","Enerji kullanımını"],answer:"İnsan faaliyetlerinin doğal kaynaklar üzerindeki talebini",difficulty:"medium",points:20},
   {id:941,question:"Türkiye'nin ilk yerli ve milli bilim uydusu hangisidir?",options:["Türksat 1A","RASAT","İMECE","Göktürk-1"],answer:"İMECE",difficulty:"medium",points:20},
   {id:942,question:"'CERN' hangi ülkededir?",options:["Almanya","Fransa","İsviçre-Fransa sınırı","İtalya"],answer:"İsviçre-Fransa sınırı",difficulty:"medium",points:20},
   {id:943,question:"'Yapay fotosentez' ile ilgili en umut verici yakıt hangisidir?",options:["Doğalgaz","Hidrojen","Metan","Etanol"],answer:"Hidrojen",difficulty:"medium",points:20},
-  {id:944,question:"'Biyosensör' nedir?",options:["Çevre sensörü","Biyolojik tanıma elemanını kullanan analitik cihaz","Tıbbi görüntüleme","Genetik test"],answer:"Biyolojik tanıma elemanını kullanan analitik cihaz",difficulty:"medium",points:20},
   {id:945,question:"'Metamalzeme' nedir?",options:["Yeni keşfedilen element","Doğada bulunmayan, özel yapıyla olağandışı optik/elektromanyetik özellik gösteren malzeme","Nano malzeme türü","Biyomalzeme"],answer:"Doğada bulunmayan, özel yapıyla olağandışı optik/elektromanyetik özellik gösteren malzeme",difficulty:"hard",points:30},
   {id:946,question:"'Görünmezlik pelerin'i teorik olarak hangi teknoloji sağlayabilir?",options:["Ayna yansıması","Metamalzeme ile ışığı nesnenin etrafından yönlendirme","Hologram","Lazer kalkanı"],answer:"Metamalzeme ile ışığı nesnenin etrafından yönlendirme",difficulty:"hard",points:30},
   {id:947,question:"Elektrikli araçlarda kullanılan lityum iyon pil teknolojisini geliştiren bilim insanlarına hangi ödül verildi?",options:["Fizik Nobel","Kimya Nobel","Tıp Nobel","Barış Nobel"],answer:"Kimya Nobel",difficulty:"hard",points:30},
@@ -1087,7 +1072,6 @@ const questions = [
   {id:953,question:"'İzotop' ne anlama gelir?",options:["Farklı element","Aynı atomik sayı ama farklı nötron sayısına sahip atomlar","Farklı iyonlar","Allotrop türü"],answer:"Aynı atomik sayı ama farklı nötron sayısına sahip atomlar",difficulty:"medium",points:20},
   {id:954,question:"Karbon-14 radyoaktif izotopu neden önemlidir?",options:["Enerji üretimi","Arkeolojik ve biyolojik örneklerin yaşını belirlemek","Nükleer yakıt","Tıbbi teşhis"],answer:"Arkeolojik ve biyolojik örneklerin yaşını belirlemek",difficulty:"medium",points:20},
   {id:955,question:"'Elektron mikroskobu' normal mikroskoptan nasıl ayrılır?",options:["Daha ucuz","Işık yerine elektron demeti kullanarak çok daha yüksek çözünürlük sağlar","Daha hafif","Yalnızca büyük nesneler için"],answer:"Işık yerine elektron demeti kullanarak çok daha yüksek çözünürlük sağlar",difficulty:"medium",points:20},
-  {id:956,question:"'Gen terapisi' nedir?",options:["İlaç tedavisi","Hastalığa neden olan genleri düzelterek ya da değiştirerek tedavi","Kemoterapi","Hücre nakli"],answer:"Hastalığa neden olan genleri düzelterek ya da değiştirerek tedavi",difficulty:"medium",points:20},
   {id:957,question:"'Biyogaz' nasıl üretilir?",options:["Güneş enerjisiyle","Organik maddelerin anaerobik fermantasyonuyla","Rüzgar enerjisiyle","Nükleer reaksiyonla"],answer:"Organik maddelerin anaerobik fermantasyonuyla",difficulty:"medium",points:20},
   {id:958,question:"'Sürdürülebilir kalkınma' bilimsel açıdan ne demektir?",options:["Ekonomik büyüme","Gelecek nesillerin ihtiyaçlarını karşılama kapasitesinden ödün vermeden bugünün ihtiyaçlarını karşılama","Sanayi devrimi","Çevre koruma"],answer:"Gelecek nesillerin ihtiyaçlarını karşılama kapasitesinden ödün vermeden bugünün ihtiyaçlarını karşılama",difficulty:"medium",points:20},
   {id:959,question:"Dünya'nın yaşı yaklaşık kaçtır?",options:["2 milyar yıl","3,5 milyar yıl","4,5 milyar yıl","6 milyar yıl"],answer:"4,5 milyar yıl",difficulty:"easy",points:10},
@@ -1099,7 +1083,6 @@ const questions = [
   {id:965,question:"Türkiye'nin ilk nükleer enerji santralı nerededir?",options:["Sinop","Akkuyu (Mersin)","Zonguldak","İzmir"],answer:"Akkuyu (Mersin)",difficulty:"easy",points:10},
   {id:966,question:"'Telomere' nedir ve yaşlanmayla ilgisi nedir?",options:["Gen bölgesi","Kromozom uçlarındaki koruyucu yapı; her bölünmede kısalarak yaşlanmayla ilişkili","DNA hasarı","Protein sarmalı"],answer:"Kromozom uçlarındaki koruyucu yapı; her bölünmede kısalarak yaşlanmayla ilişkili",difficulty:"hard",points:30},
   {id:967,question:"'Kuantum bilgisayar' klasik bilgisayardan nasıl farklıdır?",options:["Daha hızlı işlemci","Kübit kullanarak süperpozisyon ve dolanıklık sayesinde bazı problemleri üssel hızda çözer","Daha büyük bellek","Daha az enerji"],answer:"Kübit kullanarak süperpozisyon ve dolanıklık sayesinde bazı problemleri üssel hızda çözer",difficulty:"hard",points:30},
-  {id:968,question:"'Biyoinformatik' nedir?",options:["Biyoloji öğretimi","Biyolojik verileri analiz etmek için bilgisayar bilimleri ve istatistik kullanımı","Tıbbi yazılım","Biyoloji laboratuvarı yönetimi"],answer:"Biyolojik verileri analiz etmek için bilgisayar bilimleri ve istatistik kullanımı",difficulty:"medium",points:20},
   {id:969,question:"'Işığın fotoelektrik etkisi'ni açıklayan bilim insanı kimdir ve hangi Nobel ödülüne layık görüldü?",options:["Bohr, Fizik Nobel","Einstein, Fizik Nobel","Planck, Kimya Nobel","Compton, Fizik Nobel"],answer:"Einstein, Fizik Nobel",difficulty:"medium",points:20},
   {id:970,question:"'Schwarzschild yarıçapı' nedir?",options:["Yıldız yarıçapı","Bir cismin kara deliğe dönüşeceği kritik yarıçap","Galaksi boyutu","Atom çekirdeği boyutu"],answer:"Bir cismin kara deliğe dönüşeceği kritik yarıçap",difficulty:"hard",points:30},
   {id:971,question:"'Astrofizik' hangi bilim dallarını birleştirir?",options:["Kimya ve biyoloji","Fizik ve astronomi","Jeoloji ve fizik","Matematik ve kimya"],answer:"Fizik ve astronomi",difficulty:"easy",points:10},
@@ -1112,7 +1095,6 @@ const questions = [
   {id:978,question:"'Fotoelektrik pil' (güneş hücresi) hangi prensiple çalışır?",options:["Isı üretimi","Fotonların yarı iletkenle etkileşerek elektron akımı oluşturması","Kimyasal reaksiyon","Manyetik indüksiyon"],answer:"Fotonların yarı iletkenle etkileşerek elektron akımı oluşturması",difficulty:"medium",points:20},
   {id:979,question:"'Bağışıklık belleği' nasıl çalışır?",options:["Her hastalıktan sonra sıfırlanır","Antijenle karşılaşan B ve T hücreleri hafıza hücresine dönüşür, sonraki karşılaşmada hızlı tepki verir","Antibiyotik gerektirir","Yalnızca aşıyla oluşur"],answer:"Antijenle karşılaşan B ve T hücreleri hafıza hücresine dönüşür, sonraki karşılaşmada hızlı tepki verir",difficulty:"hard",points:30},
   {id:980,question:"'Büyük Patlama'dan önce ne vardı sorusuna bilim nasıl yaklaşır?",options:["Tanrı vardı","Başka bir evren vardı","Zaman ve uzay Büyük Patlama ile başladığından bu sorunun fiziksel anlamı belirsizdir","Sonsuz boşluk vardı"],answer:"Zaman ve uzay Büyük Patlama ile başladığından bu sorunun fiziksel anlamı belirsizdir",difficulty:"hard",points:30},
-  {id:981,question:"'Sentetik biyoloji' nedir?",options:["Doğal biyoloji","Mühendislik prensipleriyle yeni biyolojik parça ve sistemler tasarlama","Biyokimya dalı","Genetik mühendislik"],answer:"Mühendislik prensipleriyle yeni biyolojik parça ve sistemler tasarlama",difficulty:"medium",points:20},
   {id:982,question:"'Küresel ısınma' ile 'iklim değişikliği' arasındaki fark nedir?",options:["Aynı şeydir","Küresel ısınma sıcaklık artışı, iklim değişikliği daha geniş kapsamlı iklim bozulmalarıdır","İklim değişikliği daha eskidir","Yalnızca terminoloji farkı"],answer:"Küresel ısınma sıcaklık artışı, iklim değişikliği daha geniş kapsamlı iklim bozulmalarıdır",difficulty:"medium",points:20},
   {id:983,question:"'Atmosferik nehirler' nedir?",options:["Nehirlerin atmosferdeki yansıması","Troposferdeki dar, uzun yüksek nem bandı ve taşkın yağışlara yol açabilir","Bulut türü","Kasırga türü"],answer:"Troposferdeki dar, uzun yüksek nem bandı ve taşkın yağışlara yol açabilir",difficulty:"hard",points:30},
   {id:984,question:"'Kütleçekim merceklenmesi' nedir?",options:["Teleskop türü","Büyük kütlelerin uzayı bükerek arka plandaki cisimlerin görüntüsünü deforme etmesi","Manyetik alan etkisi","Optik illüzyon"],answer:"Büyük kütlelerin uzayı bükerek arka plandaki cisimlerin görüntüsünü deforme etmesi",difficulty:"hard",points:30},

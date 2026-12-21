@@ -449,7 +449,7 @@ const psikoloji1 = [
   },
   {
     id: 57,
-    question: "İnsan psikolojisinde uykunun en derin olduğu, rüyaların neredeyse tamamının görüldüğü ve gözlerin hızlı hızlı hareket ettiği uyku evresine ne ad verilir?",
+    question: "Rüyaların büyük bölümünün görüldüğü ve gözlerin hızlı hızlı hareket ettiği uyku evresine ne ad verilir?",
     options: ["REM Evresi", "NREM Evresi", "Alfa Evresi", "Delta Evresi"],
     answer: "REM Evresi",
     difficulty: "easy",
@@ -1072,14 +1072,6 @@ const psikoloji1 = [
     points: 10
   },
   {
-    id: 135,
-    question: "Bireyin, kendisindeki gerçek bir eksikliği, başarısızlığı veya zayıf yönü kapatmak amacıyla başka bir alanda aşırı çaba göstererek çok başarılı olmaya çalışması mekanizması hangisidir?",
-    options: ["Ödünleme", "Yüceltme", "Karşıt Tepki Geliştirme", "Bastırma"],
-    answer: "Ödünleme",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 136,
     question: "Bilişsel psikolojide, bir konu hakkında karar verirken zihnimize gelen ilk, en çarpıcı ve duygusal olarak yoğun bilgi kırıntısına güvenerek hatalı çıkarım yapma eğilimine ne ad verilir?",
     options: ["Kullanılabilirlik Kısayolu", "Temsilîlik Kısayolu", "Bilişsel Çapa", "Kayıptan Kaçınma"],
@@ -1102,14 +1094,6 @@ const psikoloji1 = [
     answer: "Karşıt Tepki Geliştirme",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 139,
-    question: "Bireyin, bir olayın gerçekleştikten sonra geçmişe dönük olarak 'Ben bunun böyle olacağını zaten en başından beri biliyordum' diyerek kendi tahmin yeteneğini abartması yanılgısına ne ad verilir?",
-    options: ["Geriye Bakış Yanlılığı", "Doğrulama Yanlılığı", "Çapalama Etkisi", "Hale Etkisi"],
-    answer: "Geriye Bakış Yanlılığı",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 140,
@@ -1152,14 +1136,6 @@ const psikoloji1 = [
     points: 20
   },
   {
-    id: 145,
-    question: "Zihnin, şoke edici ve toplumsal olarak çok sarsıcı anları adeta bir fotoğraf gibi aşırı detaylı ve net kaydetmesi durumuna ne ad verilir?",
-    options: ["Flaș Bellek Anıları", "Kaynak Belleği", "Geriye Ket Vurma", "Kriptomnezi"],
-    answer: "Flaș Bellek Anıları",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 146,
     question: "Kişinin çok miktarda yemek yedikten sonra pişmanlık duyarak kilo almamak amacıyla kendini zorla kusturması ve bunu döngü haline getirmesiyle bilinen yeme bozukluğu hangisidir?",
     options: ["Bulimiya Nervoza", "Anoreksiya Nervoza", "Pika Sendromu", "Tıkınırcasına Yeme Bozukluğu"],
@@ -1176,28 +1152,12 @@ const psikoloji1 = [
     points: 20
   },
   {
-    id: 148,
-    question: "Grup içi kararlarda, üyelerin uyumu bozmamak ve tartışma çıkarmamak adına kendi eleştirel veya aykırı fikirlerini bastırıp ortak bir yanlışa topluca imza atması tehlikesine ne ad verilir?",
-    options: ["Grup Düşüncesi", "Grup Kutuplaşması", "Sosyal Kaytarma", "Plüralistik Cehalet"],
-    answer: "Grup Düşüncesi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 149,
     question: "Kişinin aşırı neşeli, coşkulu ve az uykulu olduğu 'mani' dönemi ile hayattan keyif alamadığı 'depresyon' dönemi arasında keskin geçişler yaşamasına neden olan hastalık hangisidir?",
     options: ["Bipolar Bozukluk", "Şizofreni", "Panik Bozukluk", "Obsesif Kompulsif Bozukluk"],
     answer: "Bipolar Bozukluk",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 150,
-    question: "Sosyal psikolojide, insanların ortak bir amaç için grup halinde çalışırken, tek başlarına sergileyecekleri çabaya kıyasla daha az enerji ve performans harcaması durumuna ne ad verilir?",
-    options: ["Sosyal Kaytarma", "Sosyal Kolaylaştırma", "Seyirci Etkisi", "Grup Kutuplaşması"],
-    answer: "Sosyal Kaytarma",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 151,
@@ -1208,34 +1168,10 @@ const psikoloji1 = [
     points: 10
   },
   {
-    id: 152,
-    question: "Bilişsel psikolojide, kelimelerin yazıldığı renk ile kelimenin kendi anlamı farklı olduğunda beynin rengi söylemekte duraksamasını inceleyen test hangisidir?",
-    options: ["Stroop Testi", "Rorschach Testi", "Thematic Apperception Test", "MMPI Testi"],
-    answer: "Stroop Testi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 153,
     question: "Özellikle çok zengin, görkemli sanat eserleri veya tarihi dokular karşısında bireyin yaşadığı hayranlık hissinin kalp çarpıntısı, baş dönmesi ve halüsinasyonlara yol açmasıyla bilinen psikolojik sendrom hangisidir?",
     options: ["Stendhal Sendromu", "Stockholm Sendromu", "Capgras Sendromu", "Kudüs Sendromu"],
     answer: "Stendhal Sendromu",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 154,
-    question: "İnsan beyninde korku, öfke ve saldırganlık gibi temel duyguların işlenmesinden, tehlike anında 'savaş veya kaç' tepkisinin verilmesinden sorumlu olan badem şeklindeki yapı hangisidir?",
-    options: ["Amigdala", "Hipokampus", "Serebellum", "Talamus"],
-    answer: "Amigdala",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 155,
-    question: "Bireyin inançları, değerleri veya idealleri ile sergilediği davranışlar arasında uyuşmazlık olması durumunda yaşadığı zihinsel rahatsızlık ve iç gerilim hissine ne ad verilir?",
-    options: ["Bilişsel Çelişki", "Psikolojik Reaktivite", "Katarsis", "Yansıtma"],
-    answer: "Bilişsel Çelişki",
     difficulty: "hard",
     points: 30
   },
@@ -1252,22 +1188,6 @@ const psikoloji1 = [
     question: "Terapide hastanın, geçmişte ebeveynlerine veya hayatındaki önemli figürlere karşı beslediği bilinçdışı duygu ve öfkeleri farkında olmadan doğrudan terapistine yöneltmesi durumuna ne ad verilir?",
     options: ["Aktarım", "Karşıt Aktarım", "Katarsis", "Serbest Çağrışım"],
     answer: "Aktarım",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 158,
-    question: "Bir listedeki elemanları hatırlarken, listenin en sonunda yer alan, yani zihne en son giren kelimelerin veya sayıların çok daha kolay ve hızlı hatırlanması fenomenine ne ad verilir?",
-    options: ["Sonralık Etkisi", "Öncelik Etkisi", "Geriye Ket Vurma", "İleriye Ket Vurma"],
-    answer: "Sonralık Etkisi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 159,
-    question: "Terapistin, seans sırasında hastanın tutumlarına veya aktarımlarına farkında olmadan kendi bilinçdışı duygularıyla tepki vermesi, kendi geçmiş çatışmalarını hastaya yansıtması durumuna ne ad verilir?",
-    options: ["Karşıt Aktarım", "Aktarım", "Direnç", "Ayna Etkisi"],
-    answer: "Karşıt Aktarım",
     difficulty: "hard",
     points: 30
   },
@@ -1320,14 +1240,6 @@ const psikoloji1 = [
     points: 30
   },
   {
-    id: 166,
-    question: "Kişinin asansör, tünel, uçak veya küçük odalar gibi dar ve kapalı alanlarda kalmaktan duyduğu aşırı ve mantıksız korku durumuna ne ad verilir?",
-    options: ["Klostrofobi", "Agorafobi", "Akrofobi", "Sosyal Fobi"],
-    answer: "Klostrofobi",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 167,
     question: "İnsan beyninde yeni anıların öğrenilmesinden, kısa vadeli bilgilerin uzun vadeli kalıcı hafızaya aktarılmasından sorumlu olan denizatı şeklindeki yapı hangisidir?",
     options: ["Hipokampus", "Amigdala", "Prefrontal Korteks", "Hipotalamus"],
@@ -1344,94 +1256,6 @@ const psikoloji1 = [
     points: 30
   },
   {
-    id: 169,
-    question: "İnsan psikolojisinde uykunun en derin olduğu, gözlerin hızlı hızlı hareket ettiği ve rüyaların neredeyse tamamının görüldüğü o meşhur evreye ne ad verilir?",
-    options: ["REM Evresi", "NREM Evresi", "Alfa Evresi", "Delta Evresi"],
-    answer: "REM Evresi",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 170,
-    question: "Kişinin, kabul edilemez bencil veya ilkel dürtülerini, tamamen bilinç dışı bir süreçle sosyal olarak takdir edilen sanatsal, edebi veya sportif faaliyetlere dönüştürmesi mekanizması nedir?",
-    options: ["Yüceltme", "Karşıt Tepki Geliştirme", "Ödünleme", "Yansıtma"],
-    answer: "Yüceltme",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 171,
-    question: "Grup psikolojisinde, zaten belirli bir fikre eğilimli olan insanların bir araya gelip konuyu tartıştıktan sonra, ilk fikirlerine eskisinden çok daha radikal ve uç noktalarda bağlanması durumuna ne ad verilir?",
-    options: ["Grup Kutuplaşması", "Grup Düşüncesi", "Seyirci Etkisi", "Sosyal Kaytarma"],
-    answer: "Grup Kutuplaşması",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 172,
-    question: "Kişinin evden dışarı çıkmakta, açık alanlarda bulunmakta veya kalabalık yerlerde tek başına kalmaktan yoğun korku ve panik hissetmesi durumunu tanımlayan fobi hangisidir?",
-    options: ["Agorafobi", "Klostrofobi", "Akrofobi", "Araknofobi"],
-    answer: "Agorafobi",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 173,
-    question: "Kişinin karşılaştığı travmatik veya şoke edici acı bir gerçeği zihninin savunma amacıyla hiç yaşanmamış gibi sayması mekanizması hangisidir?",
-    options: ["İnkar", "Yansıtma", "Mantığa Büründürme", "Yön Değiştirme"],
-    answer: "İnkar",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 174,
-    question: "Grup içi kararlarda, grup üyelerinin uyumu bozmamak ve tartışma çıkarmamak adına kendi eleştirel veya aykırı fikirlerini bastırıp ortak bir yanlışa topluca onay vermesi tehlikesine ne ad verilir?",
-    options: ["Grup Düşüncesi", "Grup Kutuplaşması", "Sosyal Kaytarma", "Plüralistik Cehalet"],
-    answer: "Grup Düşüncesi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 175,
-    question: "Kişinin bisiklete binmek, araba sürmek veya ayakkabı bağlamak gibi motor becerilerinin ve kas hafızasının saklandığı uzun süreli bellek türü hangisidir?",
-    options: ["Prosedürel Bellek", "Semantik Bellek", "Epizodik Bellek", "Anlık Bellek"],
-    answer: "Prosedürel Bellek",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 176,
-    question: "Bilişsel psikolojide, insanların bir olayın gerçekleştikten sonra geçmişe dönük olarak 'Ben bunun böyle olacağını zaten en başından beri biliyordum' diyerek kendi tahmin yeteneklerini abartması yanılgısına ne ad verilir?",
-    options: ["Geriye Bakış Yanlılığı", "Doğrulama Yanlılığı", "Çapalama Etkisi", "Hale Etkisi"],
-    answer: "Geriye Bakış Yanlılığı",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 177,
-    question: "Kişinin her gün kullandığı kelime anlamları, dil kuralları, matematik formülleri veya genel kültür bilgilerinin saklandığı uzun süreli bellek türü hangisidir?",
-    options: ["Semantik Bellek", "Epizodik Bellek", "Prosedürel Bellek", "Duyusal Bellek"],
-    answer: "Semantik Bellek",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 178,
-    question: "Kişinin hayatındaki özel anların, mezuniyet gününün, düğününün veya dün akşam yediği yemeğin detaylarının saklandığı uzun süreli bellek türü hangisidir?",
-    options: ["Epizodik Bellek", "Semantik Bellek", "Prosedürel Bellek", "Çalışma Belleği"],
-    answer: "Epizodik Bellek",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 179,
-    question: "Kişinin, bastırılmış dürtülerinin veya kabul edilemez isteklerinin yarattığı kaygıyı azaltmak için, bu isteklerinin tam aksine aşırı derecede kibar, ahlaki ve yapıcı davranışlar sergilemesi mekanizması nedir?",
-    options: ["Karşıt Tepki Geliştirme", "Yansıtma", "Yüceltme", "Gerileme"],
-    answer: "Karşıt Tepki Geliştirme",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 180,
     question: "Zihnin, şoke edici ve toplumsal olarak çok sarsıcı anları adeta bir fotoğraf gibi aşırı detaylı ve net kaydetmesi durumuna ne ad verilir?",
     options: ["Flaş Bellek Anıları", "Kaynak Belleği", "Geriye Ket Vurma", "Kriptomnezi"],
@@ -1440,90 +1264,10 @@ const psikoloji1 = [
     points: 30
   },
   {
-    id: 181,
-    question: "İnsan beyninde mantıklı düşünme, gelecek planları yapma, karar verme ve dürtüleri kontrol etme gibi en üst düzey bilişsel süreçleri yöneten ön bölge lobu hangisidir?",
-    options: ["Frontal Lob", "Oksipital Lob", "Temporal Lob", "Parietal Lob"],
-    answer: "Frontal Lob",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 182,
     question: "Bir insanın çok istediği bir işe veya okula kabul edilmediğinde 'Zaten oranın ortamı çok kötüydü, girmemem benim için daha iyi oldu' diyerek kaygısını azaltması hangi mekanizmadır?",
     options: ["Mantığa Büründürme", "Yansıtma", "Gerileme", "Yüceltme"],
     answer: "Mantığa Büründürme",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 183,
-    question: "Bireyin, hafızasında kayıtlı olan bir bilgiyi veya anıyı çok net hatırlamasına rağmen, bu bilginin asıl kaynağını tamamen unutması veya karıştırması yanılgısına ne ad verilir?",
-    options: ["Kaynak Amnezisi", "Geriye Ket Vurma", "Kriptomnezi", "Sahte Anı Sendromu"],
-    answer: "Kaynak Amnezisi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 184,
-    question: "Grup içindeki bir bireyin, çevresindeki yetkin insanların varlığı sayesinde tek başına yapabileceğinden daha yüksek ve motive bir performans sergileyesi durumuna ne ad verilir?",
-    options: ["Sosyal Kolaylaştırma", "Sosyal Kaytarma", "Seyirci Etkisi", "Hale Etkisi"],
-    answer: "Sosyal Kolaylaştırma",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 185,
-    question: "Bellekteki bilgilerin geri çağrılması sırasında, kişinin bir fikri aslında kendisi üretmiş gibi hatırlaması ancak gerçekte bunun geçmişte duyduğu veya okuduğu bir şey olması durumuna ne ad verilir?",
-    options: ["Kriptomnezi", "Kaynak Amnezisi", "Geriye Ket Vurma", "Plasebo Etkisi"],
-    answer: "Kriptomnezi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 186,
-    question: "Kişisinin, çevresindeki çok yakın birinin aslında kendisi olmadığına, onun yerine geçmiş tıpatıp benzer bir robot veya sahtekâr olduğuna inanmasıyla karakterize sanrısal bozukluk hangisidir?",
-    options: ["Capgras Sendromu", "Cotard Sendromu", "Fregoli Sendromu", "Munchausen Sendromu"],
-    answer: "Capgras Sendromu",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 187,
-    question: "İnsan beyninde dokunma, sıcaklık, basınç ve acı gibi duyusal bilgilerin işlenmesinden sorumlu olan, üst arka kısımda yer alan beyin lobu hangisidir?",
-    options: ["Parietal Lob", "Frontal Lob", "Oksipital Lob", "Temporal Lob"],
-    answer: "Parietal Lob",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 188,
-    question: "Gestalt algı yasalarına göre, birbirine mekansal veya zamansal olarak yakın olan nesnelerin ya da uyarıcıların zihin tarafından otomatik olarak bir bütün veya grup şeklinde algılanması ilkesi hangisidir?",
-    options: ["Yakınlık İlkesi", "Benzerlik İlkesi", "Kapatma İlkesi", "Süreklilik İlkesi"],
-    answer: "Yakınlık İlkesi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 189,
-    question: "Bireyin kendisinin aslında ölü olduğuna, iç organlarının çürüdüğüne veya evrendeki hiçbir şeyin gerçekte var olmadığına inanmasıyla karakterize olan, 'Yürüyen Ceset Sendromu' adıyla bilinen nadir psikiyatrik hastalık hangisidir?",
-    options: ["Cotard Sendromu", "Capgras Sendromu", "Fregoli Sendromu", "Stendhal Sendromu"],
-    answer: "Cotard Sendromu",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 190,
-    question: "Kişinin, bir konuda yeteneksiz veya başarısız olduğunu hissettikten sonra, ne kadar çabalarsa çabalasın durumu değiştiremeyeceğine inanarak mücadeleyi tamamen bırakması durumuna ne ad verilir?",
-    options: ["Öğrenilmiş Çaresizlik", "Gelecek Kaygısı", "Tükenmişlik Sendromu", "Anhedoni"],
-    answer: "Öğrenilmiş Çaresizlik",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 191,
-    question: "Gestalt algı yasalarına göre, zihnin eksik bırakılmış çizgileri, şekilleri veya geometrik formları otomatik olarak tamamlayarak pürüzsüz bir bütün halinde algılama eğilimi hangi ilkedir?",
-    options: ["Kapatma İlkesi", "Benzerlik İlkesi", "Yakınlık İlkesi", "Simetri İlkesi"],
-    answer: "Kapatma İlkesi",
     difficulty: "medium",
     points: 20
   },
@@ -1536,46 +1280,6 @@ const psikoloji1 = [
     points: 10
   },
   {
-    id: 193,
-    question: "Gelişim psikolojisinde, çocukların henüz nesneleri görmediklerinde veya duymadıklarında bile onların dünyada var olmaya devam ettiğini anlama becerisine ne ad verilir?",
-    options: ["Nesne Sürekliliği", "Benmerkezcilik", "Korunum İlkesi", "Şema Edinimi"],
-    answer: "Nesne Sürekliliği",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 194,
-    question: "Kişinin, yabancı bir şehre veya bilmediği bir ortama girdiğinde karşılaştığı tüm farklı insanların aslında tek bir kişinin kılık değiştirmiş hali olduğuna inanmasıyla karakterize nadir sanrısal bozukluk hangisidir?",
-    options: ["Fregoli Sendromu", "Capgras Sendromu", "Cotard Sendromu", "Stendhal Sendromu"],
-    answer: "Fregoli Sendromu",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 195,
-    question: "Kişinin, hayatındaki özel anların, mezuniyet gününün, düğününün veya dün akşam arkadaşlarıyla yediği yemeğin detaylarının saklandığı uzun süreli bellek türü hangisidir?",
-    options: ["Epizodik Bellek", "Semantik Bellek", "Prosedürel Bellek", "Çalışma Belleği"],
-    answer: "Epizodik Bellek",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 196,
-    question: "Bir insanın bir restorana gittiğinde garsonun kötü davranışını direkt onun 'kötü karakterine' bağlarken, kendi benzer bir kötü davranışını 'o gün çok yorgun olmasına' bağlamasını açıklayan sosyal psikoloji kavramı nedir?",
-    options: ["Temel Atıf Hatası", "Doğrulama Yanlılığı", "Hale Etkisi", "Kayıptan Kaçınma"],
-    answer: "Temel Atıf Hatası",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 197,
-    question: "Kişinin dikkat çekmek, sempati kazanmak veya sadece hastanede yatıp tıbbi bakım görmek amacıyla bilerek hastalık belirtileri uydurması ya da kendini kasıtlı olarak hasta etmesi durumuna ne ad verilir?",
-    options: ["Munchausen Sendromu", "Hipokondriyazis", "Konversiyon Bozukluğu", "Somatizasyon"],
-    answer: "Munchausen Sendromu",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 198,
     question: "İnsan psikolojisinde mutluluk, canlılık ve zindelik hissi veren, eksikliğinde depresyon eğilimini artıran kilit sinirsel iletici hangisidir?",
     options: ["Serotonin", "Dopamin", "Asetilkolin", "GABA"],
@@ -1584,76 +1288,12 @@ const psikoloji1 = [
     points: 10
   },
   {
-    id: 199,
-    question: "Bir listedeki kelimeleri ezberlerken, listenin en başında yer alan kelimelerin en sondakilere göre hafızada daha iyi ve kalıcı tutulması durumuna ne ad verilir?",
-    options: ["Öncelik Etkisi", "Sonralık Etkisi", "Flaş Bellek", "Kaynak Bellek"],
-    answer: "Öncelik Etkisi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 200,
-    question: "İnsanların astroloji, fal veya genel kişilik testlerindeki 'aslında herkese uyabilecek kadar yuvarlak ve genel ifadeleri' tamamen kendilerine özel sanmaları durumuna ne ad verilir?",
-    options: ["Barnum Etkisi", "Hale Etkisi", "Algıda Seçicilik", "Doğrulama Yanlılığı"],
-    answer: "Barnum Etkisi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 201,
-    question: "Kelimelerin yazıldığı renk ile kelimenin kendi anlamı farklı olduğunda beynin rengi söylemekte duraksamasını inceleyen bilişsel test hangisidir?",
-    options: ["Stroop Testi", "Rorschach Testi", "TAT Testi", "MMPI Testi"],
-    answer: "Stroop Testi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 202,
-    question: "Yüksek beklentilerin bireyin performansını olumlu etkilemesi, yani bir kişiye 'sen bu işi kesinlikle başaracaksın' dendiğinde başarısının yapay olarak artması durumunu açıklayan etki hangisidir?",
-    options: ["Pygmalion Etkisi", "Hawthorne Etkisi", "Stroop Etkisi", "Dunning-Kruger Etkisi"],
-    answer: "Pygmalion Etkisi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 203,
-    question: "Kişinin, çevresindeki çok yakın birinin aslında kendisi olmadığına, onun yerine geçmiş tıpatıp benzer bir sahtekâr veya robot olduğuna inanmasıyla karakterize sanrısal bozukluk hangisidir?",
-    options: ["Capgras Sendromu", "Cotard Sendromu", "Fregoli Sendromu", "Munchausen Sendromu"],
-    answer: "Capgras Sendromu",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 204,
     question: "Kişinin zihnini sürekli meşgul eden takıntılı düşünceleri rahatlatmak için yaptığı tekrarlayıcı ve kontrol edilemeyen fiziksel eylemlere ne ad verilir?",
     options: ["Kompulsiyon", "Obsesyon", "Sanrı", "Fobi"],
     answer: "Kompulsiyon",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 205,
-    question: "Bilişsel psikolojide, insanların bir olayın olasılığını veya sıklığını tahmin ederken, zihinlerindeki mevcut şablonlara veya kalıp yargılara ne derece benzediğine bakarak karar vermesi yanılgısı hangisidir?",
-    options: ["Temsilîlik Kısayolu", "Kullanılabilirlik Kısayolu", "Çapalama Etkisi", "Doğrulama Yanlılığı"],
-    answer: "Temsilîlik Kısayolu",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 206,
-    question: "Kişisinin, çevresindeki çok yakın birinin aslında kendisi olmadığına, onun yerine geçmiş tıpatıp benzer bir sahtekâr veya robot olduğuna inanmasıyla karakterize sanrısal bozukluk hangisidir?",
-    options: ["Capgras Sendromu", "Cotard Sendromu", "Fregoli Sendromu", "Munchausen Sendromu"],
-    answer: "Capgras Sendromu",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 207,
-    question: "Zihnin, şoke edici ve toplumsal olarak çok sarsıcı anları adeta bir fotoğraf gibi aşırı detaylı ve net kaydetmesi durumuna ne ad verilir?",
-    options: ["Flaş Bellek Anıları", "Kaynak Belleği", "Geriye Ket Vurma", "Kriptomnezi"],
-    answer: "Flaş Bellek Anıları",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 208,

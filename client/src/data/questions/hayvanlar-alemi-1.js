@@ -264,28 +264,12 @@ const hayvanlarAlemi1 = [
     points: 30
   },
   {
-    id: 34,
-    question: "Yürüyemeyen tek kuş türü hangisidir?",
-    options: ["Flamingo", "Penguen", "Kivi", "Tavus kuşu"],
-    answer: "Flamingo",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 35,
     question: "Hangi hayvanın üç göz kapağı vardır?",
     options: ["Deve", "Aslan", "Kedi", "Köpek"],
     answer: "Deve",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 36,
-    question: "İnsan dışında aynada kendisini tanıyan tek hayvan hangisidir?",
-    options: ["Şempanze", "Köpek", "Kedi", "Zürafa"],
-    answer: "Şempanze",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 37,
@@ -648,22 +632,6 @@ const hayvanlarAlemi1 = [
     points: 20
   },
   {
-    id: 82,
-    question: "Kelebeklerin tat alma duyusu nerededir?",
-    options: ["Ayaklarında", "Antenlerinde", "Kanatlarında", "Gözlerinde"],
-    answer: "Ayaklarında",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 83,
-    question: "Hangi hayvanın kanı şeffaftır?",
-    options: ["Buz balığı", "Örümcek", "Yılan", "Denizanası"],
-    answer: "Buz balığı",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 84,
     question: "Fillerin gövdesindeki en uzun organ nedir?",
     options: ["Hortum", "Kuyruk", "Diş", "Kulak"],
@@ -688,14 +656,6 @@ const hayvanlarAlemi1 = [
     points: 30
   },
   {
-    id: 87,
-    question: "Yürüyemeyen kuş hangisidir?",
-    options: ["Flamingo", "Penguen", "Serçe", "Kartal"],
-    answer: "Flamingo",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 88,
     question: "İnsan dışında aynada kendisini tanıyan hayvan hangisidir?",
     options: ["Şempanze", "Kedi", "Köpek", "At"],
@@ -712,14 +672,6 @@ const hayvanlarAlemi1 = [
     points: 10
   },
   {
-    id: 90,
-    question: "Zürafaların dili ne renktir?",
-    options: ["Mor/Siyah", "Pembe", "Kırmızı", "Beyaz"],
-    answer: "Mor/Siyah",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 91,
     question: "Hangi hayvanın gözü beyninden büyüktür?",
     options: ["Devekuşu", "Baykuş", "Kartal", "Balina"],
@@ -734,14 +686,6 @@ const hayvanlarAlemi1 = [
     answer: "Havuç",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 93,
-    question: "En tehlikeli köpekbalığı hangisidir?",
-    options: ["Büyük Beyaz", "Çekiçbaş", "Cüce", "Hemşire"],
-    answer: "Büyük Beyaz",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 94,
@@ -816,30 +760,6 @@ const hayvanlarAlemi1 = [
     points: 10
   },
   {
-    id: 103,
-    question: "Hangi hayvanın gözü beyninden daha büyüktür?",
-    options: ["Devekuşu", "Kartal", "Baykuş", "Balina"],
-    answer: "Devekuşu",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 104,
-    question: "Tavşanların en çok sevdiği sebze nedir?",
-    options: ["Havuç", "Salatalık", "Domates", "Marul"],
-    answer: "Havuç",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 105,
-    question: "Denizlerdeki en tehlikeli köpekbalığı türü hangisidir?",
-    options: ["Büyük Beyaz", "Çekiçbaş", "Hemşire", "Cüce"],
-    answer: "Büyük Beyaz",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 106,
     question: "Hangi hayvan kış uykusuna yatar?",
     options: ["Ayı", "Tavşan", "Geyik", "Tilki"],
@@ -912,28 +832,12 @@ const hayvanlarAlemi1 = [
     points: 20
   },
   {
-    id: 115,
-    question: "Hangi kuş türü yürüyemez?",
-    options: ["Flamingo", "Penguen", "Kivi", "Tavus kuşu"],
-    answer: "Flamingo",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 116,
     question: "Hangi hayvanın 3 göz kapağı vardır?",
     options: ["Deve", "Aslan", "Kedi", "Köpek"],
     answer: "Deve",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 117,
-    question: "İnsan dışında aynada kendini tanıyan hayvan hangisidir?",
-    options: ["Şempanze", "Köpek", "Kedi", "Zürafa"],
-    answer: "Şempanze",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 118,
@@ -966,14 +870,6 @@ const hayvanlarAlemi1 = [
     answer: "Havuç",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 122,
-    question: "En tehlikeli köpekbalığı türü hangisidir?",
-    options: ["Büyük Beyaz", "Çekiçbaş", "Hemşire", "Cüce"],
-    answer: "Büyük Beyaz",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 123,
@@ -1030,14 +926,6 @@ const hayvanlarAlemi1 = [
     answer: "Devekuşu",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 130,
-    question: "Bal üretimi yapan arıların yaşam döngüsünde 'kraliçe' dışında yumurta bırakan başka bir arı türü var mıdır?",
-    options: ["Hayır", "Evet", "Evet", "Evet"],
-    answer: "Hayır",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 131,
@@ -1104,14 +992,6 @@ const hayvanlarAlemi1 = [
     points: 20
   },
   {
-    id: 139,
-    question: "Kelebekler tat alma duyusunu nerede taşırlar?",
-    options: ["Ayaklarında", "Antenlerinde", "Gözlerinde", "Kanatlarında"],
-    answer: "Ayaklarında",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 140,
     question: "En hızlı kara hayvanı hangisidir?",
     options: ["Çita", "Aslan", "Ceylan", "At"],
@@ -1134,14 +1014,6 @@ const hayvanlarAlemi1 = [
     answer: "Devekuşu",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 143,
-    question: "Yunusların nefes almak için kullandığı vücut parçası nedir?",
-    options: ["Blowhole", "Solungaç", "Burun", "Ağız"],
-    answer: "Blowhole",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 144,
@@ -1168,14 +1040,6 @@ const hayvanlarAlemi1 = [
     points: 30
   },
   {
-    id: 147,
-    question: "Fillerin burnu ne ile adlandırılır?",
-    options: ["Hortum", "Diş", "Kuyruk", "Kulak"],
-    answer: "Hortum",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 148,
     question: "Platipusların en büyük özelliği nedir?",
     options: ["Döl yatakları yoktur", "Sadece suda yaşarlar", "Uçabilirler", "Etçildirler"],
@@ -1200,28 +1064,12 @@ const hayvanlarAlemi1 = [
     points: 20
   },
   {
-    id: 151,
-    question: "Tavşanların en çok sevdiği yemek nedir?",
-    options: ["Havuç", "Domates", "Marul", "Salatalık"],
-    answer: "Havuç",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 152,
     question: "Zürafa sadece ne içerek hayatta kalabilir?",
     options: ["Su", "Süt", "Meyve suyu", "Ayran"],
     answer: "Su",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 153,
-    question: "Kelebek ömrü boyunca kaç kez kozaya girer?",
-    options: ["1", "2", "3", "4"],
-    answer: "1",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 154,
@@ -1286,14 +1134,6 @@ const hayvanlarAlemi1 = [
     answer: "Evet",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 162,
-    question: "Devenin göz kapağı sayısı kaçtır?",
-    options: ["3", "1", "2", "4"],
-    answer: "3",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 163,
@@ -1376,14 +1216,6 @@ const hayvanlarAlemi1 = [
     points: 20
   },
   {
-    id: 173,
-    question: "Yarasalar hangi hayvan sınıfındadır?",
-    options: ["Memeliler", "Kuşlar", "Böcekler", "Sürüngenler"],
-    answer: "Memeliler",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 174,
     question: "Kurtlar hangi evcil hayvanın atasıdır?",
     options: ["Köpek", "Kedi", "Tavşan", "İnek"],
@@ -1400,14 +1232,6 @@ const hayvanlarAlemi1 = [
     points: 20
   },
   {
-    id: 176,
-    question: "Hangi hayvanın parmak izi insanla neredeyse aynıdır?",
-    options: ["Koala", "Şempanze", "Goril", "Rakun"],
-    answer: "Koala",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 177,
     question: "Bal yapan çalışkan böcek hangisidir?",
     options: ["Arı", "Karınca", "Sinek", "Kelebek"],
@@ -1422,14 +1246,6 @@ const hayvanlarAlemi1 = [
     answer: "Erkek",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 179,
-    question: "Dünyanın en hızlı kara hayvanı hangisidir?",
-    options: ["Çita", "Aslan", "Ceylan", "At"],
-    answer: "Çita",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 180,
@@ -1460,22 +1276,6 @@ const hayvanlarAlemi1 = [
     question: "Karıncanın beyni vücuduna oranla nasıldır?",
     options: ["Çok büyük", "Çok küçük", "Normal", "Yok"],
     answer: "Çok büyük",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 184,
-    question: "Timsahlar suda nefes alabilir mi?",
-    options: ["Hayır", "Evet", "Sadece avlanırken", "Yavruyken"],
-    answer: "Hayır",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 185,
-    question: "Buz balığının kanı neden şeffaftır?",
-    options: ["Hemoglobin içermediği için", "Doğal bir durumdur", "Deniz suyu karışımıdır", "Zehirli olduğu için"],
-    answer: "Hemoglobin içermediği için",
     difficulty: "hard",
     points: 30
   },
@@ -1526,14 +1326,6 @@ const hayvanlarAlemi1 = [
     answer: "120 km/s",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 192,
-    question: "Kangurular hangi kıtaya özgüdür?",
-    options: ["Avustralya", "Afrika", "Güney Amerika", "Asya"],
-    answer: "Avustralya",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 193,
@@ -1638,14 +1430,6 @@ const hayvanlarAlemi1 = [
     answer: "Devekuşu",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 206,
-    question: "Dünyanın en küçük kuşu hangisidir?",
-    options: ["Bal arısı sinekkuşu", "Altın kraliyet sinekkuşu", "Cüce sinekkuş", "Pygmy papağanı"],
-    answer: "Bal arısı sinekkuşu",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 207,
@@ -2401,7 +2185,6 @@ const hayvanlarAlemi1 = [
   },
   { id: 301, question: "Hangi hayvan dünyanın en büyük böceğidir?", options: ["Goliath böceği (Goliathus)", "Ağustos böceği", "Büyük atlas güvesi", "Titanium böceği"], answer: "Goliath böceği (Goliathus)", difficulty: "easy", points: 10 },
   { id: 302, question: "Penguen kuşlarının yaşam alanı neresidir?", options: ["Ağırlıklı olarak Güney Yarıküre (Antarktika ve çevresi)", "Kuzey Kutbu", "Ekvator bölgesi", "Orta Afrika"], answer: "Ağırlıklı olarak Güney Yarıküre (Antarktika ve çevresi)", difficulty: "easy", points: 10 },
-  { id: 303, question: "Hangi hayvan kış uykusuna yatar?", options: ["Ayı", "Fil", "Zürafa", "Aslan"], answer: "Ayı", difficulty: "easy", points: 10 },
   { id: 304, question: "Deniz atı (hippokampus) ile ilgili hangi bilgi doğrudur?", options: ["Erkekler yavruları taşır ve doğurur", "Dişiler yavruları taşır", "Yumurtalar suya bırakılır", "Canlı doğum gerçekleşmez"], answer: "Erkekler yavruları taşır ve doğurur", difficulty: "easy", points: 10 },
   { id: 305, question: "Hangi hayvan en hızlı koşan kara memelisidir?", options: ["Çita", "Aslan", "Puma", "Gepard"], answer: "Çita", difficulty: "easy", points: 10 },
   { id: 306, question: "Koalalar yalnızca hangi ağacın yapraklarını yer?", options: ["Okaliptüs", "Bambu", "Selvi", "Akasya"], answer: "Okaliptüs", difficulty: "easy", points: 10 },
@@ -2438,7 +2221,6 @@ const hayvanlarAlemi1 = [
   { id: 337, question: "Hangi hayvan rejenerasyonla vücudunu yenileyebilir?", options: ["Denizyıldızı", "Balık", "Yılan balığı", "Kurbağa"], answer: "Denizyıldızı", difficulty: "easy", points: 10 },
   { id: 338, question: "Hangi hayvan tüm memeliler arasında en yüksek sesi çıkarır?", options: ["Mavi balina", "Aslan", "Kaplan", "Fil"], answer: "Mavi balina", difficulty: "easy", points: 10 },
   { id: 339, question: "Aslan grubu, at grubu ve koyun grubu nasıl adlandırılır?", options: ["Aslan 'pride', at 'herd', koyun 'flock'", "Hepsi flock", "Hepsi herd", "Hepsi pride"], answer: "Aslan 'pride', at 'herd', koyun 'flock'", difficulty: "easy", points: 10 },
-  { id: 340, question: "Hangi hayvanın beyni vücuduna oranla en büyüktür?", options: ["İnsan", "Yunus", "Şempanze", "Fil"], answer: "İnsan", difficulty: "easy", points: 10 },
   { id: 341, question: "Kirpi kendini korumak için nasıl davranır?", options: ["Toplanır ve dikenlerini dışarıya doğrultarak top şekli alır", "Kaçar", "Saldırır", "Zehir salgılar"], answer: "Toplanır ve dikenlerini dışarıya doğrultarak top şekli alır", difficulty: "easy", points: 10 },
   { id: 342, question: "Hangi hayvan gerçek uçuş yapamaz, sadece planlama yapar?", options: ["Uçan sincap", "Yarasa", "Dev Afrika yarasası", "Meyve yarasası"], answer: "Uçan sincap", difficulty: "easy", points: 10 },
   { id: 343, question: "Hangi böcek türü dünya üzerinde en fazla bireysel sayıya ulaşmaktadır?", options: ["Karınca", "Arı", "Sinek", "Sivrisinek"], answer: "Karınca", difficulty: "easy", points: 10 },

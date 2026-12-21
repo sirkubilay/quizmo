@@ -456,14 +456,6 @@ const mimariYapilar1 = [
     points: 10
   },
   {
-    id: 58,
-    question: "Konya'nın Selçuklu ilçesinde yer alan, Neolitik Çağ'da insanların çatıdan girilen bitişik kerpiç evlerde yaşadığı, insanlık tarihinin ilk prototip şehir yerleşimi kabul edilen arkeolojik alan hangisidir?",
-    options: ["Çatalhöyük", "Göbeklitepe", "Alacahöyük", "Hattuşaş"],
-    answer: "Çatalhöyük",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 59,
     question: "Antik Çağ'da İzmir'in Selçuk ilçesinde inşa edilen, tamamen mermerden yapılmış olan ve Dünyanın Yedi Harikası arasında yer alan devasa tapınak şaheseri hangisidir?",
     options: ["Artemis Tapınağı", "Zeus Sunağı", "Apollon Tapınağı", "Athena Tapınağı"],
@@ -726,14 +718,6 @@ const mimariYapilar1 = [
     answer: "İslam Sanatları Müzesi",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 92,
-    question: "Antik Dünyanın Yedi Harikası'ndan biri olan, mısırlı mühendisler tarafından Akdeniz'deki Pharos adasına gemicilere yön göstermek ve krallığın gücünü simglemek için inşa edilen devasa kule hangisidir?",
-    options: ["İskenderiye Feneri", "Halikarnas Mozolesi", "Rodos Heykeli", "Keops Piramidi"],
-    answer: "İskenderiye Feneri",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 93,
@@ -1168,14 +1152,6 @@ const mimariYapilar1 = [
     points: 10
   },
   {
-    id: 147,
-    question: "Antalya yakınlarında yer alan, Roma İmparatorluğu döneminde inşa edilmiş ve günümüze kadar sahne akustiği ile taç duvarı en pürüzsüz şekilde korunarak ulaşmış antik tiyatro hangisidir?",
-    options: ["Aspendos Tiyatrosu", "Perge Tiyatrosu", "Side Tiyatrosu", "Hierapolis Tiyatrosu"],
-    answer: "Aspendos Tiyatrosu",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 148,
     question: "Mimar Sinan'ın başyapıtı olan Edirne'deki Selimiye Camii'nin kubbesini taşımak amacıyla iç mekanda kullanılan, köşelerde yer alan sekizgen planlı o devasa taşıyıcı ayak sistemlerine mimaride ne ad verilir?",
     options: ["Fil Ayağı", "Uçan Payanda", "Triforyum", "Sütun dizisi"],
@@ -1208,178 +1184,10 @@ const mimariYapilar1 = [
     points: 10
   },
   {
-    id: 152,
-    question: "Trabzon'un Maçka ilçesinde, Karadağ'ın sarp kayalıklarına adeta yapışmış gibi inşa edilen, freskleri ve hırçın doğasıyla ünlü tarihi Rum Ortodoks manastırı hangisidir?",
-    options: ["Sümela Manastırı", "Vazelon Manastırı", "Peristera Manastırı", "Aya Sofya Manastırı"],
-    answer: "Sümela Manastırı",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 153,
-    question: "Antalya'nın Alanya ilçesinde bulunan, Selçuklu Sultanı I. Alaaddin Keykubat döneminde denizden gelebilecek saldırılara karşı koruma amacıyla inşa edilen sekizgen planlı tarihi kule hangisidir?",
-    options: ["Kızılkule", "Alanya Kalesi", "Tekeli Mehmet Paşa Kulesi", "Yivli Minare"],
-    answer: "Kızılkule",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 154,
-    question: "Eski Ahit'e göre Babil kralı II. Nebukadnezar tarafından eşi için yaptırılan, kat kat yükselen teraslar ve sulama sistemlerinden oluşan kayıp antik dünya harikası hangisidir?",
-    options: ["Babil'in Asma Bahçeleri", "Babil Kulesi", "İskenderiye Kütüphanesi", "Rodos Heykeli"],
-    answer: "Babil'in Asma Bahçeleri",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 155,
     question: "Antik Dünyanın Yedi Harikası'ndan biri olan, mısırlı mühendisler tarafından Akdeniz'deki Pharos adasına gemicilere yön göstermek için inşa edilen devasa kule hangisidir?",
     options: ["İskenderiye Feneri", "Halikarnas Mozolesi", "Rodos Heykeli", "Keops Piramidi"],
     answer: "İskenderiye Feneri",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 156,
-    question: "Mimar Frank Gehry tarafından tasarlanan, titanyum kaplı dalgalı dekonstrüktivist yapısıyla İspanya'nın Bilbao şehrini bir kültür merkezine dönüştüren ikonik müze binası hangisidir?",
-    options: ["Guggenheim Müzesi Bilbao", "Tate Modern", "Pompidou", "MoMA"],
-    answer: "Guggenheim Müzesi Bilbao",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 157,
-    question: "Mısır'ın Luksor şehri yakınlarında bulunan, kayalık vadilerin içine gizlenmiş, başta Tutankhamun olmak üzere Yeni Krallık dönemi firavunlarının yer altı mezarlarını barındıran alanın adı nedir?",
-    options: ["Krallar Vadisi", "Gize Nekropolü", "Karnak Tapınağı", "Ebu Simbel"],
-    answer: "Krallar Vadisi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 158,
-    question: "Antik Çağ'da inşa edilen ve Dünyanın Yedi Harikası arasında yer alan, bronz bloklardan yapılarak liman girişine dikilen ve güneş tanrısı Helios'u simgeleyen kayıp devasa heykel hangisidir?",
-    options: ["Rodos Heykeli", "Olimpiyat Zeus Heykeli", "İskenderiye Feneri", "Babil Surları"],
-    answer: "Rodos Heykeli",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 159,
-    question: "1930'lu yıllarda New York'ta inşa edilen, paslanmaz çelikten oluşan kule tepesindeki güneş ışını motifleriyle Art Deco gökdelen mimarisinin en estetik örneği kabul edilen yapı hangisidir?",
-    options: ["Chrysler Binası", "Empire State Binası", "Rockefeller Center", "Woolworth Binası"],
-    answer: "Chrysler Binası",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 160,
-    question: "Antik Roma mimarisinde hamamların, evlerin ve sarayların zeminlerini ya da duvarlarını süslemek için küçük renkli taş parçalarının yan yana getirilmesiyle yapılan sanatsal kaplamalara ne ad verilir?",
-    options: ["Mozaik", "Fresk", "Rölyef", "Stuko"],
-    answer: "Mozaik",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 161,
-    question: "Eski adı 'Prinkipo' olan, İstanbul açıklarındaki Adalar ilçesinin en büyüğü olan ve üzerinde tarihi ahşap köşkler ile Aya Yorgi Manastırı'nı barındıran ada hangisidir?",
-    options: ["Büyükada", "Heybeliada", "Burgazada", "Kınalıada"],
-    answer: "Büyükada",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 162,
-    question: "Nevşehir'in Göreme ilçesi ve çevresinde, volkanik tüflerin aşınmasıyla oluşan, içleri antik dönemde ev ve kilise olarak oyulmuş olan ikonik yapılara ne ad verilir?",
-    options: ["Peri Bacaları", "Travertenler", "Kanyonlar", "Kratörler"],
-    answer: "Peri Bacaları",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 163,
-    question: "Osmanlı döneminde saraylarda, konaklarda ve büyük camilerde pencereleri süsleyen, renkli glass parçalarının alçı çıtalarla birleştirilmesiyle yapılan sanatsal cam işçiliğine ne ad verilir?",
-    options: ["Vitray", "Çini", "Kündekari", "Sedef kakma"],
-    answer: "Vitray",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 164,
-    question: "19. yüzyılın ortalarında mimar Joseph Paxton tarafından Londra'daki Büyük Sergi için tamamen prefabrik demir ve cam modüllerle inşa edilen, modern mimarinin miladı kabul edilen devasa yapı hangisidir?",
-    options: ["Kristal Saray", "Grand Palais", "Galerie des Machines", "Eiffel Pavillion"],
-    answer: "Kristal Saray",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 165,
-    question: "Fransa'nın başkenti Paris'te bulunan, Gotik mimarinin gül pencereleri ve uçan payandalarıyla ünlü, yakın geçmişte geçirdiği büyük yangın sonrası restore edilen ünlü katedral hangisidir?",
-    options: ["Notre Dame Katedrali", "Sainte-Chapelle", "Sacre-Coeur Bazilikası", "Saint-Denis Bazilikası"],
-    answer: "Notre Dame Katedrali",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 166,
-    question: "Ankara'da Ulus Meydanı yakınında bulunan, Erken Cumhuriyet döneminde devlet konuklarını ağırlamak amacıyla inşa edilen ve Türk neoklasik mimarisinin en güzel örneklerinden olan tarihi yapı hangisidir?",
-    options: ["Ankara Palas", "Pera Palas", "Tokatlıyan Oteli", "Splendid Palas"],
-    answer: "Ankara Palas",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 167,
-    question: "Osmanlı padişahı Abdülmecid döneminde Boğaz kıyısına inşa edilen, Batı mimari tarzlarının harmanlandığı, Cumhuriyet döneminde Atatürk'ün de kaldığı devasa İstanbul sarayı hangisidir?",
-    options: ["Dolmabahçe Sarayı", "Topkapı Sarayı", "Çırağan Sarayı", "Beylerbeyi Sarayı"],
-    answer: "Dolmabahçe Sarayı",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 168,
-    question: "Antalya yakınlarında yer alan, Roma İmparatorluğu döneminde inşa edilmiş ve günümüze kadar sahne akustiği en kusursuz şekilde korunarak ulaşmış antik tiyatro hangisidir?",
-    options: ["Aspendos Tiyatrosu", "Perge Tiyatrosu", "Side Tiyatrosu", "Hierapolis Tiyatrosu"],
-    answer: "Aspendos Tiyatrosu",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 169,
-    question: "Mimar Sinan'ın başyapıtı olan Edirne'deki Selimiye Camii'nin kubbesini taşımak amacıyla iç mekanında kullanılan, köşelerde yer alan sekizgen planlı o devasa taşıyıcı ayak sistemlerine mimaride ne ad verilir?",
-    options: ["Fil Ayağı", "Uçan Payanda", "Triforyum", "Sütun dizisi"],
-    answer: "Fil Ayağı",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 170,
-    question: "Bizans döneminde İstanbul Sultanahmet Meydanı'nda bulunan, at arabası yarışlarının yapıldığı, günümüze Örme Sütun ve Yılanlı Sütun gibi anıtları kalan devasa antik alanın adı nedir?",
-    options: ["Hipodrom", "Roma Forumu", "Augusteon", "Altın Kapı"],
-    answer: "Hipodrom",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 171,
-    question: "Amerika Birleşik Devletleri başkanlarının resmi ikametgahı ve çalışma ofisi olan, başkent Washington DC'de bulunan ünlü neoklasik yapı hangisidir?",
-    options: ["Beyaz Saray", "Pentagon", "Kongre Binası", "Empire State"],
-    answer: "Beyaz Saray",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 172,
-    question: "İran'ın Şiraz şehrinde bulunan, sabah saatlerinde pencerelerindeki vitraylardan sızan ışıkla iç mekanını adeta bir gökkuşağına boyadığı için 'Pembe Cami' olarak da bilinen ünlü mimari şaheser hangisidir?",
-    options: ["Nasır el-Mülk Camii", "Şah Çerağ", "Şeyh Lütfullah Camii", "Mescid-i Şah"],
-    answer: "Nasır el-Mülk Camii",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 173,
-    question: "20. yüzyılın en büyük mimarlarından Frank Lloyd Wright tarafından tasarlanan, doğayla tamamen bütünleşmiş yapısı ve altından akan şelaleyle organik mimarinin zirvesi kabul edilen ikonik konut yapısı hangisidir?",
-    options: ["Şelale Evi", "Robie House", "Villa Savoye", "Farnsworth House"],
-    answer: "Şelale Evi",
     difficulty: "hard",
     points: 30
   },
@@ -1390,14 +1198,6 @@ const mimariYapilar1 = [
     answer: "Çatalhöyük",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 175,
-    question: "Yunanistan'ın en ünlü adalarından biri olan, uçurum kenarlarına dizilmiş mavi kubbeli beyaz evleriyle dünya çapında bir mimari imza haline gelen turistik yer hangisidir?",
-    options: ["Santorini", "Mikonos", "Girit", "Rodos"],
-    answer: "Santorini",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 176,
@@ -1416,162 +1216,10 @@ const mimariYapilar1 = [
     points: 10
   },
   {
-    id: 178,
-    question: "Fatih Sultan Mehmed tarafından İstanbul'un fethinden hemen önce, Boğaz'ın en dar noktasına, Karadeniz'den gelebilecek Bizans yardımlarını kesmek amacıyla inşa ettirilen devasa hisar hangisidir?",
-    options: ["Rumeli Hisarı", "Anadolu Hisarı", "Yedikule Zindanları", "Kilitbahir Kalesi"],
-    answer: "Rumeli Hisarı",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 179,
-    question: "İşlevselci mimarinin babası Le Corbusier tarafından tasarlanan, 'yaşayan bir makine' felsefesiyle inşa edilen ve modern brütalist beton mimarisinin kutsal kasesi kabul edilen Fransa'daki ünlü yapı hangisidir?",
-    options: ["Villa Savoye", "Villa Tugendhat", "E-1027", "Rietveld Schröder Evi"],
-    answer: "Villa Savoye",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 180,
-    question: "Dünyanın en eski ve en büyük üstü kapalı çarşılarından biri olan, İstanbul'un merkezinde binlerce dükkan barındıran labirentimsi tarihi devasa çarşı hangisidir?",
-    options: ["Kapalıçarşı", "Mısır Çarşısı", "Mahmutpaşa Çarşısı", "Kürkçü Han"],
-    answer: "Kapalıçarşı",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 181,
-    question: "Antik Roma mühendisliğinin zirvesi kabul edilen, şehirlere kilometrelerce uzaktan temiz su taşımak amacıyla köprü şeklinde yükseltilerek inşa edilen taş yapılara ne ad verilir?",
-    options: ["Su Kemeri", "Viyadük", "Kanal Şeridi", "Sarnıç"],
-    answer: "Su Kemeri",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 182,
-    question: "Japon mimar Kenzo Tange tarafından tasarlanan, 1945'teki atom bombası yıkımının anısını yaşatmak amacıyla beton pilonlar üzerinde yükselen brütalist tarzdaki modern anıt kompleks hangisidir?",
-    options: ["Hiroşima Barış Anıtı Müzesi", "Yoyogi Ulusal Spor Salonu", "Tokyo Metropoliten Binası", "Fuji TV Merkezi"],
-    answer: "Hiroşima Barış Anıtı Müzesi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 183,
-    question: "İstanbul Boğazı'nın fethini kolaylaştırmak amacıyla Yıldırım Bayezid tarafından Boğaz'ın Anadolu yakasındaki en dar noktasına inşa ettirilen tarihi hisar hangisidir?",
-    options: ["Anadolu Hisarı", "Rumeli Hisarı", "Yoros Kalesi", "Şile Kalesi"],
-    answer: "Anadolu Hisarı",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 184,
-    question: "Bizans İmparatorluğu döneminde sarayın ve şehrin su ihtiyacını karşılamak amacıyla İstanbul'da yer altına inşa edilen, içindeki devasa mermer sütunlar ve Medusa başlarıyla ünlü sarnıç hangisidir?",
-    options: ["Yerebatan Sarnıcı", "Binbirdirek Sarnıcı", "Theodosius Sarnıcı", "Şerefiye Sarnıcı"],
-    answer: "Yerebatan Sarnıcı",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 185,
-    question: "İngiltere kraliyet ailesinin düğün, taç giyme ve cenaze törenlerinin yapıldığı, Londra'da bulunan dünyaca ünlü tarihi Gotik manastır kilisesi hangisidir?",
-    options: ["Westminster Abbey", "Aziz Paul Katedrali", "Canterbury Katedrali", "York Minster"],
-    answer: "Westminster Abbey",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 186,
-    question: "Mimar Kemaleddin ve Mimar Vedat Tek gibi isimlerin öncülük ettiği, geleneksel Osmanlı motifleri ile Batı mimari tekniklerini birleştiren 20. yüzyıl başındaki akıma ne ad verilir?",
-    options: ["I. Ulusal Mimarlık Akımı", "Art Deco", "Barok Osmanlı Akımı", "Cumhuriyet Modernizmi"],
-    answer: "I. Ulusal Mimarlık Akımı",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 187,
-    question: "Mimar Zaha Hadid tarafından tasarlanan, keskin köşelerin olmadığı, tamamen akışkan ve dalgalı formuyla dekonstrüktivist mimarinin Bakü'deki en büyük temsilcisi kabul edilen yapı hangisidir?",
-    options: ["Haydar Aliyev Merkezi", "Alev Kuleleri", "Dongdaemun Design Plaza", "Guangzhou Opera Binası"],
-    answer: "Haydar Aliyev Merkezi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 188,
-    question: "Rusya'nın St. Petersburg şehrinde yer alan, Çarlık döneminde Kışlık Saray olarak kullanılan ve dünyanın en büyük sanat koleksiyonlarından birine ev sahipliği yapan dev müze hangisidir?",
-    options: ["Ermitaj Müzesi", "Kremlin Sarayı", "Puşkin Müzesi", "Tretyakov Galerisi"],
-    answer: "Ermitaj Müzesi",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 189,
-    question: "Ankara'da bulunan, Clemens Holzmeister tarafından neo-klasik ve rasyonel tarzda tasarlanan, Türkiye Cumhuriyeti'nin kalbi sayılan devasa parlamento yapısı hangisidir?",
-    options: ["TBMM Hükümet Binası", "Çankaya Köşkü", "Ankara Palas", "Bakanlıklar Kompleksi"],
-    answer: "TBMM Hükümet Binası",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 190,
-    question: "Antik Dünyanın Yedi Harikası'ndan biri olan, Karya Kralı Mausolos adına eşi tarafından Muğla'nın Bodrum ilçesinde yaptırılan ve anıt mezar mimarisine adını veren devasa tarihi yapı hangisidir?",
-    options: ["Halikarnas Mozolesi", "Artemis Tapınağı", "İskenderiye Feneri", "Rodos Heykeli"],
-    answer: "Halikarnas Mozolesi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 191,
     question: "Kuzey Amerika ile Güney Amerika'yı ayıran yapay Panama Kanalı üzerinde yer alan, devasa gemilerin seviye değiştirmesini sağlayan kapaklı havuz sistemlerine ne ad verilir?",
     options: ["Kilit Havuzları", "Kemer", "Akuedük", "Mendirek"],
     answer: "Kilit Havuzları",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 192,
-    question: "Kanuni Sultan Süleyman'ın eşi Hürrem Sultan adına Mimar Sinan'a yaptırdığı, İstanbul Sultanahmet Meydanı'nda Ayasofya'nın tam karşısında yer alan çifte hamam yapısı hangisidir?",
-    options: ["Ayasofya Hürrem Sultan Hamamı", "Çemberlitaş Hamamı", "Cağaloğlu Hamamı", "Galatasaray Hamamı"],
-    answer: "Ayasofya Hürrem Sultan Hamamı",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 193,
-    question: "New York'taki ünlü Guggenheim Müzesi'ni sarmal rampalar şeklinde tasarlayarak geleneksel katlı müze mimarisinde ezberleri bozan efsanevi mimar kimdir?",
-    options: ["Frank Lloyd Wright", "Le Corbusier", "Mies van der Rohe", "Louis Kahn"],
-    answer: "Frank Lloyd Wright",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 194,
-    question: "Vatikan'da bulunan, tavanındaki Michelangelo imzalı 'Adem'in Yaratılışı' freskiyle ve yeni papanın seçildiği konklav törenlerine ev sahipliği yapmasıyla ünlü şapel hangisidir?",
-    options: ["Sistine Şapeli", "Aziz Petrus Şapeli", "Medici Şapeli", "Scrovegni Şapeli"],
-    answer: "Sistine Şapeli",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 195,
-    question: "Almanya'da Walter Gropius tarafından kurulan, 'işlev formu takip eder' ilkesiyle endüstriyel tasarım ve modern rasyonel mimaride dünya çapında devrim yaratan okul hangisidir?",
-    options: ["Bauhaus", "Beaux-Arts", "Vhutemas", "Ulm Tasarım Okulu"],
-    answer: "Bauhaus",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 196,
-    question: "Miyar Renzo Piano ve Richard Rogers tarafından tasarlanan, binanın tüm havalandırma, merdiven ve boru tesisatını yapının dış cephesine taşıyarak 'high-tech' mimari akımını başlatan Paris'teki kültür merkezi hangisidir?",
-    options: ["Pompidou Merkezi", "Louvre Piramidi", "Mimarî Müze", "Philharmonie de Paris"],
-    answer: "Pompidou Merkezi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 197,
-    question: "Fransa'nın başkenti Paris'teki meşhur Şanzelize Caddesi'nin sonunda yer alan, Napolyon'un savaş zaferlerinin anısına inşa ettirdiği anıtsal tarihi kemer hangisidir?",
-    options: ["Zafer Takı", "Konstantin Takı", "Brandenburg Kapısı", "Hadrian Kapısı"],
-    answer: "Zafer Takı",
     difficulty: "easy",
     points: 10
   },
@@ -1584,76 +1232,12 @@ const mimariYapilar1 = [
     points: 20
   },
   {
-    id: 199,
-    question: "Almanya'nın başkenti Berlin'de bulunan, kentin en önemli tarihi simgesi kabul edilen ve üzerinde dört atlı araba heykeli barındıran neoklasik anıtsal kapı hangisidir?",
-    options: ["Brandenburg Kapısı", "Zafer Takı", "Checkpoint Charlie", "Reichstag Kapısı"],
-    answer: "Brandenburg Kapısı",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 200,
     question: "Antik Dünyanın Yedi Harikası'ndan biri olan, İskenderiye açıklarındaki Pharos adasına gemicilere yön göstermek ve krallığın gücünü simgelemek için inşa edilen devasa kule hangisidir?",
     options: ["İskenderiye Feneri", "Halikarnas Mozolesi", "Rodos Heykeli", "Keops Piramidi"],
     answer: "İskenderiye Feneri",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 201,
-    question: "Antalya'nın Alanya ilçesinde bulunan, Selçuklu Sultanı I. Alaaddin Keykubat döneminde denizden gelebilecek saldırılara karşı tersaneyi gözetleme amacıyla inşa edilen sekizgen planlı tarihi kule hangisidir?",
-    options: ["Kızılkule", "Alanya Kalesi", "Tekeli Mehmet Paşa Kulesi", "Yivli Minare"],
-    answer: "Kızılkule",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 202,
-    question: "Mimar Frank Gehry tarafından tasarlanan, titanyum ve camdan oluşan dalgalı dekonstrüktivist yapısıyla İspanya'nın Bilbao şehrini bir kültür merkezine dönüştüren ikonik müze binası hangisidir?",
-    options: ["Guggenheim Müzesi Bilbao", "Tate Modern", "Pompidou", "MoMA"],
-    answer: "Guggenheim Müzesi Bilbao",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 203,
-    question: "Kanuni Sultan Süleyman'ın talimatıyla Mimar Sinan tarafından Kudüs'te şehri korumak ve su sistemlerini düzenlemek amacıyla tamamen yenilenen anıtsal tarihi surlar bütünü hangisidir?",
-    options: ["Kudüs Surları ve Kapıları", "Mescid-i Aksa Kubbesi", "Ağlama Duvarı Kemeri", "Kutsal Kabir Kilisesi"],
-    answer: "Kudüs Surları ve Kapıları",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 204,
-    question: "Kamboçya'nın balta girmemiş ormanlarında yer alan, 12. yüzyılda Kral II. Suryavarman adına inşa edilen and dünyanın en büyük dini tapınak kompleksi kabul edilen yapı hangisidir?",
-    options: ["Angkor Wat", "Borobudur", "Bagan", "Prambanan"],
-    answer: "Angkor Wat",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 205,
-    question: "Vatikan'da bulunan, Michelangelo, Bramante ve Bernini gibi Rönesans dâhilerinin tasarladığı, Hristiyanlık dünyasının en büyük bazilikası hangisidir?",
-    options: ["Aziz Petrus Bazilikası", "Aziz Mark Bazilikası", "Notre Dame Katedrali", "Milano Katedrali"],
-    answer: "Aziz Petrus Bazilikası",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 206,
-    question: "Almanya'nın Bavyera bölgesinde dağların zirvesine inşa edilen, Walt Disney'in o meşhur şatosuna doğrudan ilham kaynağı olan masalsı saray hangisidir?",
-    options: ["Neuschwanstein Şatosu", "Hohenzollern Kalesi", "Linderhof", "Heidelberg Kalesi"],
-    answer: "Neuschwanstein Şatosu",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 207,
-    question: "Adıyaman yakınlarındaki Kommagene Krallığı'na ait devasa taş heykellerin ve tümülüsün yer aldığı, günbaşımı manzarasıyla ünlü tarihi dağ hangisidir?",
-    options: ["Nemrut Dağı", "Erciyes Dağı", "Süphan Dağı", "Ağrı Dağı"],
-    answer: "Nemrut Dağı",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 208,
@@ -2596,7 +2180,7 @@ const mimariYapilar1 = [
   { id: 495, question: "İngiliz mimar John Soane'nun mimari anlayışının 19. yüzyıl mimarisine katkısı nedir?", options: ["Saf Viktoryan Gotik'in öncüsü", "Kişisel, deneysel ve neredeyse psikolojik bir mekan anlayışı; toprak tonları, aynalar ve ışık oyunlarını kullanarak küçük mekanlara dramatik derinlik kazandırması; Romantik Neoklasizmin özgün yorumu", "Sanayi devrimi demir yapılarının teorisyeni", "Saf tarihsel Yunan canlandırmacısı"], answer: "Kişisel, deneysel ve neredeyse psikolojik bir mekan anlayışı; toprak tonları, aynalar ve ışık oyunlarını kullanarak küçük mekanlara dramatik derinlik kazandırması; Romantik Neoklasizmin özgün yorumu", difficulty: "hard", points: 30 },
   { id: 496, question: "İstanbul Boğazı'nın iki yakasını bağlayan Yavuz Sultan Selim Köprüsü (3. Köprü) hangi yıl açılmıştır?", options: ["2010", "2013", "2016", "2019"], answer: "2016", difficulty: "hard", points: 30 },
   { id: 497, question: "Türkiye'deki Hatay ili sınırlarındaki St. Pierre Kilisesi'nin önemi nedir?", options: ["Osmanlı döneminin ilk kilisesi", "Dünyanın bilinen en eski Hristiyan ibadet mekanlarından biri; kayaya oyulmuş mağara kilisesi ve Aziz Petrus'un vaaz verdiği rivayet edilen yer", "Bizans döneminde yapılan en büyük kilise", "Erken Hristiyan katakomb sistemi"], answer: "Dünyanın bilinen en eski Hristiyan ibadet mekanlarından biri; kayaya oyulmuş mağara kilisesi ve Aziz Petrus'un vaaz verdiği rivayet edilen yer", difficulty: "hard", points: 30 },
-  { id: 498, question: "Mies van der Rohe'nin Farnsworth Evi neden mimarlık tarihinin simgesel yapılarından biridir?", options: ["İlk prefabrik çelik ev", "Çelik ve camın neredeyse saf bir geometrik birlikteliği; şeffaf minimum maliyetle 'universeller mekan' ilkesinin mükemmel ifadesi", "İlk enerji verimli konut", "Art Deco döneminin doruk noktası"], answer: "Çelik ve camın neredeyse saf bir geometrik birlikteliği; şeffaf minimum maliyetle 'universellers mekan' ilkesinin mükemmel ifadesi", difficulty: "hard", points: 30 },
+  { id: 498, question: "Mies van der Rohe'nin Farnsworth Evi neden mimarlık tarihinin simgesel yapılarından biridir?", options: ["İlk prefabrik çelik ev", "Çelik ve camın neredeyse saf bir geometrik birlikteliği; 'evrensel mekan' ilkesinin mükemmel ifadesi", "İlk enerji verimli konut", "Art Deco döneminin doruk noktası"], answer: "Çelik ve camın neredeyse saf bir geometrik birlikteliği; 'evrensel mekan' ilkesinin mükemmel ifadesi", difficulty: "hard", points: 30 },
   { id: 499, question: "Türkiye'deki Pamukkale'nin (Hierapolis) önemi hem doğal hem mimari açıdan nedir?", options: ["Sadece doğal kalsit travertenleri", "Antik Hierapolis kenti kalıntıları (tiyatro, nekropol, apoditerium) ve UNESCO listesindeki kalsit teras havuzları; antik sağlık ve dini kompleksi", "Selçuklu döneminin en büyük kaplıca yerleşimi", "Osmanlı döneminin dini merkezi"], answer: "Antik Hierapolis kenti kalıntıları (tiyatro, nekropol, apoditerium) ve UNESCO listesindeki kalsit teras havuzları; antik sağlık ve dini kompleksi", difficulty: "hard", points: 30 },
   { id: 500, question: "Geç Roma döneminde inşa edilen ve bugün Hristiyan kilisesine dönüştürülmüş Pantheon'un en dikkat çekici mimari unsuru nedir ve kim yaptırmıştır?", options: ["Tonozlu uzun nef; Sezar yaptırmıştır", "8,9 metre çaplı açık 'oculus' (göz) ile aydınlanan 43 metre çaplı betonarme (opus caementicium) kubbe; Hadrian döneminde MÖ 125 civarında yeniden inşa edilmiştir", "Görkemli mermer sütun sırası; Augustus yaptırmıştır", "Çift katmanlı kubbeleri; Nero yaptırmıştır"], answer: "8,9 metre çaplı açık 'oculus' (göz) ile aydınlanan 43 metre çaplı betonarme (opus caementicium) kubbe; Hadrian döneminde MÖ 125 civarında yeniden inşa edilmiştir", difficulty: "hard", points: 30 }
 ];

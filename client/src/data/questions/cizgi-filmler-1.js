@@ -3886,19 +3886,6 @@ const cizgiFilmler1 = [
     "difficulty": "medium",
     "points": 20
   },
-  {
-    "id": "cizgi-filmler-300",
-    "question": "Foster'ın Hayali Dostlar Mekanı çizgi dizisinde, basketbol oynamayı çok seven, tek kolu ve tek gözü olan upuzun kırmızı hayali dost kimdir?",
-    "options": [
-      "Wilt",
-      "Eduardo",
-      "Coco",
-      "Bloo"
-    ],
-    "answer": "Wilt",
-    "difficulty": "hard",
-    "points": 30
-  },
   { "id": "cizgi-filmler-301", "question": "Aşağıdaki çizgi filmlerin hangisi bir Japon anime serisidir?", "options": ["Tom ve Jerry", "Dragon Ball Z", "Scooby-Doo", "Bugs Bunny"], "answer": "Dragon Ball Z", "difficulty": "easy", "points": 10 },
   { "id": "cizgi-filmler-302", "question": "Hangi çizgi film karakteri 'Spinach' (ıspanak) yiyerek güç kazanır?", "options": ["Superman", "Hulk", "Popeye", "Captain America"], "answer": "Popeye", "difficulty": "easy", "points": 10 },
   { "id": "cizgi-filmler-303", "question": "Disney'in 'The Little Mermaid' (Küçük Deniz Kızı) filminde deniz kızının adı nedir?", "options": ["Arial", "Ariel", "Aurora", "Arielle"], "answer": "Ariel", "difficulty": "easy", "points": 10 },
@@ -3952,7 +3939,7 @@ const cizgiFilmler1 = [
   { "id": "cizgi-filmler-351", "question": "Regular Show çizgi filminde Mordecai hangi tür hayvanı temsil eder?", "options": ["Rakun", "Mavi alakarga (Blue Jay)", "Kirpi", "Samur"], "answer": "Mavi alakarga (Blue Jay)", "difficulty": "medium", "points": 20 },
   { "id": "cizgi-filmler-352", "question": "Rick and Morty çizgi filminde Rick hangi ülkede doğmuş bir bilim insanıdır?", "options": ["Japonya", "Rusya", "Amerika", "İngiltere"], "answer": "Amerika", "difficulty": "medium", "points": 20 },
   { "id": "cizgi-filmler-353", "question": "Miraculous Ladybug çizgi filminde Marinette'in gizli kimliği nedir?", "options": ["Cat Noir", "Rena Rouge", "Ladybug", "Queen Bee"], "answer": "Ladybug", "difficulty": "medium", "points": 20 },
-  { "id": "cizgi-filmler-354", "question": "One Piece anime serisinde Monkey D. Luffy'nin yemek yemesiyle kazandığı güç nedir?", "options": ["Dev güç", "Kauçuk vücudu", "Lav gücü", "Donma gücü"], "answer": "Kauçuk vücutu", "difficulty": "medium", "points": 20 },
+  { "id": "cizgi-filmler-354", "question": "One Piece anime serisinde Monkey D. Luffy'nin yemek yemesiyle kazandığı güç nedir?", "options": ["Dev güç", "Kauçuk vücudu", "Lav gücü", "Donma gücü"], "answer": "Kauçuk vücudu", "difficulty": "medium", "points": 20 },
   { "id": "cizgi-filmler-355", "question": "Demon Slayer anime serisinde baş karakterin adı ve kız kardeşinin durumu nedir?", "options": ["Zenitsu; kardeşi uyuyor", "Tanjiro; kardeşi Nezuko iblis olmuş", "Inosuke; kardeşi kaybolmuş", "Giyu; kardeşi yaralanmış"], "answer": "Tanjiro; kardeşi Nezuko iblis olmuş", "difficulty": "medium", "points": 20 },
   { "id": "cizgi-filmler-356", "question": "Adventure Time çizgi filminde Finn'in en yakın arkadaşının adı ve türü nedir?", "options": ["Jake; sihirli köpek", "Ice King; penguen", "BMO; robot", "Marceline; vampir"], "answer": "Jake; sihirli köpek", "difficulty": "medium", "points": 20 },
   { "id": "cizgi-filmler-357", "question": "The Owl House çizgi filminde Luz Noceda nereye kapı açan sihirli bir kapı bulur?", "options": ["Cennet Dünyası", "Boiling Isles (Kaynayan Adalar)", "Shadow Realm", "Crystal Kingdom"], "answer": "Boiling Isles (Kaynayan Adalar)", "difficulty": "medium", "points": 20 },

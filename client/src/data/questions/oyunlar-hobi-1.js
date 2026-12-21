@@ -24,14 +24,6 @@ const oyunlarVeHobi1 = [
     points: 30
   },
   {
-    id: 4,
-    question: "Satranç oyununda, tahtada her yöne istedigi kadar kare gidebilen, hem kalenin hem de filin hareket yeteneğine sahip en güçlü taş hangisidir?",
-    options: ["Vezir", "Şah", "At", "Kale"],
-    answer: "Vezir",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 5,
     question: "Farklı zorluk derecelerinde kesilmiş yüzlerce veya binlerce küçük mukavva parçasını bir araya getirerek bütünsel bir resim oluşturma esasına dayanan popüler zihin hobisi hangisidir?",
     options: ["Yapboz", "Origami", "Maket", "Ebru"],
@@ -250,7 +242,7 @@ const oyunlarVeHobi1 = [
   {
     id: 32,
     question: "9x9'luk bir ızgarada, her satır, her sütun ve her 3x3'lük bölgede 1'den 9'a kadar olan rakamların sadece birer kez kullanılması esasına dayanan ünlü akıl oyunu hangisidir?",
-    options: ["Sudoku", "Kakuro", "Kendoku", "Kakuro"],
+    options: ["Sudoku","Kakuro","Kendoku","Futoshiki"],
     answer: "Sudoku",
     difficulty: "medium",
     points: 20
@@ -289,7 +281,7 @@ const oyunlarVeHobi1 = [
   },
   {
     id: 37,
-    question: "Tavla oyununda, atılan iki zarın da aynı sayı gelmesi durumuna genel olarak ne ad verilir?",
+    question: "Tavla oyununda, atılan iki zarın da 6 gelmesi durumuna ne ad verilir?",
     options: ["Düşeş", "Dübeş", "Duse", "Dubeer"],
     answer: "Düşeş",
     difficulty: "easy",
@@ -305,7 +297,7 @@ const oyunlarVeHobi1 = [
   },
   {
     id: 39,
-    question: "1990'ların sonunda çıkan, oyuncuların antik dünyanın yedi harikasından birini inşa eden şehir devletlerini yönettiği, draft mekanizmalı ünlü ödüllü strateji oyunu hangisidir?",
+    question: "2010 yılında çıkan, oyuncuların antik dünyanın yedi harikasından birini inşa eden şehir devletlerini yönettiği, draft mekanizmalı ünlü ödüllü strateji oyunu hangisidir?",
     options: ["7 Wonders", "Agricola", "Puerto Rico", "Dominion"],
     answer: "7 Wonders",
     difficulty: "hard",
@@ -475,17 +467,9 @@ const oyunlarVeHobi1 = [
     id: 60,
     question: "Oyuncuların sırayla birbirlerine 'Doğruluk mu, Cesaret mi?' diye sorarak sırlarını paylaştığı veya eğlenceli görevleri yerine getirdiği popüler sosyal parti oyunu hangisidir?",
     options: ["Doğruluk mu Cesaret mi", "Sessiz Sinema", "Vampir Köylü", "Kulaktan Kulağa"],
-    answer: "Doğrulama mu Cesaret mi",
+    answer: "Doğruluk mu Cesaret mi",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 61,
-    question: "Özellikle fantastik minyatür maketlerin boyanmasında ve hobi maketçiliğinde kullanılan, pürüzsüz yüzey elde etmek için tasarlanmış püskürtmeli boyama aracına ne ad verilir?",
-    options: ["Airbrush", "Akrilik Marker", "Malaf", "Spatula"],
-    answer: "Airbrush",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 62,
@@ -962,7 +946,7 @@ const oyunlarVeHobi1 = [
   {
     id: 121,
     question: "Tasarımcı Jamey Stegmaier tarafından geliştirilen, oyuncuların alternatif bir 1920'ler Avrupası'nda devasa mekanik robotlar ve tarım işçileriyle bölgeleri kontrol ettiği ödüllü strateji oyunu hangisidir?",
-    options: ["Scythe", "Anachrony", "Scythe", "Blood Rage"],
+    options: ["Scythe","Anachrony","Terra Mystica","Blood Rage"],
     answer: "Scythe",
     difficulty: "hard",
     points: 30
@@ -1088,28 +1072,12 @@ const oyunlarVeHobi1 = [
     points: 10
   },
   {
-    id: 137,
-    question: "Genellikle bir tahta blok üzerinde yer alan karşılıklı çukurlara pul veya taşların belirli kurallarla dağıtılarak hazinede toplanması esasına dayanan geleneksel Türk zeka oyunu hangisidir?",
-    options: ["Mangala", "Dokuztaş", "Üçtaş", "Dama"],
-    answer: "Mangala",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 138,
     question: "Oyuncuların bir kuş gözlemcisi veya araştırmacısı olarak en estetik ve yüksek puanlı kuş türlerini kendi koruma alanlarına çekmeye çalıştığı, ödüllü modern kart kombinasyonu oyunu hangisidir?",
     options: ["Wingspan", "Everdell", "Root", "Calico"],
     answer: "Wingspan",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 139,
-    question: "Satranç tahtasında hareket rotası düz değil, sadece 'L' şeklinde olan ve diğer tüm taşların üzerinden atlayabilme yeteneğine sahip olan tek taş hangisidir?",
-    options: ["At", "Fil", "Kale", "Piyon"],
-    answer: "At",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 140,
@@ -1128,30 +1096,6 @@ const oyunlarVeHobi1 = [
     points: 30
   },
   {
-    id: 142,
-    question: "Genellikle bir torbadan çekilen numaralı taşların, oyuncuların elindeki kartlarda yer alan sayılarla eşleştirilerek tüm kartın kapatılmasına dayanan geleneksel yılbaşı eğlencesi oyunu hangisidir?",
-    options: ["Tombala", "Bingo", "Okey", "Domino"],
-    answer: "Tombala",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 143,
-    question: "Bir iğne veya tığ yardımıyla renkli ipliklerin kumaş üzerine pikselsi çarpılar oluşturacak şekilde işlenmesine dayanan geleneksel el işi hobisi hangisidir?",
-    options: ["Kanaviçe", "Dantel", "Mekik Oyası", "Makrome"],
-    answer: "Kanaviçe",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 144,
-    question: "1993 yılında Richard Garfield tarafından tasarlanan, dünyadaki ilk 'Değiştirilebilir Kart Oyunu' akımını başlatarak hobi dünyasında devrim yaratan devasa fantastik sistem hangisidir?",
-    options: ["Magic: The Gathering", "Yu-Gi-Oh!", "Pokémon TCG", "Hearthstone"],
-    answer: "Magic: The Gathering",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 145,
     question: "Tavla oyununda oyuncunun attığı iki zarın da 2 gelmesi durumuna geleneksel olarak ne ad verilir?",
     options: ["Dübeş", "Düse", "Dübezer", "Cahar"],
@@ -1160,164 +1104,12 @@ const oyunlarVeHobi1 = [
     points: 10
   },
   {
-    id: 146,
-    question: "Masa oyunlarında, oyuncuların gizli kimliklerle bir masada toplandığı, liberaller ve faşistler olarak ayrılıp gizli yasalar geçirmeye çalıştığı popüler sosyal çıkarım oyunu hangisidir?",
-    options: ["Secret Hitler", "The Resistance: Avalon", "Werewolf", "Coup"],
-    answer: "Secret Hitler",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 147,
-    question: "Video oyun tarihinde, gelmiş geçmiş en çok satan el konsolu unvanını elinde bulunduran ve alt-üst çift ekranlı yapısıyla el konsolu sektörüne yön veren ikonik cihaz hangisidir?",
-    options: ["Nintendo DS", "Game Boy", "Nintendo Switch", "PSP"],
-    answer: "Nintendo DS",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 148,
-    question: "Oyuncuların soyut tasarımlı kartlardaki gizemli resimleri sanatsal ve şairane ipuçlarıyla anlatmaya çalıştığı, hayal gücü odaklı ödüllü aile kutu oyunu hangisidir?",
-    options: ["Dixit", "Mysterium", "Codenames", "Concept"],
-    answer: "Dixit",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 149,
-    question: "Farklı renk ve boyutlardaki plastik yapım parçalarının birbirine kenetlenmesiyle kuleler, araçlar ve şehirler inşa edilmesini sağlayan Danimarka kökenli dünyaca ünlü hobi markası hangisidir?",
-    options: ["Lego", "Playmobil", "Mega Bloks", "K'Nex"],
-    answer: "Lego",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 150,
-    question: "Video oyun literatüründe ilk 'Easter Egg' kabul edilen ve tasarımcısı Warren Robinett'ın adını gizli bir odaya yerleştirdiği 1979 yapımı ikonik Atari 2600 oyunu hangisidir?",
-    options: ["Adventure", "Pitfall!", "Yars' Revenge", "Asteroids"],
-    answer: "Adventure",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 151,
-    question: "Sadece siber punk ve distopya temalı kart tasarımlarıyla bilinen, bir şirketin gizli verilerini çalmaya çalışan bir hacker'ın mücadelesini anlatan ünlü asimetrik kart oyunu hangisidir?",
-    options: ["Android: Netrunner", "Magic: The Gathering", "Keyforge", "Hearthstone"],
-    answer: "Android: Netrunner",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 152,
-    question: "Video oyun dünyasında 'Hayatta Kalma-Korku' janrının temellerini atan, Racoon City ve Umbrella şirketi etrafında dönen efsanevi Capcom serisi hangisidir?",
-    options: ["Resident Evil", "Silent Hill", "Dead Space", "Alone in the Dark"],
-    answer: "Resident Evil",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 153,
     question: "Özellikle fantastik minyatür maketlerin boyanmasında ve hobi maketçiliğinde kullanılan, pürüzsüz yüzey elde etmek için tasarlanmış püskürtmeli boyama aracına ne ad verilir?",
     options: ["Airbrush", "Akrilik Marker", "Malafa", "Spatula"],
     answer: "Airbrush",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 154,
-    question: "1985 yılında Nintendo tarafından piyasaya sürülen, video oyun sektörünü 1983'teki büyük çöküşten kurtararak ev konsolu pazarını yeniden ayağa kaldıran efsanevi sistem hangisidir?",
-    options: ["NES", "Atari 5200", "Sega Master System", "Commodore 64"],
-    answer: "NES",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 155,
-    question: "Özellikle doğa yürüyüşlerinde veya açık hava aktivitelerinde, önceden gizlenmiş bir koordinat kutusunu GPS yardımıyla bulma esasına dayanan küresel define avcılığı hobisine ne ad verilir?",
-    options: ["Geocaching", "Orienteering", "Slacklining", "Bushcraft"],
-    answer: "Geocaching",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 156,
-    question: "Geleneksel Türk kültüründe 2 kişiyle, 64 karelik bir tahta üzerinde, taşların sadece düz hareket ettirildiği ve rakibin tüm taşlarını yemeyi amaçlayan strateji oyunu hangisidir?",
-    options: ["Dama", "Satranç", "Tavla", "Dokuztaş"],
-    answer: "Dama",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 157,
-    question: "Kutu oyunları literatüründe, oyuncuların ellerindeki kartları birbirlerine göstererek kaynak takası yaptığı 'Açık Artırma ve Ticaret' mekanizmalı oyunların en ünlü örneği hangisidir?",
-    options: ["Catan", "Monopoly", "Dixit", "Carcassonne"],
-    answer: "Catan",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 158,
-    question: "2000'lerin başında çıkan, oyuncuların küresel bir virüs salgınına karşı takım halinde dünyaya ilaç dağıtarak insanlığı kurtarmaya çalıştığı ünlü masa oyunu hangisidir?",
-    options: ["Pandemic", "Plague Inc.", "Forbidden Island", "Dead of Winter"],
-    answer: "Pandemic",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 159,
-    question: "Tavla oyununda oyuncunun attığı iki zarın da 5 gelmesi durumuna geleneksel olarak ne ad verilir?",
-    options: ["Dübeş", "Düşeş", "Düce", "Duhar"],
-    answer: "Dübeş",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 160,
-    question: "Bilgisayar strateji oyunlarında 'Gerçek Zamanlı Strateji' anlamına gelen, oyuncuların eş zamanlı olarak kaynak toplayıp ordu kurduğu janrın kısaltması nedir?",
-    options: ["RTS", "RPG", "FPS", "TBS"],
-    answer: "RTS",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 161,
-    question: "Oyuncuların 14. yüzyıl Fransa'sındaki büyük veba salgınında köylerini ve ailelerini hayatta tutmaya çalıştığı, 'zar işçiliği' mekanizmalı ağır strateji kutu oyununu hangisidir?",
-    options: ["Troyes", "Caylus", "Orléans", "The Castles of Burgundy"],
-    answer: "Troyes",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 162,
-    question: "Standart bir iskambil destesinde yer alan ve genellikle gücü, adaleti ya da askeri simgeleyen, üzerinde bıyıklı ve kılıçlı bir erkek figürü bulunan kart sınıfına ne ad verilir?",
-    options: ["Papaz", "Kız", "Vale", "As"],
-    answer: "Papaz",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 163,
-    question: "Genellikle açık havada, rüzgarın gücünden yararlanarak hafif çıtalar ve naylon gerilerek uçurulan o meşhur geleneksel hobi oyuncağı hangisidir?",
-    options: ["Uçurtma", "Bumerang", "Frisbi", "Fırıldak"],
-    answer: "Uçurtma",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 164,
-    question: "Standart bir iskambil destesinde yer alan, üzerinde genellikle hiçbir sayı yazmayan, sadece tek bir büyük sembol barındıran ve oyunların çoğunda en yüksek ene sahip olan karta ne ad verilir?",
-    options: ["As", "Papaz", "Kız", "Vale"],
-    answer: "As",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 165,
-    question: "Oyuncuların bir kuş gözlikçisi veya araştırmacısı olarak en estetik ve yüksek puanlı kuş türlerini kendi koruma alanlarına çekmeye çalıştığı, ödüllü modern kart kombinasyonu oyunu hangisidir?",
-    options: ["Wingspan", "Everdell", "Root", "Calico"],
-    answer: "Wingspan",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 166,
@@ -1352,140 +1144,12 @@ const oyunlarVeHobi1 = [
     points: 10
   },
   {
-    id: 170,
-    question: "Oyuncuların Catan adasındaki kaynakları toplayıp yollar ve şehirler inşa ettiği, modern kutu oyunu devrimini başlatan ünlü Alman masa oyunu hangisidir?",
-    options: ["The Settlers of Catan", "Carcassonne", "Ticket to Ride", "Agricola"],
-    answer: "The Settlers of Catan",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 171,
-    question: "Rol yapma oyunları dünyasının babası kabul edilen, ilk kez 1974'te zarlar yardımıyla oynanmaya başlanan fantastik masaüstü oyun sistemi hangisidir?",
-    options: ["Dungeons & Dragons", "Warhammer", "Call of Cthulhu", "Cyberpunk"],
-    answer: "Dungeons & Dragons",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 172,
-    question: "1994 yılında Sony tarafından piyasaya sürülen ve oyun dünyasında CD-ROM teknolojisini standartlaştırarak kartuş dönemini büyük oranda kapatan ev konsolu serisi hangisidir?",
-    options: ["PlayStation", "Nintendo 64", "Sega Saturn", "Dreamcast"],
-    answer: "PlayStation",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 173,
-    question: "Oyuncuların Fransa'nın güneyindeki tarihi bir bölgeyi temsil eden karo taşlarını sırayla dizerek yollar ve şehirler inşa ettiği ünlü strateji kutu oyunu hangisidir?",
-    options: ["Carcassonne", "Catan", "Stone Age", "Splendor"],
-    answer: "Carcassonne",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 174,
-    question: "Satranç tahtasında oyunun en başında her oyuncunun ön sırasında dizili duran, sadece ileriye doğru tek kare gidebelen en çok sayıdaki taş hangisidir?",
-    options: ["Piyon", "Fil", "Kale", "At"],
-    answer: "Piyon",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 175,
-    question: "Oyuncuların Rönesans dönemindeki zengin tüccarları canlandırdığı, pazar tezgâhlarından mücevher madenleri satın alarak prestij puanı topladığı popüler strateji oyunu hangisidir?",
-    options: ["Splendor", "7 Wonders", "Century: Spice Road", "Jaipur"],
-    answer: "Splendor",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 176,
-    question: "Tavla oyununda, atılan iki zarın da aynı sayı gelmesi durumuna genel olarak ne ad verilir?",
-    options: ["Düşeş", "Dübeş", "Duse", "Dubeer"],
-    answer: "Düşeş",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 177,
-    question: "1990'ların sonunda çıkan, oyuncuların antik dünyanın yedi harikasından birini inşa eden şehir devletlerini yönettiği, draft mekanizmalı ünlü strateji oyunu hangisidir?",
-    options: ["7 Wonders", "Agricola", "Puerto Rico", "Dominion"],
-    answer: "7 Wonders",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 178,
-    question: "Oyuncuların soyut tasarımlı kartlardaki gizemli resimleri sanatsal ipuçlarıyla anlatmaya çalıştığı, hayal gücü odaklı ünlü aile kutu oyunu hangisidir?",
-    options: ["Dixit", "Mysterium", "Codenames", "Concept"],
-    answer: "Dixit",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 179,
-    question: "Tarihteki ilk ticari el konsolu kabul edilen ve 'Microvision' adıyla 1979'da çıkan kartuşlu taşınabilir sistemi üreten ünlü oyuncak firması hangisidir?",
-    options: ["Milton Bradley", "Nintendo", "Atari", "Mattel"],
-    answer: "Milton Bradley",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 180,
-    question: "Genellikle açık havada, rüzgarın gücünden yararlanarak hafif çıtalar ve kağıt gerilerek uçurulan o meşhur geleneksel hobi oyuncağı hangisidir?",
-    options: ["Uçurtma", "Bumerang", "Frisbi", "Fırıldak"],
-    answer: "Uçurtma",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 181,
-    question: "1977 yılında piyasaya sürülen ve kartuşlu ev konsolu sistemini kitlelere ulaştırarak video oyun sektöründe ilk büyük patlamayı başlayan cihaz hangisidir?",
-    options: ["Atari 2600", "Magnavox Odyssey", "ColecoVision", "NES"],
-    answer: "Atari 2600",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 182,
-    question: "Satranç tahtasında diğer taşların üzerinden atlayabilme yeteneğine sahip olan ve hareket rotası 'L' şeklinde olan tek taş hangisidir?",
-    options: ["At", "Fil", "Kale", "Piyon"],
-    answer: "At",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 183,
-    question: "Genellikle bir tahta blok üzerinde yer alan dairesel çukurlara taşların belirli kurallarla dağıtılması esasına dayanan ünlü geleneksel Türk zeka oyunu hangisidir?",
-    options: ["Mangala", "Dokuztaş", "Üçtaş", "Dama"],
-    answer: "Mangala",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 184,
-    question: "Portekiz kralı I. Manuel'in Elhamra Sarayı'ndaki yapılara hayran kalmasından esinlenerek tasarlanan, oyuncuların duvarlara çiniler dizdiği ödüllü modern soyut masa oyunu hangisidir?",
-    options: ["Azul", "Sagrada", "Calico", "Patchwork"],
-    answer: "Azul",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 185,
     question: "Genellikle kış aylarında hanehalkı tarafından torbadan çekilen numaraların kartlardaki sayılarla eşleştirildiği şans oyunu hangisidir?",
     options: ["Tombala", "Bingo", "Loto", "Domino"],
     answer: "Tombala",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 186,
-    question: "Video oyun dünyasında 'Dövüş Oyunları' janrını popülerleştiren, Ryu, Ken ve Chun-Li gibi karakterleri sektöre kazandıran efsanevi Capcom serisi hangisidir?",
-    options: ["Street Fighter", "Mortal Kombat", "Tekken", "Soulcalibur"],
-    answer: "Street Fighter",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 187,

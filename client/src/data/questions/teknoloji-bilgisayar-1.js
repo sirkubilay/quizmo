@@ -161,7 +161,7 @@ const teknolojiBilgisayar1 = [
     "options": [
       "Şifreleme",
       "Hashing",
-      "Hashing",
+      "Sıkıştırma",
       "Decoding"
     ],
     "answer": "Şifreleme",
@@ -1339,19 +1339,6 @@ const teknolojiBilgisayar1 = [
     "points": 10
   },
   {
-    "id": "teknoloji-bilgisayar-104",
-    "question": "İnternet üzerindeki adreslerin bilgisayarların anlayabileceği IP adreslerine çevrilmesini sağlayan sistem hangisidir?",
-    "options": [
-      "DNS",
-      "FTP",
-      "HTTP",
-      "SMTP"
-    ],
-    "answer": "DNS",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "teknoloji-bilgisayar-105",
     "question": "Veri tabanlarında ilişkisel verileri yönetmek için kullanılan standart dil nedir?",
     "options": [
@@ -1389,19 +1376,6 @@ const teknolojiBilgisayar1 = [
     "answer": "print",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "teknoloji-bilgisayar-108",
-    "question": "Nesne yönelimli programlamada, bir sınıfın başka bir sınıfın özelliklerini devralması işlemine ne denir?",
-    "options": [
-      "Inheritance",
-      "Polymorphism",
-      "Encapsulation",
-      "Abstraction"
-    ],
-    "answer": "Inheritance",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "teknoloji-bilgisayar-109",
@@ -1594,7 +1568,7 @@ const teknolojiBilgisayar1 = [
       "Veri girişi",
       "Veri depolama"
     ],
-    "answer": "Hoparlör",
+    "answer": "Ses çıkışı",
     "difficulty": "easy",
     "points": 10
   },
@@ -1833,19 +1807,6 @@ const teknolojiBilgisayar1 = [
     "points": 20
   },
   {
-    "id": "teknoloji-bilgisayar-142",
-    "question": "Bir ağ trafiğini şifrelemek için kullanılan protokol nedir?",
-    "options": [
-      "SSL/TLS",
-      "HTTP",
-      "FTP",
-      "DNS"
-    ],
-    "answer": "SSL/TLS",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "teknoloji-bilgisayar-143",
     "question": "Bilgisayarda 'Ctrl + V' ne işe yarar?",
     "options": [
@@ -1865,7 +1826,7 @@ const teknolojiBilgisayar1 = [
       "/* yorum */",
       "// yorum",
       "# yorum",
-      ""
+      "<!-- yorum -->"
     ],
     "answer": "/* yorum */",
     "difficulty": "medium",
@@ -2291,12 +2252,12 @@ const teknolojiBilgisayar1 = [
     "id": "teknoloji-bilgisayar-177",
     "question": "Python programlama dilinde bir listenin sonuna yeni bir eleman eklemek için hangi metot kullanılır?",
     "options": [
-      "append",
-      "push",
-      "add",
-      "insert_last"
+      "append()",
+      "push()",
+      "add()",
+      "insert_last()"
     ],
-    "answer": "append",
+    "answer": "append()",
     "difficulty": "medium",
     "points": 20
   },
@@ -3050,7 +3011,7 @@ const teknolojiBilgisayar1 = [
       "Session ID",
       "Basic Auth"
     ],
-    "answer": "JWT (JSON Web Token",
+    "answer": "JWT",
     "difficulty": "hard",
     "points": 30
   },
@@ -3079,19 +3040,6 @@ const teknolojiBilgisayar1 = [
     "answer": "MongoDB",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "teknoloji-bilgisayar-238",
-    "question": "Yazılım geliştirmede, bir fonksiyonun veya metodun tamamlanmasını beklemeden diğer kod satırlarının arka arkaya çalışmaya devam etmesini sağlayan programlama mimarisine ne ad verilir?",
-    "options": [
-      "Asynchronous Programlama",
-      "Synchronous Programlama",
-      "Monolitik Programlama",
-      "Linear Programlama"
-    ],
-    "answer": "Asynchronous Programlama",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "teknoloji-bilgisayar-239",
@@ -3157,19 +3105,6 @@ const teknolojiBilgisayar1 = [
     "answer": "F5",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-244",
-    "question": "HTML dilinde bir web sayfasına tıklanabilir bir buton veya düğme eklemek için hangi etiket kullanılır?",
-    "options": [
-      "<button>",
-      "<a>",
-      "<input>",
-      "<label>"
-    ],
-    "answer": "<button>",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "teknoloji-bilgisayar-245",
@@ -3445,19 +3380,6 @@ const teknolojiBilgisayar1 = [
     "points": 30
   },
   {
-    "id": "teknoloji-bilgisayar-266",
-    "question": "Bilgilerin ekran kartından monitöre yüksek çözünürlüklü dijital ses ve görüntü olarak aktarılmasını sağlayan modern kablo standardı hangisidir?",
-    "options": [
-      "HDMI",
-      "VGA",
-      "SATA",
-      "Ethernet"
-    ],
-    "answer": "HDMI",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "teknoloji-bilgisayar-267",
     "question": "Bir veri tabanında arama ve sorgulama işlemlerini ciddi oranda hızlandırmak amacıyla belirli sütunlar üzerinde oluşturulan özel yapıya ne denir?",
     "options": [
@@ -3482,45 +3404,6 @@ const teknolojiBilgisayar1 = [
     "answer": "Dependency Injection",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-269",
-    "question": "İnternet tarayıcısında açık olan mevcut web sayfasını tamamen yenilemek veya tazelemek için klavyeden hangi tuşa basılır?",
-    "options": [
-      "F5",
-      "F1",
-      "F11",
-      "Esc"
-    ],
-    "answer": "F5",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-270",
-    "question": "Bilgisayarda mouse ile seçilen bir metni veya dosyayı panoya kopyalamak için kullanılan klavye kısayolu hangisidir?",
-    "options": [
-      "Ctrl + C",
-      "Ctrl + X",
-      "Ctrl + V",
-      "Ctrl + A"
-    ],
-    "answer": "Ctrl + C",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-271",
-    "question": "JavaScript programlama dilinde bir değişkenin değerinin sonradan değiştirilebilmesini sağlayan modern blok kapsamlı anahtar kelime hangisidir?",
-    "options": [
-      "let",
-      "const",
-      "var",
-      "static"
-    ],
-    "answer": "let",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "teknoloji-bilgisayar-272",
@@ -3549,45 +3432,6 @@ const teknolojiBilgisayar1 = [
     "points": 10
   },
   {
-    "id": "teknoloji-bilgisayar-274",
-    "question": "NoSQL veri tabanı sistemleri arasında yer alan ve verileri tablolar yerine esnek dokümanlar halinde saklayan popüler sistem hangisidir?",
-    "options": [
-      "MongoDB",
-      "MySQL",
-      "PostgreSQL",
-      "SQLite"
-    ],
-    "answer": "MongoDB",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "teknoloji-bilgisayar-275",
-    "question": "Uygulamaların tüm kütüphane ve bağımlılıklarıyla birlikte izole bir şekilde paketlenmesini ve her sunucuda aynı şekilde çalışmasını sağlayan konteyner teknolojisi hangisidir?",
-    "options": [
-      "Docker",
-      "Kubernetes",
-      "VirtualBox",
-      "Ansible"
-    ],
-    "answer": "Docker",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "teknoloji-bilgisayar-276",
-    "question": "Panoya kopyalanmış veya kesilmiş olan bir veriyi hedeflenen yere aktarmak için hangi klavye kısayolu kullanılır?",
-    "options": [
-      "Ctrl + V",
-      "Ctrl + C",
-      "Ctrl + X",
-      "Ctrl + Z"
-    ],
-    "answer": "Ctrl + V",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "teknoloji-bilgisayar-277",
     "question": "Bir ağ sisteminde, yerel ağdaki cihazların dış internete çıkarken IP adreslerinin değiştirilmesi ve yönlendirilmesi işlemine ne ad verilir?",
     "options": [
@@ -3599,19 +3443,6 @@ const teknolojiBilgisayar1 = [
     "answer": "NAT",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "teknoloji-bilgisayar-278",
-    "question": "Bilgisayar ağlarında veri trafiğinin güvenliğini denetleyen ve sisteme sızmaya çalışan zararlı bağlantıları engelleyen duvar yapısına ne denir?",
-    "options": [
-      "Firewall",
-      "Modem",
-      "Switch",
-      "Router"
-    ],
-    "answer": "Firewall",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "teknoloji-bilgisayar-279",
@@ -3653,45 +3484,6 @@ const teknolojiBilgisayar1 = [
     "points": 30
   },
   {
-    "id": "teknoloji-bilgisayar-282",
-    "question": "HTML dilinde bir web sayfasına tıklanabilir bir buton veya form gönderme tetikleyicisi eklemek için hangi etiket kullanılır?",
-    "options": [
-      "<button>",
-      "<a>",
-      "<input>",
-      "<label>"
-    ],
-    "answer": "<button>",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-283",
-    "question": "İnternet tarayıcılarında JavaScript kullanarak HTML elementlerinin yapısına, içeriğine ve stiline dinamik olarak müdahale etmeyi sağlayan nesne modelinin adı nedir?",
-    "options": [
-      "DOM",
-      "JSON",
-      "AJAX",
-      "BOM"
-    ],
-    "answer": "DOM",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "teknoloji-bilgisayar-284",
-    "question": "Yazılım mimarisinde bir fonksiyonun veya metodun bitmesini beklemeden diğer kod satırlarının çalışmaya devam etmesini sağlayan programlama yapısına ne denir?",
-    "options": [
-      "Asynchronous Programlama",
-      "Synchronous Programlama",
-      "Multi-processing",
-      "Batch Processing"
-    ],
-    "answer": "Asynchronous Programlama",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "teknoloji-bilgisayar-285",
     "question": "Google tarafından geliştirilen ve akıllı cep telefonları ile tabletlerde yaygın olarak kullanılan mobil işletim sistemi hangisidir?",
     "options": [
@@ -3703,19 +3495,6 @@ const teknolojiBilgisayar1 = [
     "answer": "Android",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "teknoloji-bilgisayar-286",
-    "question": "Veri tabanlarında bir tablodan veri çekerken mükerrer kayıtların filtrelenip sadece bir kez listelenmesini sağlayan SQL anahtar kelimesi hangisidir?",
-    "options": [
-      "DISTINCT",
-      "UNIQUE",
-      "GROUP BY",
-      "ORDER BY"
-    ],
-    "answer": "DISTINCT",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "teknoloji-bilgisayar-287",
@@ -3768,19 +3547,6 @@ const teknolojiBilgisayar1 = [
     "answer": "Refactoring",
     "difficulty": "medium",
     "points": 20
-  },
-  {
-    "id": "teknoloji-bilgisayar-291",
-    "question": "İşletim sistemlerinde iki veya daha fazla sürecin birbirinin elindeki kaynağı bırakmasını beklemesi ve sistemin kilitlenmesi durumuna ne denir?",
-    "options": [
-      "Deadlock",
-      "Race Condition",
-      "Starvation",
-      "Context Switch"
-    ],
-    "answer": "Deadlock",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "teknoloji-bilgisayar-292",

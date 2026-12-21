@@ -776,14 +776,6 @@ const dunyaMutfagi1 = [
     points: 20
   },
   {
-    id: 98,
-    question: "Fransız mutfağında, genellikle dana veya kuzu etinin sebzelerle birlikte yavaş yavaş pişirildiği, üzerine kapak niyetine milföy hamuru konulan o meşhur yemek hangisidir?",
-    options: ["Pot-au-Feu", "Boeuf Bourguignon", "Cassoulet", "Coq au Vin"],
-    answer: "Pot-au-Feu",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 99,
     question: "Peynir ve domates soslu İtalyan hamur işlerinin üzerine serpilen en popüler aromatik yeşillik hangisidir?",
     options: ["Fesleğen", "Nane", "Maydanoz", "Kişniş"],
@@ -1000,14 +992,6 @@ const dunyaMutfagi1 = [
     points: 10
   },
   {
-    id: 126,
-    question: "Fransız mutfağında, yumurta ve krema ile yapılan, fırında pişirilen zengin içerikli tart hangisidir?",
-    options: ["Quiche", "Tarte Tatin", "Soufflé", "Eclair"],
-    answer: "Quiche",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 127,
     question: "Portekiz'in, tuzlanmış morina balığının patatesle harmanlanarak kızartıldığı meşhur balık yemeği hangisidir?",
     options: ["Bacalhau à Brás", "Cataplana", "Pastel de Nata", "Caldo Verde"],
@@ -1022,14 +1006,6 @@ const dunyaMutfagi1 = [
     answer: "Calzone",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 129,
-    question: "Güney Amerika'nın meşhur, kafein oranı yüksek, bir su kabağından metal pipetle içilen çayı hangisidir?",
-    options: ["Mate", "Ceviche", "Feijoada", "Churrasco"],
-    answer: "Mate",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 130,
@@ -1056,14 +1032,6 @@ const dunyaMutfagi1 = [
     points: 20
   },
   {
-    id: 133,
-    question: "Fransız mutfağında, yumurta akının çok iyi çırpılmasıyla elde edilen ve fırında kabaran o hafif tatlı hangisidir?",
-    options: ["Soufflé", "Mousse", "Crème Brûlée", "Macaron"],
-    answer: "Soufflé",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 134,
     question: "İtalyan mutfağında, sadece domates, sarımsak, zeytinyağı ve fesleğenle yapılan makarna sosu hangisidir?",
     options: ["Marinara", "Carbonara", "Pesto", "Bolognese"],
@@ -1086,14 +1054,6 @@ const dunyaMutfagi1 = [
     answer: "Flammkuchen",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 137,
-    question: "Meksika'nın meşhur, tortilla içine peynir konularak tavada ısıtılan lezzeti hangisidir?",
-    options: ["Quesadilla", "Taco", "Burrito", "Enchilada"],
-    answer: "Quesadilla",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 138,
@@ -1120,14 +1080,6 @@ const dunyaMutfagi1 = [
     points: 10
   },
   {
-    id: 141,
-    question: "İtalyan mutfağında, dondurulmuş veya taze meyve püresiyle yapılan, sorbeden daha yoğun tatlı hangisidir?",
-    options: ["Granita", "Gelato", "Panna Cotta", "Semifreddo"],
-    answer: "Granita",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 142,
     question: "Hint mutfağında yoğurt, baharat ve etin tandırda pişirilmesiyle yapılan meşhur yemek hangisidir?",
     options: ["Chicken Tikka Masala", "Tandoori Chicken", "Biryani", "Dal"],
@@ -1144,14 +1096,6 @@ const dunyaMutfagi1 = [
     points: 10
   },
   {
-    id: 144,
-    question: "Kore mutfağında, acı biber soslu pirinç keklerinin sebzelerle pişirilmesiyle yapılan atıştırmalık hangisidir?",
-    options: ["Tteokbokki", "Bibimbap", "Bulgogi", "Kimchi"],
-    answer: "Tteokbokki",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 145,
     question: "Gürcü mutfağına özgü, içinde et suyu ve baharatlı et harcı bulunan büyük mantı hangisidir?",
     options: ["Hinkali", "Haçapuri", "Badricani", "Lobio"],
@@ -1166,14 +1110,6 @@ const dunyaMutfagi1 = [
     answer: "Cheddar Cheese Soup",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 147,
-    question: "Latin Amerika'da mısır unundan yapılan, içine peynir veya et konulan küçük keklere ne ad verilir?",
-    options: ["Arepa", "Taco", "Burrito", "Empanada"],
-    answer: "Arepa",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 148,
@@ -1342,22 +1278,6 @@ const dunyaMutfagi1 = [
     answer: "Zereshk Polo",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 169,
-    question: "İtalyan mutfağında, espresso, mascarpone peyniri ve kedi dili bisküvileriyle hazırlanan, pişirilmeden yapılan meşhur tatlı hangisidir?",
-    options: ["Tiramisu", "Panna Cotta", "Gelato", "Cannoli"],
-    answer: "Tiramisu",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 170,
-    question: "Meksika mutfağında, tortilla içine peynir konularak tavada ısıtılan lezzetli atıştırmalık hangisidir?",
-    options: ["Quesadilla", "Taco", "Burrito", "Enchilada"],
-    answer: "Quesadilla",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 171,
@@ -1576,14 +1496,6 @@ const dunyaMutfagi1 = [
     points: 20
   },
   {
-    id: 198,
-    question: "Fransız mutfağında etin şarapla ağır ateşte pişirildiği, milföylü yemek hangisidir?",
-    options: ["Pot-au-Feu", "Boeuf Bourguignon", "Cassoulet", "Coq au Vin"],
-    answer: "Pot-au-Feu",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 199,
     question: "İtalyan makarnalarında en popüler yeşillik hangisidir?",
     options: ["Fesleğen", "Nane", "Maydanoz", "Kişniş"],
@@ -1614,14 +1526,6 @@ const dunyaMutfagi1 = [
     answer: "Fesenjan",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 203,
-    question: "İsviçre'de, eritilmiş peynirin içine ekmek veya sebze batırılarak yenilen, paylaşımlı sofraların ikonik yemeği hangisidir?",
-    options: ["Fondue", "Raclette", "Rösti", "Alplermagronen"],
-    answer: "Fondue",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 204,
@@ -1672,44 +1576,12 @@ const dunyaMutfagi1 = [
     points: 30
   },
   {
-    id: 210,
-    question: "Amerikan mutfağında genellikle peynir, patates ve bazen de sosis ile zenginleştirilen, kış aylarında içilen kremsi çorba hangisidir?",
-    options: ["Cheddar Cheese Soup", "Tomato Soup", "Clam Chowder", "Minestrone"],
-    answer: "Cheddar Cheese Soup",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 211,
-    question: "Latin Amerika'da mısır unundan yapılan, içine peynir, et veya fasulye konularak hazırlanan o küçük keklere ne ad verilir?",
-    options: ["Arepa", "Taco", "Burrito", "Empanada"],
-    answer: "Arepa",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 212,
-    question: "Fransız mutfağında, genellikle dana etinin sebzelerle birlikte yavaş yavaş pişirildiği, üzerine kapak niyetine milföy hamuru konulan o meşhur yemek hangisidir?",
-    options: ["Pot-au-Feu", "Boeuf Bourguignon", "Cassoulet", "Coq au Vin"],
-    answer: "Pot-au-Feu",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 213,
     question: "İtalyan pizza ve makarnalarının üzerine serpilen, aromatik ve hafif nanemsi tadıyla bilinen en popüler yeşillik hangisidir?",
     options: ["Fesleğen", "Nane", "Maydanoz", "Kişniş"],
     answer: "Fesleğen",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 214,
-    question: "Kore mutfağında soya fasulyesi ezmesi ile hazırlanan, içine genellikle sebze ve tofu eklenen meşhur çorba hangisidir?",
-    options: ["Doenjang-jjigae", "Kimchi-jjigae", "Ramen", "Miso"],
-    answer: "Doenjang-jjigae",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 215,
@@ -1856,14 +1728,6 @@ const dunyaMutfagi1 = [
     points: 20
   },
   {
-    id: 233,
-    question: "Gürcü mutfağında cevizli ve kişnişli meşhur patlıcan rulosu hangisidir?",
-    options: ["Badricani", "Hinkali", "Haçapuri", "Lobio"],
-    answer: "Badricani",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 234,
     question: "Genellikle bir kabağın içine konulan nohut, tahin, limon ve sarımsak karışımı nedir?",
     options: ["Humus", "Babagannuş", "Muhammara", "Mütebbel"],
@@ -1912,14 +1776,6 @@ const dunyaMutfagi1 = [
     points: 30
   },
   {
-    id: 240,
-    question: "İngiliz mutfağında kızarmış balık ve patates ile servis edilen yemek hangisidir?",
-    options: ["Fish and Chips", "Shepherd's Pie", "Full English Breakfast", "Yorkshire Pudding"],
-    answer: "Fish and Chips",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 241,
     question: "Meksika'da tortilla içinde peynir ve etle yapılan atıştırmalık hangisidir?",
     options: ["Quesadilla", "Taco", "Burrito", "Enchilada"],
@@ -1934,14 +1790,6 @@ const dunyaMutfagi1 = [
     answer: "Gulaş",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 243,
-    question: "Fransız mutfağında, etin sebzelerle ağır ateşte pişirildiği, milföylü yemek hangisidir?",
-    options: ["Pot-au-Feu", "Boeuf Bourguignon", "Cassoulet", "Coq au Vin"],
-    answer: "Pot-au-Feu",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 244,
@@ -1968,14 +1816,6 @@ const dunyaMutfagi1 = [
     points: 10
   },
   {
-    id: 247,
-    question: "Kore mutfağında soya fasulyesi ezmesi ile yapılan çorba hangisidir?",
-    options: ["Doenjang-jjigae", "Kimchi-jjigae", "Ramen", "Miso"],
-    answer: "Doenjang-jjigae",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 248,
     question: "İtalyan mutfağında, genellikle domates sosu ve peynirle servis edilen, hamuru elde açılıp şeritler halinde kesilen en temel uzun makarna türü hangisidir?",
     options: ["Spagetti", "Penne", "Fusilli", "Ravioli"],
@@ -2000,68 +1840,12 @@ const dunyaMutfagi1 = [
     points: 30
   },
   {
-    id: 251,
-    question: "Japon mutfağının ikonik yemeği olan, sirkeli pirincin üzerine çiğ balık veya deniz ürünleri konularak hazırlanan yemek hangisidir?",
-    options: ["Sushi", "Ramen", "Tempura", "Sashimi"],
-    answer: "Sushi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 252,
     question: "Meksika mutfağına özgü, mısır veya buğday tortilla içine et, fasulye, peynir konularak katlanıp servis edilen geleneksel lezzet hangisidir?",
     options: ["Taco", "Burrito", "Quesadilla", "Enchilada"],
     answer: "Taco",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 253,
-    question: "İspanyol mutfağının en ünlü yemeği olan, safranla renklendirilmiş pilavın içine deniz mahsulleri, tavuk veya sebzeler eklenerek geniş tavada pişirilen lezzet hangisidir?",
-    options: ["Paella", "Gazpacho", "Tapas", "Tortilla"],
-    answer: "Paella",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 254,
-    question: "Tayland mutfağının meşhur, pirinç makarnasının yumurta, fıstık, tofu ve karides ile wok tavada soslanarak pişirildiği lezzet hangisidir?",
-    options: ["Pad Thai", "Tom Yum", "Green Curry", "Som Tum"],
-    answer: "Pad Thai",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 255,
-    question: "Çin mutfağına özgü, genellikle bambu sepetlerde buharda pişirilen, içine kıymalı veya sebzeli harç doldurulmuş hamur bohçalarına ne ad verilir?",
-    options: ["Dim Sum", "Spring Roll", "Noodle", "Wonton"],
-    answer: "Dim Sum",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 256,
-    question: "Hint mutfağının vazgeçilmezi olan, yoğurt, baharat ve tavuk eti ile hazırlanan, tandır fırınında pişirilen o meşhur kırmızı renkli yemek hangisidir?",
-    options: ["Tandoori Chicken", "Chicken Tikka Masala", "Biryani", "Butter Chicken"],
-    answer: "Tandoori Chicken",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 257,
-    question: "Vietnam mutfağının en sevilen yemeği olan, et suyu, pirinç makarnası, taze otlar ve dana etiyle hazırlanan aromatik çorba hangisidir?",
-    options: ["Pho", "Banh Mi", "Bun Cha", "Goi Cuon"],
-    answer: "Pho",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 258,
-    question: "Amerikan mutfağının vazgeçilmezi olan, kıyma köftenin peynir, marul, domates ve turşu ile sandviç şeklinde servis edildiği ikonik yemek hangisidir?",
-    options: ["Hamburger", "Hot Dog", "Sandviç", "Steak"],
-    answer: "Hamburger",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 259,
@@ -2080,14 +1864,6 @@ const dunyaMutfagi1 = [
     points: 30
   },
   {
-    id: 261,
-    question: "İtalyan mutfağına özgü olan, domates sosu, kıyma ve peynir katmanlarının üst üste dizilerek fırınlanmasıyla yapılan makarna yemeği hangisidir?",
-    options: ["Lazanya", "Spagetti", "Ravioli", "Fettuccine"],
-    answer: "Lazanya",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 262,
     question: "Yunan mutfağının meşhur yemeği olan, patlıcan, patates, kıyma ve üzerindeki beşamel sos ile fırınlanan lezzet hangisidir?",
     options: ["Moussaka", "Souvlaki", "Gyros", "Spanakopita"],
@@ -2102,14 +1878,6 @@ const dunyaMutfagi1 = [
     answer: "Zereshk Polo",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 264,
-    question: "Lübnan mutfağına özgü olan, haşlanmış nohut, tahin, limon ve sarımsağın pürüzsüz hale getirilmesiyle yapılan meşhur meze hangisidir?",
-    options: ["Humus", "Babagannuş", "Mütebbel", "Muhammara"],
-    answer: "Humus",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 265,
@@ -2318,14 +2086,6 @@ const dunyaMutfagi1 = [
     answer: "Doenjang-jjigae",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 291,
-    question: "Hint mutfağının baharatlı yoğurtlu tavuk yemeği hangisidir?",
-    options: ["Chicken Tikka Masala", "Tandoori Chicken", "Biryani", "Dal"],
-    answer: "Chicken Tikka Masala",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 292,

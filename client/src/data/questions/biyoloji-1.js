@@ -1716,19 +1716,6 @@ const biyoloji1 = [
     "points": 20
   },
   {
-    "id": "biyoloji-133",
-    "question": "Bitki köklerinde suyun korteks tabakasından merkezi silindire geçişini engelleyen, endodermis hücrelerinin çeperlerinde bulunan su geçirmez şeride ne ad verilir?",
-    "options": [
-      "Caspari Şeridi",
-      "Kütikula",
-      "Kambiyum",
-      "Periskl"
-    ],
-    "answer": "Caspari Şeridi",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
     "id": "biyoloji-134",
     "question": "Gelişmiş bitkilerin yaprak dokusunda kloroplast içeren, fotosentezin en yoğun gerçekleştirildiği temel doku katmanına ne ad verilir?",
     "options": [

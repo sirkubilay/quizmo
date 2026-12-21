@@ -94,12 +94,12 @@ const matematik1 = [
     "id": "matematik-8",
     "question": "Tabanı e olan doğal logaritma fonksiyonu aşağıdakilerden hangisiyle sembolize edilir?",
     "options": [
-      "ln",
-      "log",
-      "sin",
-      "exp"
+      "ln(x)",
+      "log(x)",
+      "sin(x)",
+      "exp(x)"
     ],
-    "answer": "ln",
+    "answer": "ln(x)",
     "difficulty": "medium",
     "points": 20
   },
@@ -677,7 +677,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-53",
-    "question": "Bir f fonksiyonunun grafiğine çizilen teğetin x ekseniyle yaptığı pozitif yönlü açının tanjantı, o fonksiyonun o noktadaki hangi değerine eşittir?",
+    "question": "Bir f(x) fonksiyonunun grafiğine çizilen teğetin x ekseniyle yaptığı pozitif yönlü açının tanjantı, o fonksiyonun o noktadaki hangi değerine eşittir?",
     "options": [
       "Türevi",
       "İntegali",
@@ -734,7 +734,7 @@ const matematik1 = [
       "Dar Açı",
       "Dik Açı",
       "Geniş Açı",
-      "Geniş Açı"
+      "Doğru Açı"
     ],
     "answer": "Dar Açı",
     "difficulty": "easy",
@@ -794,12 +794,12 @@ const matematik1 = [
   },
   {
     "id": "matematik-62",
-    "question": "Trigonometride sin² + cos² ifadesinin değeri her zaman kaça eşittir?",
+    "question": "Trigonometride sin²(x) + cos²(x) ifadesinin değeri her zaman kaça eşittir?",
     "options": [
       "1",
       "0",
       "-1",
-      "tan"
+      "tan(x)"
     ],
     "answer": "1",
     "difficulty": "medium",
@@ -1054,7 +1054,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-82",
-    "question": "Üslü sayılarda² ifadesinin eşiti aşağıdakilerden hangisidir?",
+    "question": "Üslü sayılarda (a³)² ifadesinin eşiti aşağıdakilerden hangisidir?",
     "options": [
       "a⁶",
       "a⁵",
@@ -1082,12 +1082,12 @@ const matematik1 = [
     "id": "matematik-84",
     "question": "Bir üçgenin alanı hangi temel formülle hesaplanır?",
     "options": [
-      "/ 2",
+      "(Taban × Yükseklik) / 2",
       "Taban × Yükseklik",
       "Tüm kenarların çarpımı",
       "Taban + Yükseklik"
     ],
-    "answer": "/ 2",
+    "answer": "(Taban × Yükseklik) / 2",
     "difficulty": "easy",
     "points": 10
   },
@@ -1106,7 +1106,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-86",
-    "question": "Bir f fonksiyonunda f = -f şartını sağlayan fonksiyonlara ne ad verilir?",
+    "question": "Bir f(x) fonksiyonunda f(-x) = -f(x) şartını sağlayan fonksiyonlara ne ad verilir?",
     "options": [
       "Tek Fonksiyon",
       "Çift Fonksiyon",
@@ -1197,7 +1197,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-93",
-    "question": "Bir f fonksiyonunda f = f şartını sağlayan ve grafiği y eksenine göre simetrik olan fonksiyonlara ne denir?",
+    "question": "Bir f(x) fonksiyonunda f(-x) = f(x) şartını sağlayan ve grafiği y eksenine göre simetrik olan fonksiyonlara ne denir?",
     "options": [
       "Çift Fonksiyon",
       "Tek Fonksiyon",
@@ -1301,7 +1301,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-101",
-    "question": "Bir sayının kendisiyle iki kez çarpılması üslü olarak nasıl gösterilir?",
+    "question": "Bir sayının kendisiyle iki kez çarpılması (yani küpünün alınması) üslü olarak nasıl gösterilir?",
     "options": [
       "x³",
       "x²",
@@ -1353,14 +1353,14 @@ const matematik1 = [
   },
   {
     "id": "matematik-105",
-    "question": "Trigonometride tan ifadesi aşağıdakilerden hangisine her zaman eşittir?",
+    "question": "Trigonometride tan(x) ifadesi aşağıdakilerden hangisine her zaman eşittir?",
     "options": [
-      "sin / cos",
-      "cos / sin",
-      "1 / sin",
-      "sin × cos"
+      "sin(x) / cos(x)",
+      "cos(x) / sin(x)",
+      "1 / sin(x)",
+      "sin(x) × cos(x)"
     ],
-    "answer": "sin / cos",
+    "answer": "sin(x) / cos(x)",
     "difficulty": "medium",
     "points": 20
   },
@@ -1397,7 +1397,7 @@ const matematik1 = [
       "n - 3",
       "n - 2",
       "2n - 3",
-      "n/2"
+      "n(n-3)/2"
     ],
     "answer": "n - 3",
     "difficulty": "medium",
@@ -1457,14 +1457,14 @@ const matematik1 = [
   },
   {
     "id": "matematik-113",
-    "question": "Kombinasyon formülü olan C ifadesi aşağıdakilerden hangisiyle hesaplanır?",
+    "question": "Kombinasyon formülü olan C(n, r) ifadesi aşağıdakilerden hangisiyle hesaplanır?",
     "options": [
-      "n! /",
-      "n! /!",
+      "n! / (r! × (n-r)!)",
+      "n! / (n-r)!",
       "n! / r!",
-      "r! /!"
+      "r! / (n-r)!"
     ],
-    "answer": "n! /",
+    "answer": "n! / (r! × (n-r)!)",
     "difficulty": "hard",
     "points": 30
   },
@@ -1496,7 +1496,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-116",
-    "question": "Bir f fonksiyonunun x=a noktasında türevlenebilir olması için öncelikle o noktada hangi şartı kesinlikle sağlaması gerekir?",
+    "question": "Bir f(x) fonksiyonunun x=a noktasında türevlenebilir olması için öncelikle o noktada hangi şartı kesinlikle sağlaması gerekir?",
     "options": [
       "Sürekli olması",
       "Sıfıra eşit olması",
@@ -1522,7 +1522,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-118",
-    "question": "Tabanı 10 olan logaritma fonksiyonunda log ifadesinin değeri kaça eşittir?",
+    "question": "Tabanı 10 olan logaritma fonksiyonunda log(100) ifadesinin değeri kaça eşittir?",
     "options": [
       "2",
       "10",
@@ -1613,14 +1613,14 @@ const matematik1 = [
   },
   {
     "id": "matematik-125",
-    "question": "Permütasyon formülü olan P ifadesi aşağıdakilerden hangisiyle hesaplanır?",
+    "question": "Permütasyon formülü olan P(n, r) ifadesi aşağıdakilerden hangisiyle hesaplanır?",
     "options": [
-      "n! /!",
-      "n! /",
+      "n! / (n-r)!",
+      "n! / (r! × (n-r)!)",
       "n! / r!",
-      "! / n!"
+      "(n-r)! / n!"
     ],
-    "answer": "n! /!",
+    "answer": "n! / (n-r)!",
     "difficulty": "medium",
     "points": 20
   },
@@ -1665,7 +1665,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-129",
-    "question": "Kalkülüste, bir f fonksiyonunun türevinin geometrik karşılığı aşağıdakilerden hangisidir?",
+    "question": "Kalkülüste, bir f(x) fonksiyonunun türevinin geometrik karşılığı aşağıdakilerden hangisidir?",
     "options": [
       "O noktadaki teğetinin eğimi",
       "Altında kalan alan",
@@ -1756,7 +1756,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-136",
-    "question": "Bir f fonksiyonunda f = f eşitliği sağlanıyorsa, bu fonksiyon grafiği hangisine göre simetriktir?",
+    "question": "Bir f(x) fonksiyonunda f(-x) = f(x) eşitliği sağlanıyorsa, bu fonksiyon grafiği hangisine göre simetriktir?",
     "options": [
       "y eksenine göre",
       "Orijine göre",
@@ -1834,7 +1834,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-142",
-    "question": "Trigonometride cos ifadesinin sayısal değeri kaça eşittir?",
+    "question": "Trigonometride cos 0° ifadesinin sayısal değeri kaça eşittir?",
     "options": [
       "1",
       "0",
@@ -1977,7 +1977,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-153",
-    "question": "Kalkülüste, bir f fonksiyonunun büküm yönünün değiştiği dönüm noktasını bulmak için kaçıncı türevinin kökleri incelenir?",
+    "question": "Kalkülüste, bir f(x) fonksiyonunun büküm (konkavlık) yönünün değiştiği dönüm noktasını bulmak için kaçıncı türevinin kökleri incelenir?",
     "options": [
       "İkinci Türevi",
       "Birinci Türevi",
@@ -2003,14 +2003,14 @@ const matematik1 = [
   },
   {
     "id": "matematik-155",
-    "question": "Trigonometride cot ifadesi aşağıdakilerden hangisine her zaman eşittir?",
+    "question": "Trigonometride cot(x) ifadesi aşağıdakilerden hangisine her zaman eşittir?",
     "options": [
-      "cos / sin",
-      "sin / cos",
-      "1 / cos",
-      "sin × cos"
+      "cos(x) / sin(x)",
+      "sin(x) / cos(x)",
+      "1 / cos(x)",
+      "sin(x) × cos(x)"
     ],
-    "answer": "cos / sin",
+    "answer": "cos(x) / sin(x)",
     "difficulty": "medium",
     "points": 20
   },
@@ -2044,12 +2044,12 @@ const matematik1 = [
     "id": "matematik-158",
     "question": "Kenar sayısı 'n' olan bir dışbükey çokgenin iç açılarının toplamı hangi formülle hesaplanır?",
     "options": [
-      "× 180°",
-      "× 180°",
+      "(n - 2) × 180°",
+      "(n - 3) × 180°",
       "n × 180°",
-      "× 360°"
+      "(n - 2) × 360°"
     ],
-    "answer": "× 180°",
+    "answer": "(n - 2) × 180°",
     "difficulty": "medium",
     "points": 20
   },
@@ -2146,7 +2146,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-166",
-    "question": "Bir f fonksiyonunun belirli bir noktada yerel minimum değerine sahip olması için, o noktada birinci türevi sıfırken ikinci türevinin işareti nasıl olmalıdır?",
+    "question": "Bir f(x) fonksiyonunun belirli bir noktada yerel minimum değerine sahip olması için, o noktada birinci türevi sıfırken ikinci türevinin işareti nasıl olmalıdır?",
     "options": [
       "Pozitif",
       "Negatif",
@@ -2172,7 +2172,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-168",
-    "question": "Doğal logaritma fonksiyonu olan ln ifadesinin matematiksel değeri kaça eşittir?",
+    "question": "Doğal logaritma fonksiyonu olan ln(e) ifadesinin matematiksel değeri kaça eşittir?",
     "options": [
       "1",
       "0",
@@ -2185,7 +2185,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-169",
-    "question": "Kalkülüste, sabit bir k sayısının türevi her zaman aşağıdakilerden hangisine eşittir?",
+    "question": "Kalkülüste, sabit bir k sayısının (f(x) = k) türevi her zaman aşağıdakilerden hangisine eşittir?",
     "options": [
       "0",
       "1",
@@ -2276,7 +2276,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-176",
-    "question": "Kalkülüste, türevi f fonksiyonunu veren ve 'ters türev' olarak da bilinen matematiksel işleme ne ad verilir?",
+    "question": "Kalkülüste, türevi f(x) fonksiyonunu veren ve 'ters türev' olarak da bilinen matematiksel işleme ne ad verilir?",
     "options": [
       "Belirsiz İntegral",
       "Belirli İntegral",
@@ -2299,19 +2299,6 @@ const matematik1 = [
     "answer": "Pisagor Teoremi",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "matematik-178",
-    "question": "Küçükten büyüğe sıralanmış bir veri grubunun tam ortasında yer alan istatistiksel değere ne ad verilir?",
-    "options": [
-      "Medyan",
-      "Mod",
-      "Aritmetik Ortalama",
-      "Ranj"
-    ],
-    "answer": "Medyan",
-    "difficulty": "medium",
-    "points": 20
   },
   {
     "id": "matematik-179",
@@ -2367,7 +2354,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-183",
-    "question": "Grafiği orijine göre simetrik olan ve f = -f şartını sağlayan fonksiyon türüne ne ad verilir?",
+    "question": "Grafiği orijine göre simetrik olan ve f(-x) = -f(x) şartını sağlayan fonksiyon türüne ne ad verilir?",
     "options": [
       "Tek Fonksiyon",
       "Çift Fonksiyon",
@@ -2416,19 +2403,6 @@ const matematik1 = [
     "answer": "Dönüm Noktası",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "matematik-187",
-    "question": "Bir dik üçgende 30 derecelik açının karşısındaki dik kenarın uzunluğu, hipotenüs uzunluğunun kaç katıdır?",
-    "options": [
-      "1/2",
-      "2",
-      "√3/2",
-      "1"
-    ],
-    "answer": "1/2",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "matematik-188",
@@ -2481,32 +2455,6 @@ const matematik1 = [
     "answer": "Toplama işleminin etkisiz elemanıdır",
     "difficulty": "easy",
     "points": 10
-  },
-  {
-    "id": "matematik-192",
-    "question": "Bir veri grubundaki en büyük değer ile en küçük değer arasındaki farka istatistikte ne ad verilir?",
-    "options": [
-      "Açıklık",
-      "Standart Sapma",
-      "Medyan",
-      "Varyans"
-    ],
-    "answer": "Açıklık",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "matematik-193",
-    "question": "Grafiği y eksenine göre simetrik olan ve f = f şartını sağlayan fonksiyon türüne ne ad verilir?",
-    "options": [
-      "Çift Fonksiyon",
-      "Tek Fonksiyon",
-      "Doğrusal Fonksiyon",
-      "Birebir Fonksiyon"
-    ],
-    "answer": "Çift Fonksiyon",
-    "difficulty": "hard",
-    "points": 30
   },
   {
     "id": "matematik-194",
@@ -2614,7 +2562,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-202",
-    "question": "Kalkülüste, bir f fonksiyonunun türevinin sıfır olduğu ancak yön değiştirmediği noktalara ne ad verilir?",
+    "question": "Kalkülüste, bir f(x) fonksiyonunun türevinin sıfır olduğu ancak yön değiştirmediği (ekstremum oluşturmadığı) noktalara ne ad verilir?",
     "options": [
       "Eyer Noktası",
       "Dönüm Noktası",
@@ -2640,14 +2588,14 @@ const matematik1 = [
   },
   {
     "id": "matematik-204",
-    "question": "Trigonometride sec fonksiyonunun matematiksel ifadesi aşağıdakilerden hangisidir?",
+    "question": "Trigonometride sec(x) (sekant) fonksiyonunun matematiksel ifadesi aşağıdakilerden hangisidir?",
     "options": [
-      "1 / cos",
-      "1 / sin",
-      "sin / cos",
-      "1 / tan"
+      "1 / cos(x)",
+      "1 / sin(x)",
+      "sin(x) / cos(x)",
+      "1 / tan(x)"
     ],
-    "answer": "1 / cos",
+    "answer": "1 / cos(x)",
     "difficulty": "medium",
     "points": 20
   },
@@ -2717,19 +2665,6 @@ const matematik1 = [
     "points": 10
   },
   {
-    "id": "matematik-210",
-    "question": "Bir dik üçgende 90 derecelik açının karşısında bulunan en uzun kenara ne ad verilir?",
-    "options": [
-      "Hipotenüs",
-      "Radyus",
-      "Çap",
-      "Teğet"
-    ],
-    "answer": "Hipotenüs",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "matematik-211",
     "question": "3! ifadesinin sayısal değeri kaça eşittir?",
     "options": [
@@ -2795,21 +2730,8 @@ const matematik1 = [
     "points": 30
   },
   {
-    "id": "matematik-216",
-    "question": "Çemberin merkezinden geçerek çember üzerindeki iki noktayı birleştiren en uzun doğru parçasına ne ad verilir?",
-    "options": [
-      "Çap",
-      "Yarıçap",
-      "Kiriş",
-      "Teğet"
-    ],
-    "answer": "Çap",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "matematik-217",
-    "question": "Logaritma fonksiyonunda log ifadesinin değeri tabandan bağımsız olarak her zaman kaça eşittir?",
+    "question": "Logaritma fonksiyonunda log(1) ifadesinin değeri tabandan bağımsız olarak her zaman kaça eşittir?",
     "options": [
       "0",
       "1",
@@ -2843,19 +2765,6 @@ const matematik1 = [
       "Çarpan"
     ],
     "answer": "Kalan",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "matematik-220",
-    "question": "Geometride bir üçgenin iç açılarının toplamı her zaman kaç derecedir?",
-    "options": [
-      "180°",
-      "360°",
-      "90°",
-      "270°"
-    ],
-    "answer": "180°",
     "difficulty": "easy",
     "points": 10
   },
@@ -2913,7 +2822,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-225",
-    "question": "Kalkülüste, bir f fonksiyonunun belirli bir [a, b] aralığındaki grafiğinin altında kalan net alanı hesaplayan matematiksel araca ne ad verilir?",
+    "question": "Kalkülüste, bir f(x) fonksiyonunun belirli bir [a, b] aralığındaki grafiğinin altında kalan net alanı hesaplayan matematiksel araca ne ad verilir?",
     "options": [
       "Belirli İntegral",
       "Belirsiz İntegral",
@@ -2938,19 +2847,6 @@ const matematik1 = [
     "points": 10
   },
   {
-    "id": "matematik-227",
-    "question": "Bir veri grubunda en çok tekrar eden istatistiksel değere ne ad verilir?",
-    "options": [
-      "Mod",
-      "Medyan",
-      "Aritmetik Ortalama",
-      "Açıklık"
-    ],
-    "answer": "Mod",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
     "id": "matematik-228",
     "question": "Analitik geometride, eğimleri çarpımı -1 olan iki doğrunun birbirine göre konumu nasıldır?",
     "options": [
@@ -2962,19 +2858,6 @@ const matematik1 = [
     "answer": "Birbirine diktirler",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "matematik-229",
-    "question": "Payı paydasından büyük veya paydasına eşit olan kesirlere ne ad verilir?",
-    "options": [
-      "Bileşik Kesir",
-      "Basit Kesir",
-      "Ondalık Kesir",
-      "Tam Sayılı Kesir"
-    ],
-    "answer": "Bileşik Kesir",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "matematik-230",
@@ -2991,7 +2874,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-231",
-    "question": "Trigonometride sin ifadesinin sayısal değeri kaça eşittir?",
+    "question": "Trigonometride sin 90° ifadesinin sayısal değeri kaça eşittir?",
     "options": [
       "1",
       "0",
@@ -3043,7 +2926,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-235",
-    "question": "Bir f fonksiyonunda f = -f eşitliği sağlanıyorsa, bu fonksiyonun grafiği aşağıdakilerden hangisine göre simetriktir?",
+    "question": "Bir f(x) fonksiyonunda f(-x) = -f(x) eşitliği sağlanıyorsa, bu fonksiyonun grafiği aşağıdakilerden hangisine göre simetriktir?",
     "options": [
       "Orijine göre",
       "y eksenine göre",
@@ -3053,19 +2936,6 @@ const matematik1 = [
     "answer": "Orijine göre",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "matematik-236",
-    "question": "Geometride ölçüsü tam olarak 180 derece olan açının adı nedir?",
-    "options": [
-      "Doğru Açı",
-      "Dik Açı",
-      "Tam Açı",
-      "Geniş Açı"
-    ],
-    "answer": "Doğru Açı",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "matematik-237",
@@ -3082,7 +2952,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-238",
-    "question": "Kalkülüste, s yol denkleminin zamana göre birinci türevi aşağıdaki fiziksel niceliklerden hangisini verir?",
+    "question": "Kalkülüste, s(t) yol denkleminin zamana göre birinci türevi (ds/dt) aşağıdaki fiziksel niceliklerden hangisini verir?",
     "options": [
       "Hız",
       "İvme",
@@ -3092,19 +2962,6 @@ const matematik1 = [
     "answer": "Hız",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "matematik-239",
-    "question": "Toplama işleminin etkisiz elemanı aşağıdakilerden hangisidir?",
-    "options": [
-      "0",
-      "1",
-      "-1",
-      "Hiçbiri"
-    ],
-    "answer": "0",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "matematik-240",
@@ -3121,7 +2978,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-241",
-    "question": "Trigonometride sin ifadesinin sayısal değeri kaça eşittir?",
+    "question": "Trigonometride sin 0° ifadesinin sayısal değeri kaça eşittir?",
     "options": [
       "0",
       "1",
@@ -3144,19 +3001,6 @@ const matematik1 = [
     "answer": "Belirli İntegral",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "matematik-243",
-    "question": "Çarpma işleminin etkisiz elemanı aşağıdakilerden hangisidir?",
-    "options": [
-      "1",
-      "0",
-      "-1",
-      "2"
-    ],
-    "answer": "1",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "matematik-244",
@@ -3199,20 +3043,20 @@ const matematik1 = [
   },
   {
     "id": "matematik-247",
-    "question": "Trigonometride sin / cos oranı hangi fonksiyona eşittir?",
+    "question": "Trigonometride sin(x) / cos(x) oranı hangi fonksiyona eşittir?",
     "options": [
-      "tan",
-      "cot",
-      "sec",
-      "cosec"
+      "tan(x)",
+      "cot(x)",
+      "sec(x)",
+      "cosec(x)"
     ],
-    "answer": "tan",
+    "answer": "tan(x)",
     "difficulty": "medium",
     "points": 20
   },
   {
     "id": "matematik-248",
-    "question": "Kalkülüste, bir f fonksiyonunun türevinin türevine fiziksel veya geometrik olarak ne ad verilir?",
+    "question": "Kalkülüste, bir f(x) fonksiyonunun türevinin türevine (ikinci türevine) fiziksel veya geometrik olarak ne ad verilir?",
     "options": [
       "İvme / Çukurluk Oranı",
       "Hız / Teğet Eğimi",
@@ -3276,28 +3120,15 @@ const matematik1 = [
     "points": 30
   },
   {
-    "id": "matematik-253",
-    "question": "Ölçüsü 0 derece ile 90 derece arasında olan açılara geometride ne ad verilir?",
-    "options": [
-      "Dar Açı",
-      "Geniş Açı",
-      "Dik Açı",
-      "Doğru Açı"
-    ],
-    "answer": "Dar Açı",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
     "id": "matematik-254",
-    "question": "Trigonometride cosec fonksiyonunun matematiksel ifadesi aşağıdakilerden hangisidir?",
+    "question": "Trigonometride cosec(x) (kosekant) fonksiyonunun matematiksel ifadesi aşağıdakilerden hangisidir?",
     "options": [
-      "1 / sin",
-      "1 / cos",
-      "cos / sin",
-      "1 / tan"
+      "1 / sin(x)",
+      "1 / cos(x)",
+      "cos(x) / sin(x)",
+      "1 / tan(x)"
     ],
-    "answer": "1 / sin",
+    "answer": "1 / sin(x)",
     "difficulty": "medium",
     "points": 20
   },
@@ -3420,7 +3251,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-264",
-    "question": "Bir f fonksiyonunun bir x=a noktasında yerel maksimumu varsa, fonksiyonun o noktadaki birinci türev değeri kaçtır?",
+    "question": "Bir f(x) fonksiyonunun bir x=a noktasında yerel maksimumu varsa, fonksiyonun o noktadaki birinci türev değeri (f'(a)) kaçtır?",
     "options": [
       "0",
       "1",
@@ -3446,7 +3277,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-266",
-    "question": "Logaritma fonksiyonunda log_a ifadesinin değeri her zaman kaça eşittir?",
+    "question": "Logaritma fonksiyonunda log_a(a) ifadesinin değeri her zaman kaça eşittir?",
     "options": [
       "1",
       "0",
@@ -3459,12 +3290,12 @@ const matematik1 = [
   },
   {
     "id": "matematik-267",
-    "question": "Kalkülüste, ln fonksiyonunun x'e göre birinci türevi aşağıdakilerden hangisidir?",
+    "question": "Kalkülüste, ln(x) fonksiyonunun x'e göre birinci türevi aşağıdakilerden hangisidir?",
     "options": [
       "1 / x",
       "eˣ",
       "1",
-      "x × ln"
+      "x × ln(x)"
     ],
     "answer": "1 / x",
     "difficulty": "hard",
@@ -3537,7 +3368,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-273",
-    "question": "Kalkülüste, bir f fonksiyonunun integralinin türevi aşağıdakilerden hangisini verir?",
+    "question": "Kalkülüste, bir f(x) fonksiyonunun integralinin türevi aşağıdakilerden hangisini verir?",
     "options": [
       "Fonksiyonun kendisini",
       "Sabit bir sayıyı",
@@ -3615,7 +3446,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-279",
-    "question": "Trigonometride cos ifadesinin sayısal değeri kaça eşittir?",
+    "question": "Trigonometride cos 90° ifadesinin sayısal değeri kaça eşittir?",
     "options": [
       "0",
       "1",
@@ -3706,7 +3537,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-286",
-    "question": "Kalkülüste, bir f fonksiyonunun türevinin integraline ne ad verilir?",
+    "question": "Kalkülüste, bir f(x) fonksiyonunun türevinin integraline (belirsiz integral) ne ad verilir?",
     "options": [
       "Fonksiyonun kendisi + C",
       "Fonksiyonun türevi",
@@ -3732,7 +3563,7 @@ const matematik1 = [
   },
   {
     "id": "matematik-288",
-    "question": "Trigonometride sin² + cos² ifadesinin değeri açı ne olursa olsun her zaman kaça eşittir?",
+    "question": "Trigonometride sin²(x) + cos²(x) ifadesinin değeri açı ne olursa olsun her zaman kaça eşittir?",
     "options": [
       "1",
       "0",
@@ -3755,19 +3586,6 @@ const matematik1 = [
     "answer": "eˣ",
     "difficulty": "hard",
     "points": 30
-  },
-  {
-    "id": "matematik-290",
-    "question": "Matematikte en küçük asal sayı hangisidir?",
-    "options": [
-      "2",
-      "1",
-      "3",
-      "0"
-    ],
-    "answer": "2",
-    "difficulty": "easy",
-    "points": 10
   },
   {
     "id": "matematik-291",
@@ -3810,20 +3628,20 @@ const matematik1 = [
   },
   {
     "id": "matematik-294",
-    "question": "Trigonometride cos / sin oranı aşağıdaki fonksiyonlardan hangisine eşittir?",
+    "question": "Trigonometride cos(x) / sin(x) oranı aşağıdaki fonksiyonlardan hangisine eşittir?",
     "options": [
-      "cot",
-      "tan",
-      "sec",
-      "cosec"
+      "cot(x)",
+      "tan(x)",
+      "sec(x)",
+      "cosec(x)"
     ],
-    "answer": "cot",
+    "answer": "cot(x)",
     "difficulty": "medium",
     "points": 20
   },
   {
     "id": "matematik-295",
-    "question": "Kalkülüste, bir f fonksiyonunun türevinin grafiksel olarak x ekseni ile yaptığı açının nesine eşittir?",
+    "question": "Kalkülüste, bir f(x) fonksiyonunun türevinin grafiksel olarak x ekseni ile yaptığı açının nesine (hangi trigonometrik değerine) eşittir?",
     "options": [
       "Tanjantına",
       "Sinüsüne",

@@ -1056,14 +1056,6 @@ const ingilizce1 = [
     points: 20
   },
   {
-    id: 133,
-    question: "Boşluğu doldurun: 'We objects to _______ treated unfairly.'",
-    options: ["be", "being", "been", "to be"],
-    answer: "being",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 134,
     question: "'Cheap' kelimesinin zıt anlamlısı hangisidir?",
     options: ["Free", "Expensive", "Easy", "Heavy"],
@@ -1331,7 +1323,7 @@ const ingilizce1 = [
     id: 167,
     question: "Boşluğu doldurun: 'We had to put _______ the wedding until my brother returned from abroad.'",
     options: ["on", "off", "up", "away"],
-    answer: "put off",
+    answer: "off",
     difficulty: "medium",
     points: 20
   },
@@ -1904,14 +1896,6 @@ const ingilizce1 = [
     points: 20
   },
   {
-    id: 239,
-    question: "Boşluğu doldurun: 'The seminar was put _______ until next Wednesday.'",
-    options: ["on", "off", "away", "up"],
-    answer: "off",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 240,
     question: "'Obsolete' kelimesinin eş anlamlısı hangisidir?",
     options: ["Outdated", "Modern", "Current", "Innovative"],
@@ -2112,26 +2096,10 @@ const ingilizce1 = [
     points: 20
   },
   {
-    id: 265,
-    question: "Boşluğu doldurun: 'The man _______ car was stolen reported it to the police.'",
-    options: ["whose", "who", "which", "that"],
-    answer: "whose",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 266,
     question: "Boşluğu doldurun: 'She has been working here _______ 2018.'",
     options: ["since", "for", "during", "from"],
     answer: "since",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 267,
-    question: "Boşluğu doldurun: 'He's been waiting _______ two hours.'",
-    options: ["for", "since", "during", "while"],
-    answer: "for",
     difficulty: "easy",
     points: 10
   },
@@ -2246,14 +2214,6 @@ const ingilizce1 = [
     answer: "Cömert",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 282,
-    question: "'Ambiguous' kelimesinin anlamı nedir?",
-    options: ["Belirsiz / çift anlamlı", "Net", "Açık", "Kesin"],
-    answer: "Belirsiz / çift anlamlı",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 283,
