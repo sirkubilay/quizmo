@@ -371,66 +371,6 @@ export default function HomePage() {
       <div style={{ position: "fixed", top: "-20%", left: "-10%", width: "500px", height: "500px", borderRadius: "50%", background: "radial-gradient(circle, rgba(124,58,237,0.2) 0%, transparent 70%)", pointerEvents: "none", zIndex: 0 }} />
       <div style={{ position: "fixed", bottom: "-20%", right: "-10%", width: "600px", height: "600px", borderRadius: "50%", background: "radial-gradient(circle, rgba(236,72,153,0.15) 0%, transparent 70%)", pointerEvents: "none", zIndex: 0 }} />
 
-      {/* Sol üst XP widget */}
-      <div
-        onClick={() => navigate("/profile")}
-        style={{
-          position: "fixed", top: "12px", left: "12px", zIndex: 8999,
-          background: "rgba(15,12,41,0.88)", backdropFilter: "blur(16px)",
-          border: "1.5px solid rgba(255,255,255,0.12)", borderRadius: "18px",
-          padding: "8px 14px 8px 10px", cursor: "pointer",
-          display: "flex", alignItems: "center", gap: "10px",
-          boxShadow: "0 4px 20px rgba(0,0,0,0.35)",
-          maxWidth: "200px", transition: "all 0.2s",
-        }}
-      >
-        <PlayerAvatar emoji={playerAvatar} size={40} shimmer={false} />
-        <div style={{ flex: 1, minWidth: 0 }}>
-          <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
-            <PlayerName
-              name={playerName || "Misafir"}
-              style={{ fontWeight: 800, fontSize: "0.82rem", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", maxWidth: "90px" }}
-            />
-            <span style={{ fontSize: "0.65rem", fontWeight: 800, color: "#c084fc", background: "rgba(124,58,237,0.25)", padding: "1px 6px", borderRadius: "8px", flexShrink: 0 }}>
-              Lv.{xpData.level}
-            </span>
-          </div>
-          <div style={{ marginTop: "4px", height: "5px", background: "rgba(255,255,255,0.1)", borderRadius: "3px", overflow: "hidden" }}>
-            <div style={{ height: "100%", width: `${Math.round((xpData.current / xpData.max) * 100)}%`, background: "linear-gradient(90deg,#7c3aed,#ec4899)", borderRadius: "3px", transition: "width 0.8s ease" }} />
-          </div>
-          <div style={{ fontSize: "0.6rem", color: "rgba(255,255,255,0.3)", marginTop: "2px" }}>
-            {xpData.current}/{xpData.max} XP
-          </div>
-        </div>
-      </div>
-
-      {/* Sağ üst ⚙️ butonu */}
-      <button
-        onClick={() => setShowSettings((v) => !v)}
-        style={{
-          position: "fixed",
-          top: "16px",
-          right: "16px",
-          zIndex: 8999,
-          width: "44px",
-          height: "44px",
-          borderRadius: "14px",
-          border: showSettings ? "1.5px solid rgba(124,58,237,0.7)" : "1.5px solid rgba(255,255,255,0.15)",
-          background: showSettings ? "rgba(124,58,237,0.22)" : "rgba(255,255,255,0.08)",
-          color: "white",
-          cursor: "pointer",
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "center",
-          backdropFilter: "blur(16px)",
-          transition: "all 0.2s",
-          boxShadow: showSettings ? "0 0 20px rgba(124,58,237,0.4)" : "0 4px 16px rgba(0,0,0,0.3)",
-        }}
-        title="Ayarlar"
-      >
-        <GearIcon />
-      </button>
-
       {/* İçerik */}
       <div
         style={{
@@ -438,13 +378,62 @@ export default function HomePage() {
           zIndex: 1,
           maxWidth: "780px",
           margin: "0 auto",
-          padding: "40px 20px 50px",
+          padding: "12px 20px 50px",
           display: "flex",
           flexDirection: "column",
           alignItems: "center",
           gap: "36px",
         }}
       >
+        {/* Üst bar: XP widget (sol) + Ayarlar butonu (sağ) */}
+        <div style={{ width: "100%", display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+          <div
+            onClick={() => navigate("/profile")}
+            style={{
+              background: "rgba(15,12,41,0.88)", backdropFilter: "blur(16px)",
+              border: "1.5px solid rgba(255,255,255,0.12)", borderRadius: "18px",
+              padding: "8px 14px 8px 10px", cursor: "pointer",
+              display: "flex", alignItems: "center", gap: "10px",
+              boxShadow: "0 4px 20px rgba(0,0,0,0.35)",
+              maxWidth: "200px", transition: "all 0.2s",
+            }}
+          >
+            <PlayerAvatar emoji={playerAvatar} size={40} shimmer={false} />
+            <div style={{ flex: 1, minWidth: 0 }}>
+              <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
+                <PlayerName
+                  name={playerName || "Misafir"}
+                  style={{ fontWeight: 800, fontSize: "0.82rem", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", maxWidth: "90px" }}
+                />
+                <span style={{ fontSize: "0.65rem", fontWeight: 800, color: "#c084fc", background: "rgba(124,58,237,0.25)", padding: "1px 6px", borderRadius: "8px", flexShrink: 0 }}>
+                  Lv.{xpData.level}
+                </span>
+              </div>
+              <div style={{ marginTop: "4px", height: "5px", background: "rgba(255,255,255,0.1)", borderRadius: "3px", overflow: "hidden" }}>
+                <div style={{ height: "100%", width: `${Math.round((xpData.current / xpData.max) * 100)}%`, background: "linear-gradient(90deg,#7c3aed,#ec4899)", borderRadius: "3px", transition: "width 0.8s ease" }} />
+              </div>
+              <div style={{ fontSize: "0.6rem", color: "rgba(255,255,255,0.3)", marginTop: "2px" }}>
+                {xpData.current}/{xpData.max} XP
+              </div>
+            </div>
+          </div>
+
+          <button
+            onClick={() => setShowSettings((v) => !v)}
+            style={{
+              width: "44px", height: "44px", borderRadius: "14px",
+              border: showSettings ? "1.5px solid rgba(124,58,237,0.7)" : "1.5px solid rgba(255,255,255,0.15)",
+              background: showSettings ? "rgba(124,58,237,0.22)" : "rgba(255,255,255,0.08)",
+              color: "white", cursor: "pointer",
+              display: "flex", alignItems: "center", justifyContent: "center",
+              backdropFilter: "blur(16px)", transition: "all 0.2s",
+              boxShadow: showSettings ? "0 0 20px rgba(124,58,237,0.4)" : "0 4px 16px rgba(0,0,0,0.3)",
+            }}
+            title="Ayarlar"
+          >
+            <GearIcon />
+          </button>
+        </div>
         {/* ── Logo / Başlık ── */}
         <div className="animate-slide-up" style={{ textAlign: "center", paddingTop: "20px" }}>
           <div
