@@ -17,9 +17,9 @@ const turkEdebiyati1 = [
   },
   {
     id: 3,
-    question: "Kanuni Sultan Süleyman'ın ölümü üzerine Baki tarafından yazılan mersiyenin adı nedir?",
-    options: ["Kanuni Mersiyesi", "Şah Sultan Mersiyesi", "Hüsn ü Aşk", "Leyla ve Mecnun"],
-    answer: "Kanuni Mersiyesi",
+    question: "Baki'nin ünlü 'Kanuni Mersiyesi' hangi nazım biçimiyle yazılmıştır?",
+    options: ["Terkib-i bent","Gazel","Mesnevi","Rubai"],
+    answer: "Terkib-i bent",
     difficulty: "hard",
     points: 30
   },
@@ -46,14 +46,6 @@ const turkEdebiyati1 = [
     answer: "Leyla ve Mecnun",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 7,
-    question: "Divan edebiyatında kasidenin şaire sunulan hediye karşılığında yazılan bölümüne ne ad verilir?",
-    options: ["Fahriye", "Tegazzül", "Girizgâh", "Nesib"],
-    answer: "Fahriye",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 8,
@@ -96,14 +88,6 @@ const turkEdebiyati1 = [
     points: 30
   },
   {
-    id: 13,
-    question: "Bağdatlı Ruhi'nin toplumsal eleştirilerini işlediği ve 17 bentten oluşan ünlü terkib-i bendinin adı nedir?",
-    options: ["Terkib-i Bend", "Terci-i Bend", "Mersiye", "Kaside"],
-    answer: "Terkib-i Bend",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 14,
     question: "Divan şiirinde her beyti kendi içinde kafiyeli olan nazım şekline ne denir?",
     options: ["Mesnevi", "Gazel", "Kaside", "Murabba"],
@@ -121,8 +105,8 @@ const turkEdebiyati1 = [
   },
   {
     id: 16,
-    question: "Divan edebiyatında rubai türünün en önemli temsilcisi kabul edilen ve Arap edebiyatından etkilenen şair kimdir?",
-    options: ["Ömer Hayyam", "Fuzuli", "Nef'i", "Naili"],
+    question: "Rubaileriyle dünyaca tanınan İranlı şair ve matematikçi kimdir?",
+    options: ["Ömer Hayyam","Hafız","Sadi","Firdevsi"],
     answer: "Ömer Hayyam",
     difficulty: "hard",
     points: 30
@@ -145,7 +129,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 19,
-    question: "Divan edebiyatında en az 15 beyitten oluşan ve övgü amacıyla yazılan uzun şiire ne denir?",
+    question: "Divan edebiyatında genellikle 33-99 beyitten oluşan ve övgü amacıyla yazılan uzun şiire ne denir?",
     options: ["Kaside", "Gazel", "Mesnevi", "Murabba"],
     answer: "Kaside",
     difficulty: "easy",
@@ -153,9 +137,9 @@ const turkEdebiyati1 = [
   },
   {
     id: 20,
-    question: "Taşlıcalı Yahya Bey'in kaleme aldığı ve Şehzade Mustafa'nın ölümünü anlatan mersiyesinin konusu nedir?",
-    options: ["Şehzade Mustafa'nın idam edilmesi", "Kanuni'nin ölümü", "Barbaros'un şehadeti", "Viyana kuşatması"],
-    answer: "Şehzade Mustafa'nın idam edilmesi",
+    question: "Taşlıcalı Yahya Bey, hangi şehzadenin idam edilmesi üzerine ünlü bir mersiye yazmıştır?",
+    options: ["Şehzade Mustafa","Şehzade Bayezid","Cem Sultan","Şehzade Mehmed"],
+    answer: "Şehzade Mustafa",
     difficulty: "hard",
     points: 30
   },
@@ -185,7 +169,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 24,
-    question: "Dede Korkut Hikâyeleri'nin bulunduğu bilinen iki el yazması nerededir?",
+    question: "Dede Korkut Hikâyeleri'nin uzun süre bilinen iki el yazması nerededir?",
     options: ["Dresden ve Vatikan kütüphaneleri", "İstanbul ve Kahire kütüphaneleri", "Londra ve Paris kütüphaneleri", "Tahran ve Bağdat kütüphaneleri"],
     answer: "Dresden ve Vatikan kütüphaneleri",
     difficulty: "hard",
@@ -193,7 +177,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 25,
-    question: "Dede Korkut Hikâyeleri kaç hikâyeden oluşmaktadır?",
+    question: "Dede Korkut Kitabı'nın Dresden nüshasında kaç hikâye bulunur?",
     options: ["12", "10", "15", "8"],
     answer: "12",
     difficulty: "medium",
@@ -225,7 +209,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 29,
-    question: "Halk edebiyatında yedi heceli, dört dizeli, uyak düzeni aaab olan nazım birimine ne denir?",
+    question: "Halk edebiyatında yedi heceli, dört dizeli, uyak düzeni aaxa olan nazım birimine ne denir?",
     options: ["Mani", "Türkü", "Destan", "Ninni"],
     answer: "Mani",
     difficulty: "medium",
@@ -240,14 +224,6 @@ const turkEdebiyati1 = [
     points: 30
   },
   {
-    id: 31,
-    question: "'Garip olan bu dünyaya geldim gider oldum / Kem ü kürek ettin gözüm yaşın silmedin' dizeleri hangi şaire aittir?",
-    options: ["Yunus Emre", "Karacaoğlan", "Pir Sultan Abdal", "Âşık Veysel"],
-    answer: "Yunus Emre",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 32,
     question: "Halk hikâyesi türünün Türk edebiyatındaki en ünlü örneği kabul edilen ve Doğu Anadolu kaynaklı aşk hikâyesi hangisidir?",
     options: ["Kerem ile Aslı", "Leyla ile Mecnun", "Arzu ile Kamber", "Tahir ile Zühre"],
@@ -257,9 +233,9 @@ const turkEdebiyati1 = [
   },
   {
     id: 33,
-    question: "Dadaloğlu'nun hangi tarihi olayları anlatan şiirleriyle tanındığı bilinmektedir?",
-    options: ["Ferman ve sürgün — Türkmen Fermanı", "Kurtuluş Savaşı", "Balkan Savaşları", "Osmanlı'nın kuruluşu"],
-    answer: "Ferman ve sürgün — Türkmen Fermanı",
+    question: "Dadaloğlu 'Ferman padişahın, dağlar bizimdir' dizesini hangi olay üzerine söylemiştir?",
+    options: ["Göçebe aşiretlerin zorla iskân edilmesi","Kurtuluş Savaşı","Balkan Savaşları","İstanbul'un fethi"],
+    answer: "Göçebe aşiretlerin zorla iskân edilmesi",
     difficulty: "hard",
     points: 30
   },
@@ -270,14 +246,6 @@ const turkEdebiyati1 = [
     answer: "Makalat",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 35,
-    question: "Halk edebiyatında düzensiz hece ölçüsüyle söylenen, genellikle ağıt niteliği taşıyan uzun ezgili şiirlere ne denir?",
-    options: ["Destan", "Mani", "Koşma", "Semai"],
-    answer: "Destan",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 36,
@@ -377,9 +345,9 @@ const turkEdebiyati1 = [
   },
   {
     id: 48,
-    question: "Ziya Paşa'nın Doğu-Batı meselesini işlediği ve 'Diyar-ı küfre gittim ağladım / Diyar-ı İslam'a geldim ağladım' dizeleriyle başlayan şiiri hangisidir?",
-    options: ["Terkib-i Bend", "Terci-i Bend", "Zafername", "Harabat"],
-    answer: "Terkib-i Bend",
+    question: "'Diyâr-ı küfrü gezdim beldeler kâşaneler gördüm / Dolaştım mülk-i İslâm'ı bütün viraneler gördüm' dizeleri hangi Tanzimat şairine aittir?",
+    options: ["Ziya Paşa","Namık Kemal","Şinasi","Muallim Naci"],
+    answer: "Ziya Paşa",
     difficulty: "hard",
     points: 30
   },
@@ -409,9 +377,9 @@ const turkEdebiyati1 = [
   },
   {
     id: 52,
-    question: "Türk edebiyatında ilk edebi çeviri romanı yapan Şinasi, Fransız yazarlardan kimin şiirlerini çevirmiştir?",
-    options: ["La Fontaine", "Victor Hugo", "Alphonse de Lamartine", "Molière"],
-    answer: "La Fontaine",
+    question: "Fransız şairlerden yaptığı çevirileri 'Tercüme-i Manzume' adıyla yayımlayan Tanzimat yazarı kimdir?",
+    options: ["Şinasi","Namık Kemal","Ziya Paşa","Ahmet Mithat Efendi"],
+    answer: "Şinasi",
     difficulty: "hard",
     points: 30
   },
@@ -440,14 +408,6 @@ const turkEdebiyati1 = [
     points: 30
   },
   {
-    id: 56,
-    question: "Servet-i Fünun edebiyatının etrafında toplandığı derginin adı nedir?",
-    options: ["Servet-i Fünun", "Edebiyat-ı Cedide", "Genç Kalemler", "Türk Yurdu"],
-    answer: "Servet-i Fünun",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 57,
     question: "Servet-i Fünun akımının şiir alanındaki en büyük temsilcisi kabul edilen şair kimdir?",
     options: ["Tevfik Fikret", "Cenap Şahabettin", "Halit Ziya Uşaklıgil", "Mehmet Rauf"],
@@ -457,7 +417,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 58,
-    question: "Tevfik Fikret'in toplumsal ve siyasi eleştirilerini barındıran şiir kitabının adı nedir?",
+    question: "Tevfik Fikret'in 1900'de yayımlanan ve adı 'Kırık Saz' anlamına gelen şiir kitabı hangisidir?",
     options: ["Rübab-ı Şikeste", "Haluk'un Defteri", "Şermin", "Tarih-i Kadim"],
     answer: "Rübab-ı Şikeste",
     difficulty: "medium",
@@ -552,34 +512,10 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 70,
-    question: "Ahmet Haşim'in en ünlü şiiri olan ve 'O belde' imgesiyle anılan şiirin bulunduğu kitap hangisidir?",
-    options: ["Göl Saatleri", "Piyale", "Bize Göre", "Şam'dan Sonra"],
-    answer: "Göl Saatleri",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 71,
     question: "Milli Edebiyat akımının ortaya çıkmasında etkili olan 'Yeni Lisan' makalesinin yayımlandığı dergi hangisidir?",
     options: ["Genç Kalemler", "Türk Yurdu", "Servet-i Fünun", "Türk Derneği"],
     answer: "Genç Kalemler",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 72,
-    question: "Ömer Seyfettin hangi tür edebiyat alanında öne çıkmış ve Türk hikâyeciliğinin kurucusu sayılmaktadır?",
-    options: ["Hikâye", "Roman", "Şiir", "Tiyatro"],
-    answer: "Hikâye",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 73,
-    question: "Ömer Seyfettin'in milliyetçi bilinç ve Türklük vurgusunu işlediği en ünlü hikâyesi hangisidir?",
-    options: ["Primo Türk Çocuğu", "Forsa", "Bomba", "Yalnız Efe"],
-    answer: "Primo Türk Çocuğu",
     difficulty: "medium",
     points: 20
   },
@@ -633,9 +569,9 @@ const turkEdebiyati1 = [
   },
   {
     id: 80,
-    question: "Mehmet Akif Ersoy'un İstiklal Marşı'nın yazımında hangi ilkeyi ön planda tuttuğu bilinmektedir?",
-    options: ["Para ödülünü reddetmek ve milletin malı olarak bırakmak", "Aruz veznini kullanmak", "Dini temaları öne çıkarmak", "Farsça sözcüklerden kaçınmak"],
-    answer: "Para ödülünü reddetmek ve milletin malı olarak bırakmak",
+    question: "Mehmet Akif Ersoy, İstiklal Marşı yarışmasının para ödülünü ne yapmıştır?",
+    options: ["Hayır kurumuna bağışlamıştır","Kitabını bastırmak için kullanmıştır","Ev satın almıştır","Yurt dışı gezisinde harcamıştır"],
+    answer: "Hayır kurumuna bağışlamıştır",
     difficulty: "medium",
     points: 20
   },
@@ -657,7 +593,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 83,
-    question: "Yahya Kemal Beyatlı'nın şiirlerini topladığı tek kitabının adı nedir?",
+    question: "Yahya Kemal Beyatlı'nın 'Sessiz Gemi' ve 'Süleymaniye'de Bayram Sabahı' şiirlerinin yer aldığı kitabı hangisidir?",
     options: ["Kendi Gök Kubbemiz", "Eski Şiirin Rüzgârıyla", "Aziz İstanbul", "Rubailer"],
     answer: "Kendi Gök Kubbemiz",
     difficulty: "medium",
@@ -673,7 +609,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 85,
-    question: "Orhan Veli Kanık'ın 'sıradan insan' ve 'sokak' temalarını işlediği ve Garip akımının simgesi sayılan şiiri hangisidir?",
+    question: "Orhan Veli Kanık'ın 'Hiçbir şeyden çekmedi dünyada / Nasırdan çektiği kadar' dizeleriyle başlayan şiiri hangisidir?",
     options: ["Kitabe-i Seng-i Mezar", "Anlatamıyorum", "Daktilo", "Piraye için Yazılmış"],
     answer: "Kitabe-i Seng-i Mezar",
     difficulty: "medium",
@@ -689,7 +625,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 87,
-    question: "Nazım Hikmet Ran'ın epik şiirini temsil eden ve Türk tarihini konu alan dörtlüklü yapıtının adı nedir?",
+    question: "Nazım Hikmet'in yolcular, mahkûmlar ve köylüler üzerinden Türkiye'nin panoramasını çizdiği destansı eseri hangisidir?",
     options: ["Memleketimden İnsan Manzaraları", "Simavna Kadısıoğlu Şeyh Bedreddin Destanı", "835 Satır", "Benerci Kendini Niçin Öldürdü"],
     answer: "Memleketimden İnsan Manzaraları",
     difficulty: "medium",
@@ -698,30 +634,22 @@ const turkEdebiyati1 = [
   {
     id: 88,
     question: "Nazım Hikmet Ran'ın sevgilisi Piraye'ye hapishaneden yazdığı mektup-şiirleri kapsayan kitabının adı nedir?",
-    options: ["Piraye için Yazılmış", "9-10 Saat Şiirleri", "Dört Hapishaneden", "Saman Sarısı"],
-    answer: "9-10 Saat Şiirleri",
+    options: ["Piraye için Yazılmış","Saat 21-22 Şiirleri","Dört Hapishaneden","Saman Sarısı"],
+    answer: "Saat 21-22 Şiirleri",
     difficulty: "hard",
     points: 30
   },
   {
-    id: 89,
-    question: "Attilâ İlhan'ın toplumcu gerçekçi çizgide kaleme aldığı ve yalnızlık temasını işlediği şiir kitabı hangisidir?",
-    options: ["Ben Sana Mecburum", "Sisler Bulvarı", "Yağmur Kaçağı", "Bel Ağrısı"],
-    answer: "Ben Sana Mecburum",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 90,
-    question: "Cahit Sıtkı Tarancı'nın ölüm temalı en ünlü şiiri 'Otuz Beş Yaş' hangi şairden ilham alınarak yazılmıştır?",
-    options: ["François Villon", "Arthur Rimbaud", "Paul Verlaine", "Charles Baudelaire"],
-    answer: "François Villon",
+    question: "Cahit Sıtkı Tarancı'nın 'Otuz Beş Yaş' şiirinde 'gibi ortasındayız ömrün' denilerek hangi şaire gönderme yapılır?",
+    options: ["Dante","François Villon","Charles Baudelaire","Paul Verlaine"],
+    answer: "Dante",
     difficulty: "hard",
     points: 30
   },
   {
     id: 91,
-    question: "Necip Fazıl Kısakürek'in metafizik sıkıntıyı anlattığı en ünlü şiiri hangisidir?",
+    question: "Necip Fazıl Kısakürek'in gece boş sokaklarda yürüyen yalnız insanı anlattığı ünlü şiiri hangisidir?",
     options: ["Kaldırımlar", "Büyük Doğu", "Çile", "Sonsuzluk Kervanı"],
     answer: "Kaldırımlar",
     difficulty: "easy",
@@ -729,7 +657,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 92,
-    question: "'Ben sana mecburum bilemezsin / Yalnız senin gözlerinde çiçek açıyor bahar' dizeleri hangi şaire aittir?",
+    question: "'Ben sana mecburum bilemezsin / Adını mıh gibi aklımda tutuyorum' dizeleri hangi şaire aittir?",
     options: ["Attilâ İlhan", "Nazım Hikmet", "Cahit Sıtkı Tarancı", "Cemal Süreya"],
     answer: "Attilâ İlhan",
     difficulty: "medium",
@@ -760,14 +688,6 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 96,
-    question: "Murathan Mungan hangi türlerde eserler vermiş olup hangi yapıtıyla en geniş okur kitlesine ulaşmıştır?",
-    options: ["Şiir, oyun, hikâye — Kaf Dağının Önündeki Asker", "Roman, şiir — Üç Aynalı Kırk Oda", "Tiyatro, roman — Mahmud ile Yezida", "Deneme, şiir — Son İstanbul"],
-    answer: "Şiir, oyun, hikâye — Kaf Dağının Önündeki Asker",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 97,
     question: "Reşat Nuri Güntekin'in öğretmen Feride'nin Anadolu'daki serüvenini anlattığı romanı hangisidir?",
     options: ["Çalıkuşu", "Yaprak Dökümü", "Acımak", "Dudaktan Kalbe"],
@@ -777,7 +697,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 98,
-    question: "Reşat Nuri Güntekin'in geleneksel değerlerin yitirilmesini Ömeroğlu ailesi üzerinden anlattığı romanı hangisidir?",
+    question: "Reşat Nuri Güntekin'in geleneksel değerlerin yitirilmesini Ali Rıza Bey ve ailesi üzerinden anlattığı romanı hangisidir?",
     options: ["Yaprak Dökümü", "Çalıkuşu", "Miskinler Tekkesi", "Yeşil Gece"],
     answer: "Yaprak Dökümü",
     difficulty: "medium",
@@ -834,18 +754,10 @@ const turkEdebiyati1 = [
   {
     id: 105,
     question: "Yaşar Kemal'in Çukurova'yı ve Türk köylüsünün direniş ruhunu anlattığı dört ciltlik romanı hangisidir?",
-    options: ["İnce Memed", "Memed My Hawk", "Dağın Öte Yüzü", "Yusufçuk Yusuf"],
+    options: ["İnce Memed","Yer Demir Gök Bakır","Dağın Öte Yüzü","Yusufçuk Yusuf"],
     answer: "İnce Memed",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 106,
-    question: "Yaşar Kemal'in Nobel Edebiyat Ödülü'ne aday gösterildiği yıllar boyunca ödülü kazanamamasına rağmen aldığı önemli Fransız ödülü hangisidir?",
-    options: ["Prix Médicis étranger", "Prix Goncourt", "Prix Renaudot", "Prix Femina"],
-    answer: "Prix Médicis étranger",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 107,
@@ -905,7 +817,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 114,
-    question: "Halide Edib Adıvar'ın İstanbul'da bir mahalle kültürünü ve Türk-Rum birlikteliğini işlediği romanı hangisidir?",
+    question: "Halide Edib Adıvar'ın II. Abdülhamid dönemi İstanbul'unda hafız Rabia'nın hikâyesini anlattığı romanı hangisidir?",
     options: ["Sinekli Bakkal", "Ateşten Gömlek", "Handan", "Vurun Kahpeye"],
     answer: "Sinekli Bakkal",
     difficulty: "medium",
@@ -929,7 +841,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 117,
-    question: "Elif Şafak'ın Osmanlı ve modern İstanbul'u birbirine bağlayan ve bir ailenin sırlarını anlatan romanı hangisidir?",
+    question: "Elif Şafak'ın İstanbullu bir Türk ailesi ile Ermeni asıllı Amerikalı bir ailenin kesişen sırlarını anlatan romanı hangisidir?",
     options: ["Baba ve Piç", "Aşk", "Pinhan", "Şehrin Aynaları"],
     answer: "Baba ve Piç",
     difficulty: "medium",
@@ -945,7 +857,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 119,
-    question: "İhsan Oktay Anar'ın 18. yüzyıl İstanbul'unu alegorik ve fantastik bir dille anlattığı ilk romanı hangisidir?",
+    question: "İhsan Oktay Anar'ın 17. yüzyıl İstanbul'unu fantastik bir dille anlattığı ilk romanı hangisidir?",
     options: ["Puslu Kıtalar Atlası", "Kitab-ül Hiyel", "Amat", "Suskunlar"],
     answer: "Puslu Kıtalar Atlası",
     difficulty: "medium",
@@ -961,7 +873,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 121,
-    question: "Sait Faik Abasıyanık'ın balıkçıları ve İstanbul'un kenar semtlerini anlattığı en ünlü hikâye kitabı hangisidir?",
+    question: "Sait Faik Abasıyanık'ın 1936'da yayımlanan ilk hikâye kitabı hangisidir?",
     options: ["Semaver", "Şimdi Sevişme Vakti", "Alemdağ'da Var Bir Yılan", "Havada Bulut"],
     answer: "Semaver",
     difficulty: "hard",
@@ -969,7 +881,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 122,
-    question: "Ömer Seyfettin'in Osmanlı döneminde yaşanan adaletsizliği ve köylünün çıkışını anlattığı hikâyesi hangisidir?",
+    question: "Ömer Seyfettin'in, korsanlara esir düşüp yıllarca kürek çeken yaşlı bir Türk denizcisini anlattığı hikâyesi hangisidir?",
     options: ["Forsa", "Bomba", "Yalnız Efe", "Diyet"],
     answer: "Forsa",
     difficulty: "medium",
@@ -982,14 +894,6 @@ const turkEdebiyati1 = [
     answer: "Maupassant'ta güçlü olay örgüsü; Çehov'da atmosfer ve iç dünya",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 124,
-    question: "Muzaffer İzgü'nün hicivli üslubuyla kaleme aldığı ve memur yaşamını anlattığı en ünlü eseri hangisidir?",
-    options: ["Gıdı Gıdı Edebiyat", "Memurlar", "Hababam Sınıfı", "Bizim Köyün Şairi"],
-    answer: "Gıdı Gıdı Edebiyat",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 125,
@@ -1008,16 +912,8 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 127,
-    question: "Haldun Taner'in gecekondu yaşamını ve zorlu kader oyununu anlattığı epik oyunu hangisidir?",
-    options: ["Keşanlı Ali Destanı", "Fazilet Eczanesi", "Gözlerimi Kaparım Vazifemi Yaparım", "Dışarısı"],
-    answer: "Keşanlı Ali Destanı",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 128,
-    question: "Güngör Dilmen'in Anadolu mitolojisinden ilham alan ve Troya savaşlarını konu edinen oyunu hangisidir?",
+    question: "Güngör Dilmen'in eşek kulaklı Frigya kralı efsanesinden yola çıkan oyunu hangisidir?",
     options: ["Midas'ın Kulakları", "Akad'ın Yayı", "Kurban", "Ben Anadolu"],
     answer: "Midas'ın Kulakları",
     difficulty: "medium",
@@ -1025,25 +921,17 @@ const turkEdebiyati1 = [
   },
   {
     id: 129,
-    question: "Türk tiyatrosunda modern anlamda ilk sahne çalışmalarını başlatan ve 'Darülbedayi'yi kuran isim kimdir?",
-    options: ["André Antoine", "Şinasi", "Namık Kemal", "Halit Ziya"],
+    question: "1914'te Darülbedayi'nin kuruluşu için İstanbul'a davet edilen Fransız tiyatro adamı kimdir?",
+    options: ["André Antoine","Jean Vilar","Jacques Copeau","Antonin Artaud"],
     answer: "André Antoine",
     difficulty: "hard",
     points: 30
   },
   {
     id: 130,
-    question: "Türk geleneksel tiyatrosunda Karagöz hangi bölgede ortaya çıkmış ve en çok hangi şehirde gelişmiştir?",
+    question: "Yaygın rivayete göre Karagöz ile Hacivat hangi şehirdeki cami inşaatında çalışmıştır?",
     options: ["Bursa", "İstanbul", "Edirne", "Konya"],
     answer: "Bursa",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 131,
-    question: "Karagöz oyununda Hacivat karakterini diğerlerinden ayıran özellik nedir?",
-    options: ["Aydın ve sofistike dil kullanan şehirli tip", "Kaba ve cahil taşralı tip", "Sarhoş ve eğlenceli tip", "Zengin ve kibirli tip"],
-    answer: "Aydın ve sofistike dil kullanan şehirli tip",
     difficulty: "medium",
     points: 20
   },
@@ -1072,14 +960,6 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 135,
-    question: "'Bilinç akışı' tekniğinin Türk edebiyatındaki en erken ve en başarılı örneklerinden sayılan roman hangisidir?",
-    options: ["Huzur — Ahmet Hamdi Tanpınar", "Kara Kitap — Orhan Pamuk", "Mai ve Siyah — Halit Ziya", "Eylül — Mehmet Rauf"],
-    answer: "Huzur — Ahmet Hamdi Tanpınar",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 136,
     question: "Türk edebiyatında 'roman' türü Tanzimat'tan önce neden gelişmemişti?",
     options: ["Nesir geleneği zayıftı; edebi anlatı olarak mesnevi ve hikâye hâkimdi", "Matbaa yoktu", "Okuyucu kitlesi yoktu", "Sansür uygulanıyordu"],
@@ -1089,7 +969,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 137,
-    question: "Türk edebiyatında 'deneme' türünün en güçlü kalemi olarak kabul edilen ve 'Mavi Anadolu' teziyle tanınan yazar kimdir?",
+    question: "Türk edebiyatında 'deneme' türünün en güçlü kalemi kabul edilen, 'Günlerin Getirdiği' ve 'Karalama Defteri' kitaplarının yazarı kimdir?",
     options: ["Nurullah Ataç", "Ahmet Hamdi Tanpınar", "Suut Kemal Yetkin", "Sabahattin Eyüboğlu"],
     answer: "Nurullah Ataç",
     difficulty: "medium",
@@ -1146,7 +1026,7 @@ const turkEdebiyati1 = [
   {
     id: 144,
     question: "Kutadgu Bilig hangi ölçüyle yazılmıştır?",
-    options: ["Aruz ölçüsü", "Hece ölçüsü", "Serbest ölçü", "Her ikisi"],
+    options: ["Aruz ölçüsü","Hece ölçüsü","Serbest ölçü","Serbest müstezat"],
     answer: "Aruz ölçüsü",
     difficulty: "medium",
     points: 20
@@ -1200,26 +1080,10 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 151,
-    question: "Uygur Türkleri döneminde kaleme alınan Maniheist ve Budist içerikli Türkçe metinlerin toplu adı nedir?",
-    options: ["Uygur metinleri", "Orhun metinleri", "Yenisey yazıtları", "Kül Tigin yazıtları"],
-    answer: "Uygur metinleri",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 152,
-    question: "Türk edebiyatında 'büyülü gerçekçilik' akımıyla özdeşleşen ve 'Gece','Ölümsüzlük' romanlarını yazan Bilge Karasu hangi ödülü almıştır?",
-    options: ["Sedat Simavi Edebiyat Ödülü", "TDK Ödülü", "Orhan Kemal Roman Ödülü", "Nobel adayı"],
-    answer: "Sedat Simavi Edebiyat Ödülü",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 153,
-    question: "Türkiye'de verilen en prestijli devlet edebiyat ödülü hangisidir?",
-    options: ["Türkiye Büyük Millet Meclisi Kültür Sanat Büyük Ödülü", "Nobel Edebiyat Ödülü", "Booker Prize", "TDK Dil Ödülü"],
-    answer: "Türkiye Büyük Millet Meclisi Kültür Sanat Büyük Ödülü",
+    question: "Bilge Karasu, 'Gece' romanıyla 1991'de hangi uluslararası ödülü kazanmıştır?",
+    options: ["Pegasus Edebiyat Ödülü","Booker Ödülü","Goncourt Ödülü","Cervantes Ödülü"],
+    answer: "Pegasus Edebiyat Ödülü",
     difficulty: "hard",
     points: 30
   },
@@ -1265,7 +1129,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 159,
-    question: "Nazım Hikmet'in Türk vatandaşlığından çıkarıldığı ve Çek vatandaşlığına geçtiği bilinmektedir; Türk vatandaşlığı hangi yıl yeniden iade edilmiştir?",
+    question: "1951'de Türk vatandaşlığından çıkarılan Nazım Hikmet'e vatandaşlığı hangi yıl iade edilmiştir?",
     options: ["2009", "1995", "2002", "2016"],
     answer: "2009",
     difficulty: "hard",
@@ -1321,7 +1185,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 166,
-    question: "Türk edebiyatında 'Hamse' sahibi şairlerin en ünlüsü olarak Anadolu sahasında hangi şair kabul edilir?",
+    question: "Çağatay Türkçesiyle hamse yazan 15. yüzyıl şairi kimdir?",
     options: ["Ali Şir Nevai", "Fuzuli", "Hamdullah Hamdi", "Lami'i Çelebi"],
     answer: "Ali Şir Nevai",
     difficulty: "hard",
@@ -1352,14 +1216,6 @@ const turkEdebiyati1 = [
     points: 30
   },
   {
-    id: 170,
-    question: "Türk edebiyatında 'anlatıcı ben' ve 'yaşayan ben' ayrımını kuramsal olarak ele alan yazar kimdir?",
-    options: ["Ahmet Hamdi Tanpınar", "Nurullah Ataç", "Suut Kemal Yetkin", "Mehmet Kaplan"],
-    answer: "Ahmet Hamdi Tanpınar",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 171,
     question: "Divan şiirinde 'mazmun' ne anlama gelir?",
     options: ["Kalıplaşmış, sembolik anlam taşıyan şiir imgesi", "Şiirin kafiyesi", "Şiirin vezni", "Şiirin başlığı"],
@@ -1385,7 +1241,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 174,
-    question: "'Hayali' mahlasıyla tanınan ve 16. yüzyılın en güçlü Türk lirik şairi sayılan divan şairi kimdir?",
+    question: "'Ol mâhîler ki deryâ içredir deryâyı bilmezler' dizesiyle tanınan 16. yüzyıl divan şairi kimdir?",
     options: ["Hayali Bey", "Baki", "Fuzuli", "Necati"],
     answer: "Hayali Bey",
     difficulty: "hard",
@@ -1393,19 +1249,11 @@ const turkEdebiyati1 = [
   },
   {
     id: 175,
-    question: "Fuzuli'nin Bağdat'ta Türkçe, Farsça ve Arapça divanının yanı sıra yazdığı ve suyun yokluğunu ağlayarak anlattığı eseri hangisidir?",
-    options: ["Şikâyetname", "Beng ü Bade", "Hadis-i Erbain", "Mektuplar"],
-    answer: "Şikâyetname",
+    question: "Fuzuli'nin Hz. Muhammed'e övgü olarak yazdığı ünlü naat hangisidir?",
+    options: ["Su Kasidesi","Şikâyetname","Beng ü Bade","Leyla ve Mecnun"],
+    answer: "Su Kasidesi",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 176,
-    question: "Türk edebiyatında 'Milli Roman' kavramıyla öne çıkan ve Anadolu'yu romanın mekânı olarak benimseyen ilk yazar kimdir?",
-    options: ["Halide Edib Adıvar", "Yakup Kadri Karaosmanoğlu", "Reşat Nuri Güntekin", "Ömer Seyfettin"],
-    answer: "Halide Edib Adıvar",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 177,
@@ -1432,14 +1280,6 @@ const turkEdebiyati1 = [
     points: 30
   },
   {
-    id: 180,
-    question: "Türk edebiyatında 'çevre romanı' kavramının öncüsü sayılan ve Bodrum yaşamını anlatan yazar kimdir?",
-    options: ["Cevat Şakir Kabaağaçlı", "Sait Faik Abasıyanık", "Yaşar Kemal", "Orhan Kemal"],
-    answer: "Cevat Şakir Kabaağaçlı",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 181,
     question: "'Mavi Sürgün' adlı eserin yazarı ve denizle bütünleşmiş kimliğiyle tanınan yazar kimdir?",
     options: ["Cevat Şakir Kabaağaçlı", "Yaşar Kemal", "Sait Faik", "Sabahattin Ali"],
@@ -1457,7 +1297,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 183,
-    question: "Türk edebiyatında 'çocuk edebiyatı' alanında en önemli kalemi olan ve 'Küçük Prens'i Türkçeye kazandıran çevirmen-yazar kimdir?",
+    question: "'Küçük Prens'i Cemal Süreya ile birlikte Türkçeye çeviren öykücü kimdir?",
     options: ["Tomris Uyar", "Rıfat Ilgaz", "Aziz Nesin", "Talip Apaydın"],
     answer: "Tomris Uyar",
     difficulty: "hard",
@@ -1468,14 +1308,6 @@ const turkEdebiyati1 = [
     question: "Aziz Nesin hangi edebi türde en başarılı olup toplamda kaç kitap kaleme almıştır?",
     options: ["Mizah ve hiciv — 100'den fazla kitap", "Roman — 50 kitap", "Şiir — 30 kitap", "Tiyatro — 20 kitap"],
     answer: "Mizah ve hiciv — 100'den fazla kitap",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 185,
-    question: "Aziz Nesin'in en ünlü eserlerinden biri olan ve bürokrasi ile sıradan insanı işlediği hikâye kitabının adı nedir?",
-    options: ["Memleketin Birinde", "Zübük", "Yaşar Ne Yaşar Ne Yaşamaz", "Gol Kralı"],
-    answer: "Memleketin Birinde",
     difficulty: "medium",
     points: 20
   },
@@ -1504,14 +1336,6 @@ const turkEdebiyati1 = [
     points: 30
   },
   {
-    id: 189,
-    question: "Türk edebiyatında 'kalem' dergisini çıkararak karikatür ve mizahı edebiyatla buluşturan isim kimdir?",
-    options: ["Ramiz Gökçe", "Salih Memecan", "Turhan Selçuk", "Cemal Nadir"],
-    answer: "Cemal Nadir",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 190,
     question: "Türkiye'nin en uzun soluklu ve köklü edebi ödülü olan 'Orhan Kemal Roman Armağanı' ilk kez hangi yılda verilmiştir?",
     options: ["1972", "1980", "1965", "1990"],
@@ -1528,34 +1352,10 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 192,
-    question: "Türk edebiyatında Cumhuriyet döneminin ilk kadın roman yazarı olarak öne çıkan isim kimdir?",
-    options: ["Halide Edib Adıvar", "Fatma Aliye Hanım", "Müfide Ferit Tek", "Güzide Sabri"],
-    answer: "Halide Edib Adıvar",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 193,
     question: "Servet-i Fünun dönemi şiirinde kullanılan 'enjambement' tekniği ne anlama gelir?",
     options: ["Cümlenin bir dizede bitmeyip sonraki dizeye taşması", "Kafiye düzeni", "Redif kullanımı", "Kelime tekrarı"],
     answer: "Cümlenin bir dizede bitmeyip sonraki dizeye taşması",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 194,
-    question: "Türk edebiyatında Nazım Hikmet ile birlikte 'serbest şiir'i Türkçede yerleştiren ve 'Garip' akımını kuran şairlerin bu anlayışı benimsemesinin temel nedeni nedir?",
-    options: ["Şiirin kalıplardan kurtularak sıradan insanın diline kavuşması", "Aruz veznini kolaylaştırmak", "Fransız sembolizmini taklit etmek", "Halk şiirine dönmek"],
-    answer: "Şiirin kalıplardan kurtularak sıradan insanın diline kavuşması",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 195,
-    question: "'Hiçbir şey yazmadım ben / Ne ağıt ne türkü / Sana ait her şey / Sende kalsın artık' dizeleri hangi çağdaş Türk şairine aittir?",
-    options: ["Cemal Süreya", "Edip Cansever", "Turgut Uyar", "Ece Ayhan"],
-    answer: "Cemal Süreya",
     difficulty: "hard",
     points: 30
   },
@@ -1566,22 +1366,6 @@ const turkEdebiyati1 = [
     answer: "Aziz Nesin",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 197,
-    question: "Türk edebiyatında 'saf şiir' anlayışının kuramcısı ve uygulayıcısı olarak kabul edilen şair kimdir?",
-    options: ["Yahya Kemal Beyatlı", "Ahmet Haşim", "Ahmet Muhip Dıranas", "Cahit Sıtkı Tarancı"],
-    answer: "Yahya Kemal Beyatlı",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 198,
-    question: "Türk edebiyatında 'minyatür roman' ya da kısa roman türünün en önemli örneklerinden biri sayılan ve tek cümleden oluşan yoğun anlatımıyla öne çıkan yazar kimdir?",
-    options: ["Bilge Karasu", "Oğuz Atay", "Orhan Pamuk", "Adalet Ağaoğlu"],
-    answer: "Bilge Karasu",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 199,
@@ -1596,14 +1380,6 @@ const turkEdebiyati1 = [
     question: "Türk edebiyatında 'varlık' dergisi kaç yılında kurulmuş ve Türk edebiyatına nasıl bir katkı sağlamıştır?",
     options: ["1933 — Aydınlanmacı çizgide edebiyat ve kültür dergisi", "1950 — Sol eğilimli eleştiri platformu", "1960 — Milliyetçi edebiyat dergisi", "1923 — Cumhuriyet'in ilk edebi dergisi"],
     answer: "1933 — Aydınlanmacı çizgide edebiyat ve kültür dergisi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 201,
-    question: "Orhan Veli Kanık'ın ölümünden sonra yayımlanan ve Paris izlenimlerini içeren kitabının adı nedir?",
-    options: ["Nasreddin Hoca'ya Ağıtlar", "Destan Gibi", "Yaprak", "Karşı"],
-    answer: "Nasreddin Hoca'ya Ağıtlar",
     difficulty: "hard",
     points: 30
   },
@@ -1640,22 +1416,6 @@ const turkEdebiyati1 = [
     points: 10
   },
   {
-    id: 206,
-    question: "Türk edebiyatında 'roman' ilk Cumhuriyet döneminde hangi iki ana kola ayrılmıştır?",
-    options: ["Toplumsal roman ve psikolojik roman", "Tarihi roman ve polisiye roman", "Köy romanı ve şehir romanı", "Aşk romanı ve siyasi roman"],
-    answer: "Toplumsal roman ve psikolojik roman",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 207,
-    question: "Türk edebiyatında 'Yön' ve 'Devrim' dergisiyle tanınan ve edebiyat-siyaset kesişiminde yer alan yazar kimdir?",
-    options: ["Attilâ İlhan", "Kemal Tahir", "Çetin Altan", "Mümtaz Soysal"],
-    answer: "Kemal Tahir",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 208,
     question: "Divan edebiyatında 'mahlas' ne anlama gelir?",
     options: ["Şairin şiirlerinde kullandığı takma ad", "Şiirin son beyti", "Şiirin kafiye düzeni", "Şiirin adı"],
@@ -1680,14 +1440,6 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 211,
-    question: "Türk edebiyatında 'çocuklar için şiir' alanının en sevilen ismi olan ve 'Çiçekler Diyarı' şiirleriyle tanınan şair kimdir?",
-    options: ["Tevfik Fikret", "Ziya Gökalp", "Mehmet Emin Yurdakul", "Ali Ekrem Bolayır"],
-    answer: "Tevfik Fikret",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 212,
     question: "Türk edebiyatında 'Beş Hececiler' olarak bilinen şair grubunun ortak özelliği nedir?",
     options: ["Hece ölçüsünü ve milli temaları benimsemek", "Aruz veznini kullanmak", "Serbest şiir yazmak", "Batı şiirini taklit etmek"],
@@ -1696,26 +1448,10 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 213,
-    question: "'Beş Hececiler'den biri olan ve 'Ankara' şiiriyle tanınan şair kimdir?",
-    options: ["Yusuf Ziya Ortaç", "Faruk Nafiz Çamlıbel", "Orhan Seyfi Orhon", "Halit Fahri Ozansoy"],
-    answer: "Faruk Nafiz Çamlıbel",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 214,
-    question: "Faruk Nafiz Çamlıbel'in Anadolu insanını ve Batı hayranlığını ironik biçimde ele aldığı şiiri hangisidir?",
+    question: "Faruk Nafiz Çamlıbel'in bir Anadolu yolculuğunu ve Maraşlı Şeyhoğlu Satılmış'ı anlattığı şiiri hangisidir?",
     options: ["Han Duvarları", "Sanat", "Çoban Çeşmesi", "Akıncılar"],
     answer: "Han Duvarları",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 215,
-    question: "Türk edebiyatında 'akım' kavramının karşılığı olarak kullanılan Osmanlıca/Türkçe kelime nedir?",
-    options: ["Cereyan / akım / eğilim", "Kalem", "Tarz", "Mektep"],
-    answer: "Cereyan / akım / eğilim",
     difficulty: "medium",
     points: 20
   },
@@ -1736,14 +1472,6 @@ const turkEdebiyati1 = [
     points: 30
   },
   {
-    id: 218,
-    question: "Türk edebiyatında 'naturalizm'in ilk temsilcisi sayılan Nabizade Nâzım'ın 'Karabibik' adlı eserindeki anlatım özelliği nedir?",
-    options: ["Köy yaşamını gözlemci ve bilimsel bir bakışla aktarmak", "Romantik bir aşkı işlemek", "Tarihi bir dönemi canlandırmak", "Dini temaları ele almak"],
-    answer: "Köy yaşamını gözlemci ve bilimsel bir bakışla aktarmak",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 219,
     question: "Türk edebiyatında 'Millî Edebiyat' akımının sona erişi ve 'Cumhuriyet Edebiyatı'na geçişi simgeleyen yıl hangisidir?",
     options: ["1923", "1919", "1908", "1930"],
@@ -1760,44 +1488,12 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 221,
-    question: "Cumhuriyet dönemi Türk edebiyatında 'Maviciler' olarak bilinen grup hangi dergide toplanmıştır?",
-    options: ["Mavi", "Varlık", "Hisar", "Yeditepe"],
-    answer: "Mavi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 222,
-    question: "Türk edebiyatında 'Toplumcu Gerçekçiler' ile 'Bağımsız Gerçekçiler' arasındaki temel ayrım nedir?",
-    options: ["Toplumcu gerçekçiler sınıf çatışmasını; bağımsızlar bireysel gerçekliği öne çıkarır", "Birincisi şiir, ikincisi roman yazar", "Birincisi hece, ikincisi aruz kullanır", "Hiçbir fark yoktur"],
-    answer: "Toplumcu gerçekçiler sınıf çatışmasını; bağımsızlar bireysel gerçekliği öne çıkarır",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 223,
-    question: "Haldun Taner'in yarı belgesel, yarı kurgusal üslubuyla yazdığı ve İstanbul'un Beyoğlu semtini anlattığı eseri hangisidir?",
-    options: ["Sancho'nun Sabah Yürüyüşü", "Keşanlı Ali Destanı", "On İkiye Bir Var", "Gözlerimi Kaparım Vazifemi Yaparım"],
-    answer: "On İkiye Bir Var",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 224,
     question: "Türk edebiyatında 'Fecr-i Ati' topluluğunun kaç yıl varlık sürdürdüğü bilinmektedir?",
     options: ["Yaklaşık 3 yıl", "10 yıl", "5 yıl", "15 yıl"],
     answer: "Yaklaşık 3 yıl",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 225,
-    question: "Türk edebiyatında 'varoluşçu' temalar işleyen ve 'Yüz: 1981' adlı romanıyla tanınan yazar kimdir?",
-    options: ["Ferit Edgü", "Oğuz Atay", "Adalet Ağaoğlu", "Bilge Karasu"],
-    answer: "Ferit Edgü",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 226,
@@ -1832,14 +1528,6 @@ const turkEdebiyati1 = [
     points: 10
   },
   {
-    id: 230,
-    question: "Türk edebiyatında 'Çağdaş Türk Edebiyatı' döneminin başlangıcı genel olarak hangi yıl kabul edilir?",
-    options: ["1950", "1923", "1960", "1980"],
-    answer: "1950",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 231,
     question: "Divan edebiyatında 'zemin' nedir?",
     options: ["Başka bir şairin şiirine nazire söylerken alınan şiirin adı", "Şiirin zemini yani kafiyesi", "Şiirin son bölümü", "Şiirin ana teması"],
@@ -1860,22 +1548,6 @@ const turkEdebiyati1 = [
     question: "Ahmet Haşim'in 'Piyale' kitabında öne çıkan sembolist şiir özelliği nedir?",
     options: ["Müzikalite, kapalı imgeler ve alacakaranlık renkler", "Açık anlatım ve milli temalar", "Aruz ile klasik biçim", "Aşk ve doğa tasvirleri"],
     answer: "Müzikalite, kapalı imgeler ve alacakaranlık renkler",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 234,
-    question: "Türk edebiyatında Cumhuriyet döneminin ilk şiir antolojisini derleyen isim kimdir?",
-    options: ["Yaşar Nabi Nayır", "Nurullah Ataç", "Ahmet Hamdi Tanpınar", "Mehmet Kaplan"],
-    answer: "Yaşar Nabi Nayır",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 235,
-    question: "Türk edebiyatında 'Laik Türk Aydını' figürünü en iyi yansıtan roman hangisidir?",
-    options: ["Ankara — Yakup Kadri Karaosmanoğlu", "Huzur — Ahmet Hamdi Tanpınar", "Kara Kitap — Orhan Pamuk", "Tutunamayanlar — Oğuz Atay"],
-    answer: "Ankara — Yakup Kadri Karaosmanoğlu",
     difficulty: "medium",
     points: 20
   },
@@ -1905,7 +1577,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 239,
-    question: "Refik Halit Karay'ın Anadolu'yu ve sürgün hayatını anlattığı hikâye kitabı hangisidir?",
+    question: "Refik Halit Karay'ın Anadolu'daki sürgün yıllarının gözlemlerini anlattığı hikâye kitabı hangisidir?",
     options: ["Memleket Hikâyeleri", "Gurbet Hikâyeleri", "Tanrı Misafiri", "Ot Bitti Eşek Durdu"],
     answer: "Memleket Hikâyeleri",
     difficulty: "medium",
@@ -1928,14 +1600,6 @@ const turkEdebiyati1 = [
     points: 30
   },
   {
-    id: 242,
-    question: "Türk edebiyatında 'Cumhuriyet'in ilanından sonra' yayımlanan ilk büyük roman hangisidir?",
-    options: ["Çalıkuşu — Reşat Nuri Güntekin", "Yaban — Yakup Kadri", "Ateşten Gömlek", "Sinekli Bakkal"],
-    answer: "Çalıkuşu — Reşat Nuri Güntekin",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 243,
     question: "Divan edebiyatında 'müstezad' nedir?",
     options: ["Her dizesine kısa bir dize eklenerek oluşturulan şekil", "İki dilli şiir", "Beş kıtalı şiir", "Altılı bent"],
@@ -1944,28 +1608,12 @@ const turkEdebiyati1 = [
     points: 30
   },
   {
-    id: 244,
-    question: "Türk edebiyatında 'çerçeve hikâye' tekniğinin en eski örneği sayılan Doğu kaynaklı yapıt hangisidir?",
-    options: ["Binbir Gece Masalları", "Dede Korkut", "Kelile ve Dimne", "Şehname"],
-    answer: "Binbir Gece Masalları",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 245,
     question: "Türk edebiyatında 'Tanzimat'tan Cumhuriyet'e' geçiş sürecinde köprü görevi gören ve hem divan hem modern şiiri bilen şair kimdir?",
     options: ["Yahya Kemal Beyatlı", "Ahmet Haşim", "Mehmet Akif Ersoy", "Tevfik Fikret"],
     answer: "Yahya Kemal Beyatlı",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 246,
-    question: "Turgut Uyar'ın İkinci Yeni akımı içindeki özgün kimliğini yansıtan ve 'Büyük Saat' gibi şiirleriyle öne çıktığı kitabı hangisidir?",
-    options: ["Divan", "Tütünler Islak", "Görüntüler", "Kayayı Delen İncir"],
-    answer: "Divan",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 247,
@@ -1984,28 +1632,12 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 249,
-    question: "Türk edebiyatında 'şiirde vezin' tartışmasını 19. yüzyılın sonunda başlatan önemli antoloji hangisidir?",
-    options: ["Muallim Naci — Osmanlı Şairleri", "Ziya Paşa — Harabat", "Ekrem — Zemzeme", "Fikret — Rübab-ı Şikeste"],
-    answer: "Ziya Paşa — Harabat",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 250,
     question: "Türk edebiyatında 'Divan edebiyatı'nın sona erişi hangi dönem/olayla açıklanır?",
     options: ["Tanzimat Fermanı ve Şinasi ile başlayan Batı etkisi", "Osmanlı'nın çöküşü", "Matbaanın kabulü", "Arap alfabesinin değişmesi"],
     answer: "Tanzimat Fermanı ve Şinasi ile başlayan Batı etkisi",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 251,
-    question: "Leskofçalı Galip'in 19. yüzyılda yazdığı ve eski şiiri savunduğu eseri hangi türdedir?",
-    options: ["Kaside", "Gazel", "Mesnevi", "Rubai"],
-    answer: "Kaside",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 252,
@@ -2114,8 +1746,8 @@ const turkEdebiyati1 = [
   {
     id: 265,
     question: "Halk edebiyatında 'koçaklama' türünün özelliği nedir?",
-    options: ["Yiğitlik ve savaşı konu alan lirik şiir", "Ağıt", "Aşk şiiri", "Güzelleme"],
-    answer: "Yiğitlik ve savaşı konu alan lirik şiir",
+    options: ["Yiğitlik ve savaşı konu alan coşkulu şiir","Ağıt","Aşk şiiri","Güzelleme"],
+    answer: "Yiğitlik ve savaşı konu alan coşkulu şiir",
     difficulty: "easy",
     points: 10
   },
@@ -2161,7 +1793,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 271,
-    question: "Ahmet Mithat Efendi'nin gazetecilik anlayışını ve yazdığı gazeteyi göz önüne aldığınızda, hangi gazeteyi çıkardığı bilinmektedir?",
+    question: "Ahmet Mithat Efendi'nin 1878'de çıkarmaya başladığı gazete hangisidir?",
     options: ["Tercüman-ı Hakikat", "Tercüman-ı Ahval", "Tasvir-i Efkâr", "Sabah"],
     answer: "Tercüman-ı Hakikat",
     difficulty: "medium",
@@ -2176,28 +1808,12 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 273,
-    question: "Abdülhak Hamit Tarhan'ın 'Şair-i Azam' unvanını alması hangi eserlerine dayanır?",
-    options: ["Ölçüsüz ve sahne dışı tiyatroları, Makber mersiyesi", "Gazelleri", "Kasideleri", "Hikayeleri"],
-    answer: "Ölçüsüz ve sahne dışı tiyatroları, Makber mersiyesi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 274,
     question: "Tanzimat'ın ikinci nesli şairlerinden olan Recaizade Mahmut Ekrem'in öğrencisi ve Servet-i Fünun akımını doğrudan başlatan genç şair kimdir?",
     options: ["Tevfik Fikret", "Cenap Şahabettin", "Halit Ziya", "Mehmet Rauf"],
     answer: "Tevfik Fikret",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 275,
-    question: "Tanzimat döneminde yazılmış ve köy yaşamını anlatan ilk uzun hikâye olma özelliğini taşıyan eserin adı ve yazarı nedir?",
-    options: ["Karabibik — Nabizade Nâzım", "Felatun Bey ile Rakım Efendi — Ahmet Mithat", "İntibah — Namık Kemal", "Araba Sevdası — Recaizade"],
-    answer: "Karabibik — Nabizade Nâzım",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 276,
@@ -2240,30 +1856,6 @@ const turkEdebiyati1 = [
     points: 30
   },
   {
-    id: 281,
-    question: "Ömer Seyfettin'in çocukların düş gücünü ve Türk-İslam geleneğini yansıtan hikâye kitabı hangisidir?",
-    options: ["Yüksek Ökçeler", "Ashab-ı Kehfimiz", "Bomba", "Kaşağı"],
-    answer: "Yüksek Ökçeler",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 282,
-    question: "Ömer Seyfettin'in milliyetçilik duygusunu ironi ve hüzünle işlediği 'Primo Türk Çocuğu' hikâyesindeki çocuğun başına ne gelir?",
-    options: ["İtalyan arkadaşları tarafından dışlanır ve ağlar", "Savaşta şehit düşer", "Büyük bir ödül kazanır", "Okulu bitirir"],
-    answer: "İtalyan arkadaşları tarafından dışlanır ve ağlar",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 283,
-    question: "Ziya Gökalp'in Türkçülük ideolojisini özetleyen 'Türkleşmek, İslamlaşmak, Muasırlaşmak' formülü hangi eserinde yer alır?",
-    options: ["Türkleşmek İslamlaşmak Muasırlaşmak", "Türkçülüğün Esasları", "Kızıl Elma", "Altın Işık"],
-    answer: "Türkleşmek İslamlaşmak Muasırlaşmak",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 284,
     question: "Halide Edib Adıvar'ın Amerika'da verdiği konferansları içeren ve Türk modernleşmesini anlattığı İngilizce eseri hangisidir?",
     options: ["Turkey Faces West", "The Clown and His Daughter", "Memoirs", "Conflict of East and West"],
@@ -2278,14 +1870,6 @@ const turkEdebiyati1 = [
     answer: "Arapça-Farsça tamlamaları atmak, İstanbul Türkçesini esas almak",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 286,
-    question: "Nazım Hikmet'in tutuklandığı ilk yılda yazdığı ve hapis yaşamını anlatan şiir kitabı hangisidir?",
-    options: ["835 Satır", "Benerci Kendini Niçin Öldürdü", "Gece Gelen Telgraf", "Simavna Kadısıoğlu"],
-    answer: "835 Satır",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 287,
@@ -2320,44 +1904,12 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 291,
-    question: "Sezai Karakoç'un Batı mitolojisi ile İslam kültürünü harmanlayan uzun şiirinin adı nedir?",
-    options: ["Monna Rosa", "Hızırla Kırk Saat", "Taha'nın Kitabı", "Sürgün Ülkeden Başkentler Başkentine"],
-    answer: "Monna Rosa",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 292,
-    question: "İsmet Özel'in İslami dönüşümünden önce toplumcu çizgide yazdığı ve 'Türkiye'm' şiiriyle tanındığı kitabı hangisidir?",
+    question: "İsmet Özel'in toplumcu çizgide yazdığı dönemde, 1969'da yayımlanan şiir kitabı hangisidir?",
     options: ["Evet İsyan", "Geceleyin Bir Koşu", "Of Not Being a Jew", "Celladıma Gülümserken"],
     answer: "Evet İsyan",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 293,
-    question: "Türk şiirinde 'akdeniz şiiri' olarak da nitelendirilen, doğa-mitoloji-felsefe sentezini işleyen şair kimdir?",
-    options: ["Melih Cevdet Anday", "Cemal Süreya", "Cahit Sıtkı Tarancı", "Fazıl Hüsnü Dağlarca"],
-    answer: "Melih Cevdet Anday",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 294,
-    question: "Fazıl Hüsnü Dağlarca'nın Türk-Yunan mitolojisini ve kozmik temayı işlediği en hacimli şiir kitabı hangisidir?",
-    options: ["Çakırın Destanı", "Aylam", "Hoo'nun Kitabı", "Türkiye'min"],
-    answer: "Hoo'nun Kitabı",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 295,
-    question: "Behçet Necatigil hangi iki tema arasında kurduğu gerilimle tanınır?",
-    options: ["Ev-yurt özlemi ile şiirin soyut dünyası", "Savaş ve barış", "Ölüm ve diriliş", "Aşk ve nefret"],
-    answer: "Ev-yurt özlemi ile şiirin soyut dünyası",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 296,
@@ -2401,7 +1953,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 301,
-    question: "Orhan Pamuk'un tarihsel bir aşkı ve kimlik sorununu ele aldığı erken dönem romanı hangisidir?",
+    question: "Orhan Pamuk'un Venedikli bir köle ile ona çok benzeyen Osmanlı hocasını anlattığı romanı hangisidir?",
     options: ["Beyaz Kale", "Cevdet Bey ve Oğulları", "Sessiz Ev", "Yeni Hayat"],
     answer: "Beyaz Kale",
     difficulty: "medium",
@@ -2424,18 +1976,10 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 304,
-    question: "Türk edebiyatında 'kara roman' türünün öncüsü sayılan yazar kimdir?",
-    options: ["Ahmet Ümit", "Orhan Pamuk", "Hakan Günday", "Perihan Mağden"],
-    answer: "Ahmet Ümit",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 305,
     question: "Hakan Günday'ın göçmen sorununu sert ve provoke eden diliyle anlattığı romanı hangisidir?",
-    options: ["Kinyas ve Kayra", "Zakkum", "Az", "Piç"],
-    answer: "Az",
+    options: ["Daha","Kinyas ve Kayra","Az","Piç"],
+    answer: "Daha",
     difficulty: "medium",
     points: 20
   },
@@ -2449,7 +1993,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 307,
-    question: "Nedim Gürsel'in Fransız edebiyatıyla Türk edebiyatını buluşturan ve Paris-İstanbul ekseninde gezinen romanı hangisidir?",
+    question: "Nedim Gürsel'in Fatih Sultan Mehmet'i ve İstanbul'un fethini konu alan romanı hangisidir?",
     options: ["Boğazkesen", "Don Juan'ın Son Gecesi", "Zaman Güzeli", "Gecenin Sonu"],
     answer: "Boğazkesen",
     difficulty: "hard",
@@ -2457,7 +2001,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 308,
-    question: "Türk edebiyatında 'tarihi roman' türünün en hacimli ve araştırmalı örneklerini veren Ahmet Altan'ın hangi romanı Osmanlı'nın son dönemini anlatır?",
+    question: "Ahmet Altan'ın Osmanlı'nın son dönemini anlatan roman dizisinin ilk kitabı hangisidir?",
     options: ["Kılıç Yarası Gibi", "Aldatmak", "Tehlikeli Masallar", "İsyan Günlerinde Aşk"],
     answer: "Kılıç Yarası Gibi",
     difficulty: "hard",
@@ -2465,16 +2009,16 @@ const turkEdebiyati1 = [
   },
   {
     id: 309,
-    question: "Tomris Uyar'ın feminist perspektifle kaleme aldığı ve kadın deneyimini anlattığı hikâye kitabı hangisidir?",
-    options: ["Gece Gezen Kızın Şiiri", "Dönemeçte", "İpek ve Bakır", "Yaza Yolculuk"],
-    answer: "Gece Gezen Kızın Şiiri",
+    question: "Tomris Uyar'ın bilinen masalları kadın bakışıyla yeniden yorumladığı hikâye kitabı hangisidir?",
+    options: ["Gecegezen Kızlar","Dönemeçte","İpek ve Bakır","Yaza Yolculuk"],
+    answer: "Gecegezen Kızlar",
     difficulty: "hard",
     points: 30
   },
   {
     id: 310,
-    question: "Ferit Edgü'nün minimalist anlatımıyla kaleme aldığı ve Hakkari dağlarında geçen uzun hikâyesinin adı nedir?",
-    options: ["Hakkari'de Bir Mevsim", "O — Hâlâ O", "Kaçkınlar", "Bozkırda Bulgu"],
+    question: "Ferit Edgü'nün Hakkâri'nin bir dağ köyünde öğretmenlik yapan anlatıcıyı konu alan romanı hangisidir?",
+    options: ["Hakkari'de Bir Mevsim","Bir Gemide","Kaçkınlar","Bozkırda Bulgu"],
     answer: "Hakkari'de Bir Mevsim",
     difficulty: "medium",
     points: 20
@@ -2496,26 +2040,10 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 313,
-    question: "Necati Cumalı'nın Ege yaşamını ve balıkçı kültürünü anlattığı hikâye kitabı hangisidir?",
-    options: ["Susuz Yaz", "Makedonya 1900", "Yalnız Kadın", "Tütün Zamanı"],
-    answer: "Susuz Yaz",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 314,
     question: "Türk edebiyatında '1950 Kuşağı' hikâyecilerinden biri olan ve varoluşçu kaygıları işleyen Leyla Erbil'in ilk hikâye kitabı hangisidir?",
     options: ["Hallaç", "Gecede", "Mektup Aşkları", "Tuhaf Bir Kadın"],
     answer: "Hallaç",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 315,
-    question: "Türk tiyatrosunda 'absürd tiyatro' anlayışının en güçlü temsilcisi sayılan ve 'Büyük Gün' adlı oyunuyla tanınan yazar kimdir?",
-    options: ["Adalet Ağaoğlu", "Haldun Taner", "Güngör Dilmen", "Murathan Mungan"],
-    answer: "Adalet Ağaoğlu",
     difficulty: "hard",
     points: 30
   },
@@ -2542,14 +2070,6 @@ const turkEdebiyati1 = [
     answer: "Deri üzerine işlenmiş figürlerin arkadan ışıkla perdeye yansıtılması",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 319,
-    question: "Türkiye'de ilk devlet tiyatrosu hangi yılda ve hangi adla kurulmuştur?",
-    options: ["1940 — Devlet Konservatuvarı bünyesinde", "1923 — Milli Tiyatro", "1950 — Ankara Devlet Tiyatrosu", "1960 — İstanbul Şehir Tiyatrosu"],
-    answer: "1940 — Devlet Konservatuvarı bünyesinde",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 320,
@@ -2592,14 +2112,6 @@ const turkEdebiyati1 = [
     points: 10
   },
   {
-    id: 325,
-    question: "'Stream of consciousness' tekniğini Türk edebiyatına en güçlü biçimde taşıyan roman hangisidir?",
-    options: ["Huzur — Ahmet Hamdi Tanpınar", "Tutunamayanlar — Oğuz Atay", "Kara Kitap — Orhan Pamuk", "Saatleri Ayarlama Enstitüsü"],
-    answer: "Huzur — Ahmet Hamdi Tanpınar",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 326,
     question: "Türk edebiyatında 'montaj tekniği'ni en etkili kullanan roman hangisidir?",
     options: ["Tutunamayanlar — Oğuz Atay", "Huzur — Tanpınar", "Kar — Orhan Pamuk", "Ölmeye Yatmak"],
@@ -2622,14 +2134,6 @@ const turkEdebiyati1 = [
     answer: "Tutunamayanlar — Oğuz Atay",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 329,
-    question: "Türk edebiyatında 'söyleşi metni' bir edebi tür olarak hangi dönemde önem kazanmıştır?",
-    options: ["Tanzimat sonrasında gazetecilikle birlikte", "Divan döneminde", "Halk edebiyatında", "Cumhuriyet'in ilk yıllarında"],
-    answer: "Tanzimat sonrasında gazetecilikle birlikte",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 330,
@@ -2658,7 +2162,7 @@ const turkEdebiyati1 = [
   {
     id: 333,
     question: "İslamiyet'in kabulünden sonra Türk edebiyatında Arap-Fars etkisiyle gelişen ve yüzlerce yıl süren yazılı edebiyat geleneğinin adı nedir?",
-    options: ["Divan edebiyatı", "Tekke edebiyatı", "Halk edebiyatı", "Klasik Türk edebiyatı"],
+    options: ["Divan edebiyatı","Tekke edebiyatı","Halk edebiyatı","Destan edebiyatı"],
     answer: "Divan edebiyatı",
     difficulty: "easy",
     points: 10
@@ -2673,25 +2177,9 @@ const turkEdebiyati1 = [
   },
   {
     id: 336,
-    question: "Hüseyin Rahmi Gürpınar'ın Türk toplumunun batıl inançlarını ve geri kalmışlığını hicvettiği romanı hangisidir?",
+    question: "Hüseyin Rahmi Gürpınar'ın alafranga züppe Meftun Bey'i anlattığı romanı hangisidir?",
     options: ["Şıpsevdi", "Kuyruklu Yıldız Altında Bir İzdivaç", "Mürebbiye", "Gulyabani"],
     answer: "Şıpsevdi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 337,
-    question: "Hüseyin Rahmi Gürpınar'ın en çok okunan ve İstanbul'un alt tabaka insanlarını işlediği romanı hangisidir?",
-    options: ["Şıpsevdi", "Toraman", "Hakka Sığındık", "Cadı"],
-    answer: "Şıpsevdi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 338,
-    question: "Türk edebiyatında 'Anadolu romanı'nın en güçlü temsilcisi sayılan ve Ege'yi, denizi ve balıkçıları anlatan yazar kimdir?",
-    options: ["Cevat Şakir Kabaağaçlı", "Yaşar Kemal", "Reşat Nuri Güntekin", "Orhan Kemal"],
-    answer: "Cevat Şakir Kabaağaçlı",
     difficulty: "medium",
     points: 20
   },
@@ -2704,16 +2192,8 @@ const turkEdebiyati1 = [
     points: 10
   },
   {
-    id: 340,
-    question: "Türk edebiyatında 'deneme' türünün en özgün seslerinden biri olan ve 'Karalama Defteri' ile tanınan yazar kimdir?",
-    options: ["Salah Birsel", "Nurullah Ataç", "Suut Kemal Yetkin", "Tahsin Yücel"],
-    answer: "Salah Birsel",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 341,
-    question: "Murathan Mungan'ın Türk ve Kürt kültürlerini harmanlayan ve Mardin'i anlatan oyunu hangisidir?",
+    question: "Murathan Mungan'ın 'Mezopotamya Üçlemesi'nin ilk oyunu hangisidir?",
     options: ["Mahmud ile Yezida", "Kaf Dağının Önündeki Asker", "Geyikler Lanetler", "İki Başlı Ejderha"],
     answer: "Mahmud ile Yezida",
     difficulty: "medium",
@@ -2730,7 +2210,7 @@ const turkEdebiyati1 = [
   {
     id: 343,
     question: "Türk edebiyatında 'bilim kurgu' türünün öncüsü sayılan yazar ve eseri hangisidir?",
-    options: ["Ahmet Ümit — Beyoğlu Rapsodisi değil; bu türde: Güngör Dilmen'in bazı oyunları", "Hüseyin Rahmi Gürpınar — Kuyruklu Yıldız Altında Bir İzdivaç", "Orhan Pamuk — Yeni Hayat", "Oğuz Atay — Tehlikeli Oyunlar"],
+    options: ["Hüseyin Rahmi Gürpınar — Kuyruklu Yıldız Altında Bir İzdivaç","Ahmet Ümit — Beyoğlu Rapsodisi","Orhan Pamuk — Yeni Hayat","Oğuz Atay — Tehlikeli Oyunlar"],
     answer: "Hüseyin Rahmi Gürpınar — Kuyruklu Yıldız Altında Bir İzdivaç",
     difficulty: "hard",
     points: 30
@@ -2750,38 +2230,6 @@ const turkEdebiyati1 = [
     answer: "Akbaba",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 346,
-    question: "Türk edebiyatında 'fantastik edebiyat' türünün en çarpıcı örneklerini veren Tahsin Yücel'in hangi romanı bu türde sayılır?",
-    options: ["Mutfak Çıkmazı", "Yalan", "Pabuçlar", "Vatandaş"],
-    answer: "Mutfak Çıkmazı",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 347,
-    question: "Türk edebiyatında Cumhuriyet dönemi şiirinin en kapsamlı antolojisini kim hazırlamıştır?",
-    options: ["Memet Fuat", "Nurullah Ataç", "Asım Bezirci", "Mehmet Kaplan"],
-    answer: "Memet Fuat",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 348,
-    question: "Türk edebiyatında 'Ankara Okulu' olarak anılan ve 1950 sonrası şiire damgasını vuran şairler grubu kimlerdir?",
-    options: ["Turgut Uyar, Edip Cansever, Cemal Süreya", "Orhan Veli, Melih Cevdet, Oktay Rifat", "Nazım Hikmet, Attilâ İlhan, Rıfat Ilgaz", "Yahya Kemal, Ahmet Haşim, Mehmet Akif"],
-    answer: "Turgut Uyar, Edip Cansever, Cemal Süreya",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 349,
-    question: "Türk edebiyatında 'roman' kelimesinin Fransızca kökü hangisidir?",
-    options: ["Roman", "Histoire", "Fiction", "Conte"],
-    answer: "Roman",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 350,
@@ -2856,50 +2304,10 @@ const turkEdebiyati1 = [
     points: 10
   },
   {
-    id: 359,
-    question: "Necip Fazıl Kısakürek hangi sanat anlayışına göre eserler vermiş ve bu anlayışı hangi kavramla özetlemiştir?",
-    options: ["İslam medeniyeti ekseninde 'İdeolocya Örgüsü'", "Toplumcu gerçekçilik", "Saf şiir", "Postmodernizm"],
-    answer: "İslam medeniyeti ekseninde 'İdeolocya Örgüsü'",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 360,
-    question: "Türk edebiyatında 'egzotizm' akımı bağlamında Doğu'yu ve Anadolu'yu Batılı gözle anlatan erken dönem yazarları kimlerdir?",
-    options: ["Pierre Loti gibi Batılı yazarlar Türklüğü anlattı; Türk yazarlar ise kendi kültürünü Batılılaşma çerçevesinde sorguladı", "Türk yazarlar Batı'yı egzotik buldu", "Bu kavram Türk edebiyatında yoktur", "Divan şairleri bu akımı başlattı"],
-    answer: "Pierre Loti gibi Batılı yazarlar Türklüğü anlattı; Türk yazarlar ise kendi kültürünü Batılılaşma çerçevesinde sorguladı",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 361,
-    question: "Türk edebiyatında 'Çöküş' temasını Osmanlı'nın son dönemi bağlamında en güçlü işleyen roman hangisidir?",
-    options: ["Kiralık Konak — Yakup Kadri", "Huzur — Tanpınar", "Sinekli Bakkal — Halide Edib", "Dokuzuncu Hariciye Koğuşu"],
-    answer: "Kiralık Konak — Yakup Kadri",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 362,
     question: "Cumhuriyet dönemi Türk edebiyatında 'devrim romanı' kavramı hangi tür eserleri kapsar?",
     options: ["Cumhuriyet devrimlerini ve modernleşmeyi konu edinen romanlar", "Siyasi devrimleri anlatan romanlar", "Sanayi devrimini işleyen romanlar", "Aşk devrimlerini anlatan romanlar"],
     answer: "Cumhuriyet devrimlerini ve modernleşmeyi konu edinen romanlar",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 363,
-    question: "Türk edebiyatında 'aydın sorunu' temasının en kapsamlı biçimde ele alındığı roman hangisidir?",
-    options: ["Tutunamayanlar — Oğuz Atay", "Huzur — Tanpınar", "Yaban — Yakup Kadri", "Ölmeye Yatmak — Adalet Ağaoğlu"],
-    answer: "Yaban — Yakup Kadri",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 364,
-    question: "Türk edebiyatında 'Doğu-Batı sentezi' arayışını en sistematik biçimde işleyen Cumhuriyet dönemi aydını kimdir?",
-    options: ["Ahmet Hamdi Tanpınar", "Yahya Kemal Beyatlı", "Peyami Safa", "Necip Fazıl Kısakürek"],
-    answer: "Ahmet Hamdi Tanpınar",
     difficulty: "medium",
     points: 20
   },
@@ -2916,14 +2324,6 @@ const turkEdebiyati1 = [
     question: "Yaşar Kemal'in İnce Memed romanında ana çatışma nedir?",
     options: ["Köylü Memed ile ağa sistemi arasındaki güç çatışması", "Sınır kaçakçıları ile jandarma", "Âşık gençler ile aileler", "Köylüler ile şehirliler"],
     answer: "Köylü Memed ile ağa sistemi arasındaki güç çatışması",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 367,
-    question: "Türk edebiyatında 'çocuk edebiyatı'nın en sevilen yapıtlarından biri sayılan 'Sinekli Bakkal' bir çocuğun gözünden mi anlatılmaktadır?",
-    options: ["Hayır, Rabia adlı genç bir kadın odak karakterdir", "Evet, bir çocuğun gözünden", "Hayır, yazar kendi sesini kullanır", "Birden fazla anlatıcı vardır"],
-    answer: "Hayır, Rabia adlı genç bir kadın odak karakterdir",
     difficulty: "medium",
     points: 20
   },
@@ -2952,14 +2352,6 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 371,
-    question: "Türk edebiyatında 'şiir eleştirisi' alanında Nâzım Hikmet dışında en güçlü kalemi olan Cumhuriyet dönemi eleştirmeni kimdir?",
-    options: ["Nurullah Ataç", "Mehmet Kaplan", "Asım Bezirci", "Berna Moran"],
-    answer: "Nurullah Ataç",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 372,
     question: "Berna Moran Türk edebiyatına hangi alanda önemli katkılar yapmıştır?",
     options: ["Roman ve edebiyat teorisi", "Şiir eleştirisi", "Tiyatro eleştirisi", "Halk edebiyatı araştırmaları"],
@@ -2974,14 +2366,6 @@ const turkEdebiyati1 = [
     answer: "Türk Romanına Eleştirel Bir Bakış",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 374,
-    question: "Türk edebiyatında 'İslamcı edebiyat' akımını temsil eden en önemli dergi hangisidir?",
-    options: ["Diriliş", "Büyük Doğu", "Hareket", "Hilal"],
-    answer: "Büyük Doğu",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 375,
@@ -3009,7 +2393,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 378,
-    question: "Türk edebiyatında 'Millî Mücadele edebiyatı' kapsamında değerlendirilen ve askeri destanları işleyen Kemalettin Kamu'nun en bilinen şiiri hangisidir?",
+    question: "Gurbet temalı şiirleriyle tanınan Kemalettin Kamu'nun en bilinen şiiri hangisidir?",
     options: ["Bingöl Çobanları", "Çanakkale Şehitlerine", "Ey Türk Uyan", "Mehmetçiğe"],
     answer: "Bingöl Çobanları",
     difficulty: "hard",
@@ -3042,8 +2426,8 @@ const turkEdebiyati1 = [
   {
     id: 382,
     question: "Halk edebiyatında 'mani'nin kafiye düzeni nasıldır?",
-    options: ["xaxa", "aaaa", "abab", "aabb"],
-    answer: "xaxa",
+    options: ["aaxa","aaaa","abab","aabb"],
+    answer: "aaxa",
     difficulty: "hard",
     points: 30
   },
@@ -3105,7 +2489,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 390,
-    question: "Türk edebiyatında 'roman teorisi' alanında en temel başvuru kaynağı sayılan ve Berna Moran'ın hazırladığı kitap kaç ciltlik bir çalışmadır?",
+    question: "Berna Moran'ın 'Türk Romanına Eleştirel Bir Bakış' adlı çalışması kaç ciltten oluşur?",
     options: ["3 cilt", "2 cilt", "1 cilt", "5 cilt"],
     answer: "3 cilt",
     difficulty: "hard",
@@ -3137,23 +2521,15 @@ const turkEdebiyati1 = [
   },
   {
     id: 394,
-    question: "Divan edebiyatında kasidede medh bölümünden önce gelen ve konuyu hazırlayan bölüme ne denir?",
+    question: "Kasidenin bahar, kış veya bayram gibi tasvirlerin yapıldığı giriş bölümüne ne denir?",
     options: ["Nesib", "Fahriye", "Girizgâh", "Tegazzül"],
     answer: "Nesib",
     difficulty: "hard",
     points: 30
   },
   {
-    id: 395,
-    question: "Türk edebiyatında 'Boğaziçi'ni edebî mekân olarak kullanan en ünlü roman hangisidir?",
-    options: ["Aşk-ı Memnu — Halit Ziya Uşaklıgil", "Huzur — Tanpınar", "Kara Kitap — Pamuk", "Sinekli Bakkal — Halide Edib"],
-    answer: "Aşk-ı Memnu — Halit Ziya Uşaklıgil",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 396,
-    question: "Türk edebiyatında 'Çukurova' yöresini romanın ana mekânı olarak kullanan yazar kimdir?",
+    question: "'İnce Memed' ve 'Ortadirek' romanlarında Çukurova yöresini anlatan yazar kimdir?",
     options: ["Yaşar Kemal", "Orhan Kemal", "Fakir Baykurt", "Reşat Nuri Güntekin"],
     answer: "Yaşar Kemal",
     difficulty: "easy",
@@ -3201,19 +2577,11 @@ const turkEdebiyati1 = [
   },
   {
     id: 402,
-    question: "Türk edebiyatında 'Faruk Nafiz Çamlıbel'in Han Duvarları şiiri'nin teması nedir?",
-    options: ["Anadolu'ya bağlılık ve Batı hayranlığına karşı Doğu'nun savunması", "Savaş kahramanlığı", "Aşk ve özlem", "Dini teslimiyet"],
-    answer: "Anadolu'ya bağlılık ve Batı hayranlığına karşı Doğu'nun savunması",
+    question: "Faruk Nafiz Çamlıbel'in 'Han Duvarları' şiirinde at arabasıyla hangi şehre doğru yolculuk edilir?",
+    options: ["Kayseri","Erzurum","Sivas","Trabzon"],
+    answer: "Kayseri",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 403,
-    question: "Türk edebiyatında 'büyük aşk temasını' en evrensel biçimde işleyen halk hikâyesi çifti hangisidir?",
-    options: ["Ferhat ile Şirin", "Kerem ile Aslı", "Arzu ile Kamber", "Tahir ile Zühre"],
-    answer: "Ferhat ile Şirin",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 404,
@@ -3238,14 +2606,6 @@ const turkEdebiyati1 = [
     answer: "Nef'i",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 407,
-    question: "Türk edebiyatında 'Garip manifestosunda şiirde nelerin reddedildiği' vurgulanmıştır?",
-    options: ["Vezin, kafiye ve yüksek dil", "Serbest yazım", "Sıradan insan", "Toplumsal temalar"],
-    answer: "Vezin, kafiye ve yüksek dil",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 408,
@@ -3282,8 +2642,8 @@ const turkEdebiyati1 = [
   {
     id: 412,
     question: "Türk edebiyatında 'tam kafiye' nedir?",
-    options: ["İki ve daha fazla ses benzerliği", "Bir ses benzerliği", "Anlam kafiyesi", "Redif"],
-    answer: "İki ve daha fazla ses benzerliği",
+    options: ["İki ses benzerliği","Bir ses benzerliği","Anlam kafiyesi","Redif"],
+    answer: "İki ses benzerliği",
     difficulty: "medium",
     points: 20
   },
@@ -3401,7 +2761,7 @@ const turkEdebiyati1 = [
   },
   {
     id: 427,
-    question: "Türk edebiyatında 'Ahmet Hamdi Tanpınar'ın ölümünden sonra yayımlanan romanı' hangisidir?",
+    question: "Ahmet Hamdi Tanpınar'ın yarım kalan ve ölümünden sonra 1987'de yayımlanan romanı hangisidir?",
     options: ["Aydaki Kadın", "Saatleri Ayarlama Enstitüsü", "Huzur", "Mahur Beste"],
     answer: "Aydaki Kadın",
     difficulty: "hard",
@@ -3424,54 +2784,6 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 430,
-    question: "Türk edebiyatında 'Dil Devrimi sürecinde Türk Dil Kurumu'nun kurulduğu yıl' hangisidir?",
-    options: ["1932", "1923", "1928", "1940"],
-    answer: "1932",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 431,
-    question: "Türk edebiyatında 'hece ölçüsü ile aruz arasındaki fark' nedir?",
-    options: ["Hece hece sayısını; aruz hecelerin uzunluk-kısalığını esas alır", "İkisi aynı sistemdir", "Hece Türk, aruz yalnızca Arap kökenlidir", "Hece şiirde, aruz nesirde kullanılır"],
-    answer: "Hece hece sayısını; aruz hecelerin uzunluk-kısalığını esas alır",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 433,
-    question: "Türk edebiyatında 'Berna Moran'ın Türk romanını ele aldığı kitabı' hangisidir?",
-    options: ["Türk Romanına Eleştirel Bir Bakış", "Türk Edebiyatı Tarihi", "Roman Sanatı", "Edebiyat Kuramları ve Eleştiri"],
-    answer: "Türk Romanına Eleştirel Bir Bakış",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 436,
-    question: "Türk edebiyatında 'Adalet Ağaoğlu'nun roman üçlemesinin adı' nedir?",
-    options: ["Dar Zamanlar Üçlemesi", "Ölmeye Yatmak Üçlemesi", "Fikirimin İnce Gülü Üçlemesi", "Cumhuriyet Üçlemesi"],
-    answer: "Dar Zamanlar Üçlemesi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 437,
-    question: "Türk edebiyatında 'Orhan Pamuk'un ilk romanı' hangisidir?",
-    options: ["Cevdet Bey ve Oğulları", "Sessiz Ev", "Beyaz Kale", "Kara Kitap"],
-    answer: "Cevdet Bey ve Oğulları",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 438,
-    question: "Türk edebiyatında 'Elif Şafak'ın sufi mistisizmini işlediği' çok satılan romanı hangisidir?",
-    options: ["Aşk", "Baba ve Piç", "Pinhan", "İskelet Anahtarı"],
-    answer: "Aşk",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 439,
     question: "Türk edebiyatında 'Sait Faik Abasıyanık Hikâye Armağanı'nın önemi' nedir?",
     options: ["Türkiye'nin en prestijli hikâye ödüllerinden biri", "Şiir ödülü", "Roman ödülü", "Tiyatro ödülü"],
@@ -3486,14 +2798,6 @@ const turkEdebiyati1 = [
     answer: "İstanbul — Çukurcuma",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 441,
-    question: "Türk edebiyatında 'Nobel Edebiyat Ödülü alan tek Türk yazar' kimdir?",
-    options: ["Orhan Pamuk", "Yaşar Kemal", "Elif Şafak", "Nazım Hikmet"],
-    answer: "Orhan Pamuk",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 442,
@@ -3552,26 +2856,10 @@ const turkEdebiyati1 = [
     points: 30
   },
   {
-    id: 450,
-    question: "Türk edebiyatında 'bilinç akışı tekniğini kullanan en erken roman' hangisidir?",
-    options: ["Huzur — Ahmet Hamdi Tanpınar", "Kara Kitap — Orhan Pamuk", "Mai ve Siyah — Halit Ziya", "Eylül — Mehmet Rauf"],
-    answer: "Huzur — Ahmet Hamdi Tanpınar",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 451,
     question: "Türk edebiyatında 'Orhan Pamuk'un Kar romanı'nın geçtiği şehir' neresidir?",
     options: ["Kars", "Erzurum", "Van", "Ağrı"],
     answer: "Kars",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 452,
-    question: "Türk edebiyatında 'Sabahattin Ali'nin öldürüldüğü yıl' hangisidir?",
-    options: ["1948", "1952", "1944", "1960"],
-    answer: "1948",
     difficulty: "medium",
     points: 20
   },
@@ -3608,14 +2896,6 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 457,
-    question: "Türk edebiyatında 'Kemal Tahir'in Devlet Ana romanı'nın tarihsel arka planı' nedir?",
-    options: ["Osmanlı Beyliği'nin kuruluş dönemi", "Kurtuluş Savaşı", "Tanzimat dönemi", "Cumhuriyet'in ilk yılları"],
-    answer: "Osmanlı Beyliği'nin kuruluş dönemi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 458,
     question: "Türk edebiyatında 'Latife Tekin'in büyülü gerçekçilik anlayışı' ne demektir?",
     options: ["Gerçek sosyal sorunların fantastik ve mitolojik bir anlatımla iç içe sunulması", "Tamamen hayal ürünü kurgular", "Bilim kurgu unsurları", "Dini kehanetler"],
@@ -3634,8 +2914,8 @@ const turkEdebiyati1 = [
   {
     id: 460,
     question: "Türk edebiyatında 'Fakir Baykurt'un Yılanların Öcü romanındaki temel çatışma' nedir?",
-    options: ["Köylünün toprak ağası ve muhtara karşı direnişi", "Göç ve kentleşme", "Aşk ve ailenin karşı çıkması", "Dini topluluk ile laik devlet"],
-    answer: "Köylünün toprak ağası ve muhtara karşı direnişi",
+    options: ["Bir ailenin, evinin önüne ev yapılmasına karşı direnişi","Göç ve kentleşme","Aşk ve ailenin karşı çıkması","Dini topluluk ile laik devlet"],
+    answer: "Bir ailenin, evinin önüne ev yapılmasına karşı direnişi",
     difficulty: "medium",
     points: 20
   },
@@ -3664,22 +2944,6 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 464,
-    question: "Türk edebiyatında 'Divan şiirinde bülbül' neyi simgeler?",
-    options: ["Âşık — şair", "Sevgili", "Dünya", "Allah"],
-    answer: "Âşık — şair",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 465,
-    question: "Türk edebiyatında 'Divan şiirinde gül' neyi simgeler?",
-    options: ["Sevgili — Hz. Muhammed", "Dünya", "Cennet", "Şarap"],
-    answer: "Sevgili — Hz. Muhammed",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 466,
     question: "Türk edebiyatında 'Attilâ İlhan'ın romanlarının ana teması' nedir?",
     options: ["Türk modernleşmesinin çelişkileri ve tarihsel süreç", "Aşk ve ayrılık", "Köy yaşamı", "Siyasi devrim"],
@@ -3700,14 +2964,6 @@ const turkEdebiyati1 = [
     question: "Türk edebiyatında 'Cevat Şakir Kabaağaçlı'nın Halikarnas Balıkçısı mahlasını seçmesinin nedeni' nedir?",
     options: ["Bodrum'un antik adı Halikarnas ve orada balıkçı yaşamına sevgisi", "Ailesinin balıkçı olması", "Bir romanının karakteri", "Öğretmeninin lakabı"],
     answer: "Bodrum'un antik adı Halikarnas ve orada balıkçı yaşamına sevgisi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 469,
-    question: "Türk edebiyatında 'Oğuz Atay'ın Tutunamayanlar romanındaki temel sorun' nedir?",
-    options: ["Türk aydınının kimlik bunalımı ve topluma uyumsuzluğu", "Köyden kente göç", "Siyasi baskı", "Aşk ve ihanet"],
-    answer: "Türk aydınının kimlik bunalımı ve topluma uyumsuzluğu",
     difficulty: "medium",
     points: 20
   },
@@ -3734,14 +2990,6 @@ const turkEdebiyati1 = [
     answer: "Metafizik sıkıntı ve kentsel yalnızlık",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 474,
-    question: "Türk edebiyatında 'Orhan Pamuk'un Benim Adım Kırmızı romanı' hangi temayı işler?",
-    options: ["16. yüzyıl Osmanlı minyatür sanatı ve kimlik arayışı", "Çağdaş İstanbul yaşamı", "Siyasi baskı", "Köy yaşamı"],
-    answer: "16. yüzyıl Osmanlı minyatür sanatı ve kimlik arayışı",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 475,
@@ -3808,14 +3056,6 @@ const turkEdebiyati1 = [
     points: 20
   },
   {
-    id: 484,
-    question: "Türk edebiyatında 'Nazım Hikmet'in vatandaşlığı'na ilişkin doğru bilgi nedir?",
-    options: ["Türk vatandaşlığından çıkarıldı, 2009'da iade edildi", "Hiç vatandaşlıktan çıkarılmadı", "Sovyet vatandaşı oldu", "Fransız vatandaşlığına geçti"],
-    answer: "Türk vatandaşlığından çıkarıldı, 2009'da iade edildi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 485,
     question: "Türk edebiyatında 'Servet-i Fünun şiirinde kullanılan sone nazım biçiminin' kaç dizeden oluştuğu bilinir?",
     options: ["14 dize", "12 dize", "16 dize", "10 dize"],
@@ -3841,9 +3081,9 @@ const turkEdebiyati1 = [
   },
   {
     id: 489,
-    question: "Türk edebiyatında 'Fuzuli'nin Şikâyetname adlı eseri' kime hitaben yazılmıştır?",
-    options: ["Osmanlı yöneticilerine ve bürokrasiye", "Padişaha", "Şeyh Galip'e", "Baki'ye"],
-    answer: "Osmanlı yöneticilerine ve bürokrasiye",
+    question: "Fuzuli'nin 'Şikâyetname' adlı mektubu kime hitaben yazılmıştır?",
+    options: ["Nişancı Celalzade Mustafa Çelebi'ye","Şeyh Galip'e","Baki'ye","Nedim'e"],
+    answer: "Nişancı Celalzade Mustafa Çelebi'ye",
     difficulty: "medium",
     points: 20
   },
@@ -3884,14 +3124,6 @@ const turkEdebiyati1 = [
     question: "Türk edebiyatında 'Tevfik Fikret'in Tarih-i Kadim şiiri' hangi kurumu eleştirir?",
     options: ["Dini ve geleneksel kurumları", "Saltanatı", "Yabancı güçleri", "Matbuatı"],
     answer: "Dini ve geleneksel kurumları",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 495,
-    question: "Türk edebiyatında 'Melih Cevdet Anday'ın Güneşte romanı' hangi türdedir?",
-    options: ["Roman", "Şiir kitabı", "Hikâye", "Oyun"],
-    answer: "Roman",
     difficulty: "hard",
     points: 30
   },

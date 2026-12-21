@@ -48,14 +48,6 @@ const okyanuslarVeDenizler1 = [
     points: 30
   },
   {
-    id: 7,
-    question: "Dünyanın en büyük hayvanı olan Mavi Balina, hangi ortamda yaşar?",
-    options: ["Okyanuslar", "Tatlı su gölleri", "Nehirler", "Bataklıklar"],
-    answer: "Okyanuslar",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 8,
     question: "Denizlerdeki besin zincirinin en alt basamağını oluşturan, mikroskobik bitki ve hayvanlara ne ad verilir?",
     options: ["Plankton", "Mercan", "Yosun", "Deniz çayırı"],
@@ -72,14 +64,6 @@ const okyanuslarVeDenizler1 = [
     points: 30
   },
   {
-    id: 10,
-    question: "Ege ve Akdeniz'i birbirine bağlayan, Türkiye'nin güneybatısındaki deniz hangisidir?",
-    options: ["Akdeniz", "Marmara Denizi", "Karadeniz", "Ege Denizi"],
-    answer: "Akdeniz",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 11,
     question: "Okyanus sularının dikey hareketliliğini sağlayan en önemli faktör nedir?",
     options: ["Yoğunluk farkı", "Ay'ın çekimi", "Balıklar", "Gemi trafiği"],
@@ -90,7 +74,7 @@ const okyanuslarVeDenizler1 = [
   {
     id: 12,
     question: "Deniz seviyesinin altındaki en alçak kara noktası hangi deniz kıyısındadır?",
-    options: ["Ölü Deniz", "Hazar Denizi", "Aral Gölü", "Lut Gölü"],
+    options: ["Ölü Deniz","Hazar Denizi","Aral Gölü","Van Gölü"],
     answer: "Ölü Deniz",
     difficulty: "hard",
     points: 30
@@ -105,7 +89,7 @@ const okyanuslarVeDenizler1 = [
   },
   {
     id: 14,
-    question: "Okyanuslarda meydana gelen, devasa yıkımlara yol açan su altı sarsıntılarına ne denir?",
+    question: "Deniz altındaki depremler sonucu oluşan ve büyük yıkımlara yol açan dev dalgalara ne denir?",
     options: ["Tsunami", "Kasırga", "Hortum", "Deprem"],
     answer: "Tsunami",
     difficulty: "medium",
@@ -121,27 +105,11 @@ const okyanuslarVeDenizler1 = [
   },
   {
     id: 16,
-    question: "Hangi okyanus, kutup çevresinde yer alır?",
+    question: "Hangi okyanus Kuzey Kutbu çevresinde yer alır?",
     options: ["Arktik Okyanusu", "Hint Okyanusu", "Atlas Okyanusu", "Güney Okyanusu"],
     answer: "Arktik Okyanusu",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 17,
-    question: "Gelgit olayının en belirgin olduğu, suların çok çekildiği bölgeye ne denir?",
-    options: ["Med-cezir alanı", "Kıyı şeridi", "Körfez", "Haliç"],
-    answer: "Med-cezir alanı",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 18,
-    question: "Dünyanın en büyük 'deniz suyu' kaynağı hangi okyanustur?",
-    options: ["Pasifik", "Atlas", "Hint", "Arktik"],
-    answer: "Pasifik",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 19,
@@ -248,14 +216,6 @@ const okyanuslarVeDenizler1 = [
     points: 10
   },
   {
-    id: 32,
-    question: "Denizlerdeki ışık bölgesine ne denir?",
-    options: ["Fotik bölge", "Abisal bölge", "Derin bölge", "Taban bölge"],
-    answer: "Fotik bölge",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 33,
     question: "Okyanusların en derin noktasındaki basınç nasıldır?",
     options: ["Çok yüksektir", "Çok düşüktür", "Normaldir", "Sıfırdır"],
@@ -288,14 +248,6 @@ const okyanuslarVeDenizler1 = [
     points: 30
   },
   {
-    id: 37,
-    question: "Denizlerdeki en yaygın balık hangisidir?",
-    options: ["Hamsi", "Köpekbalığı", "Yunus", "Balina"],
-    answer: "Hamsi",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 38,
     question: "Deniz kirliliğinin en büyük zararı nedir?",
     options: ["Ekosistemi bozması", "Görünümü bozması", "Kumu değiştirmesi", "Su ısısını artırması"],
@@ -320,17 +272,9 @@ const okyanuslarVeDenizler1 = [
     points: 10
   },
   {
-    id: 41,
-    question: "Denizlerdeki akıntıları ne belirler?",
-    options: ["Rüzgarlar ve sıcaklık", "Balıklar", "Ay", "Gemi trafiği"],
-    answer: "Rüzgarlar ve sıcaklık",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 42,
-    question: "Deniz suyu nasıl tatlıya dönüştürülür?",
-    options: ["Desalinasyon", "Kaynatma", "Dondurma", "Filtreleme"],
+    question: "Deniz suyunun tatlı suya dönüştürülmesi işlemine ne ad verilir?",
+    options: ["Desalinasyon","Ötrofikasyon","Sedimantasyon","Fermantasyon"],
     answer: "Desalinasyon",
     difficulty: "hard",
     points: 30
@@ -352,14 +296,6 @@ const okyanuslarVeDenizler1 = [
     points: 20
   },
   {
-    id: 45,
-    question: "Denizlerdeki en önemli besin nedir?",
-    options: ["Plankton", "Balık", "Mercan", "Yosun"],
-    answer: "Plankton",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 46,
     question: "Hangi okyanus en soğuktur?",
     options: ["Arktik", "Hint", "Pasifik", "Atlas"],
@@ -368,44 +304,12 @@ const okyanuslarVeDenizler1 = [
     points: 10
   },
   {
-    id: 47,
-    question: "Okyanusların asitlenmesini ne tetikler?",
-    options: ["CO2", "Plastik", "Petrol", "Balıkçılık"],
-    answer: "CO2",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 48,
-    question: "Hangi deniz Karadeniz'e yakındır?",
-    options: ["Marmara", "Hint", "Pasifik", "Arktik"],
-    answer: "Marmara",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 49,
-    question: "Mercanlar nasıl büyür?",
-    options: ["Poliplerle", "Kumla", "Taşla", "Suyla"],
-    answer: "Poliplerle",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 50,
     question: "Dünyanın en büyük okyanusu olan Pasifik'in diğer adı nedir?",
-    options: ["Büyük Okyanus", "Küçük Okyanus", "Derin Okyanus", "Sessiz Okyanus"],
+    options: ["Büyük Okyanus","Küçük Okyanus","Derin Okyanus","Kutup Okyanusu"],
     answer: "Büyük Okyanus",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 51,
-    question: "Deniz suyunun tuzluluğu en yüksek olan bölge hangisidir?",
-    options: ["Ölü Deniz", "Karadeniz", "Baltık Denizi", "Kuzey Denizi"],
-    answer: "Ölü Deniz",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 52,
@@ -432,14 +336,6 @@ const okyanuslarVeDenizler1 = [
     points: 20
   },
   {
-    id: 55,
-    question: "Deniz tabanındaki sıcak su kaynaklarına ne denir?",
-    options: ["Hidrotermal baca", "Volkan", "Gayzer", "Fay hattı"],
-    answer: "Hidrotermal baca",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 56,
     question: "Yunuslar memeli midir?",
     options: ["Evet", "Hayır", "Yarı memeli", "Sürüngen"],
@@ -454,38 +350,6 @@ const okyanuslarVeDenizler1 = [
     answer: "Hayvan",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 58,
-    question: "Okyanusların asitlenmesi neyi doğrudan yok eder?",
-    options: ["Mercanları", "Balıkları", "Planktonları", "Kumları"],
-    answer: "Mercanları",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 59,
-    question: "Denizleri ölçen alet nedir?",
-    options: ["Sonar", "Radar", "GPS", "Termometre"],
-    answer: "Sonar",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 60,
-    question: "Tuzluluk neyle artar?",
-    options: ["Buharlaşma", "Yağmur", "Akarsu", "Buzul"],
-    answer: "Buharlaşma",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 61,
-    question: "En soğuk okyanus hangisidir?",
-    options: ["Arktik", "Hint", "Pasifik", "Atlas"],
-    answer: "Arktik",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 62,
@@ -504,380 +368,12 @@ const okyanuslarVeDenizler1 = [
     points: 20
   },
   {
-    id: 64,
-    question: "Deniz suyu nasıl tatlıya döner?",
-    options: ["Desalinasyon", "Kaynatma", "Dondurma", "Filtreleme"],
-    answer: "Desalinasyon",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 65,
-    question: "Mavi Balina nerede yaşar?",
-    options: ["Okyanuslarda", "Gölde", "Nehirde", "Batakta"],
-    answer: "Okyanuslarda",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 66,
-    question: "Denizlerdeki besin döngüsü ne ile başlar?",
-    options: ["Plankton", "Balık", "Mercan", "Yosun"],
-    answer: "Plankton",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 67,
-    question: "Okyanus tabanında bulunan metal nedir?",
-    options: ["Manganez", "Altın", "Gümüş", "Bakır"],
-    answer: "Manganez",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 68,
-    question: "Karadeniz hangi ülkeler arasındadır?",
-    options: ["Türkiye-Rusya", "ABD-Kanada", "Çin-Japonya", "Avustralya"],
-    answer: "Türkiye-Rusya",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 69,
-    question: "Denizlerdeki akıntıyı ne yönetir?",
-    options: ["Rüzgar ve Sıcaklık", "Ay", "Balıklar", "Gemi"],
-    answer: "Rüzgar ve Sıcaklık",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 70,
-    question: "Tsunami nedir?",
-    options: ["Dev dalga", "Fırtına", "Deprem", "Akıntı"],
-    answer: "Dev dalga",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 72,
-    question: "Mercanlar nasıl çoğalır?",
-    options: ["Poliplerle", "Kumla", "Taşla", "Suyla"],
-    answer: "Poliplerle",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 73,
-    question: "Karbondioksit okyanusları nasıl etkiler?",
-    options: ["Asitlendirir", "Tuzlandırır", "Soğutur", "Isıtır"],
-    answer: "Asitlendirir",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 74,
-    question: "Hamsi hangi denizde yaşar?",
-    options: ["Karadeniz", "Pasifik", "Hint", "Atlas"],
-    answer: "Karadeniz",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 75,
-    question: "Denizlerin rengi neden mavidir?",
-    options: ["Işığın saçılması", "Plankton", "Balık", "Kum"],
-    answer: "Işığın saçılması",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 76,
-    question: "En soğuk su nerede bulunur?",
-    options: ["Kutuplarda", "Ekvatorda", "Kıyıda", "Derinde"],
-    answer: "Kutuplarda",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 77,
-    question: "Denizler neden önemlidir?",
-    options: ["Ekosistem", "Dekorasyon", "Eğlence", "Spor"],
-    answer: "Ekosistem",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 78,
-    question: "Denizaltı dağları nedir?",
-    options: ["Sırtlar", "Everest", "Vadi", "Ova"],
-    answer: "Sırtlar",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 79,
-    question: "Deniz seviyesi neden yükselir?",
-    options: ["Buzul erimesi", "Yağmur", "Rüzgar", "Güneş"],
-    answer: "Buzul erimesi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 80,
-    question: "Sonar ne yapar?",
-    options: ["Derinlik ölçer", "Hız ölçer", "Tuz ölçer", "Rüzgar ölçer"],
-    answer: "Derinlik ölçer",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 82,
-    question: "Protein üretimi için ne gereklidir?",
-    options: ["Azot", "Karbon", "Hidrojen", "Oksijen"],
-    answer: "Azot",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 83,
-    question: "Akıntıyı ne yönetir?",
-    options: ["Rüzgar", "Balık", "Ay", "Gemi"],
-    answer: "Rüzgar",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 84,
-    question: "Tuzluluğu ne artırır?",
-    options: ["Buharlaşma", "Yağmur", "Nehir", "Buzul"],
-    answer: "Buharlaşma",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 85,
-    question: "Plankton nedir?",
-    options: ["Besin", "Balık", "Mercan", "Yosun"],
-    answer: "Besin",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 86,
-    question: "Hamsi balığı nerelidir?",
-    options: ["Karadeniz", "Pasifik", "Hint", "Atlas"],
-    answer: "Karadeniz",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 87,
-    question: "CO2 okyanusları nasıl etkiler?",
-    options: ["Asitlendirir", "Tuzlandırır", "Soğutur", "Isıtır"],
-    answer: "Asitlendirir",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 88,
-    question: "Marmara denizi nerededir?",
-    options: ["Türkiye", "Pasifik", "Hint", "Arktik"],
-    answer: "Türkiye",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 89,
-    question: "Karbondioksit nedir?",
-    options: ["CO2", "O2", "H2", "N2"],
-    answer: "CO2",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 90,
-    question: "Sonar ne işe yarar?",
-    options: ["Derinlik ölçer", "Hız", "Tuz", "Rüzgar"],
-    answer: "Derinlik ölçer",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 91,
-    question: "Akıntılar neden olur?",
-    options: ["Rüzgar ve Sıcaklık", "Balıklar", "Ay", "Gemi"],
-    answer: "Rüzgar ve Sıcaklık",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 92,
-    question: "Tuzdan arındırma nedir?",
-    options: ["Desalinasyon", "Kaynatma", "Dondurma", "Filtreleme"],
-    answer: "Desalinasyon",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 93,
-    question: "Okyanusta en çok hangi gaz var?",
-    options: ["Azot", "Oksijen", "Karbondioksit", "Hidrojen"],
-    answer: "Azot",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 94,
-    question: "Buharlaşma neyi artırır?",
-    options: ["Tuzluluğu", "Yağmuru", "Nehri", "Buzulu"],
-    answer: "Tuzluluğu",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 95,
-    question: "Besinin ana kaynağı nedir?",
-    options: ["Plankton", "Balık", "Mercan", "Yosun"],
-    answer: "Plankton",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 96,
-    question: "Arktik okyanusu nasıldır?",
-    options: ["Soğuk", "Sıcak", "Ilıman", "Tropikal"],
-    answer: "Soğuk",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 97,
-    question: "Hamsi nerede bulunur?",
-    options: ["Karadeniz", "Pasifik", "Hint", "Atlas"],
-    answer: "Karadeniz",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 98,
-    question: "Dünyanın en tuzlu denizi hangisidir?",
-    options: ["Ölü Deniz", "Karadeniz", "Baltık Denizi", "Kuzey Denizi"],
-    answer: "Ölü Deniz",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 99,
-    question: "Mariana Çukuru'nun derinliği yaklaşık kaç kilometredir?",
-    options: ["11 km", "5 km", "2 km", "20 km"],
-    answer: "11 km",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 101,
-    question: "Mercanlar aslında nedir?",
-    options: ["Hayvan", "Bitki", "Taş", "Bakteri"],
-    answer: "Hayvan",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 103,
-    question: "Denizlerin derinliğini neyle ölçeriz?",
-    options: ["Sonar", "Radar", "GPS", "Termometre"],
-    answer: "Sonar",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 104,
-    question: "Tuzluluğu artıran faktör nedir?",
-    options: ["Buharlaşma", "Yağmur", "Akarsu", "Buzul"],
-    answer: "Buharlaşma",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 105,
-    question: "Besin döngüsü neyle başlar?",
-    options: ["Plankton", "Balık", "Mercan", "Yosun"],
-    answer: "Plankton",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 106,
-    question: "Karadeniz kıyısı ülkeler hangisidir?",
-    options: ["Türkiye-Rusya", "ABD-Kanada", "Çin-Japonya", "Avustralya"],
-    answer: "Türkiye-Rusya",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 107,
     question: "Deniz suyu neden tuzludur?",
     options: ["Minerallerden", "Balıklardan", "Planktonlardan", "Kumdan"],
     answer: "Minerallerden",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 110,
-    question: "Deniz kirliliği neyi bozar?",
-    options: ["Ekosistemi", "Görünümü", "Kumu", "Isıyı"],
-    answer: "Ekosistemi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 112,
-    question: "Protein için ne gereklidir?",
-    options: ["Azot", "Karbon", "Hidrojen", "Oksijen"],
-    answer: "Azot",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 113,
-    question: "Akıntıyı ne belirler?",
-    options: ["Rüzgar", "Balık", "Ay", "Gemi"],
-    answer: "Rüzgar",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 115,
-    question: "Karbondioksit sembolü nedir?",
-    options: ["CO2", "O2", "H2", "N2"],
-    answer: "CO2",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 116,
-    question: "Besin ana kaynağı nedir?",
-    options: ["Plankton", "Balık", "Mercan", "Yosun"],
-    answer: "Plankton",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 117,
-    question: "Dünyanın en büyük okyanusu hangisidir?",
-    options: ["Pasifik", "Atlas", "Hint", "Arktik"],
-    answer: "Pasifik",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 118,
-    question: "Denizlerdeki ışık geçirgenliğinin en fazla olduğu katmana ne denir?",
-    options: ["Fotik Bölge", "Abisal Bölge", "Batial Bölge", "Hadalin Bölge"],
-    answer: "Fotik Bölge",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 119,
@@ -894,22 +390,6 @@ const okyanuslarVeDenizler1 = [
     answer: "Med-Cezir",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 121,
-    question: "Hangi deniz, Karadeniz ile Akdeniz'i birbirine bağlayan boğazlar sisteminin bir parçasıdır?",
-    options: ["Marmara Denizi", "Ege Denizi", "Adriyatik Denizi", "Kızıldeniz"],
-    answer: "Marmara Denizi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 122,
-    question: "Okyanus akıntılarının 'küresel taşıyıcı bant' olarak adlandırılan dolaşım sisteminin ana motoru nedir?",
-    options: ["Termohalin farkı", "Ayın çekimi", "Gemi rotaları", "Gelgitler"],
-    answer: "Termohalin farkı",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 123,
@@ -968,14 +448,6 @@ const okyanuslarVeDenizler1 = [
     points: 10
   },
   {
-    id: 130,
-    question: "Gelgitin en çok hissedildiği kıyı tiplerine ne denir?",
-    options: ["Haliç", "Fiyort", "Dalmaçya", "Körfez"],
-    answer: "Haliç",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 131,
     question: "Okyanus tabanındaki manganez nodüllerinin oluşumu ne kadar sürede gerçekleşir?",
     options: ["Milyonlarca yılda", "Birkaç günde", "Bir yılda", "On yılda"],
@@ -990,14 +462,6 @@ const okyanuslarVeDenizler1 = [
     answer: "Okyanuslar",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 133,
-    question: "Denizlerdeki mercan beyazlamasının temel nedeni nedir?",
-    options: ["Deniz suyu sıcaklığının artması", "Balık avı", "Gemi geçişleri", "Yosun artışı"],
-    answer: "Deniz suyu sıcaklığının artması",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 134,
@@ -1016,28 +480,12 @@ const okyanuslarVeDenizler1 = [
     points: 10
   },
   {
-    id: 136,
-    question: "Okyanus sularının dikey hareketliliğini sağlayan yoğunluk farkına ne denir?",
-    options: ["Konveksiyonel akım", "Rüzgar akımı", "Gelgit akımı", "Gel-git"],
-    answer: "Konveksiyonel akım",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 137,
     question: "Hangi deniz, dünyanın en kapalı iç denizlerinden biridir ve çok düşük tuzluluk oranına sahiptir?",
     options: ["Baltık Denizi", "Kızıldeniz", "Akdeniz", "Karadeniz"],
     answer: "Baltık Denizi",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 138,
-    question: "Denizaltında kullanılan, ses dalgalarıyla harita çıkaran teknoloji nedir?",
-    options: ["Sonar", "Lidar", "Radar", "GPS"],
-    answer: "Sonar",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 139,
@@ -1088,14 +536,6 @@ const okyanuslarVeDenizler1 = [
     points: 10
   },
   {
-    id: 145,
-    question: "Okyanus akıntılarının iklim üzerindeki etkisine ne denir?",
-    options: ["İklim düzenleyici", "Hava kirliliği", "Toprak erozyonu", "Deprem"],
-    answer: "İklim düzenleyici",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 146,
     question: "Okyanuslarda 'ölü bölge' oluşumuna ne neden olur?",
     options: ["Oksijen eksikliği", "Sıcaklık artışı", "Balık avı", "Gemi trafiği"],
@@ -1120,14 +560,6 @@ const okyanuslarVeDenizler1 = [
     points: 20
   },
   {
-    id: 149,
-    question: "Denizlerin derinliklerinde yaşamaya uyum sağlamış canlılara ne denir?",
-    options: ["Abisal canlılar", "Sığ su canlıları", "Kıyı canlıları", "Nehir canlıları"],
-    answer: "Abisal canlılar",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 150,
     question: "Denizlerdeki en büyük avcı hangisidir?",
     options: ["Katil Balina", "Yunus", "Fok", "Deniz Aslanı"],
@@ -1142,22 +574,6 @@ const okyanuslarVeDenizler1 = [
     answer: "Çözünmüş oksijen ölçer",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 152,
-    question: "Hangi okyanus, çevresindeki kıtaların erozyonuyla en çok beslenen okyanustur?",
-    options: ["Atlas Okyanusu", "Pasifik", "Hint", "Arktik"],
-    answer: "Atlas Okyanusu",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 153,
-    question: "Deniz suyunun tadı nasıldır?",
-    options: ["Tuzlu", "Tatlı", "Acı", "Ekşi"],
-    answer: "Tuzlu",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 154,
@@ -1193,19 +609,11 @@ const okyanuslarVeDenizler1 = [
   },
   {
     id: 158,
-    question: "Okyanus akıntılarının yönünü belirleyen kuvvet nedir?",
-    options: ["Coriolis etkisi", "Dünya'nın dönüşü", "Rüzgar", "Ay çekimi"],
+    question: "Okyanus akıntılarının yönünü saptıran, Dünya'nın dönüşünden kaynaklanan etki nedir?",
+    options: ["Coriolis etkisi","Doppler etkisi","Sera etkisi","Fön etkisi"],
     answer: "Coriolis etkisi",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 159,
-    question: "Deniz canlılarının barındığı yer neresidir?",
-    options: ["Okyanuslar ve denizler", "Çöller", "Ormanlar", "Dağlar"],
-    answer: "Okyanuslar ve denizler",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 160,
@@ -1216,42 +624,10 @@ const okyanuslarVeDenizler1 = [
     points: 20
   },
   {
-    id: 161,
-    question: "Okyanusun tabanına ne kadar basınç uygulanır?",
-    options: ["Çok yüksek", "Çok düşük", "Normal", "Yok"],
-    answer: "Çok yüksek",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 162,
     question: "Mercanlar nerede yaşar?",
     options: ["Sıcak denizler", "Soğuk denizler", "Tatlı sular", "Çöller"],
     answer: "Sıcak denizler",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 163,
-    question: "Denizlerdeki en önemli gaz nedir?",
-    options: ["Oksijen", "Azot", "Karbondioksit", "Hidrojen"],
-    answer: "Oksijen",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 164,
-    question: "Denizler neyle korunur?",
-    options: ["Kurallar ve çevre bilinci", "Balıkçılık", "Gemi trafiği", "Kum"],
-    answer: "Kurallar ve çevre bilinci",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 165,
-    question: "Deniz suyundaki en önemli madde nedir?",
-    options: ["Su", "Tuz", "Kum", "Yosun"],
-    answer: "Su",
     difficulty: "medium",
     points: 20
   },
@@ -1272,116 +648,12 @@ const okyanuslarVeDenizler1 = [
     points: 30
   },
   {
-    id: 169,
-    question: "Köpekbalıklarının solunum organı nedir?",
-    options: ["Solungaç", "Akciğer", "Deri", "Hava kesesi"],
-    answer: "Solungaç",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 170,
-    question: "Fitoplanktonların fotosentez yaparken emdiği gaz hangisidir?",
-    options: ["Karbondioksit", "Azot", "Argon", "Hidrojen"],
-    answer: "Karbondioksit",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 171,
-    question: "Biyolüminesans özelliği canlılara ne sağlar?",
-    options: ["Avlanma ve eş bulma", "Isınma", "Tuz atma", "Yön bulma"],
-    answer: "Avlanma ve eş bulma",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 172,
-    question: "Deniz tuzunun ana bileşeni nedir?",
-    options: ["Sodyum Klorür", "Kalsiyum Karbonat", "Magnezyum Sülfat", "Potasyum Klorür"],
-    answer: "Sodyum Klorür",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 173,
-    question: "Ateş Çemberi hangi okyanustadır?",
-    options: ["Pasifik", "Atlas", "Hint", "Arktik"],
-    answer: "Pasifik",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 174,
-    question: "Derin deniz canlılarının basınca uyumu nasıldır?",
-    options: ["Esnek ve uyumlu", "Camdan yapılmış gibi", "Çok ağır ve zırhlı", "Gaz dolu"],
-    answer: "Esnek ve uyumlu",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 175,
-    question: "Haliçlerin en önemli özelliği nedir?",
-    options: ["Gelgitin yoğun hissedilmesi", "Durgun olması", "Tuzsuz olması", "Geniş olması"],
-    answer: "Gelgitin yoğun hissedilmesi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 176,
-    question: "Manganez nodüllerinin oluşumu ne kadar sürer?",
-    options: ["Milyonlarca yıl", "Birkaç gün", "Bir yıl", "On yıl"],
-    answer: "Milyonlarca yıl",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 177,
-    question: "Okyanuslar Dünya yüzeyinin ne kadarını kaplar?",
-    options: ["%70", "%50", "%30", "%90"],
-    answer: "%70",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 178,
-    question: "Fitoplankton deniz suyu rengini nasıl değiştirir?",
-    options: ["Işığı yansıtarak", "Kumla karışarak", "Plastikle birleşerek", "Petrol sızıntısıyla"],
-    answer: "Işığı yansıtarak",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 179,
-    question: "Kızıldeniz'in oluşumu hangi jeolojik olayla ilgilidir?",
-    options: ["Tektonik çöküntü", "Volkan patlaması", "Buzul erimesi", "Sıcaklık artışı"],
-    answer: "Tektonik çöküntü",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 180,
-    question: "Plastik kirliliği deniz canlılarına ne yapar?",
-    options: ["Yutulur ve zarar verir", "Görünümü iyileştirir", "Besler", "Korur"],
-    answer: "Yutulur ve zarar verir",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 181,
     question: "Okyanus akıntıları iklimi nasıl düzenler?",
     options: ["Isıyı yayarak", "Hava kirliliği ile", "Erozyonla", "Depremlerle"],
     answer: "Isıyı yayarak",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 182,
-    question: "Denizlerdeki 'ölü bölgeler' nedir?",
-    options: ["Oksijensiz alanlar", "Karanlık bölgeler", "Soğuk alanlar", "Sığ bölgeler"],
-    answer: "Oksijensiz alanlar",
-    difficulty: "hard",
-    points: 30
   },
   {
     id: 183,
@@ -1392,58 +664,10 @@ const okyanuslarVeDenizler1 = [
     points: 10
   },
   {
-    id: 184,
-    question: "Deniz seviyesi yükselmesi kimleri tehdit eder?",
-    options: ["Alçak kıyılar", "Falezleri", "Dağları", "Kayalıkları"],
-    answer: "Alçak kıyılar",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 185,
     question: "Abisal canlılar nerede yaşar?",
     options: ["Derin deniz tabanında", "Sığ sularda", "Kıyılarda", "Nehirlerde"],
     answer: "Derin deniz tabanında",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 186,
-    question: "En büyük deniz avcısı hangisidir?",
-    options: ["Katil Balina", "Yunus", "Fok", "Deniz Aslanı"],
-    answer: "Katil Balina",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 187,
-    question: "Çözünmüş oksijen ölçer neyi gösterir?",
-    options: ["Oksijen seviyesini", "Isıyı", "Basıncı", "Tuzluluğu"],
-    answer: "Oksijen seviyesini",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 188,
-    question: "Atlas Okyanusu'nu en çok ne besler?",
-    options: ["Kıta erozyonu", "Pasifik", "Hint", "Arktik"],
-    answer: "Kıta erozyonu",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 189,
-    question: "Dalga enerjisi nedir?",
-    options: ["Yenilenebilir", "Fosil", "Nükleer", "Isı"],
-    answer: "Yenilenebilir",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 190,
-    question: "Denizel gıda ağı nedir?",
-    options: ["Besin ilişkisi", "Deniz kumu", "Deniz bitkisi", "Su döngüsü"],
-    answer: "Besin ilişkisi",
     difficulty: "hard",
     points: 30
   },
@@ -1476,14 +700,6 @@ const okyanuslarVeDenizler1 = [
     question: "Atlas Okyanusu'nun diğer adı nedir?",
     options: ["Atlantik Okyanusu", "Pasifik", "Hint", "Arktik"],
     answer: "Atlantik Okyanusu",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 196,
-    question: "Hangi okyanus hem Kuzey hem Güney Amerika'yı Avrupa ve Afrika'dan ayırır?",
-    options: ["Atlas Okyanusu", "Pasifik Okyanusu", "Hint Okyanusu", "Güney Okyanusu"],
-    answer: "Atlas Okyanusu",
     difficulty: "easy",
     points: 10
   },
@@ -1585,9 +801,9 @@ const okyanuslarVeDenizler1 = [
   },
   {
     id: 209,
-    question: "Türkiye kaç farklı denizle çevrilidir?",
-    options: ["3 + Marmara", "2", "5", "4"],
-    answer: "3 + Marmara",
+    question: "İç deniz Marmara da sayıldığında Türkiye'nin kaç denize kıyısı vardır?",
+    options: ["4","2","3","5"],
+    answer: "4",
     difficulty: "easy",
     points: 10
   },
@@ -1630,14 +846,6 @@ const okyanuslarVeDenizler1 = [
     answer: "11.500 km²",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 215,
-    question: "Türkiye'nin Akdeniz kıyısındaki en önemli körfez hangisidir?",
-    options: ["Antalya Körfezi", "İskenderun Körfezi", "İzmir Körfezi", "Saros Körfezi"],
-    answer: "Antalya Körfezi",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 216,
@@ -1729,7 +937,7 @@ const okyanuslarVeDenizler1 = [
   },
   {
     id: 227,
-    question: "Dünyanın en uzun dağ silsilesi olan Atlantik Okyanus Ortası Sırtı'nın uzunluğu yaklaşık kaçtır?",
+    question: "Atlantik Okyanus Ortası Sırtı'nın uzunluğu yaklaşık ne kadardır?",
     options: ["~16.000 km", "5.000 km", "8.000 km", "25.000 km"],
     answer: "~16.000 km",
     difficulty: "hard",
@@ -1746,7 +954,7 @@ const okyanuslarVeDenizler1 = [
   {
     id: 229,
     question: "Okyanus tabanında biriken organik maddelerden oluşan yumuşak çamur tabakasına ne denir?",
-    options: ["Ooz", "Bentos", "Sediman", "Kireçtaşı"],
+    options: ["Ooz","Bentos","Mağma","Kireçtaşı"],
     answer: "Ooz",
     difficulty: "hard",
     points: 30
@@ -1761,7 +969,7 @@ const okyanuslarVeDenizler1 = [
   },
   {
     id: 231,
-    question: "Okyanustaki oksijen üretiminin yaklaşık yarısını gerçekleştiren mikroskobik canlılar hangisidir?",
+    question: "Dünyadaki oksijen üretiminin yaklaşık yarısını gerçekleştiren mikroskobik deniz canlıları hangisidir?",
     options: ["Fitoplankton", "Mercan", "Yosun", "Deniz çayırı"],
     answer: "Fitoplankton",
     difficulty: "medium",
@@ -1808,14 +1016,6 @@ const okyanuslarVeDenizler1 = [
     points: 20
   },
   {
-    id: 237,
-    question: "Okyanuslarda en büyük göç yapan balık türü hangisidir?",
-    options: ["Ton balığı", "Hamsi", "Somon", "Morina"],
-    answer: "Ton balığı",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 238,
     question: "Deniz anasının özelliği nedir?",
     options: ["%95 su içermesi ve beyin ile kalp taşımaması", "Kemik yapısı olması", "Fotosentez yapması", "Üç kalbi olması"],
@@ -1849,7 +1049,7 @@ const okyanuslarVeDenizler1 = [
   },
   {
     id: 242,
-    question: "Pasifik Okyanusu'ndaki büyük plastik çöp adası' olarak bilinen okyanus bölgesine ne denir?",
+    question: "Pasifik Okyanusu'nda plastik atıkların biriktiği dev bölgeye ne ad verilir?",
     options: ["Büyük Pasifik Çöp Girdabı", "Plastik Set Resifi", "Pasifik Çöp Adası", "Okyanus Çöplüğü"],
     answer: "Büyük Pasifik Çöp Girdabı",
     difficulty: "medium",
@@ -1913,7 +1113,7 @@ const okyanuslarVeDenizler1 = [
   },
   {
     id: 250,
-    question: "Cibuti Boğazı hangi denizleri birbirine bağlar?",
+    question: "Babülmendep Boğazı hangi denizleri birbirine bağlar?",
     options: ["Kızıldeniz ile Aden Körfezi", "Akdeniz ile Kızıldeniz", "Marmara ile Ege", "Hürmüz ile Umman Denizi"],
     answer: "Kızıldeniz ile Aden Körfezi",
     difficulty: "hard",
@@ -1960,28 +1160,12 @@ const okyanuslarVeDenizler1 = [
     points: 30
   },
   {
-    id: 256,
-    question: "Kuzey Kutbu'na ilk ulaşan ülke hangisidir?",
-    options: ["ABD", "Rusya", "Kanada", "Norveç"],
-    answer: "ABD",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 257,
     question: "Mariana Çukuru'na 1960'ta inen ilk insanlı denizaltı ekibinin adı nedir?",
     options: ["Trieste", "Alvin", "Deepsea Challenger", "Mir"],
     answer: "Trieste",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 258,
-    question: "James Cook hangi okyanusu keşfetmesiyle ünlüdür?",
-    options: ["Pasifik Okyanusu ve Antarktika kıyıları", "Atlas Okyanusu", "Hint Okyanusu", "Arktik Okyanusu"],
-    answer: "Pasifik Okyanusu ve Antarktika kıyıları",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 259,
@@ -2090,40 +1274,16 @@ const okyanuslarVeDenizler1 = [
   {
     id: 272,
     question: "Dünya balıkçılığında en çok avlanan balık türü hangisidir?",
-    options: ["Peru hamsi", "Ton balığı", "Sardalya", "Morina"],
-    answer: "Peru hamsi",
+    options: ["Peru hamsisi","Ton balığı","Sardalya","Morina"],
+    answer: "Peru hamsisi",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 273,
-    question: "Denizlerde tuzun ticarî yollarla elde edilmesine ne denir?",
-    options: ["Tuzlaçıkarma", "Desalinasyon", "Evaporasyon", "Kristalizasyon"],
-    answer: "Tuzlaçıkarma",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 274,
     question: "Denizde elektrik üretiminde kullanılan dalga enerjisi teknolojisine ne denir?",
     options: ["Dalga enerji dönüştürücüsü", "Deniz rüzgar türbini", "Gelgit santrali", "Okyanus ısı santrali"],
     answer: "Dalga enerji dönüştürücüsü",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 275,
-    question: "Gelgit enerjisinden elektrik üretiminde dünyada öncü ülke hangisidir?",
-    options: ["Fransa", "ABD", "Japonya", "Türkiye"],
-    answer: "Fransa",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 276,
-    question: "Antarktika'yı çevreleyen Güney Okyanusu 2000 yılında ne zaman resmen tanındı?",
-    options: ["Uluslararası Hidrografi Örgütü tarafından 2000'de tanındı", "1900'lerde", "1945'ten beri biliniyordu", "2021'de tanındı"],
-    answer: "Uluslararası Hidrografi Örgütü tarafından 2000'de tanındı",
     difficulty: "hard",
     points: 30
   },
@@ -2192,14 +1352,6 @@ const okyanuslarVeDenizler1 = [
     points: 20
   },
   {
-    id: 285,
-    question: "Türkiye'de balıkçılık sezonu yasakları en çok hangi denizde uygulanır?",
-    options: ["Karadeniz ve Marmara", "Ege", "Akdeniz", "Her üçünde eşit"],
-    answer: "Karadeniz ve Marmara",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 286,
     question: "İzmir Körfezi hangi denizde yer alır?",
     options: ["Ege Denizi", "Akdeniz", "Marmara", "Karadeniz"],
@@ -2222,22 +1374,6 @@ const okyanuslarVeDenizler1 = [
     answer: "Besin maddesi fazlalığından kaynaklanan aşırı alg büyümesi ve oksijen tükenmesi",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 289,
-    question: "Denizlerde kıyı erozyonuna karşı kullanılan yapay dalgakıran yapılarına ne denir?",
-    options: ["Dalgakıran", "Mendirek", "Rıhtım", "Fener"],
-    answer: "Dalgakıran",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 290,
-    question: "Su altı arkeolojisi ile ilgilenen bilim dalına ne denir?",
-    options: ["Sualtı arkeolojisi", "Oseanografi", "Bentoloji", "Hidrografi"],
-    answer: "Sualtı arkeolojisi",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 291,
@@ -2308,14 +1444,6 @@ const okyanuslarVeDenizler1 = [
     question: "Dünyanın en büyük adası hangisidir ve hangi okyanusta bulunur?",
     options: ["Grönland — Atlas Okyanusu", "Avustralya — Hint Okyanusu", "Borneo — Pasifik", "Papua — Güney Pasifik"],
     answer: "Grönland — Atlas Okyanusu",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 300,
-    question: "Bir boğazda oluşan girdaba verilen Türkçe ad nedir?",
-    options: ["Burgaç ya da girdap", "Akıntı", "Dalga", "Kabarma"],
-    answer: "Burgaç ya da girdap",
     difficulty: "medium",
     points: 20
   },

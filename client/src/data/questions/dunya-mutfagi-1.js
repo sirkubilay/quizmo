@@ -409,7 +409,7 @@ const dunyaMutfagi1 = [
   },
   {
     id: 52,
-    question: "Çin mutfağında 'kırmızı ve pişmiş domuz eti' anlamını taşıyan, tatlı-ekşi sosla hazırlanan ve genellikle ananas parçalarıyla sunulan meşhur yemek hangisidir?",
+    question: "Çin mutfağında kızartılmış domuz etinin tatlı-ekşi sosla hazırlanıp genellikle ananas parçalarıyla sunulduğu meşhur yemek hangisidir?",
     options: ["Sweet and Sour Pork", "Kung Pao Chicken", "Mapo Tofu", "Pekin Ördeği"],
     answer: "Sweet and Sour Pork",
     difficulty: "medium",
@@ -432,36 +432,12 @@ const dunyaMutfagi1 = [
     points: 10
   },
   {
-    id: 55,
-    question: "Meksika mutfağında mısır veya buğday tortilla içerisine kıyma, fasulye ve peynir konularak silindir şeklinde sarılıp fırınlanan lezzet hangisidir?",
-    options: ["Burrito", "Taco", "Enchilada", "Quesadilla"],
-    answer: "Burrito",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 56,
     question: "İran mutfağında, nar ekşisi ve öğütülmüş cevizle pişirilen tavuk yemeği olan, 'Fesenjan'ın en belirgin ve baskın tat profili nedir?",
     options: ["Tatlı ve Ekşi", "Çok Acı", "Tuzlu ve Baharatlı", "Sadece Tatlı"],
     answer: "Tatlı ve Ekşi",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 57,
-    question: "Japon mutfağında balık, deniz ürünleri veya sebzelerin özel bir tempura harcına bulanarak kızartılmasıyla yapılan yemek hangisidir?",
-    options: ["Tempura", "Sashimi", "Teppanyaki", "Yakitori"],
-    answer: "Tempura",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 58,
-    question: "Hindistan mutfağında mercimek, nohut veya fasulye gibi baklagillerin baharatlarla pişirilerek hazırlanan püre benzeri yemeklere ne ad verilir?",
-    options: ["Dal", "Curry", "Biryani", "Korma"],
-    answer: "Dal",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 59,
@@ -513,9 +489,9 @@ const dunyaMutfagi1 = [
   },
   {
     id: 65,
-    question: "İskandinav mutfağında çok sevilen, genellikle açık sandviçlerin üzerine konulan, hardal soslu somon veya tuzlu balıklarla yapılan özel sunuma ne ad verilir?",
-    options: ["Smörgåsbord", "Gravlax", "Hákarl", "Fiskeboller"],
-    answer: "Smörgåsbord",
+    question: "Danimarka mutfağıyla özdeşleşen, çavdar ekmeği üzerine balık, et veya peynir dizilerek hazırlanan açık sandviç hangisidir?",
+    options: ["Smørrebrød","Gravlax","Hákarl","Fiskeboller"],
+    answer: "Smørrebrød",
     difficulty: "hard",
     points: 30
   },
@@ -569,7 +545,7 @@ const dunyaMutfagi1 = [
   },
   {
     id: 72,
-    question: "İngiliz mutfağında çok popüler olan, genellikle haşlanmış veya kızarmış patateslerin et suyu ile hazırlanan sosa batırılarak yendiği İngiliz Pazar Yemeği'nin parçası olan hamur işi hangisidir?",
+    question: "İngiliz mutfağında un, yumurta ve sütle hazırlanan hamurun kızgın yağda fırınlanıp kabartılmasıyla yapılan ve Pazar rostosunun yanında sunulan hamur işi hangisidir?",
     options: ["Yorkshire Pudding", "Shepherd's Pie", "Fish and Chips", "Full English Breakfast"],
     answer: "Yorkshire Pudding",
     difficulty: "easy",
@@ -712,32 +688,16 @@ const dunyaMutfagi1 = [
     points: 30
   },
   {
-    id: 90,
-    question: "Çin mutfağında genellikle domuz eti ve sebzelerin soya sosu ile wokta çevrilmesiyle hazırlanan ve içerisinde 'fıstık' parçalarının belirgin olduğu yemek hangisidir?",
-    options: ["Kung Pao Chicken", "Pekin Ördeği", "Sweet and Sour Pork", "Mapo Tofu"],
-    answer: "Kung Pao Chicken",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 91,
-    question: "İtalyan mutfağında, genellikle dondurulmuş veya taze meyve püresi ile yapılan, sorbeden daha yoğun olan o meşhur tatlı hangisidir?",
+    question: "Sicilya kökenli, meyve suyu, şeker ve sudan yapılan, iri buz kristalli yarı donmuş tatlı hangisidir?",
     options: ["Granita", "Gelato", "Panna Cotta", "Semifreddo"],
     answer: "Granita",
     difficulty: "medium",
     points: 20
   },
   {
-    id: 92,
-    question: "Hindistan mutfağında yoğurt ve baharatlarla marine edilen etin tandırda pişirilmesiyle yapılan o meşhur baharatlı yemek hangisidir?",
-    options: ["Chicken Tikka Masala", "Tandoori Chicken", "Biryani", "Dal"],
-    answer: "Chicken Tikka Masala",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 93,
-    question: "Genellikle fındık, şeker ve yumurta akından yapılan, dışı çıtır içi yumuşak renkli Fransız kurabiyesi hangisidir?",
+    question: "Badem unu, şeker ve yumurta akından yapılan, arasına krema sürülen, dışı çıtır içi yumuşak renkli Fransız kurabiyesi hangisidir?",
     options: ["Macaron", "Eclair", "Soufflé", "Mousse"],
     answer: "Macaron",
     difficulty: "easy",
@@ -750,22 +710,6 @@ const dunyaMutfagi1 = [
     answer: "Tteokbokki",
     difficulty: "medium",
     points: 20
-  },
-  {
-    id: 95,
-    question: "Gürcü mutfağına özgü, içinde et suyu ve bol miktarda baharatlı et harcı bulunan, elde hamurunun kıvrımlarıyla kapatılan o büyük ve meşhur mantı hangisidir?",
-    options: ["Hinkali", "Haçapuri", "Badricani", "Lobio"],
-    answer: "Hinkali",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 96,
-    question: "Amerikan mutfağında genellikle peynir, patates ve bazen de sosis ile zenginleştirilen o meşhur kremsi çorba hangisidir?",
-    options: ["Cheddar Cheese Soup", "Tomato Soup", "Clam Chowder", "Minestrone"],
-    answer: "Cheddar Cheese Soup",
-    difficulty: "easy",
-    points: 10
   },
   {
     id: 97,
@@ -976,164 +920,12 @@ const dunyaMutfagi1 = [
     points: 20
   },
   {
-    id: 124,
-    question: "Macar mutfağında krep hamurunun içine tatlı veya tuzlu harçlar konularak hazırlanan meşhur krep hangisidir?",
-    options: ["Palacsinta", "Lángos", "Dobos Torta", "Gulyás"],
-    answer: "Palacsinta",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 125,
-    question: "Japon mutfağında, erişte ile yapılan, genellikle kemik suyu ve soya sosu ile hazırlanan doyurucu çorba hangisidir?",
-    options: ["Ramen", "Udon", "Soba", "Miso"],
-    answer: "Ramen",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 127,
-    question: "Portekiz'in, tuzlanmış morina balığının patatesle harmanlanarak kızartıldığı meşhur balık yemeği hangisidir?",
-    options: ["Bacalhau à Brás", "Cataplana", "Pastel de Nata", "Caldo Verde"],
-    answer: "Bacalhau à Brás",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 128,
-    question: "İtalyan mutfağında, peynir ve sosla servis edilen, 'kapalı pizza' olarak da bilinen lezzet hangisidir?",
-    options: ["Calzone", "Margherita", "Marinara", "Focaccia"],
-    answer: "Calzone",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 130,
-    question: "Hint mutfağının bir parçası olan, yoğurt ve baharatlarla marine edilmiş etin pirinçle kat kat pişirildiği o meşhur pilav hangisidir?",
-    options: ["Biryani", "Dal", "Curry", "Korma"],
-    answer: "Biryani",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 131,
-    question: "İngiliz mutfağında kahvaltıda servis edilen sosis, yumurta, fasulye ve mantarlı öğün hangisidir?",
-    options: ["Full English Breakfast", "Fish and Chips", "Yorkshire Pudding", "Shepherd's Pie"],
-    answer: "Full English Breakfast",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 132,
-    question: "Kore mutfağında sebze ve etin soya sosu ile karıştırıldığı erişte yemeği hangisidir?",
-    options: ["Japchae", "Bibimbap", "Bulgogi", "Kimchi"],
-    answer: "Japchae",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 134,
-    question: "İtalyan mutfağında, sadece domates, sarımsak, zeytinyağı ve fesleğenle yapılan makarna sosu hangisidir?",
-    options: ["Marinara", "Carbonara", "Pesto", "Bolognese"],
-    answer: "Marinara",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 135,
-    question: "Orta Doğu mutfağında nohut ezmesiyle yapılan vejetaryen lezzet hangisidir?",
-    options: ["Falafel", "Humus", "Babagannuş", "Muhammara"],
-    answer: "Falafel",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 136,
-    question: "Alman mutfağına özgü, ince hamur üzerine soğan, krema ve pastırma ile yapılan 'Alman pizzası' hangisidir?",
-    options: ["Flammkuchen", "Schnitzel", "Pretzel", "Sauerkraut"],
-    answer: "Flammkuchen",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 138,
-    question: "İran mutfağında nar ekşisi, ceviz ve tavuk eti ile yapılan geleneksel güveç hangisidir?",
-    options: ["Fesenjan", "Ghormeh Sabzi", "Zereshk Polo", "Chelo Kabab"],
-    answer: "Fesenjan",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 139,
-    question: "İsviçre mutfağının eritilmiş peynir içerisine ekmek batırılarak yenen meşhur yemeği hangisidir?",
-    options: ["Fondue", "Raclette", "Rösti", "Alplermagronen"],
-    answer: "Fondue",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 140,
-    question: "Çin mutfağında domuz eti, sebze ve fıstık parçalarıyla yapılan, tatlı-ekşi aromalı meşhur yemek hangisidir?",
-    options: ["Kung Pao Chicken", "Pekin Ördeği", "Sweet and Sour Pork", "Mapo Tofu"],
-    answer: "Kung Pao Chicken",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 142,
-    question: "Hint mutfağında yoğurt, baharat ve etin tandırda pişirilmesiyle yapılan meşhur yemek hangisidir?",
-    options: ["Chicken Tikka Masala", "Tandoori Chicken", "Biryani", "Dal"],
-    answer: "Chicken Tikka Masala",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 143,
-    question: "Fransız mutfağında renkli, içi dolgulu, dışı çıtır meşhur kurabiye hangisidir?",
-    options: ["Macaron", "Eclair", "Soufflé", "Mousse"],
-    answer: "Macaron",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 145,
-    question: "Gürcü mutfağına özgü, içinde et suyu ve baharatlı et harcı bulunan büyük mantı hangisidir?",
-    options: ["Hinkali", "Haçapuri", "Badricani", "Lobio"],
-    answer: "Hinkali",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 146,
-    question: "Amerikan mutfağında patates, peynir ve pastırma ile hazırlanan çorba hangisidir?",
-    options: ["Cheddar Cheese Soup", "Tomato Soup", "Clam Chowder", "Minestrone"],
-    answer: "Cheddar Cheese Soup",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 148,
-    question: "Fransız mutfağında, etin sebzelerle uzun süre ağır ateşte pişirilip üzerine milföy hamuru konulan yemek hangisidir?",
+    question: "Fransız mutfağında sığır etinin sebzelerle birlikte suda uzun süre haşlanmasıyla yapılan ve adı 'ateşteki tencere' anlamına gelen yemek hangisidir?",
     options: ["Pot-au-Feu", "Boeuf Bourguignon", "Cassoulet", "Coq au Vin"],
     answer: "Pot-au-Feu",
     difficulty: "hard",
     points: 30
-  },
-  {
-    id: 149,
-    question: "Peynir ve domates soslu makarnaların üzerine serpilen aromatik yeşillik hangisidir?",
-    options: ["Fesleğen", "Nane", "Maydanoz", "Kişniş"],
-    answer: "Fesleğen",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 150,
-    question: "Kore mutfağında soya fasulyesi ezmesi ile hazırlanan çorba hangisidir?",
-    options: ["Doenjang-jjigae", "Kimchi-jjigae", "Ramen", "Miso"],
-    answer: "Doenjang-jjigae",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 151,
@@ -1152,28 +944,12 @@ const dunyaMutfagi1 = [
     points: 20
   },
   {
-    id: 153,
-    question: "Kore mutfağında, genellikle sığır eti dilimlerinin soya sosu, şeker, susam yağı, sarımsak ve armut püresi ile marine edilip ızgarada pişirilmesiyle yapılan geleneksel yemek hangisidir?",
-    options: ["Bulgogi", "Bibimbap", "Japchae", "Kimbap"],
-    answer: "Bulgogi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 154,
     question: "Fransız mutfağında, genellikle akşam yemeklerinin sonunda sunulan, çeşitli peynirlerin, kuruyemişlerin ve üzümün birlikte servis edildiği tabak hangisidir?",
     options: ["Peynir Tabağı", "Charcuterie Tabağı", "Dessert Tabağı", "Meze Tabağı"],
     answer: "Peynir Tabağı",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 155,
-    question: "İspanyol mutfağının meşhur, genellikle soğuk veya sıcak içilebilen, taze domates, biber, salatalık ve sarımsak ile yapılan o ünlü soğuk çorbası hangisidir?",
-    options: ["Gazpacho", "Paella", "Salmorejo", "Tortilla"],
-    answer: "Gazpacho",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 156,
@@ -1192,14 +968,6 @@ const dunyaMutfagi1 = [
     points: 10
   },
   {
-    id: 158,
-    question: "Orta Doğu ve Lübnan mutfağında, nohut, tahin, limon ve sarımsakla yapılan humusun üzerine genellikle zeytinyağı ve hangi popüler baharatın dökülmesi gelenektir?",
-    options: ["Sumak", "Kekik", "Kimyon", "İsot"],
-    answer: "Sumak",
-    difficulty: "medium",
-    points: 20
-  },
-  {
     id: 159,
     question: "Güney Afrika mutfağına özgü, kıyma ve baharatlı harcın üzerine yumurtalı bir sos dökülüp fırınlanmasıyla yapılan geleneksel yemek hangisidir?",
     options: ["Bobotie", "Biltong", "Potjiekos", "Bunny Chow"],
@@ -1214,14 +982,6 @@ const dunyaMutfagi1 = [
     answer: "Buffalo Wings",
     difficulty: "easy",
     points: 10
-  },
-  {
-    id: 161,
-    question: "İtalyan mutfağında, pirincin et suyu ve diğer malzemelerle pişirilip, son aşamada genellikle peynir ve tereyağı ile bağlanarak elde edilen kremsi pilav hangisidir?",
-    options: ["Risotto", "Arancini", "Gnocchi", "Polenta"],
-    answer: "Risotto",
-    difficulty: "medium",
-    points: 20
   },
   {
     id: 162,
@@ -1256,574 +1016,6 @@ const dunyaMutfagi1 = [
     points: 30
   },
   {
-    id: 166,
-    question: "İspanyol mutfağında çok popüler olan, derin bir tavada safranlı pirinç ile deniz mahsulleri veya etlerin birleştiği o meşhur pilav hangisidir?",
-    options: ["Paella", "Gazpacho", "Tapas", "Tortilla"],
-    answer: "Paella",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 167,
-    question: "Rus mutfağında, genellikle ince hamur içine kıyma veya lahana konularak hazırlanan, haşlanıp ekşi krema ile servis edilen mantı benzeri yemek hangisidir?",
-    options: ["Vareniki", "Pelmeni", "Pierogi", "Borsç"],
-    answer: "Vareniki",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 168,
-    question: "İran mutfağında, haşlanmış kuzu etinin, safranlı pilav, barberry ve bazen tavukla servis edildiği meşhur pilav hangisidir?",
-    options: ["Zereshk Polo", "Chelo Kabab", "Tahchin", "Ghormeh Sabzi"],
-    answer: "Zereshk Polo",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 171,
-    question: "Portekiz mutfağının dünyaca ünlü, çıtır tart hamuru içine vanilyalı krema konularak fırınlanan meşhur tatlısı hangisidir?",
-    options: ["Pastel de Nata", "Flan", "Tarte Tatin", "Brigadeiro"],
-    answer: "Pastel de Nata",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 172,
-    question: "İngiliz mutfağında kızarmış balık ve patates ile servis edilen klasik yemek hangisidir?",
-    options: ["Fish and Chips", "Shepherd's Pie", "Full English Breakfast", "Yorkshire Pudding"],
-    answer: "Fish and Chips",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 173,
-    question: "Alman mutfağına özgü, ince bir hamur üzerine soğan, krema ve pastırma konularak fırınlanan lezzet hangisidir?",
-    options: ["Flammkuchen", "Schnitzel", "Pretzel", "Sauerkraut"],
-    answer: "Flammkuchen",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 174,
-    question: "Gürcü mutfağında peynirli ve yumurtalı hamur işi hangisidir?",
-    options: ["Haçapuri", "Hinkali", "Badricani", "Lobio"],
-    answer: "Haçapuri",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 175,
-    question: "İtalyan mutfağında peynir, yumurta ve pastırmalı makarna sosu hangisidir?",
-    options: ["Carbonara", "Bolognese", "Alfredo", "Marinara"],
-    answer: "Carbonara",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 176,
-    question: "Kore mutfağında sebze ve etli, soya soslu erişte hangisidir?",
-    options: ["Japchae", "Bibimbap", "Bulgogi", "Kimchi"],
-    answer: "Japchae",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 177,
-    question: "Fransız mutfağında, yumurta akıyla yapılan, fırında kabaran o meşhur tatlı hangisidir?",
-    options: ["Soufflé", "Mousse", "Crème Brûlée", "Macaron"],
-    answer: "Soufflé",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 178,
-    question: "Japon mutfağının pirinç ve çiğ balıklı meşhur lezzeti hangisidir?",
-    options: ["Sushi", "Ramen", "Tempura", "Sashimi"],
-    answer: "Sushi",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 179,
-    question: "Hint mutfağında mercimek veya nohut ile yapılan baharatlı püreler hangisidir?",
-    options: ["Dal", "Curry", "Biryani", "Korma"],
-    answer: "Dal",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 180,
-    question: "Çin mutfağında çıtır deriyle sunulan Pekin yöresi ördek yemeği hangisidir?",
-    options: ["Pekin Ördeği", "Kung Pao Chicken", "Sweet and Sour Pork", "Mapo Tofu"],
-    answer: "Pekin Ördeği",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 181,
-    question: "Latin Amerika mutfağında sütlü keklerden yapılan meşhur sütlü tatlı hangisidir?",
-    options: ["Tres Leches", "Flan", "Churros", "Alfajores"],
-    answer: "Tres Leches",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 182,
-    question: "Japon mutfağında erişte, et ve sebzeyle yapılan çorba hangisidir?",
-    options: ["Ramen", "Udon", "Soba", "Miso"],
-    answer: "Ramen",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 183,
-    question: "Fransız mutfağında dana etinin şarapla uzun sürede pişirildiği yemek hangisidir?",
-    options: ["Boeuf Bourguignon", "Coq au Vin", "Ratatouille", "Cassoulet"],
-    answer: "Boeuf Bourguignon",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 184,
-    question: "İtalyan mutfağında domates ve fesleğenle yapılan makarna sosu hangisidir?",
-    options: ["Marinara", "Carbonara", "Pesto", "Bolognese"],
-    answer: "Marinara",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 185,
-    question: "Orta Doğu mutfağında nohutla yapılan vejetaryen atıştırmalık hangisidir?",
-    options: ["Falafel", "Humus", "Babagannuş", "Muhammara"],
-    answer: "Falafel",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 186,
-    question: "Gürcü mutfağında cevizli ve kişnişli patlıcan rulosu hangisidir?",
-    options: ["Badricani", "Hinkali", "Haçapuri", "Lobio"],
-    answer: "Badricani",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 187,
-    question: "Meksika'nın avokado ile yapılan meşhur sosu hangisidir?",
-    options: ["Guacamole", "Salsa", "Pico de Gallo", "Chili Sauce"],
-    answer: "Guacamole",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 188,
-    question: "İran mutfağında nar ekşisi ve cevizle yapılan tavuk yemeği hangisidir?",
-    options: ["Fesenjan", "Ghormeh Sabzi", "Zereshk Polo", "Chelo Kabab"],
-    answer: "Fesenjan",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 189,
-    question: "İsviçre'de eritilmiş peynirle yapılan paylaşım yemeği hangisidir?",
-    options: ["Fondue", "Raclette", "Rösti", "Alplermagronen"],
-    answer: "Fondue",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 190,
-    question: "Amerikan mutfağında sosis, ketçap ve hardallı sandviç hangisidir?",
-    options: ["Hot Dog", "Sandviç", "Hamburger", "Taco"],
-    answer: "Hot Dog",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 191,
-    question: "İtalyan mutfağında dondurmadan daha yoğun kıvamlı tatlı hangisidir?",
-    options: ["Gelato", "Panna Cotta", "Tiramisu", "Cannoli"],
-    answer: "Gelato",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 192,
-    question: "Hint mutfağında yoğurtlu ve baharatlı tavuk yemeği hangisidir?",
-    options: ["Chicken Tikka Masala", "Tandoori Chicken", "Biryani", "Dal"],
-    answer: "Chicken Tikka Masala",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 193,
-    question: "Fransız mutfağında çıtır kurabiye hangisidir?",
-    options: ["Macaron", "Eclair", "Soufflé", "Mousse"],
-    answer: "Macaron",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 194,
-    question: "Kore mutfağında acı biber soslu pirinç kekleri hangisidir?",
-    options: ["Tteokbokki", "Bibimbap", "Bulgogi", "Kimchi"],
-    answer: "Tteokbokki",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 195,
-    question: "Gürcü mutfağında et ve baharatlı hamur bohçası hangisidir?",
-    options: ["Hinkali", "Haçapuri", "Badricani", "Lobio"],
-    answer: "Hinkali",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 196,
-    question: "Amerikan mutfağında peynirli ve patatesli çorba hangisidir?",
-    options: ["Cheddar Cheese Soup", "Tomato Soup", "Clam Chowder", "Minestrone"],
-    answer: "Cheddar Cheese Soup",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 197,
-    question: "Latin Amerika'da mısır unundan yapılan peynirli kek hangisidir?",
-    options: ["Arepa", "Taco", "Burrito", "Empanada"],
-    answer: "Arepa",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 199,
-    question: "İtalyan makarnalarında en popüler yeşillik hangisidir?",
-    options: ["Fesleğen", "Nane", "Maydanoz", "Kişniş"],
-    answer: "Fesleğen",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 200,
-    question: "Kore mutfağında soya fasulyesi ezmeli çorba hangisidir?",
-    options: ["Doenjang-jjigae", "Kimchi-jjigae", "Ramen", "Miso"],
-    answer: "Doenjang-jjigae",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 201,
-    question: "Meksika mutfağının en meşhur sosu olan, genellikle avokado, domates, soğan, kişniş ve lime suyu ile hazırlanan o meşhur sos hangisidir?",
-    options: ["Guacamole", "Salsa", "Pico de Gallo", "Chili Sauce"],
-    answer: "Guacamole",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 202,
-    question: "İran mutfağında nar ekşisi, ceviz ve tavuk eti ile yapılan, oldukça yoğun ve zengin tadıyla bilinen geleneksel güveç yemeği hangisidir?",
-    options: ["Fesenjan", "Ghormeh Sabzi", "Zereshk Polo", "Chelo Kabab"],
-    answer: "Fesenjan",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 204,
-    question: "Çin mutfağında genellikle domuz eti, sebzeler ve fıstık parçalarıyla wok tavada çevrilen, tatlı-acı soslu meşhur yemek hangisidir?",
-    options: ["Kung Pao Chicken", "Pekin Ördeği", "Sweet and Sour Pork", "Mapo Tofu"],
-    answer: "Kung Pao Chicken",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 205,
-    question: "İtalyan mutfağında, dondurmadan daha yoğun ve kremamsı kıvamıyla bilinen, genellikle meyve veya çikolata bazlı hazırlanan meşhur tatlı hangisidir?",
-    options: ["Gelato", "Granita", "Panna Cotta", "Semifreddo"],
-    answer: "Gelato",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 206,
-    question: "Hint mutfağının dünya çapında en meşhur yemeklerinden olan, yoğurt ve özel baharatlarla marine edilmiş tavuğun tandırda pişirilmesiyle yapılan lezzet hangisidir?",
-    options: ["Chicken Tikka Masala", "Tandoori Chicken", "Biryani", "Dal"],
-    answer: "Chicken Tikka Masala",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 207,
-    question: "Fransız mutfağında, içi fındık dolgulu veya sade olan, dışı çıtır, renkli ve küçük boyutlu meşhur kurabiye hangisidir?",
-    options: ["Macaron", "Eclair", "Soufflé", "Mousse"],
-    answer: "Macaron",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 208,
-    question: "Kore mutfağında, acı biber sosu ile hazırlanan, pirinç keklerinin sebzelerle pişirildiği popüler sokak lezzeti hangisidir?",
-    options: ["Tteokbokki", "Bibimbap", "Bulgogi", "Kimchi"],
-    answer: "Tteokbokki",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 209,
-    question: "Gürcü mutfağında, içinde et suyu ve bol miktarda baharatlı et harcı bulunan büyük hamur bohçalarına verilen isim nedir?",
-    options: ["Hinkali", "Haçapuri", "Badricani", "Lobio"],
-    answer: "Hinkali",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 213,
-    question: "İtalyan pizza ve makarnalarının üzerine serpilen, aromatik ve hafif nanemsi tadıyla bilinen en popüler yeşillik hangisidir?",
-    options: ["Fesleğen", "Nane", "Maydanoz", "Kişniş"],
-    answer: "Fesleğen",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 215,
-    question: "Japon mutfağında, genellikle pirinç sirkesi ve şekerle terbiye edilmiş pirincin üzerine bir parça çiğ balık konularak hazırlanan sushi türü hangisidir?",
-    options: ["Nigiri", "Maki", "Sashimi", "Tempura"],
-    answer: "Nigiri",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 216,
-    question: "İspanyol mutfağının popüler, kızarmış uzun hamur çubuklarının sıcak çikolataya batırılarak yendiği meşhur tatlısı hangisidir?",
-    options: ["Churros", "Flan", "Tres Leches", "Alfajores"],
-    answer: "Churros",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 217,
-    question: "Kore mutfağında, et dilimlerinin soya sosu, susam yağı, armut püresi ve sarımsakla marine edilip mangalda pişirilmesiyle yapılan yemek hangisidir?",
-    options: ["Bulgogi", "Bibimbap", "Japchae", "Kimbap"],
-    answer: "Bulgogi",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 218,
-    question: "Vietnam mutfağında, et suyu, pirinç makarnası, taze otlar ve et parçalarıyla hazırlanan meşhur aromatik çorba hangisidir?",
-    options: ["Pho", "Banh Mi", "Bun Cha", "Goi Cuon"],
-    answer: "Pho",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 219,
-    question: "Çin mutfağında genellikle bambu sepetlerde buharda pişirilen, küçük hamur bohçaları nedir?",
-    options: ["Dim Sum", "Spring Roll", "Noodle", "Wonton"],
-    answer: "Dim Sum",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 220,
-    question: "Yunan mutfağında, patlıcan, kıymalı sos ve beşamel sos ile fırınlanan meşhur lezzet hangisidir?",
-    options: ["Moussaka", "Souvlaki", "Gyros", "Spanakopita"],
-    answer: "Moussaka",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 221,
-    question: "Fransız mutfağında kırmızı şarap, mantar ve soğan ile ağır ateşte pişirilen horoz yemeği hangisidir?",
-    options: ["Coq au Vin", "Ratatouille", "Boeuf Bourguignon", "Cassoulet"],
-    answer: "Coq au Vin",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 222,
-    question: "İtalyan mutfağında, genellikle domates sosu, kıyma, peynirle kat kat fırınlanan makarna hangisidir?",
-    options: ["Lazanya", "Spagetti", "Ravioli", "Fettuccine"],
-    answer: "Lazanya",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 223,
-    question: "Lübnan mutfağında maydanoz, bulgur ve domatesle yapılan ferahlatıcı salata hangisidir?",
-    options: ["Tabbule", "Fattoush", "Humus", "Babagannuş"],
-    answer: "Tabbule",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 224,
-    question: "Brezilya mutfağının siyah fasulye, domuz ve sığır eti ile yapılan milli yemeği hangisidir?",
-    options: ["Feijoada", "Moqueca", "Churrasco", "Acarajé"],
-    answer: "Feijoada",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 225,
-    question: "Amerikan mutfağında köfte, marul, domates ve turşu ile sunulan sandviç hangisidir?",
-    options: ["Hamburger", "Hot Dog", "Sandviç", "Steak"],
-    answer: "Hamburger",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 226,
-    question: "Rus mutfağında, pancar ile yapılan o meşhur parlak kırmızı renkli çorba hangisidir?",
-    options: ["Borsç", "Solyanka", "Shchi", "Uha"],
-    answer: "Borsç",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 227,
-    question: "İspanya'nın meşhur, deniz mahsulleri ve safranlı pilav ile yapılan geniş tava yemeği hangisidir?",
-    options: ["Paella", "Gazpacho", "Tapas", "Tortilla"],
-    answer: "Paella",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 228,
-    question: "Çin mutfağında tavuk ve yer fıstığı ile yapılan acılı, tatlı-ekşi yemek hangisidir?",
-    options: ["Kung Pao Chicken", "Pekin Ördeği", "Sweet and Sour Pork", "Mapo Tofu"],
-    answer: "Kung Pao Chicken",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 229,
-    question: "İran mutfağında, kuş üzümü ve tavukla servis edilen meşhur safranlı pilav hangisidir?",
-    options: ["Zereshk Polo", "Chelo Kabab", "Tahchin", "Fesenjan"],
-    answer: "Zereshk Polo",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 230,
-    question: "İsviçre'nin rendelenmiş patatesle yapılan meşhur tavada kızartma yemeği hangisidir?",
-    options: ["Rösti", "Fondue", "Raclette", "Alplermagronen"],
-    answer: "Rösti",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 231,
-    question: "İtalyan mutfağında peynir, yumurta, karabiber ve pastırma ile yapılan kremasız makarna hangisidir?",
-    options: ["Carbonara", "Bolognese", "Alfredo", "Marinara"],
-    answer: "Carbonara",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 232,
-    question: "Hint mutfağının mercimekle yapılan, baharatlı ve aromatik püre yemeği hangisidir?",
-    options: ["Dal", "Curry", "Biryani", "Korma"],
-    answer: "Dal",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 234,
-    question: "Genellikle bir kabağın içine konulan nohut, tahin, limon ve sarımsak karışımı nedir?",
-    options: ["Humus", "Babagannuş", "Muhammara", "Mütebbel"],
-    answer: "Humus",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 235,
-    question: "Japon mutfağında erişte, kemik suyu ve soya sosuyla hazırlanan doyurucu yemek hangisidir?",
-    options: ["Ramen", "Udon", "Soba", "Miso"],
-    answer: "Ramen",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 236,
-    question: "Alman mutfağında ince hamur üzerine soğan ve pastırma konularak yapılan meşhur Alman 'pizzası' hangisidir?",
-    options: ["Flammkuchen", "Schnitzel", "Pretzel", "Sauerkraut"],
-    answer: "Flammkuchen",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 237,
-    question: "İtalyan pizzası içinde sadece domates sosu, fesleğen ve mozzarella peyniri olan klasik hangisidir?",
-    options: ["Margherita", "Pepperoni", "Quattro Formaggi", "Capricciosa"],
-    answer: "Margherita",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 238,
-    question: "Hint mutfağının tandırda pişirilen o meşhur baharatlı tavuk yemeği hangisidir?",
-    options: ["Tandoori Chicken", "Chicken Tikka Masala", "Biryani", "Dal"],
-    answer: "Tandoori Chicken",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 239,
-    question: "Çin'in Pekin ördeğinin derisinin çıtır çıtır hale getirilip krep ile sunulduğu yemek hangisidir?",
-    options: ["Pekin Ördeği", "Kung Pao Chicken", "Sweet and Sour Pork", "Mapo Tofu"],
-    answer: "Pekin Ördeği",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 241,
-    question: "Meksika'da tortilla içinde peynir ve etle yapılan atıştırmalık hangisidir?",
-    options: ["Quesadilla", "Taco", "Burrito", "Enchilada"],
-    answer: "Quesadilla",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 242,
-    question: "Macar mutfağında bol paprika ile pişirilen meşhur etli yemek hangisidir?",
-    options: ["Gulaş", "Pörkölt", "Lángos", "Dobos Torta"],
-    answer: "Gulaş",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 244,
-    question: "Peru'nun limonlu ve çiğ balıklı meşhur lezzeti hangisidir?",
-    options: ["Ceviche", "Lomo Saltado", "Causa", "Anticuchos"],
-    answer: "Ceviche",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 245,
-    question: "Fransız mutfağında şarapla pişirilen tavuk yemeği hangisidir?",
-    options: ["Coq au Vin", "Ratatouille", "Boeuf Bourguignon", "Cassoulet"],
-    answer: "Coq au Vin",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 246,
-    question: "İtalyan pizzası üzerine serpilen en popüler yeşillik hangisidir?",
-    options: ["Fesleğen", "Nane", "Maydanoz", "Kişniş"],
-    answer: "Fesleğen",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 248,
-    question: "İtalyan mutfağında, genellikle domates sosu ve peynirle servis edilen, hamuru elde açılıp şeritler halinde kesilen en temel uzun makarna türü hangisidir?",
-    options: ["Spagetti", "Penne", "Fusilli", "Ravioli"],
-    answer: "Spagetti",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 249,
     question: "Çin mutfağında 'Tatlı ve Ekşi Tavuk' olarak bilinen, tavuk parçalarının kızartılıp ananas, biber ve tatlı-ekşi bir sosla wokta harmanlandığı yemek hangisidir?",
     options: ["Sweet and Sour Chicken", "Kung Pao Chicken", "General Tso's Chicken", "Mapo Tofu"],
@@ -1840,274 +1032,10 @@ const dunyaMutfagi1 = [
     points: 30
   },
   {
-    id: 252,
-    question: "Meksika mutfağına özgü, mısır veya buğday tortilla içine et, fasulye, peynir konularak katlanıp servis edilen geleneksel lezzet hangisidir?",
-    options: ["Taco", "Burrito", "Quesadilla", "Enchilada"],
-    answer: "Taco",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 259,
-    question: "Rus mutfağının en ünlü çorbası olan, pancar kullanımıyla parlak kırmızı rengini alan, genellikle ekşi krema ile servis edilen çorba hangisidir?",
-    options: ["Borsç", "Solyanka", "Shchi", "Uha"],
-    answer: "Borsç",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 260,
-    question: "Kore mutfağının geleneksel yemeği olan, lahana, baharat, sarımsak ve biberin fermente edilmesiyle yapılan yan ürün hangisidir?",
-    options: ["Kimchi", "Bibimbap", "Bulgogi", "Kimbap"],
-    answer: "Kimchi",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 262,
-    question: "Yunan mutfağının meşhur yemeği olan, patlıcan, patates, kıyma ve üzerindeki beşamel sos ile fırınlanan lezzet hangisidir?",
-    options: ["Moussaka", "Souvlaki", "Gyros", "Spanakopita"],
-    answer: "Moussaka",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 263,
-    question: "İran mutfağının meşhur yemeği olan, safranlı pirinç pilavının üzerine özenle dizilen, kuş üzümü ve tavukla servis edilen pilav hangisidir?",
-    options: ["Zereshk Polo", "Chelo Kabab", "Tahchin", "Ghormeh Sabzi"],
-    answer: "Zereshk Polo",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 265,
-    question: "Japon mutfağına özgü, et veya deniz mahsulleri ve sebzelerin özel harçla kızartıldığı teknik hangisidir?",
-    options: ["Tempura", "Teriyaki", "Teppanyaki", "Yakitori"],
-    answer: "Tempura",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 266,
-    question: "Arjantin mutfağının meşhur, kömür ateşinde ağır ağır pişirilen et mangal kültürü hangisidir?",
-    options: ["Asado", "Churrasco", "Feijoada", "Ceviche"],
-    answer: "Asado",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 267,
-    question: "Fransız mutfağında soğanların karamelize edilerek et suyu ile pişirildiği, üzerine peynirli ekmek konulan çorba hangisidir?",
-    options: ["Soğan Çorbası", "Sebze Çorbası", "Balık Çorbası", "Krema Çorbası"],
-    answer: "Soğan Çorbası",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 268,
-    question: "Fas mutfağının, et ve sebzelerin konik kapaklı özel toprak kapta pişirilmesiyle yapılan yemeği hangisidir?",
-    options: ["Tajine", "Couscous", "Pastilla", "Harira"],
-    answer: "Tajine",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 269,
-    question: "Peru mutfağına özgü, limon suyu, soğan ve acı biberle marine edilen çiğ balık yemeği hangisidir?",
-    options: ["Ceviche", "Lomo Saltado", "Causa", "Anticuchos"],
-    answer: "Ceviche",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 270,
-    question: "İspanyol mutfağında küçük tabaklarda servis edilen peynir, zeytin gibi atıştırmalıklara ne ad verilir?",
-    options: ["Tapas", "Paella", "Gazpacho", "Churros"],
-    answer: "Tapas",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 271,
-    question: "Kore mutfağında taş kase içinde sunulan, pirinç ve sebzelerin karıştırıldığı yemek hangisidir?",
-    options: ["Bibimbap", "Bulgogi", "Kimbap", "Japchae"],
-    answer: "Bibimbap",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 272,
-    question: "Brezilya mutfağının siyah fasulye ve etle ağır ateşte pişirilen güveci hangisidir?",
-    options: ["Feijoada", "Moqueca", "Churrasco", "Acarajé"],
-    answer: "Feijoada",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 273,
-    question: "Çin mutfağında uzun şeritler halindeki hamurun et ve sebze soslarıyla sunulması nedir?",
-    options: ["Noodle", "Dim Sum", "Spring Roll", "Fried Rice"],
-    answer: "Noodle",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 274,
-    question: "İngiliz mutfağının balık ve patates kızartması yemeği hangisidir?",
-    options: ["Fish and Chips", "Shepherd's Pie", "Full English Breakfast", "Yorkshire Pudding"],
-    answer: "Fish and Chips",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 275,
-    question: "Macar mutfağının paprika ve dana etiyle yapılan çorba-güveç arası yemeği hangisidir?",
-    options: ["Gulaş", "Pörkölt", "Lángos", "Dobos Torta"],
-    answer: "Gulaş",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 276,
-    question: "Alman mutfağının sosis ve turşu ile sunulan sokak lezzeti hangisidir?",
-    options: ["Sosis", "Schnitzel", "Sauerkraut", "Pretzel"],
-    answer: "Sosis",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 277,
-    question: "Avusturya mutfağının ince dövülmüş dana etiyle yapılan kızartması hangisidir?",
-    options: ["Wienerschnitzel", "Goulash", "Strudel", "Sachertorte"],
-    answer: "Wienerschnitzel",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 278,
-    question: "Belçika'da midye ve patates kızartmasıyla yapılan meşhur yemek hangisidir?",
-    options: ["Moules-Frites", "Carbonnade", "Waterzooi", "Stoemp"],
-    answer: "Moules-Frites",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 279,
-    question: "İtalyan mutfağında safranlı kremsi pilav hangisidir?",
-    options: ["Risotto", "Arancini", "Gnocchi", "Polenta"],
-    answer: "Risotto",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 280,
-    question: "Çin mutfağında çıtır çıtır kızartılan rulo hamur bohçası hangisidir?",
-    options: ["Spring Roll", "Dim Sum", "Wonton", "Egg Roll"],
-    answer: "Spring Roll",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 281,
-    question: "İran mutfağının dereotlu ve baklalı pilavı hangisidir?",
-    options: ["Baghali Polo", "Zereshk Polo", "Chelo", "Tahchin"],
-    answer: "Baghali Polo",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 282,
-    question: "Hint mutfağının tandır ekmeği hangisidir?",
-    options: ["Naan", "Roti", "Paratha", "Papadum"],
-    answer: "Naan",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 283,
-    question: "İspanyol mutfağının şekerli, sıcak çikolata batırılan hamur tatlısı hangisidir?",
-    options: ["Churros", "Flan", "Tres Leches", "Alfajores"],
-    answer: "Churros",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 284,
-    question: "Portekiz'in meşhur tarçınlı tartı hangisidir?",
-    options: ["Pastel de Nata", "Flan", "Tarte Tatin", "Brigadeiro"],
-    answer: "Pastel de Nata",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 285,
-    question: "Çin'in meşhur Pekin ördeği yemeği nedir?",
-    options: ["Pekin Ördeği", "Kung Pao Chicken", "Sweet and Sour Pork", "Mapo Tofu"],
-    answer: "Pekin Ördeği",
-    difficulty: "hard",
-    points: 30
-  },
-  {
     id: 286,
     question: "İtalyan Carbonara makarnasında peynir ve yumurtanın yanında kullanılan et hangisidir?",
     options: ["Guanciale", "Sosis", "Tavuk", "Ton Balığı"],
     answer: "Guanciale",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 287,
-    question: "Mısır unundan yapılan peynirli Latin kekleri hangisidir?",
-    options: ["Arepa", "Taco", "Burrito", "Empanada"],
-    answer: "Arepa",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 288,
-    question: "Fransız etin sebzeyle milföy altında pişen yemeği hangisidir?",
-    options: ["Pot-au-Feu", "Boeuf Bourguignon", "Cassoulet", "Coq au Vin"],
-    answer: "Pot-au-Feu",
-    difficulty: "hard",
-    points: 30
-  },
-  {
-    id: 289,
-    question: "İtalyan pizzalarına serpilen yeşillik hangisidir?",
-    options: ["Fesleğen", "Nane", "Maydanoz", "Kişniş"],
-    answer: "Fesleğen",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 290,
-    question: "Kore mutfağında soya fasulyesi ezmesi çorbası hangisidir?",
-    options: ["Doenjang-jjigae", "Kimchi-jjigae", "Ramen", "Miso"],
-    answer: "Doenjang-jjigae",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 292,
-    question: "Fransız mutfağında renkli küçük kurabiye hangisidir?",
-    options: ["Macaron", "Eclair", "Soufflé", "Mousse"],
-    answer: "Macaron",
-    difficulty: "easy",
-    points: 10
-  },
-  {
-    id: 293,
-    question: "Kore mutfağında acı biberli pirinç keki hangisidir?",
-    options: ["Tteokbokki", "Bibimbap", "Bulgogi", "Kimchi"],
-    answer: "Tteokbokki",
-    difficulty: "medium",
-    points: 20
-  },
-  {
-    id: 294,
-    question: "Japonya'nın dünyaca ünlü çiğ balık ve pirinç yemeğinin adı nedir?",
-    options: ["Sushi", "Sashimi", "Ramen", "Tempura"],
-    answer: "Sushi",
     difficulty: "easy",
     points: 10
   },
@@ -2144,14 +1072,6 @@ const dunyaMutfagi1 = [
     points: 10
   },
   {
-    id: 299,
-    question: "İspanya'nın Valencia bölgesine özgü, safran ve deniz ürünleriyle pişirilen pirinç yemeğinin adı nedir?",
-    options: ["Paella", "Tapas", "Gazpacho", "Tortilla española"],
-    answer: "Paella",
-    difficulty: "easy",
-    points: 10
-  },
-  {
     id: 300,
     question: "Tayland mutfağında 'Pad Thai' hangi malzemelerin bir araya gelmesiyle yapılır?",
     options: ["Pirinç eriştesi, yumurta, fıstık, limon ve tamarind sosu", "Basmati pirinç, köri sosu ve hindistan cevizi sütü", "Mısır unu, sebze ve yer fıstığı ezmesi", "Cam eriştesi, et ve balık sosu"],
@@ -2161,51 +1081,32 @@ const dunyaMutfagi1 = [
   },
   { id: 301, question: "İtalyan mutfağının en ünlü pizzasının adı nedir ve üzerinde ne bulunur?", options: ["Margherita - domates sosu, mozzarella ve fesleğen", "Pepperoni - sosis ve biber", "Capricciosa - mantar ve zeytin", "Quattro formaggi - dört peynir"], answer: "Margherita - domates sosu, mozzarella ve fesleğen", difficulty: "easy", points: 10 },
   { id: 302, question: "Fransız mutfağında 'Coq au vin' ne anlama gelir?", options: ["Şarapta pişirilmiş tavuk", "Şaraplı kuzu eti", "Şaraplı sığır eti", "Şaraplı domuz eti"], answer: "Şarapta pişirilmiş tavuk", difficulty: "easy", points: 10 },
-  { id: 303, question: "Japonya'nın çiğ balık ve pirinçten oluşan geleneksel yemeğine ne ad verilir?", options: ["Sushi/Sashimi", "Ramen", "Tempura", "Yakitori"], answer: "Sushi/Sashimi", difficulty: "easy", points: 10 },
-  { id: 304, question: "Meksika mutfağında guacamole neyden yapılır?", options: ["Avokadodan", "Domatesten", "Biberden", "Soğandan"], answer: "Avokadodan", difficulty: "easy", points: 10 },
-  { id: 305, question: "Hindistan'ın en ünlü baharatlı pilav yemeği nedir?", options: ["Biryani", "Dal", "Curry", "Dosa"], answer: "Biryani", difficulty: "easy", points: 10 },
-  { id: 306, question: "İspanya'nın geleneksel sarı pilav yemeği nedir?", options: ["Paella", "Gazpacho", "Tortilla", "Sangria"], answer: "Paella", difficulty: "easy", points: 10 },
   { id: 307, question: "Çin mutfağında 'dim sum' ne tür yiyeceklerdir?", options: ["Küçük porsiyonlarda servis edilen çeşitli atıştırmalıklar", "Çorba", "Ana yemek", "Tatlı"], answer: "Küçük porsiyonlarda servis edilen çeşitli atıştırmalıklar", difficulty: "easy", points: 10 },
   { id: 308, question: "Fransız mutfağındaki 'croissant' hangi ülkeden esinlenilmiştir?", options: ["Avusturya'dan (Kipferl)", "İtalya'dan", "Almanya'dan", "Hollanda'dan"], answer: "Avusturya'dan (Kipferl)", difficulty: "easy", points: 10 },
-  { id: 309, question: "Kore mutfağının vazgeçilmez fermente sebze yemeği nedir?", options: ["Kimchi", "Bulgogi", "Bibimbap", "Japchae"], answer: "Kimchi", difficulty: "easy", points: 10 },
-  { id: 310, question: "Vietnam'ın en ünlü çorbası nedir?", options: ["Pho", "Bun bo Hue", "Canh chua", "Banh mi"], answer: "Pho", difficulty: "easy", points: 10 },
   { id: 311, question: "İtalya'nın kuzeyindeki Emilia-Romagna bölgesine özgü ince makarna türü nedir?", options: ["Tagliatelle", "Spaghetti", "Penne", "Rigatoni"], answer: "Tagliatelle", difficulty: "easy", points: 10 },
   { id: 312, question: "Yunanistan'ın yoğurt, salatalık ve sarımsaktan yapılan meşhur sosu nedir?", options: ["Tzatziki", "Hummus", "Taramasalata", "Baba ghanoush"], answer: "Tzatziki", difficulty: "easy", points: 10 },
   { id: 313, question: "Japonya'da miso neyden yapılır?", options: ["Fermente soya fasülyesinden", "Pirinçten", "Balıktan", "Deniz yosunundan"], answer: "Fermente soya fasülyesinden", difficulty: "easy", points: 10 },
   { id: 314, question: "İtalyan mutfağında 'tiramisu' hangi içeceğin lezzetini taşır?", options: ["Kahvenin", "Çayın", "Şarabın", "Sütün"], answer: "Kahvenin", difficulty: "easy", points: 10 },
-  { id: 315, question: "Meksika'nın fermente agave içeceği nedir?", options: ["Tequila", "Rum", "Vodka", "Mezcal"], answer: "Tequila", difficulty: "easy", points: 10 },
-  { id: 316, question: "Hindistan'da vejetaryen mutfağın temelini oluşturan baklagil çorbası nedir?", options: ["Dal", "Sambar", "Rasam", "Khichdi"], answer: "Dal", difficulty: "easy", points: 10 },
-  { id: 317, question: "İngiltere'nin geleneksel tatlısı 'fish and chips' ne zaman ortaya çıkmıştır?", options: ["19. yüzyıl sonları (Victoria dönemi)", "18. yüzyıl başları", "17. yüzyıl", "20. yüzyıl başları"], answer: "19. yüzyıl sonları (Victoria dönemi)", difficulty: "easy", points: 10 },
+  { id: 315, question: "Meksika'da agave özsuyunun damıtılmadan fermente edilmesiyle yapılan geleneksel içecek hangisidir?", options: ["Pulque","Tekila","Rom","Pisco"], answer: "Pulque", difficulty: "easy", points: 10 },
+  { id: 317, question: "İngiltere'nin geleneksel yemeği 'fish and chips' ne zaman ortaya çıkmıştır?", options: ["19. yüzyılda (Victoria dönemi)","18. yüzyıl başlarında","17. yüzyılda","20. yüzyılın ikinci yarısında"], answer: "19. yüzyılda (Victoria dönemi)", difficulty: "easy", points: 10 },
   { id: 318, question: "Etiyopya mutfağında yemekler üzerinde servis edilen mayalı pide benzeri ekmek nedir?", options: ["Injera", "Chapati", "Ugali", "Fufu"], answer: "Injera", difficulty: "easy", points: 10 },
-  { id: 319, question: "Brezilya'nın siyah fasülyeli milli yemeği nedir?", options: ["Feijoada", "Churrasco", "Moqueca", "Pao de queijo"], answer: "Feijoada", difficulty: "easy", points: 10 },
-  { id: 320, question: "Fransa'nın Burgundy bölgesine özgü şarapta pişirilmiş sığır eti yemeği nedir?", options: ["Boeuf Bourguignon", "Coq au vin", "Cassoulet", "Ratatouille"], answer: "Boeuf Bourguignon", difficulty: "easy", points: 10 },
   { id: 321, question: "Çin'in Sichuan mutfağının karakteristik özelliği nedir?", options: ["Acı ve uyuşturucu Sichuan biberi", "Tatlı ve ekşi soslar", "Hafif buğulanmış yiyecekler", "Çiğ balık ağırlığı"], answer: "Acı ve uyuşturucu Sichuan biberi", difficulty: "easy", points: 10 },
-  { id: 322, question: "Peru mutfağının çiğ balık ve narlı limondan yapılan ünlü yemeği nedir?", options: ["Ceviche", "Lomo saltado", "Aji de gallina", "Causa"], answer: "Ceviche", difficulty: "easy", points: 10 },
   { id: 323, question: "Almanya'nın etli patates yemeği 'Sauerbraten' nasıl hazırlanır?", options: ["Eti sirke ve baharatlarda günlerce marine ederek", "Fırında kızartarak", "Kaynatarak", "Wok'ta kızartarak"], answer: "Eti sirke ve baharatlarda günlerce marine ederek", difficulty: "easy", points: 10 },
-  { id: 324, question: "Japonya'da ramen çorbasının dört ana çeşidinden biri nedir?", options: ["Tonkotsu (domuz kemiği suyu)", "Chicken broth", "Miso", "Tüm seçenekler ramen çeşididir"], answer: "Tüm seçenekler ramen çeşididir", difficulty: "easy", points: 10 },
   { id: 325, question: "İtalya'nın Napoli şehrindeki geleneksel tatlı kızarmış hamur şeridi nedir?", options: ["Zeppole (sfinge)", "Cannoli", "Sfogliatella", "Pastiera"], answer: "Zeppole (sfinge)", difficulty: "easy", points: 10 },
   { id: 326, question: "Orta Doğu mutfağındaki 'shawarma' nasıl hazırlanır?", options: ["Döner gibi şişte dönen et ince dilimler halinde kesilir", "Fırında pişirilir", "Kızgın taşta pişirilir", "Buğulanır"], answer: "Döner gibi şişte dönen et ince dilimler halinde kesilir", difficulty: "easy", points: 10 },
   { id: 327, question: "Tayland mutfağında 'tom yum' çorbasının ana malzemeleri nelerdir?", options: ["Limon otu, misket limonu yaprağı, galangal ve chili", "Hindistan cevizi sütü ve curry", "Balık sosu ve pirinç unu", "Soya sosu ve tahin"], answer: "Limon otu, misket limonu yaprağı, galangal ve chili", difficulty: "easy", points: 10 },
   { id: 328, question: "Japonya'da süper ince dilimlenmiş sığır eti ile hazırlanan sıcak yemek nedir?", options: ["Shabu-shabu veya Sukiyaki", "Teriyaki", "Tonkatsu", "Katsu curry"], answer: "Shabu-shabu veya Sukiyaki", difficulty: "easy", points: 10 },
-  { id: 329, question: "Fransa'nın güney bölgesi Provence'a özgü sebze güveci yemeği nedir?", options: ["Ratatouille", "Bouillabaisse", "Daube", "Tapenade"], answer: "Ratatouille", difficulty: "easy", points: 10 },
-  { id: 330, question: "İspanya'nın soğuk domates çorbası hangi adı taşır?", options: ["Gazpacho", "Salmorejo", "Porra", "Ajo blanco"], answer: "Gazpacho", difficulty: "easy", points: 10 },
   { id: 331, question: "Hint mutfağında 'naan' ekmeği nasıl pişirilir?", options: ["Tandır fırınında", "Taş fırında", "Kömür üzerinde", "Buğulanarak"], answer: "Tandır fırınında", difficulty: "easy", points: 10 },
   { id: 332, question: "Japonya'da 'yakitori' ne tür bir yemektir?", options: ["Şişte ızgaralanmış tavuk parçaları", "Kızarmış pirinç", "Tempura tavuk", "Teriyaki tavuk"], answer: "Şişte ızgaralanmış tavuk parçaları", difficulty: "easy", points: 10 },
   { id: 333, question: "Meksika'nın geleneksel Noel ve özel gün yemeği olan koyu biber sosu nedir?", options: ["Mole", "Salsa roja", "Chile verde", "Enchilada sosu"], answer: "Mole", difficulty: "easy", points: 10 },
   { id: 334, question: "Hindistan'da 'saag paneer' hangi ana malzemeleri içerir?", options: ["Ispanak ve taze peynir (paneer)", "Domates ve tavuk", "Nohut ve sos", "Mercimek ve sebze"], answer: "Ispanak ve taze peynir (paneer)", difficulty: "easy", points: 10 },
-  { id: 335, question: "Lübnan mutfağının humus hangi malzemelerin karışımından yapılır?", options: ["Haşlanmış nohut, tahin, limon ve sarımsak", "Patlıcan ve tahin", "Fıstık ezmesi ve zeytinyağı", "Yoğurt ve sarımsak"], answer: "Haşlanmış nohut, tahin, limon ve sarımsak", difficulty: "easy", points: 10 },
   { id: 336, question: "Japonya'da okonomiyaki nedir?", options: ["İçine çeşitli malzemeler eklenen japon tarzı leziz krep/pankek", "Pirinç topu", "Deniz ürünlü çorba", "Izgara balık"], answer: "İçine çeşitli malzemeler eklenen japon tarzı leziz krep/pankek", difficulty: "easy", points: 10 },
   { id: 337, question: "Kuzey Afrika mutfağında kuskus hangi tahıldan yapılır?", options: ["İrmikten (durum buğdayı)", "Pirinçten", "Mısırdan", "Arpadan"], answer: "İrmikten (durum buğdayı)", difficulty: "easy", points: 10 },
   { id: 338, question: "Amerika'nın ev yapımı tatlısı 'apple pie'ın hangi malzemeleri içerir?", options: ["Elma, tarçın, şeker ve tereyağlı hamur", "Muz ve vanilya kreması", "Çilek ve şanti", "Üzüm ve ceviz"], answer: "Elma, tarçın, şeker ve tereyağlı hamur", difficulty: "easy", points: 10 },
-  { id: 339, question: "Rus mutfağının meşhur pancar çorbası nedir?", options: ["Borsch", "Shchi", "Ukha", "Solyanka"], answer: "Borsch", difficulty: "easy", points: 10 },
   { id: 340, question: "Çin mutfağında mapo tofu hangi lezzet grubuyla tanımlanır?", options: ["Acı ve uyuşturucu (ma la)", "Tatlı ve ekşi", "Tuzlu ve ekşi", "Hafif ve kremsi"], answer: "Acı ve uyuşturucu (ma la)", difficulty: "easy", points: 10 },
-  { id: 341, question: "İtalya'nın Venedik bölgesine özgü limonatası nedir?", options: ["Spritz Aperol", "Bellini", "Sgroppino", "Negroni"], answer: "Spritz Aperol", difficulty: "easy", points: 10 },
-  { id: 342, question: "Arjantin mutfağının en ünlü et yemeği nedir?", options: ["Asado (barbekü et)", "Empanada", "Chimichurri", "Milanesa"], answer: "Asado (barbekü et)", difficulty: "easy", points: 10 },
-  { id: 343, question: "Japonya'da 'tempura' nasıl pişirilir?", options: ["İnce unlu hamurda kızartılarak", "Izgarada", "Buharda", "Fırında"], answer: "İnce unlu hamurda kızartılarak", difficulty: "easy", points: 10 },
   { id: 344, question: "Fransa'nın Bordeaux bölgesi hangi tarım ürünüyle dünyaca tanınır?", options: ["Şarap", "Trüf mantarı", "Peynir", "Foie gras"], answer: "Şarap", difficulty: "easy", points: 10 },
   { id: 345, question: "İran mutfağının kebap çeşidi olan 'koobideh' neyden yapılır?", options: ["Kıymadan (kuzu/sığır)", "Tavuktan", "Balıktan", "Sebzeden"], answer: "Kıymadan (kuzu/sığır)", difficulty: "easy", points: 10 },
   { id: 346, question: "Mısır mutfağının nohut ve bakla soslu geleneksel kahvaltısı nedir?", options: ["Ful Medames", "Koshari", "Feteer", "Aish baladi"], answer: "Ful Medames", difficulty: "easy", points: 10 },
-  { id: 347, question: "İsviçre mutfağının en ünlü peynir yemeği hangisidir?", options: ["Fondue", "Raclette", "Rösti", "Zürcher Geschnetzeltes"], answer: "Fondue", difficulty: "easy", points: 10 },
   { id: 348, question: "Japonya'da 'onigiri' ne tür bir yiyecektir?", options: ["El şekli verilmiş pirinç topu (içi doldurulabilen)", "Deniz yosunu", "Sushi türü", "Krep benzeri hamur"], answer: "El şekli verilmiş pirinç topu (içi doldurulabilen)", difficulty: "easy", points: 10 },
   { id: 349, question: "Fas mutfağında ince geçirgen kağıt hamurla yapılan tatlı börek nedir?", options: ["Bastilla (pastilla)", "Msemen", "Harcha", "Sfenj"], answer: "Bastilla (pastilla)", difficulty: "easy", points: 10 },
   { id: 350, question: "Brezilya'da 'churrasco' ne anlama gelir?", options: ["Açık ateşte pişirilmiş et (barbekü)", "Sebze çorbası", "Pirinç yemeği", "Meyve tatlısı"], answer: "Açık ateşte pişirilmiş et (barbekü)", difficulty: "easy", points: 10 },
@@ -2217,7 +1118,6 @@ const dunyaMutfagi1 = [
   { id: 356, question: "Meksika'nın yüz yıldan fazla süredir pişirilen mole sosu neden özeldir?", options: ["Onlarca farklı malzemeyi (biber, baharat, kakao) içermesi", "Sadece acı biber içermesi", "Fermentasyon süreci gerektirmesi", "Yalnızca Oaxaca'da yapılması"], answer: "Onlarca farklı malzemeyi (biber, baharat, kakao) içermesi", difficulty: "easy", points: 10 },
   { id: 357, question: "Rusya'nın 'pelmeni' nedir?", options: ["Et dolması küçük hamur mantısı", "Pancar çorbası", "Hamur tatlısı", "Sebze turşusu"], answer: "Et dolması küçük hamur mantısı", difficulty: "easy", points: 10 },
   { id: 358, question: "Fransa'nın Lyon şehri neden 'gastronominin başkenti' olarak anılır?", options: ["Bouchon restoran geleneği ve Fransız mutfak kültürünün kalbi olması", "En çok Michelin yıldızına sahip olması", "Dünyada en fazla yemek okulu olması", "En eski şarap bölgesine ev sahipliği yapması"], answer: "Bouchon restoran geleneği ve Fransız mutfak kültürünün kalbi olması", difficulty: "easy", points: 10 },
-  { id: 359, question: "İsrail mutfağının nohuttan yapılan geleneksel tavada kızarmış topu nedir?", options: ["Falafel", "Hummus", "Shawarma", "Sabich"], answer: "Falafel", difficulty: "easy", points: 10 },
   { id: 360, question: "Çin'de bahar bayramında geleneksel olarak hangi yemek yenir?", options: ["Hamur dumplingi (jiaozi)", "Pirinç", "Erişte", "Bahar böreği"], answer: "Hamur dumplingi (jiaozi)", difficulty: "easy", points: 10 },
   { id: 361, question: "İtalya'da 'carbonara' sosunun temel malzemeleri nelerdir?", options: ["Yumurta, guanciale (domuz yanağı) ve Pecorino peyniri", "Domates sosu ve et", "Krema ve beşamel", "Zeytinyağı ve sarımsak"], answer: "Yumurta, guanciale (domuz yanağı) ve Pecorino peyniri", difficulty: "easy", points: 10 },
   { id: 362, question: "Japonya'da 'kaiseki' nedir?", options: ["Mevsimsel malzemeler kullanılan geleneksel çok koşe Japon mutfağı", "Tek tabak yemek", "Sokak yiyecekleri geleneği", "Suşi tarzı yemek"], answer: "Mevsimsel malzemeler kullanılan geleneksel çok koşe Japon mutfağı", difficulty: "easy", points: 10 },
@@ -2229,7 +1129,7 @@ const dunyaMutfagi1 = [
   { id: 368, question: "Fransız mutfak sistemindeki 'mise en place' ne anlama gelir?", options: ["Her şeyin yerli yerine koyulması; hazırlık süreci", "Ana yemek", "Menü planlaması", "Pişirme tekniği"], answer: "Her şeyin yerli yerine koyulması; hazırlık süreci", difficulty: "medium", points: 20 },
   { id: 369, question: "İtalyan mutfağında 'al dente' makarna nedir?", options: ["Dışı pişmiş, içi hafif dirençli makarna", "Tamamen yumuşak makarna", "Kuru makarna", "Taze makarna"], answer: "Dışı pişmiş, içi hafif dirençli makarna", difficulty: "medium", points: 20 },
   { id: 370, question: "Japonya'da 'umami' kavramı ne anlama gelir?", options: ["Tatlı, tuzlu, ekşi ve acının yanında beşinci tat", "Taze deniz yiyecekleri", "Baharatlı tat", "Fermente tat"], answer: "Tatlı, tuzlu, ekşi ve acının yanında beşinci tat", difficulty: "medium", points: 20 },
-  { id: 371, question: "Fransa'da 'haute cuisine' (yüksek mutfak) geleneğinin babası kim sayılır?", options: ["Auguste Escoffier", "Paul Bocuse", "Marie-Antoine Carême", "Fernand Point"], answer: "Auguste Escoffier", difficulty: "medium", points: 20 },
+  { id: 371, question: "20. yüzyılın başında klasik Fransız mutfağını sadeleştirip 'Le Guide Culinaire' ile kurallara bağlayan ünlü şef kimdir?", options: ["Auguste Escoffier", "Paul Bocuse", "Marie-Antoine Carême", "Fernand Point"], answer: "Auguste Escoffier", difficulty: "medium", points: 20 },
   { id: 372, question: "Hint mutfağında 'panch phoran' nedir?", options: ["Beş baharatlı Bengal otu karışımı", "Beş farklı curry türü", "Beş katmanlı biriyani", "Beş çeşit chutney"], answer: "Beş baharatlı Bengal otu karışımı", difficulty: "medium", points: 20 },
   { id: 373, question: "Meksika'nın Oaxaca bölgesinin meşhur peyniri hangi özelliğe sahiptir?", options: ["Elyaf elyaf ayrılabilen tel peynir özelliği", "Sert ve sarı rengi", "Çok keskin kokusu", "Hindistan cevizli tadı"], answer: "Elyaf elyaf ayrılabilen tel peynir özelliği", difficulty: "medium", points: 20 },
   { id: 374, question: "Japonya'da 'dashi' nedir?", options: ["Katsuobushi (ton balığı) ve kombu (deniz yosunu) kaynatılarak yapılan temel et suyu", "Soya sosu bazlı sos", "Taze balık suyu", "Deniz yosunu sosu"], answer: "Katsuobushi (ton balığı) ve kombu (deniz yosunu) kaynatılarak yapılan temel et suyu", difficulty: "medium", points: 20 },
@@ -2255,7 +1155,6 @@ const dunyaMutfagi1 = [
   { id: 394, question: "Peru mutfağındaki 'causa rellena' nasıl hazırlanır?", options: ["Sarı patatesle limon, aji amarillo ve ton balığı/tavuk iç dolgu ile katmanlı", "Kızarmış patates tabakası", "Patates çorbası", "Izgara patates"], answer: "Sarı patatesle limon, aji amarillo ve ton balığı/tavuk iç dolgu ile katmanlı", difficulty: "medium", points: 20 },
   { id: 395, question: "Çin'de 'Peking Duck'un (Pekin Ördeği) servis edilme geleneği nedir?", options: ["İnce gözleme ile salça, yeşil soğan ve salatalıkla sarılarak", "Pirinçle birlikte servis", "Kızartılmış sebzelerle", "Et suyunda servis"], answer: "İnce gözleme ile salça, yeşil soğan ve salatalıkla sarılarak", difficulty: "medium", points: 20 },
   { id: 396, question: "Japonya'da 'shabu-shabu' adının anlamı nedir?", options: ["Etin suda sallama sesini taklit eden ses yansıması", "Japonca 'taze balık'", "Japonca 'ince dilim'", "Japonca 'sıcak güveç'"], answer: "Etin suda sallama sesini taklit eden ses yansıması", difficulty: "medium", points: 20 },
-  { id: 397, question: "İtalyan mutfağında 'bruschetta' nasıl hazırlanır?", options: ["Ateşte ızgara edilmiş ekmek üzerine sarımsak, zeytinyağı ve domates", "Fırında pişirilmiş ekmek üzerine peynir", "Kızarmış ekmek üzerine salami", "Buharda pişirilmiş ekmek"], answer: "Ateşte ızgara edilmiş ekmek üzerine sarımsak, zeytinyağı ve domates", difficulty: "medium", points: 20 },
   { id: 398, question: "Kore'de 'gochujang' nedir?", options: ["Fermente acı biber ezmesi", "Soya sosu", "Tuz ezmesi", "Deniz yosunu sosu"], answer: "Fermente acı biber ezmesi", difficulty: "medium", points: 20 },
   { id: 399, question: "Fas'ın geleneksel güvecin pişirildiği özel kap nedir?", options: ["Tajine (tagine)", "Couscousière", "Hammam", "Kseroud"], answer: "Tajine (tagine)", difficulty: "medium", points: 20 },
   { id: 400, question: "Brezilya'nın açai kasesi neden popüler hale gelmiştir?", options: ["Amazonya açai palmiye meyvesinin besin değerinin keşfedilmesi", "Güçlü tadı", "Uzun raf ömrü", "Ucuz olması"], answer: "Amazonya açai palmiye meyvesinin besin değerinin keşfedilmesi", difficulty: "medium", points: 20 },
@@ -2274,27 +1173,24 @@ const dunyaMutfagi1 = [
   { id: 413, question: "Kore'nin 'bulgogi' nasıl hazırlanır?", options: ["Tatlı soya sosu, susam ve sarımsakla marine edilip ızgaralanmış ince sığır eti", "Kızartılmış domuz eti", "Haşlanmış tavuk", "Kızarmış balık"], answer: "Tatlı soya sosu, susam ve sarımsakla marine edilip ızgaralanmış ince sığır eti", difficulty: "medium", points: 20 },
   { id: 414, question: "Hindistan'da 'chaat masala' ne tür bir baharat karışımıdır?", options: ["Amchur (kuru mango tozu), kara tuz ve baharat karışımı", "Tatlı baharat harmanı", "Acı biber bazlı harman", "Yogurt bazlı çeşni"], answer: "Amchur (kuru mango tozu), kara tuz ve baharat karışımı", difficulty: "medium", points: 20 },
   { id: 415, question: "Fransız mutfağında 'en papillote' pişirme tekniği nedir?", options: ["Yiyeceği kağıt veya folyo paketine sarıp buharda pişirme", "Yağda derin kızartma", "Fırında kavurma", "Ateşte şişte pişirme"], answer: "Yiyeceği kağıt veya folyo paketine sarıp buharda pişirme", difficulty: "medium", points: 20 },
-  { id: 416, question: "Japonya'da 'ikura' nedir?", options: ["Somon veya alabalık yumurtası (iç yağ)", "Sarı balık", "Deniz kestanesi gonadi", "Tütsülenmiş somon"], answer: "Somon veya alabalık yumurtası (iç yağ)", difficulty: "medium", points: 20 },
+  { id: 416, question: "Japonya'da 'ikura' nedir?", options: ["Somon yumurtası","Sarı balık","Deniz kestanesi","Tütsülenmiş somon"], answer: "Somon yumurtası", difficulty: "medium", points: 20 },
   { id: 417, question: "Peru'da 'quinoa' tarihsel olarak neden önemlidir?", options: ["Andes medeniyetlerinin binlerce yıllık temel tahılı ve mükemmel protein kaynağı", "Sadece modern süper besin", "Avrupalıların getirdiği bitkiden", "Sadece Brezilya'da yetiştiği için"], answer: "Andes medeniyetlerinin binlerce yıllık temel tahılı ve mükemmel protein kaynağı", difficulty: "medium", points: 20 },
-  { id: 418, question: "İtalya'nın Sicilya bölgesine özgü tatlı yumruk şeklinde pasta nedir?", options: ["Arancini", "Cannoli", "Granita", "Cassata"], answer: "Arancini", difficulty: "medium", points: 20 },
+  { id: 418, question: "İtalya'nın Sicilya bölgesine özgü, içi dolgulu pirinç toplarının kızartılmasıyla yapılan yiyecek nedir?", options: ["Arancini", "Cannoli", "Granita", "Cassata"], answer: "Arancini", difficulty: "medium", points: 20 },
   { id: 419, question: "Japonya'da 'tamagoyaki' nasıl hazırlanır?", options: ["Dikdörtgen bir tavada katmanlar halinde sarılmış Japon omelete", "Fırında kızartılmış yumurta", "Buharda pişirilmiş yumurta", "Suda haşlanmış yumurta"], answer: "Dikdörtgen bir tavada katmanlar halinde sarılmış Japon omelete", difficulty: "medium", points: 20 },
   { id: 420, question: "İspanyol moleküler gastronomi tekniklerinden 'sferification' (küreselleştirme) nedir?", options: ["Bir sıvıyı jel kapsüle dönüştürerek ağızda patlayan yuvarlak şekil oluşturma", "Sıvıyı köpürtme tekniği", "Sıcak ve soğuk kombinasyonu", "Renk değiştirme tekniği"], answer: "Bir sıvıyı jel kapsüle dönüştürerek ağızda patlayan yuvarlak şekil oluşturma", difficulty: "medium", points: 20 },
   { id: 421, question: "Fransa'da 'tarte Tatin' nasıl bir pastadır?", options: ["Tereyağlı hamurla ters yüz edilerek pişirilmiş elma pastası", "Mandalinalı pasta", "Çilekli tart", "Çikolatalı pasta"], answer: "Tereyağlı hamurla ters yüz edilerek pişirilmiş elma pastası", difficulty: "medium", points: 20 },
   { id: 422, question: "Tayland'da 'kao niao' (yapışkan pirinç) nasıl yenir?", options: ["Elle şekillendirilerek lokmalar halinde ele alınır veya muz yaprağında servis edilir", "Her zaman çatal ile yenir", "Kaşık ile yenir", "Suyla servis edilir"], answer: "Elle şekillendirilerek lokmalar halinde ele alınır veya muz yaprağında servis edilir", difficulty: "medium", points: 20 },
-  { id: 423, question: "Japonya'da 'kare raisu' (Japon currysi) Hint curryden nasıl farklılaşır?", options: ["Daha tatlı, daha az acı ve daha yoğun sosludur", "Daha acı ve akremdır", "Tamamen farklı baharatlar kullanır", "Hindistan cevizi sütü içerir"], answer: "Daha tatlı, daha az acı ve daha yoğun sosludur", difficulty: "medium", points: 20 },
+  { id: 423, question: "Japonya'da 'kare raisu' (Japon currysi) Hint curryden nasıl farklılaşır?", options: ["Daha tatlı, daha az acı ve daha yoğun sosludur","Daha acı ve daha suludur","Tamamen farklı baharatlar kullanır","Hindistan cevizi sütü içerir"], answer: "Daha tatlı, daha az acı ve daha yoğun sosludur", difficulty: "medium", points: 20 },
   { id: 424, question: "İtalya'da 'stracciatella' ne tür bir yiyecektir?", options: ["Hem çorba hem de dondurma/peynir çeşidi olarak ikiye ayrılan İtalyan yiyeceği", "Yalnızca peynir türü", "Yalnızca dondurma türü", "Yalnızca çorba türü"], answer: "Hem çorba hem de dondurma/peynir çeşidi olarak ikiye ayrılan İtalyan yiyeceği", difficulty: "medium", points: 20 },
   { id: 425, question: "Meksika'nın geleneksel Día de los Muertos yemeği nedir?", options: ["Pan de muerto (ölüler günü ekmeği)", "Mole", "Tamale", "Pozole"], answer: "Pan de muerto (ölüler günü ekmeği)", difficulty: "medium", points: 20 },
   { id: 426, question: "Peru'da 'leche de tigre' nedir?", options: ["Ceviche yapımında kalan asitli narenciye ve balık marinesi; tüketilen bir içecek olarak da kullanılır", "Kaplan sütü", "Hindistan cevizi sütü", "Beyaz süt içeceği"], answer: "Ceviche yapımında kalan asitli narenciye ve balık marinesi; tüketilen bir içecek olarak da kullanılır", difficulty: "medium", points: 20 },
   { id: 427, question: "Fransız mutfağında 'terrine' nedir?", options: ["Ezilmiş et, balık veya sebzeden yapılan soğuk servis edilecek dilimlenebilir şekil", "Tencere türü", "Pişirme tekniği", "Fırın kabı"], answer: "Ezilmiş et, balık veya sebzeden yapılan soğuk servis edilecek dilimlenebilir şekil", difficulty: "medium", points: 20 },
-  { id: 428, question: "Japonya'da 'yakuza' diye bilinen 'fugu' (balon balığı yemeği) neden tehlikelidir?", options: ["Tetrodotoxin içeren ve yanlış hazırlandığında öldürücü olabilen zehirli balık", "Çok acı olduğu için", "Nadir bulunduğu için", "Yüksek alerjik içeriği nedeniyle"], answer: "Tetrodotoxin içeren ve yanlış hazırlandığında öldürücü olabilen zehirli balık", difficulty: "medium", points: 20 },
-  { id: 429, question: "İtalya'nın Toskana bölgesine özgü ekmeksiz beyaz fasülyeli domates çorbası nedir?", options: ["Ribollita", "Minestrone", "Zuppa Toscana", "Acquacotta"], answer: "Ribollita", difficulty: "medium", points: 20 },
-  { id: 430, question: "Kore'nin 'doenjang jjigae' nedir?", options: ["Fermente soya ezmesi bazlı geleneksel güveç", "Acı biber çorbası", "Kimchi çorbası", "Seafood güveci"], answer: "Fermente soya ezmesi bazlı geleneksel güveç", difficulty: "medium", points: 20 },
-  { id: 431, question: "Çin'de 'xiaolongbao' nedir?", options: ["İçinde et suyu olan kıymalı buharda pişirilmiş dumpling", "Kızarmış börek", "Buğulanmış tofu", "Tatlı çörek"], answer: "İçinde et suyu olan kıymalı buharda pişirilmiş dumpling", difficulty: "medium", points: 20 },
+  { id: 428, question: "Japonya'da 'fugu' (balon balığı yemeği) neden tehlikelidir?", options: ["Tetrodotoxin içeren ve yanlış hazırlandığında öldürücü olabilen zehirli balık", "Çok acı olduğu için", "Nadir bulunduğu için", "Yüksek alerjik içeriği nedeniyle"], answer: "Tetrodotoxin içeren ve yanlış hazırlandığında öldürücü olabilen zehirli balık", difficulty: "medium", points: 20 },
+  { id: 429, question: "İtalya'nın Toskana bölgesine özgü, beyaz fasulye, sebze ve bayat ekmekle yapılan çorba nedir?", options: ["Ribollita", "Minestrone", "Zuppa Toscana", "Acquacotta"], answer: "Ribollita", difficulty: "medium", points: 20 },
   { id: 432, question: "Hindistan'da 'thali' nedir?", options: ["Çok çeşitli küçük porsiyonlar halinde sunulan tam öğün yemek tabağı", "Bir yemek türü", "Yemek zamanı", "Hint lavas ekmeği"], answer: "Çok çeşitli küçük porsiyonlar halinde sunulan tam öğün yemek tabağı", difficulty: "medium", points: 20 },
   { id: 433, question: "Japonya'da 'katsuobushi' nedir?", options: ["Sert kurutulmuş ve fermente edilmiş ton balığı; dashi ve birçok yemeğin temeli", "Soya sosu", "Deniz yosunu kurusu", "Tuz ve baharat karışımı"], answer: "Sert kurutulmuş ve fermente edilmiş ton balığı; dashi ve birçok yemeğin temeli", difficulty: "medium", points: 20 },
   { id: 434, question: "Fransız mutfağında 'soufflé' neden yapmak zordur?", options: ["Yumurta akının hava kabarcıklarının çökmeden pişirme sürecini tamamlaması gerekir", "Malzemelerin bulunması zor", "Yüksek sıcaklık gerektirir", "Uzun hazırlık süreci"], answer: "Yumurta akının hava kabarcıklarının çökmeden pişirme sürecini tamamlaması gerekir", difficulty: "medium", points: 20 },
   { id: 435, question: "Japonya'da 'omakase' yemek deneyimi nedir?", options: ["Şefin kendi seçimleriyle hazırladığı kurs menüsü", "Müşterinin sipariş ettiği yemek", "Standart menü", "Ala carte servis"], answer: "Şefin kendi seçimleriyle hazırladığı kurs menüsü", difficulty: "hard", points: 30 },
-  { id: 436, question: "Fransız mutfağında 'fond' ile 'bouillon' arasındaki fark nedir?", options: ["Fond bulanık ve daha yoğun et suyu, bouillon daha berrak ve açık et suyudur", "İkisi aynı şeydir", "Fond tatlı, bouillon tuzludur", "Fond sebzeli, bouillon etli et suyudur"], answer: "Fond bulanık ve daha yoğun et suyu, bouillon daha berrak ve açık et suyudur", difficulty: "hard", points: 30 },
   { id: 437, question: "Maillard reaksiyonu nedir ve pişirme sanatındaki önemi nedir?", options: ["Yüksek ısıda amino asitler ve şekerlerin reaksiyonu; kızarma, kabuk ve lezzetli aromanın kaynağı", "Yağ oksidasyonu", "Glikoliz", "Enzimatik kararma"], answer: "Yüksek ısıda amino asitler ve şekerlerin reaksiyonu; kızarma, kabuk ve lezzetli aromanın kaynağı", difficulty: "hard", points: 30 },
   { id: 438, question: "Ferran Adrià'nın moleküler gastronomi anlayışında 'sous vide' tekniği nedir?", options: ["Vakumlu torbada düşük ve sabit sıcaklıkta uzun süre pişirme", "Yiyeceği basınçla sıkıştırma", "Sıvı azot kullanımı", "Ses titreşimiyle pişirme"], answer: "Vakumlu torbada düşük ve sabit sıcaklıkta uzun süre pişirme", difficulty: "hard", points: 30 },
   { id: 439, question: "Japon çay seremonisi (Chanoyu) estetik felsefesi nedir?", options: ["Wabi-sabi (sadelik ve geçicilik güzelliği) ile ma (boşluk ve aralık bilinci)", "Süs ve gösteriş", "Teknoloji kullanımı", "Simetri ve mükemmellik"], answer: "Wabi-sabi (sadelik ve geçicilik güzelliği) ile ma (boşluk ve aralık bilinci)", difficulty: "hard", points: 30 },
@@ -2341,14 +1237,13 @@ const dunyaMutfagi1 = [
   { id: 480, question: "İtalya'da 'Parmigiano Reggiano' ile 'Grana Padano' peynirinin temel farkı nedir?", options: ["Parmigiano daha küçük bölgede tam yağlı süt ile daha uzun olgunlaşır; Grana daha geniş bölgede az yağlı sütle yapılır", "Sadece isim farklıdır", "Grana daha pahalıdır", "Parmigiano daha az sert"], answer: "Parmigiano daha küçük bölgede tam yağlı süt ile daha uzun olgunlaşır; Grana daha geniş bölgede az yağlı sütle yapılır", difficulty: "hard", points: 30 },
   { id: 481, question: "Hindistan'da 'khichdi' (khichri) neden hem besleyici hem de sindirimi kolay kabul edilir?", options: ["Pirinç ve mercimeğin birleşimi tam protein sağlar; Ayurveda'da şifa yemeği", "İçerdiği baharatlar nedeniyle", "Düşük karbonhidrat içeriğinden", "Fermente olmasından"], answer: "Pirinç ve mercimeğin birleşimi tam protein sağlar; Ayurveda'da şifa yemeği", difficulty: "hard", points: 30 },
   { id: 482, question: "Japonya'da 'chawanmushi' nedir?", options: ["Buharda pişirilmiş yumuşak yumurtalı tuzlu japon pudingi; dashi, yumurta ve çeşitli malzeme içerir", "Tatlı dondurma", "Çay ritüeli", "Pirinç keki"], answer: "Buharda pişirilmiş yumuşak yumurtalı tuzlu japon pudingi; dashi, yumurta ve çeşitli malzeme içerir", difficulty: "hard", points: 30 },
-  { id: 483, question: "Peru'da 'causa rellena' tarihsel kökenini açıklayın.", options: ["İnka geleneği olan patates yemeğinin İspanyol işgaliyle limon ve biberi eklemesiyle evrimleşmesi", "İspanyol sömürgeci yemeği", "Yalnızca modern yaratım", "Çin-Peru (chifa) kökenli"], answer: "İnka geleneği olan patates yemeğinin İspanyol işgaliyle limon ve biberi eklemesiyle evrimleşmesi", difficulty: "hard", points: 30 },
+  { id: 483, question: "Peru'da 'causa rellena' yemeğinin tarihsel kökeni nedir?", options: ["İnka geleneği olan patates yemeğinin İspanyol işgaliyle limon ve biberi eklemesiyle evrimleşmesi", "İspanyol sömürgeci yemeği", "Yalnızca modern yaratım", "Çin-Peru (chifa) kökenli"], answer: "İnka geleneği olan patates yemeğinin İspanyol işgaliyle limon ve biberi eklemesiyle evrimleşmesi", difficulty: "hard", points: 30 },
   { id: 484, question: "Fransa'da 'pâte à choux' (şu hamuru) neden sıradan hamurdan farklıdır?", options: ["Su buharının hamuru kabartması; hamur dışarıda sert içeride boş ve hafif bir yapı oluşturur", "Mayalı olduğundan", "Çok yağlı olduğundan", "Pişirme süresi nedeniyle"], answer: "Su buharının hamuru kabartması; hamur dışarıda sert içeride boş ve hafif bir yapı oluşturur", difficulty: "hard", points: 30 },
   { id: 485, question: "Japonya'da 'mirin' nedir ve pişirmede nasıl kullanılır?", options: ["Tatlı pirinç şarabı; yemeğe parlaklık, tatlılık ve umami katmak için kullanılır", "Sirke türü", "Soya sosu türü", "Taze pirinç içeceği"], answer: "Tatlı pirinç şarabı; yemeğe parlaklık, tatlılık ve umami katmak için kullanılır", difficulty: "hard", points: 30 },
   { id: 486, question: "Çin mutfağında 'red cooking' (kırmızı pişirme) nedir?", options: ["Soya sosu ve şarapla uzun süre pişirme; yiyeceğe kırmızı-kahverengi renk ve derin lezzet", "Biber ağırlıklı pişirme", "Yüksek ısıda kavurma", "Domates bazlı pişirme"], answer: "Soya sosu ve şarapla uzun süre pişirme; yiyeceğe kırmızı-kahverengi renk ve derin lezzet", difficulty: "hard", points: 30 },
   { id: 487, question: "Peru mutfağında 'chifa' nedir?", options: ["19. yüzyılda Çin göçmenlerin yerel malzemelerle geliştirdiği Çin-Peruanos mutfak geleneği", "Japon-Peru füzyonu", "Afrika-Peru mutfağı", "Avrupa-Peru karışımı"], answer: "19. yüzyılda Çin göçmenlerin yerel malzemelerle geliştirdiği Çin-Peruanos mutfak geleneği", difficulty: "hard", points: 30 },
   { id: 488, question: "Hindistan'da 'Kolhapuri' yemeklerinin coğrafi ve kültürel önemi nedir?", options: ["Kolhapur bölgesine özgü özellikle acı ve aromatik sığır ve koyun yemekleri; Maharashtra geleneği", "Kuzey Hindistan lüks yemeği", "Vejetaryen mutfak geleneği", "Deniz ürünlü Güney Hint yemeği"], answer: "Kolhapur bölgesine özgü özellikle acı ve aromatik sığır ve koyun yemekleri; Maharashtra geleneği", difficulty: "hard", points: 30 },
   { id: 489, question: "İtalya'da 'sugo all'amatriciana' sosunun otantik tarifi tartışmalıdır; Amatrice ile Roma versiyonu arasındaki fark nedir?", options: ["Amatrice soğan kullanmaz, sadece guanciale ve domates iken Roma versiyonu soğan ekler", "Roma versiyonu daha az domates içerir", "Amatrice versiyonu sarımsak içerir", "İkisi tamamen aynıdır"], answer: "Amatrice soğan kullanmaz, sadece guanciale ve domates iken Roma versiyonu soğan ekler", difficulty: "hard", points: 30 },
-  { id: 490, question: "Japonya'da 'sho chiku bai' sake kategorileri arasındaki fark nedir?", options: ["Junmai, ginjo ve daiginjo sake olgunluk ve pirinç polisaj oranına göre sınıflandırılır", "Yalnızca fiyat farkı", "Yalnızca tat farkı", "Sadece renk farkı"], answer: "Junmai, ginjo ve daiginjo sake olgunluk ve pirinç polisaj oranına göre sınıflandırılır", difficulty: "hard", points: 30 },
   { id: 491, question: "Çin'de 'moon cake' (ay pastası) hangi festivalle ilişkilidir?", options: ["Sonbahar Ortası (Mid-Autumn) Festivali", "Çin Yeni Yılı", "Qingming Festivali", "Dragon Boat Festivali"], answer: "Sonbahar Ortası (Mid-Autumn) Festivali", difficulty: "hard", points: 30 },
   { id: 492, question: "Fransa'da 'Gruyère' ve 'Emmental' peynirinin farkı nedir?", options: ["Gruyère daha küçük deliklere sahip ve daha yoğun, Emmental büyük delikli ve daha hafiftir", "İkisi tamamen aynıdır", "Gruyère daha yumuşak", "Emmental daha uzun olgunlaşır"], answer: "Gruyère daha küçük deliklere sahip ve daha yoğun, Emmental büyük delikli ve daha hafiftir", difficulty: "hard", points: 30 },
   { id: 493, question: "Peru'da 'tiradito' ile 'ceviche' arasındaki fark nedir?", options: ["Tiradito Japon sashimi etkisiyle marinele dilimlenmiş balıktır; ceviche parça parça kesilmiş ve soğanla servis edilir", "İkisi aynıdır", "Tiradito pişirilmiş, ceviche çiğdir", "Ceviche daha ince kesilir"], answer: "Tiradito Japon sashimi etkisiyle marinele dilimlenmiş balıktır; ceviche parça parça kesilmiş ve soğanla servis edilir", difficulty: "hard", points: 30 },
