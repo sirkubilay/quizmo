@@ -3898,6 +3898,1606 @@ const biyoloji1 = [
     "answer": "Prokaryotlarda zarlı çekirdek yoktur",
     "difficulty": "easy",
     "points": 10
+  },
+  {
+    "id": "biyoloji-301",
+    "question": "Hücrenin kontrol merkezi olarak görev yapan organele ne ad verilir?",
+    "options": ["Çekirdek", "Mitokondri", "Ribozom", "Golgi cisimciği"],
+    "answer": "Çekirdek",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-302",
+    "question": "Bitkilerde fotosentez hangi organelde gerçekleşir?",
+    "options": ["Kloroplast", "Mitokondri", "Ribozom", "Çekirdek"],
+    "answer": "Kloroplast",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-303",
+    "question": "İnsan vücudundaki en büyük organ hangisidir?",
+    "options": ["Deri", "Karaciğer", "Akciğer", "Mide"],
+    "answer": "Deri",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-304",
+    "question": "İnsanlardaki toplam kromozom sayısı kaçtır?",
+    "options": ["46", "23", "48", "44"],
+    "answer": "46",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-305",
+    "question": "Kan hücrelerinin üretildiği yer hangisidir?",
+    "options": ["Kemik iliği", "Karaciğer", "Dalak", "Lenf bezi"],
+    "answer": "Kemik iliği",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-306",
+    "question": "Fotosentez için gerekli olan yeşil pigmente ne ad verilir?",
+    "options": ["Klorofil", "Karoten", "Ksantofil", "Antosiyalin"],
+    "answer": "Klorofil",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-307",
+    "question": "Enerji üretiminden sorumlu organele ne ad verilir?",
+    "options": ["Mitokondri", "Kloroplast", "Ribozom", "Lizozom"],
+    "answer": "Mitokondri",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-308",
+    "question": "Protein sentezinin gerçekleştiği organele ne ad verilir?",
+    "options": ["Ribozom", "Mitokondri", "Golgi cisimciği", "Lizozom"],
+    "answer": "Ribozom",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-309",
+    "question": "Vücudumuzu hastalıklara karşı koruyan beyaz kan hücrelerine ne ad verilir?",
+    "options": ["Lökositler", "Eritrositler", "Trombositler", "Lenfositler"],
+    "answer": "Lökositler",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-310",
+    "question": "Kanda oksijen taşıyan kırmızı kan hücrelerine ne ad verilir?",
+    "options": ["Eritrositler", "Lökositler", "Trombositler", "Monositler"],
+    "answer": "Eritrositler",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-311",
+    "question": "İnsan vücudunda kaç kemik bulunur?",
+    "options": ["206", "208", "212", "198"],
+    "answer": "206",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-312",
+    "question": "Sinir hücresine verilen ad nedir?",
+    "options": ["Nöron", "Epitel hücre", "Kas hücresi", "Osteosit"],
+    "answer": "Nöron",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-313",
+    "question": "Bitkiler su ve mineralleri topraktan hangi organları aracılığıyla alır?",
+    "options": ["Kökler", "Yapraklar", "Gövde", "Çiçekler"],
+    "answer": "Kökler",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-314",
+    "question": "İnsan akciğerinde gaz alışverişinin gerçekleştiği küçük keseciklere ne ad verilir?",
+    "options": ["Alveol", "Bronş", "Trakea", "Plevra"],
+    "answer": "Alveol",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-315",
+    "question": "Tüm canlıların ortak atadan geldiği teorisini öne süren bilim insanı kimdir?",
+    "options": ["Charles Darwin", "Gregor Mendel", "Louis Pasteur", "Robert Hooke"],
+    "answer": "Charles Darwin",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-316",
+    "question": "DNA'nın çift sarmal yapısını ilk kez kim açıklamıştır?",
+    "options": ["Watson ve Crick", "Mendel ve Morgan", "Darwin ve Huxley", "Pasteur ve Koch"],
+    "answer": "Watson ve Crick",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-317",
+    "question": "Proteinin yapı taşları nelerdir?",
+    "options": ["Amino asitler", "Yağ asitleri", "Nükleotitler", "Monosakkaritler"],
+    "answer": "Amino asitler",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-318",
+    "question": "Sindirim sisteminin en uzun bölümü hangisidir?",
+    "options": ["İnce bağırsak", "Kalın bağırsak", "Mide", "Yemek borusu"],
+    "answer": "İnce bağırsak",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-319",
+    "question": "Bitkilerden yapraklardan su buharı şeklinde su kaybına ne ad verilir?",
+    "options": ["Terleme (Transpirasyon)", "Buharlaşma", "Kondansasyon", "Transpor"],
+    "answer": "Terleme (Transpirasyon)",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-320",
+    "question": "Böceklerin gelişim sürecine ne ad verilir?",
+    "options": ["Metamorfoz", "Mitoz", "Mayoz", "Adaptasyon"],
+    "answer": "Metamorfoz",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-321",
+    "question": "İnsan vücudundaki en uzun kemik hangisidir?",
+    "options": ["Femur (uyluk kemiği)", "Tibia", "Humerus", "Radius"],
+    "answer": "Femur (uyluk kemiği)",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-322",
+    "question": "Kurbağalar hangi hayvan sınıfına aittir?",
+    "options": ["Amfibiler", "Sürüngenler", "Memeliler", "Balıklar"],
+    "answer": "Amfibiler",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-323",
+    "question": "Balıklar solunumu için hangi organı kullanır?",
+    "options": ["Solungaç", "Akciğer", "Deri", "Trakea"],
+    "answer": "Solungaç",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-324",
+    "question": "Ahtapotların kaç kolu vardır?",
+    "options": ["8", "10", "6", "12"],
+    "answer": "8",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-325",
+    "question": "Besinlerin emiliminde görev yapan parmak benzeri çıkıntılara ne ad verilir?",
+    "options": ["Villus", "Krista", "Mikrovilli", "Papilla"],
+    "answer": "Villus",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-326",
+    "question": "Işığa doğru büyüme hareketine ne ad verilir?",
+    "options": ["Fototropizm", "Geotropizm", "Hidrotropizm", "Tigmotropizm"],
+    "answer": "Fototropizm",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-327",
+    "question": "Karbonhidrat sindirimini ağızda başlatan enzim hangisidir?",
+    "options": ["Amilaz (Ptiyalin)", "Pepsin", "Lipaz", "Tripsin"],
+    "answer": "Amilaz (Ptiyalin)",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-328",
+    "question": "Beyin ile omurilik birlikte hangi sistemi oluşturur?",
+    "options": ["Merkezi sinir sistemi", "Periferik sinir sistemi", "Otonom sinir sistemi", "Somatik sinir sistemi"],
+    "answer": "Merkezi sinir sistemi",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-329",
+    "question": "İnsülin hangi bezden salgılanır?",
+    "options": ["Pankreas", "Tiroid", "Hipofiz", "Adrenal bez"],
+    "answer": "Pankreas",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-330",
+    "question": "Beynin denge ve koordinasyondan sorumlu bölümü hangisidir?",
+    "options": ["Serebellum", "Serebrum", "Medulla oblongata", "Hipotalamus"],
+    "answer": "Serebellum",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-331",
+    "question": "Omurgalı hayvanların temel özelliği nedir?",
+    "options": ["Omurga sahibi olmaları", "Kanatlarının olması", "Soğukkanlı olmaları", "Suda yaşamaları"],
+    "answer": "Omurga sahibi olmaları",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-332",
+    "question": "DNA'dan RNA sentezine ne ad verilir?",
+    "options": ["Transkripsiyon", "Translasyon", "Replikasyon", "Mutasyon"],
+    "answer": "Transkripsiyon",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-333",
+    "question": "Hücre içindeki sıvıya ne ad verilir?",
+    "options": ["Sitoplazma", "Nukleoplazma", "Hücre suyu", "Vakuol sıvısı"],
+    "answer": "Sitoplazma",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-334",
+    "question": "Kan pıhtılaşmasında görev yapan hücrelere ne ad verilir?",
+    "options": ["Trombositler", "Eritrositler", "Lökositler", "Lenfositler"],
+    "answer": "Trombositler",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-335",
+    "question": "Bir organizmanın çevreye uyum sağlama sürecine ne ad verilir?",
+    "options": ["Adaptasyon", "Evrim", "Seleksiyon", "Mutasyon"],
+    "answer": "Adaptasyon",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-336",
+    "question": "Erkek üreme hücresine ne ad verilir?",
+    "options": ["Sperm", "Ovum", "Zigot", "Embriyo"],
+    "answer": "Sperm",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-337",
+    "question": "Dişi üreme hücresine ne ad verilir?",
+    "options": ["Ovum (Yumurta)", "Sperm", "Zigot", "Blastosist"],
+    "answer": "Ovum (Yumurta)",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-338",
+    "question": "Yeşil bitkiler fotosentezde hangi gazı kullanır?",
+    "options": ["Karbondioksit (CO₂)", "Oksijen (O₂)", "Azot (N₂)", "Hidrojen (H₂)"],
+    "answer": "Karbondioksit (CO₂)",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-339",
+    "question": "Tohumun çimlenmesi için temel olarak hangi üç faktör gereklidir?",
+    "options": ["Su, sıcaklık ve oksijen", "Işık, toprak ve su", "Güneş, yağmur ve rüzgar", "Mineral, gübr ve su"],
+    "answer": "Su, sıcaklık ve oksijen",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-340",
+    "question": "Hücre zarından enerji harcanarak madde geçişine ne ad verilir?",
+    "options": ["Aktif taşıma", "Difüzyon", "Osmoz", "Pinositoz"],
+    "answer": "Aktif taşıma",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-341",
+    "question": "Memelilerde döllenmiş yumurtanın geliştiği organa ne ad verilir?",
+    "options": ["Rahim (Uterus)", "Yumurtalık", "Fallop tüpü", "Serviks"],
+    "answer": "Rahim (Uterus)",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-342",
+    "question": "Besinleri sindiren enzimler hangi organelde bulunur?",
+    "options": ["Lizozom", "Mitokondri", "Ribozom", "Golgi cisimciği"],
+    "answer": "Lizozom",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-343",
+    "question": "Bir tür içindeki bireyler arasındaki genetik farklılıklara ne ad verilir?",
+    "options": ["Genetik çeşitlilik", "Biyolojik çeşitlilik", "Polimorfizm", "Mutasyon"],
+    "answer": "Genetik çeşitlilik",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-344",
+    "question": "Beslenme ilişkilerini gösteren zincire ne ad verilir?",
+    "options": ["Besin zinciri", "Enerji piramidi", "Ekolojik ağ", "Biyom"],
+    "answer": "Besin zinciri",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-345",
+    "question": "Bitki hücresinde hücre zarının dışındaki sert yapıya ne ad verilir?",
+    "options": ["Hücre duvarı", "Kloroplast", "Tonoplast", "Kutikula"],
+    "answer": "Hücre duvarı",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-346",
+    "question": "İnsan vücudunda en çok bulunan element hangisidir?",
+    "options": ["Oksijen", "Karbon", "Hidrojen", "Azot"],
+    "answer": "Oksijen",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-347",
+    "question": "Kalp kasının adı nedir?",
+    "options": ["Miyokard", "Epikard", "Perikard", "Endokard"],
+    "answer": "Miyokard",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-348",
+    "question": "Böbreklerin temel işlevi nedir?",
+    "options": ["Kanı süzmek ve atıkları idrar olarak atmak", "Kan üretmek", "Hormon salgılamak", "Besin emmek"],
+    "answer": "Kanı süzmek ve atıkları idrar olarak atmak",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-349",
+    "question": "Canlılarda enerji taşıyan temel moleküle ne ad verilir?",
+    "options": ["ATP", "ADP", "NADH", "GTP"],
+    "answer": "ATP",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-350",
+    "question": "İnsanlarda cinsiyet hangi kromozomlar tarafından belirlenir?",
+    "options": ["X ve Y kromozomları", "1 ve 2 numaralı kromozomlar", "Mitokondriyal DNA", "Otozomal kromozomlar"],
+    "answer": "X ve Y kromozomları",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-351",
+    "question": "Bağışıklık sisteminin temel işlevi nedir?",
+    "options": ["Vücudu hastalık etkenlerinden korumak", "Besin sindirmek", "Hormon üretmek", "Kas koordinasyonu sağlamak"],
+    "answer": "Vücudu hastalık etkenlerinden korumak",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-352",
+    "question": "Kanda oksijen taşıyan protein hangisidir?",
+    "options": ["Hemoglobin", "Albumin", "Fibrinojen", "Globulin"],
+    "answer": "Hemoglobin",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-353",
+    "question": "Vücutta hormon üreten sistemin adı nedir?",
+    "options": ["Endokrin sistem", "Sinir sistemi", "Bağışıklık sistemi", "Sindirim sistemi"],
+    "answer": "Endokrin sistem",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-354",
+    "question": "Bir organizmanın tüm genetik materyaline ne ad verilir?",
+    "options": ["Genom", "Genotipi", "Fenotip", "Alel"],
+    "answer": "Genom",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-355",
+    "question": "İnsan beyninin en büyük ve üst bölümü hangisidir?",
+    "options": ["Büyük beyin (Serebrum)", "Küçük beyin (Serebellum)", "Beyin sapı", "Hipotalamus"],
+    "answer": "Büyük beyin (Serebrum)",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-356",
+    "question": "Bitkilerde yapraklardaki CO₂ ve O₂ gaz alışverişinin gerçekleştiği küçük gözeneklere ne ad verilir?",
+    "options": ["Stoma", "Villus", "Trakeid", "Lentisel"],
+    "answer": "Stoma",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-357",
+    "question": "Bir ekosistemde üreticilerden başlayarak tüketicilere enerji aktarımının gösterildiği şemaya ne ad verilir?",
+    "options": ["Enerji piramidi", "Besin ağı", "Biyom haritası", "Sınıflandırma şeması"],
+    "answer": "Enerji piramidi",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-358",
+    "question": "Kalıtsal bilgilerin aktarıldığı çift sarmal yapılı molekülün adı nedir?",
+    "options": ["DNA", "RNA", "Protein", "ATP"],
+    "answer": "DNA",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-359",
+    "question": "Solucan ve deniz kestanesi gibi organizmaların solunumu nasıl gerçekleşir?",
+    "options": ["Deri solunumu ile", "Akciğerle", "Solungaçla", "Trakea ile"],
+    "answer": "Deri solunumu ile",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-360",
+    "question": "İnsan vücudundaki en büyük iç organ hangisidir?",
+    "options": ["Karaciğer", "Akciğer", "Kalp", "Böbrek"],
+    "answer": "Karaciğer",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-361",
+    "question": "Mendel kalıtım kanunlarını hangi bitki üzerinde çalışarak geliştirmiştir?",
+    "options": ["Bezelye", "Mısır", "Domates", "Fasulye"],
+    "answer": "Bezelye",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-362",
+    "question": "Fotosentezde ışık enerjisi hangi enerji türüne dönüştürülür?",
+    "options": ["Kimyasal enerji", "Isı enerjisi", "Mekanik enerji", "Elektrik enerjisi"],
+    "answer": "Kimyasal enerji",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-363",
+    "question": "Ökaryot hücrelerin prokaryot hücrelerden en önemli farkı nedir?",
+    "options": ["Zarla çevrili çekirdeğe sahip olmaları", "Hücre duvarının olması", "Ribozom bulundurmaları", "DNA içermeleri"],
+    "answer": "Zarla çevrili çekirdeğe sahip olmaları",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-364",
+    "question": "Doğal seçilim teorisine göre hangi bireyler yaşamını sürdürür?",
+    "options": ["Çevreye en iyi uyum sağlayanlar", "En büyük olanlar", "En hızlı üreyanlar", "En güçlü olanlar"],
+    "answer": "Çevreye en iyi uyum sağlayanlar",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-365",
+    "question": "Balinalarda solunumun gerçekleştiği organ hangisidir?",
+    "options": ["Akciğer", "Solungaç", "Deri", "Hava kesesi"],
+    "answer": "Akciğer",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-366",
+    "question": "Hücre bölünmesinin vücut hücreleri için adı nedir?",
+    "options": ["Mitoz", "Mayoz", "Amitoz", "Sitokinez"],
+    "answer": "Mitoz",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-367",
+    "question": "İnsan midesindeki asit ortamı hangi enzimin çalışmasını sağlar?",
+    "options": ["Pepsin", "Amilaz", "Lipaz", "Tripsin"],
+    "answer": "Pepsin",
+    "difficulty": "easy",
+    "points": 10
+  },
+  {
+    "id": "biyoloji-368",
+    "question": "Mitoz ve mayoz bölünme arasındaki temel fark nedir?",
+    "options": ["Mitoz 2 diploit hücre, mayoz 4 haploit hücre üretir", "Mitoz sadece üreme hücrelerinde görülür", "Mayoz 2 diploit hücre üretir", "İkisi de aynı sonucu verir"],
+    "answer": "Mitoz 2 diploit hücre, mayoz 4 haploit hücre üretir",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-369",
+    "question": "Osmoz olayında su hangi yönde hareket eder?",
+    "options": ["Az çözünmüş ortamdan çok çözünmüş ortama", "Çok çözünmüş ortamdan az çözünmüş ortama", "Her iki yönde eşit", "Konsantrasyona bağlı değil"],
+    "answer": "Az çözünmüş ortamdan çok çözünmüş ortama",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-370",
+    "question": "Antikor üreten beyaz kan hücrelerine ne ad verilir?",
+    "options": ["B lenfositler", "T lenfositler", "NK hücreleri", "Makrofajlar"],
+    "answer": "B lenfositler",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-371",
+    "question": "Hücre döngüsünde G1, S ve G2 fazları hangi evreyi oluşturur?",
+    "options": ["İnterfaz", "Profaz", "Metafaz", "Telofaz"],
+    "answer": "İnterfaz",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-372",
+    "question": "Hardy-Weinberg dengesinin korunması için hangi koşulların sağlanması gerekir?",
+    "options": ["Büyük popülasyon, rastgele çiftleşme, mutasyon yok, göç yok, seçilim yok", "Küçük populasyon, seçici çiftleşme", "Sürekli mutasyon, serbest göç", "Doğal seçilim ve rastgele çiftleşme"],
+    "answer": "Büyük popülasyon, rastgele çiftleşme, mutasyon yok, göç yok, seçilim yok",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-373",
+    "question": "İnsan böbreğinin filtrasyon birimi nedir?",
+    "options": ["Nefron", "Glomerulus", "Tubül", "Bowman kapsülü"],
+    "answer": "Nefron",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-374",
+    "question": "Enzim ile substrat ilişkisini açıklayan klasik model hangisidir?",
+    "options": ["Anahtar-kilit modeli", "İndüklenmiş uyum modeli", "Alosterik model", "Zincirleme model"],
+    "answer": "Anahtar-kilit modeli",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-375",
+    "question": "Plazmid nedir?",
+    "options": ["Bakteri hücrelerinde çekirdek dışı halkasal DNA", "Hücre zarı proteini", "Ribozomal RNA türü", "Mitokondriyal yapı"],
+    "answer": "Bakteri hücrelerinde çekirdek dışı halkasal DNA",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-376",
+    "question": "Krebs döngüsü hangi organelde gerçekleşir?",
+    "options": ["Mitokondri matriksinde", "Kloroplast stromasında", "Ribozomda", "Endoplazmik retikulumda"],
+    "answer": "Mitokondri matriksinde",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-377",
+    "question": "DNA replikasyonunda kullanılan temel enzim hangisidir?",
+    "options": ["DNA polimeraz", "RNA polimeraz", "Ligaz", "Helikaz"],
+    "answer": "DNA polimeraz",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-378",
+    "question": "Bağışıklık sisteminde T lenfositler nerede olgunlaşır?",
+    "options": ["Timus bezi", "Kemik iliği", "Dalak", "Lenf düğümleri"],
+    "answer": "Timus bezi",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-379",
+    "question": "Canlılarda iç dengenin (sıcaklık, pH vb.) sabit tutulmasına ne ad verilir?",
+    "options": ["Homeostasis", "Adaptasyon", "Aklimasyon", "Termoregülasyon"],
+    "answer": "Homeostasis",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-380",
+    "question": "Bitkilerde stoma açılıp kapanmasını düzenleyen hücreler nelerdir?",
+    "options": ["Bekçi hücreler (Guard cells)", "Epidermis hücreleri", "Mezofil hücreleri", "Kambiyum hücreleri"],
+    "answer": "Bekçi hücreler (Guard cells)",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-381",
+    "question": "Besin zincirinde toksinlerin üst basamaklarda birikmesine ne ad verilir?",
+    "options": ["Biyolojik birikim (Biyomagnifikasyon)", "Biyoakümülasyon", "Biyodegradасyon", "Biyotransformasyon"],
+    "answer": "Biyolojik birikim (Biyomagnifikasyon)",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-382",
+    "question": "Mendel'in ikinci kanunu 'bağımsız dağılım kanunu' ne anlama gelir?",
+    "options": ["Farklı genlerin allelleri birbirinden bağımsız ayrılır", "Dominant alel her zaman baskındır", "Tüm genler bağlantılı kalıtılır", "Eşcinsel gametler eşit oranda üretilir"],
+    "answer": "Farklı genlerin allelleri birbirinden bağımsız ayrılır",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-383",
+    "question": "Hücre zarının lipit çift tabakasında kolesterolün görevi nedir?",
+    "options": ["Zarın akışkanlığını düzenlemek", "Protein sentezlemek", "Enerji depolamak", "ATP üretmek"],
+    "answer": "Zarın akışkanlığını düzenlemek",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-384",
+    "question": "Viral RNA'yı DNA'ya çeviren enzim hangisidir?",
+    "options": ["Ters transkriptaz", "DNA polimeraz", "RNA polimeraz", "Restriksiyon enzimi"],
+    "answer": "Ters transkriptaz",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-385",
+    "question": "Hücre zarından geçemeyen büyük moleküllerin hücre içine alınma sürecine ne ad verilir?",
+    "options": ["Endositoz", "Ekzositoz", "Difüzyon", "Osmoz"],
+    "answer": "Endositoz",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-386",
+    "question": "Elektron taşıma zinciri hücrede nerede bulunur?",
+    "options": ["Mitokondri iç zarında", "Kloroplast dış zarında", "Endoplazmik retikulumda", "Lizozom zarında"],
+    "answer": "Mitokondri iç zarında",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-387",
+    "question": "Kan osmolaritesini düzenleyen hormon hangisidir?",
+    "options": ["ADH (Antidiüretik hormon)", "İnsülin", "Kortizol", "Glukagon"],
+    "answer": "ADH (Antidiüretik hormon)",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-388",
+    "question": "Bitki hücre duvarının temel bileşeni nedir?",
+    "options": ["Selüloz", "Kitin", "Peptidoglikan", "Glikojen"],
+    "answer": "Selüloz",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-389",
+    "question": "İnsan karaciğerinin temel işlevlerinden biri değildir?",
+    "options": ["Karbondioksit üretimi", "Safra üretimi", "Glikoz depolama (glikojen)", "Toksin arındırma"],
+    "answer": "Karbondioksit üretimi",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-390",
+    "question": "Bir gen havuzundaki alel frekansının rastgele değişimine ne ad verilir?",
+    "options": ["Genetik sürüklenme", "Doğal seçilim", "Mutasyon", "Göç"],
+    "answer": "Genetik sürüklenme",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-391",
+    "question": "Endomembran sistemi hangi organelleri kapsar?",
+    "options": ["ER, Golgi, lizozom, vakuol", "Mitokondri, kloroplast, ribozom", "Çekirdek, mitokondri, lizozom", "Hücre zarı, çekirdek zarı, ER"],
+    "answer": "ER, Golgi, lizozom, vakuol",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-392",
+    "question": "Virüslerin canlı hücre dışında çoğalamamasının nedeni nedir?",
+    "options": ["Kendi metabolizmaları ve ribozomlarının olmaması", "DNA içermemeleri", "Hücre zarlarının olmaması", "Protein üretememeleri"],
+    "answer": "Kendi metabolizmaları ve ribozomlarının olmaması",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-393",
+    "question": "Alerjik reaksiyonlarda rol oynayan antikor türü hangisidir?",
+    "options": ["IgE", "IgG", "IgA", "IgM"],
+    "answer": "IgE",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-394",
+    "question": "Polisakkaritlerin temel yapı taşı nedir?",
+    "options": ["Monosakkaritler", "Amino asitler", "Nükleotitler", "Yağ asitleri"],
+    "answer": "Monosakkaritler",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-395",
+    "question": "Mayoz bölünmenin temel amacı nedir?",
+    "options": ["Haploit gamet hücreleri üretmek", "Diploit vücut hücreleri üretmek", "DNA hasarını onarmak", "Organelleri çoğaltmak"],
+    "answer": "Haploit gamet hücreleri üretmek",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-396",
+    "question": "Fotorespirasyon nedir?",
+    "options": ["Rubisco enziminin CO₂ yerine O₂ kullanması", "Işık kullanarak hücresel solunum yapılması", "Işıktan bağımsız fotosentez", "Klorofil sentezi"],
+    "answer": "Rubisco enziminin CO₂ yerine O₂ kullanması",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-397",
+    "question": "İnce bağırsakta yağların emilimi nasıl gerçekleşir?",
+    "options": ["Lenf damarları (kilus) aracılığıyla", "Kan damarlarıyla direkt olarak", "Portal ven aracılığıyla", "Safra kesesi ile"],
+    "answer": "Lenf damarları (kilus) aracılığıyla",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-398",
+    "question": "Mitokondri ve kloroplastta ortak olan özellik nedir?",
+    "options": ["Her ikisi de çift zarlı ve kendi DNA'larına sahiptir", "Her ikisi de tek zarlıdır", "Her ikisi de yalnızca bitki hücrelerinde bulunur", "Her ikisi de ribozom içermez"],
+    "answer": "Her ikisi de çift zarlı ve kendi DNA'larına sahiptir",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-399",
+    "question": "Transpozonu ilk kez keşfeden Nobel ödüllü bilim insanı kimdir?",
+    "options": ["Barbara McClintock", "Rosalind Franklin", "Rita Levi-Montalcini", "Nettie Stevens"],
+    "answer": "Barbara McClintock",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-400",
+    "question": "Bir ekosistemde üreticilerin fotosentezle bağladığı toplam enerjiye ne ad verilir?",
+    "options": ["Birincil üretim", "İkincil üretim", "Net birincil üretim", "Gros üretim"],
+    "answer": "Birincil üretim",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-401",
+    "question": "Kanda pH tamponlamasında hangi sistem rol oynar?",
+    "options": ["Bikarbonat tampon sistemi", "Fosfat tampon sistemi", "Protein tampon sistemi", "Hemoglobin tampon sistemi"],
+    "answer": "Bikarbonat tampon sistemi",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-402",
+    "question": "İnsan vücudunda en fazla bulunan hücre tipi hangisidir?",
+    "options": ["Eritrositler (alyuvarlar)", "Lökositler", "Trombositler", "Kas hücreleri"],
+    "answer": "Eritrositler (alyuvarlar)",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-403",
+    "question": "Selüloz sindirebilen geviş getiren hayvanlarda bu görevi üstlenen kimdir?",
+    "options": ["Rumen bakterileri", "Mide enzimleri", "Pankreas enzimleri", "Karaciğer enzimleri"],
+    "answer": "Rumen bakterileri",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-404",
+    "question": "Koenzim A'nın (CoA) hücresel metabolizmadaki temel işlevi nedir?",
+    "options": ["Asil gruplarını taşımak", "Enerji depolamak", "DNA tamir etmek", "Elektron taşımak"],
+    "answer": "Asil gruplarını taşımak",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-405",
+    "question": "Bitkisel hücre ile hayvansal hücre arasındaki en belirgin fark nedir?",
+    "options": ["Bitki hücresinde hücre duvarı ve kloroplast bulunur", "Bitki hücresinde mitokondri bulunmaz", "Hayvan hücresinde çekirdek yoktur", "Hayvan hücresinde ribozom bulunmaz"],
+    "answer": "Bitki hücresinde hücre duvarı ve kloroplast bulunur",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-406",
+    "question": "İnsan böbreğinin yapı ve işlev birimi nefronun hangi bölümünde filtrasyon gerçekleşir?",
+    "options": ["Glomerulus ve Bowman kapsülünde", "Henle kulpunda", "Distal tubülde", "Toplayıcı kanalda"],
+    "answer": "Glomerulus ve Bowman kapsülünde",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-407",
+    "question": "Bitki hormonu oksin (IAA) hangi süreçleri düzenler?",
+    "options": ["Hücre uzaması ve fototropizm", "Çiçeklenme ve meyve oluşumu", "Yaprak dökülmesi ve tohumun uykusu", "Kök oluşumu ve hücre bölünmesi"],
+    "answer": "Hücre uzaması ve fototropizm",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-408",
+    "question": "mRNA'daki üçlü kodonların karşılık geldiği tRNA kısmına ne ad verilir?",
+    "options": ["Antikodon", "Kodon", "İntron", "Ekzon"],
+    "answer": "Antikodon",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-409",
+    "question": "Birincil aktif taşımada enerji kaynağı olarak ne kullanılır?",
+    "options": ["ATP", "NADH", "FADH₂", "GTP"],
+    "answer": "ATP",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-410",
+    "question": "Hücre duvarının bileşimi bitkilerde, mantarlarda ve bakterilerde nasıl farklılaşır?",
+    "options": ["Bitkiler selüloz, mantarlar kitin, bakteriler peptidoglikan içerir", "Hepsi selüloz içerir", "Hepsi kitin içerir", "Mantarlar selüloz, bakteriler kitin içerir"],
+    "answer": "Bitkiler selüloz, mantarlar kitin, bakteriler peptidoglikan içerir",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-411",
+    "question": "Böceklerde trakea sisteminin temel işlevi nedir?",
+    "options": ["Oksijeni doğrudan hücrelere iletmek", "Kanı pompalamak", "Sinir sinyali iletmek", "Besin emilimini sağlamak"],
+    "answer": "Oksijeni doğrudan hücrelere iletmek",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-412",
+    "question": "Repressör proteini hangi molekül inaktive eder?",
+    "options": ["İndüktör molekül", "Promoter dizisi", "Operatör bölgesi", "Ribozom"],
+    "answer": "İndüktör molekül",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-413",
+    "question": "Antijenlere özgün antikorlar hangi hücreler tarafından üretilir?",
+    "options": ["Plazma hücreleri", "T lenfositler", "Makrofajlar", "NK hücreleri"],
+    "answer": "Plazma hücreleri",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-414",
+    "question": "Fotosentezin ışıktan bağımsız reaksiyonları (Calvin döngüsü) nerede gerçekleşir?",
+    "options": ["Kloroplast stromasında", "Tilakoit zarında", "Mitokondri matriksinde", "Sitoplazmada"],
+    "answer": "Kloroplast stromasında",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-415",
+    "question": "Poliploidi nedir ve evrimsel açıdan önemi nelerdir?",
+    "options": ["Normalden fazla kromozom seti; yeni türlerin oluşmasında rol oynar", "Tek kromozomlu hücre; evrimde gerilemeye neden olur", "Mutant gen; hastalığa yol açar", "Azalmış gen ifadesi; uyumu düşürür"],
+    "answer": "Normalden fazla kromozom seti; yeni türlerin oluşmasında rol oynar",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-416",
+    "question": "Biyofilm nedir?",
+    "options": ["Bakterilerin yüzeylere yapışarak oluşturduğu topluluk", "Denizlerde oluşan organik madde tabakası", "Hücre duvarının dış tabakası", "Misel ağı"],
+    "answer": "Bakterilerin yüzeylere yapışarak oluşturduğu topluluk",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-417",
+    "question": "İnsan karaciğerinde bilirubin nasıl üretilir?",
+    "options": ["Hemoglobin yıkımı sonucu", "Kolesterol sentezi sırasında", "Amino asit metabolizmasında", "Glikojen yıkımıyla"],
+    "answer": "Hemoglobin yıkımı sonucu",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-418",
+    "question": "Salgı yolu (secretory pathway) hangi organellerden geçer?",
+    "options": ["Endoplazmik retikulum → Golgi → dışarıya", "Mitokondri → lizozom → dışarıya", "Çekirdek → ribozom → dışarıya", "Kloroplast → vakuol → dışarıya"],
+    "answer": "Endoplazmik retikulum → Golgi → dışarıya",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-419",
+    "question": "Bir türün yalnızca belirli bir coğrafi bölgede yaşamasına ne ad verilir?",
+    "options": ["Endemizm", "Kozmopolitizm", "Biyocoğrafya", "Adaptif radyasyon"],
+    "answer": "Endemizm",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-420",
+    "question": "İnsan genomunda protein kodlayan genlerin yaklaşık oranı nedir?",
+    "options": ["%1-2", "%50", "%90", "%30"],
+    "answer": "%1-2",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-421",
+    "question": "Komensalizm ne anlama gelir?",
+    "options": ["Bir türün yararlandığı, diğerinin etkilenmediği ekolojik ilişki", "Her iki türün yararlandığı ilişki", "Bir türün diğerine zarar verdiği ilişki", "Türler arası rekabet"],
+    "answer": "Bir türün yararlandığı, diğerinin etkilenmediği ekolojik ilişki",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-422",
+    "question": "Bitki hormonu absisik asit (ABA) hangi süreçlerde rol oynar?",
+    "options": ["Stoma kapanması ve tohumun uyku hali", "Meyve olgunlaşması ve çiçeklenme", "Kök uzaması ve çimlenme", "Yaprak gelişimi ve fototropizm"],
+    "answer": "Stoma kapanması ve tohumun uyku hali",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-423",
+    "question": "Plasmodesmata nedir?",
+    "options": ["Bitki hücreleri arasındaki sitoplazma bağlantı kanalları", "Bakteri flagellası", "Mantar misel bağlantısı", "Sinir terminali"],
+    "answer": "Bitki hücreleri arasındaki sitoplazma bağlantı kanalları",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-424",
+    "question": "Kemosintez yapan bakteriler enerjilerini nereden alır?",
+    "options": ["İnorganik kimyasal bileşiklerin oksidasyonundan", "Güneş ışığından", "Organik madde tüketiminden", "ATP hidrolizinden"],
+    "answer": "İnorganik kimyasal bileşiklerin oksidasyonundan",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-425",
+    "question": "Hücre bölünmesini engelleyen tümör baskılayıcı genlerin en önemli temsilcisi hangisidir?",
+    "options": ["p53", "Ras", "Myc", "EGFR"],
+    "answer": "p53",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-426",
+    "question": "Nükleozom yapısında hangi proteinler bulunur?",
+    "options": ["Histon proteinleri", "Aktin", "Miyozin", "Kollajen"],
+    "answer": "Histon proteinleri",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-427",
+    "question": "G proteini bağlı reseptörlerin (GPCR) sinyal iletiminde ikincil haberciler nelerdir?",
+    "options": ["cAMP, IP₃, DAG, Ca²⁺", "ATP, GTP, NADH", "DNA, RNA, protein", "Aktin, miyozin, tübülin"],
+    "answer": "cAMP, IP₃, DAG, Ca²⁺",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-428",
+    "question": "Lateral gen transferi (LGT) nedir?",
+    "options": ["Türler arasında evrimsel soy dışı genetik materyal aktarımı", "Gen içi mutasyon", "Rekombinasyon", "Homolog gen kopyalanması"],
+    "answer": "Türler arasında evrimsel soy dışı genetik materyal aktarımı",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-429",
+    "question": "Bitkilerde floem yoluyla organik besin taşımasını açıklayan hipotez hangisidir?",
+    "options": ["Basınç-akış hipotezi", "Kohezyon-gerilim hipotezi", "Kapiler güç hipotezi", "Osmotik pompa hipotezi"],
+    "answer": "Basınç-akış hipotezi",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-430",
+    "question": "Ekosistemdeki 'ekolojik niş' kavramı ne anlama gelir?",
+    "options": ["Türün ekosistemde oynadığı rol ve kullandığı kaynaklar", "Türün yaşadığı coğrafi alan", "Türün popülasyon büyüklüğü", "Türün besin zincirindeki konumu"],
+    "answer": "Türün ekosistemde oynadığı rol ve kullandığı kaynaklar",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-431",
+    "question": "RNA interferansı (RNAi) hangi mekanizma ile gen susturmayı sağlar?",
+    "options": ["siRNA'nın RISC kompleksine katılarak mRNA'yı parçalaması", "Promoter bölgesini inaktive etmesi", "DNA'yı metillemesi", "Translasyonu durduran enzim üretmesi"],
+    "answer": "siRNA'nın RISC kompleksine katılarak mRNA'yı parçalaması",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-432",
+    "question": "Sinaptik iletimde nörotransmitter salınımı hangi iyon akımıyla başlar?",
+    "options": ["Kalsiyum (Ca²⁺) iyon girişi", "Sodyum (Na⁺) iyon çıkışı", "Potasyum (K⁺) iyon girişi", "Klorür (Cl⁻) iyon girişi"],
+    "answer": "Kalsiyum (Ca²⁺) iyon girişi",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-433",
+    "question": "İmmünolojide klonal seçim teorisine göre antikor çeşitliliği nasıl oluşur?",
+    "options": ["V(D)J rekombinasyonu ve somatik hipermutasyon ile", "Kalıtsal geçişle", "Mutasyonla", "Antijen tarafından seçilimle"],
+    "answer": "V(D)J rekombinasyonu ve somatik hipermutasyon ile",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-434",
+    "question": "Bir türün bölünme (speciasyon) sonucunda iki türe ayrılmasında en temel mekanizma nedir?",
+    "options": ["Coğrafi izolasyon ve genetik ayrışma", "Mutasyon tek başına", "Doğal seçilim tek başına", "Genetik sürüklenme tek başına"],
+    "answer": "Coğrafi izolasyon ve genetik ayrışma",
+    "difficulty": "medium",
+    "points": 20
+  },
+  {
+    "id": "biyoloji-435",
+    "question": "Apoptoz'un (programlı hücre ölümü) başlamasında hangi iki temel yolak rol oynar?",
+    "options": ["İntrinsik (mitokondriyal) ve ekstrinsik (ölüm reseptörü) yolaklar", "Transkripsiyon ve translasyon yolakları", "Lizozom ve proteazom yolakları", "cAMP ve IP3 yolakları"],
+    "answer": "İntrinsik (mitokondriyal) ve ekstrinsik (ölüm reseptörü) yolaklar",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-436",
+    "question": "CRISPR-Cas9 sisteminde rehber RNA'nın (gRNA) görevi nedir?",
+    "options": ["Hedef DNA dizisini tanıyarak Cas9'u yönlendirmek", "Hedef DNA'yı kesmek", "Yeni DNA sentezlemek", "mRNA'yı parçalamak"],
+    "answer": "Hedef DNA dizisini tanıyarak Cas9'u yönlendirmek",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-437",
+    "question": "Telomerlerin işlevi nedir?",
+    "options": ["Kromozom uçlarını korumak ve kısalmayı sınırlamak", "Genlerin ifadesini düzenlemek", "Kromatini sıkıştırmak", "DNA replikasyonunu başlatmak"],
+    "answer": "Kromozom uçlarını korumak ve kısalmayı sınırlamak",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-438",
+    "question": "Hayvan mitokondrisi ve bitki kloroplastının ortak köken hipotezi hangisidir?",
+    "options": ["Endosimbiyotik teori", "Primordial çorba teorisi", "Panspermia teorisi", "Abiogenez teorisi"],
+    "answer": "Endosimbiyotik teori",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-439",
+    "question": "İnsan mitokondriyel DNA'sının kalıtım özelliği nedir?",
+    "options": ["Yalnızca anneden aktarılır ve daireseldir", "Hem anne hem babadan eşit aktarılır", "Yalnızca babadan aktarılır", "Rastgele aktarılır"],
+    "answer": "Yalnızca anneden aktarılır ve daireseldir",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-440",
+    "question": "Ökaryot hücrelerde pre-mRNA'nın 5' ucuna ne eklenir?",
+    "options": ["7-metilguanozin (5' cap)", "Poli-A kuyruğu", "Sinyal peptidi", "Terminator dizisi"],
+    "answer": "7-metilguanozin (5' cap)",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-441",
+    "question": "Biyolojik saat (sirkadyen ritim) moleküler mekanizmasındaki temel negatif geri besleme döngüsü nedir?",
+    "options": ["CLOCK/BMAL1 döngüsü", "MAPK/ERK döngüsü", "Wnt/Beta-katenin döngüsü", "Hedgehog/Notch döngüsü"],
+    "answer": "CLOCK/BMAL1 döngüsü",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-442",
+    "question": "Histon modifikasyonu ve gen ifadesi arasındaki ilişki nasıl tanımlanır?",
+    "options": ["Asetilasyon genellikle gen aktivasyonunu, metilasyon susturmayı sağlar", "Asetilasyon gen susturmayı, metilasyon aktivasyonu sağlar", "Her ikisi de aynı etkiyi gösterir", "Histon modifikasyonu gen ifadesini etkilemez"],
+    "answer": "Asetilasyon genellikle gen aktivasyonunu, metilasyon susturmayı sağlar",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-443",
+    "question": "Protein bozunumunda ubikitin-proteozom sisteminin işlevi nedir?",
+    "options": ["Ubikitinlenmiş proteinleri 26S proteazomda parçalamak", "Hatalı proteinleri lizozomlarda yıkmak", "Denatüre proteinleri yeniden katlamak", "Protein sentezini durdurmak"],
+    "answer": "Ubikitinlenmiş proteinleri 26S proteazomda parçalamak",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-444",
+    "question": "Bir proteinin üçüncül yapısını (tersiyer yapı) stabilize eden bağlar nelerdir?",
+    "options": ["Disülfür köprüleri, hidrofobik etkileşimler, hidrojen bağları ve iyonik bağlar", "Sadece kovalent bağlar", "Sadece hidrojen bağları", "Peptit bağları ve van der Waals kuvvetleri"],
+    "answer": "Disülfür köprüleri, hidrofobik etkileşimler, hidrojen bağları ve iyonik bağlar",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-445",
+    "question": "Nöral krest hücreleri embriyonik gelişimde hangi yapılara dönüşür?",
+    "options": ["Periferik sinir hücreleri, yüz kemikleri ve melanositler", "Merkezi sinir sistemi hücreleri", "Kan hücreleri ve kas hücreleri", "Bağırsak epitel hücreleri"],
+    "answer": "Periferik sinir hücreleri, yüz kemikleri ve melanositler",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-446",
+    "question": "Homeoboks genlerinin genel işlevi nedir?",
+    "options": ["Embriyonik gelişimde vücut eksenlerini ve segmentlerin kimliğini belirlemek", "Metabolik enzimleri kodlamak", "Antikorları kodlamak", "Hücre duvarı bileşenlerini üretmek"],
+    "answer": "Embriyonik gelişimde vücut eksenlerini ve segmentlerin kimliğini belirlemek",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-447",
+    "question": "Hücresel redoks durumunun göstergesi olarak kullanılan temel oran nedir?",
+    "options": ["NAD⁺/NADH oranı", "ATP/ADP oranı", "NADPH/NADP⁺ oranı", "FAD/FADH₂ oranı"],
+    "answer": "NAD⁺/NADH oranı",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-448",
+    "question": "Ökaryotlarda translasyonun başlatıcı kodonu hangisidir?",
+    "options": ["AUG", "UAA", "UGA", "UAG"],
+    "answer": "AUG",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-449",
+    "question": "Doğal öldürücü (NK) hücrelerin hedefleri nasıl tanıdığı mekanizma nedir?",
+    "options": ["MHC sınıf I eksikliğini tanıyan 'missing self' mekanizması", "Antijene özgün T hücre reseptörü", "B hücre reseptörü ile antijen tanıma", "Kompleman sistemi"],
+    "answer": "MHC sınıf I eksikliğini tanıyan 'missing self' mekanizması",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-450",
+    "question": "Klonal interferans nedir?",
+    "options": ["Aseksüel populasyonda faydalı mutasyonların rekabeti sonucu seçilim verimliliğinin düşmesi", "Klonların birbirini öldürmesi", "Genetik homozigotilik artışı", "Aseksüel üremede mutasyon birikimi"],
+    "answer": "Aseksüel populasyonda faydalı mutasyonların rekabeti sonucu seçilim verimliliğinin düşmesi",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-451",
+    "question": "ATP sentazın çalışma mekanizması nasıl açıklanır?",
+    "options": ["Proton gradyanının serbest enerjisini dönen mekanizma ile ATP'ye dönüştürür", "Elektron alarak ATP üretir", "Glikoz yıkarak ATP sentezler", "Işık enerjisiyle ADP'ye fosfat ekler"],
+    "answer": "Proton gradyanının serbest enerjisini dönen mekanizma ile ATP'ye dönüştürür",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-452",
+    "question": "Sinyal peptidi nedir ve nasıl işlev görür?",
+    "options": ["Proteinleri endoplazmik retikuluma yönlendiren N-terminal dizi", "Hücre zarına gömülü hormon reseptörü", "RNA'yı protein fabrikasına bağlayan sekans", "DNA tamirini başlatan dizi"],
+    "answer": "Proteinleri endoplazmik retikuluma yönlendiren N-terminal dizi",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-453",
+    "question": "Homolog rekombinasyon ile homolog olmayan uç birleştirme (NHEJ) arasındaki temel fark nedir?",
+    "options": ["Homolog rekombinasyon hatasız, NHEJ hata eğilimli tamirdir", "NHEJ hatasız, homolog rekombinasyon hata eğilimlidir", "İkisi de aynı hassasiyette çalışır", "NHEJ sadece G1 fazında çalışır"],
+    "answer": "Homolog rekombinasyon hatasız, NHEJ hata eğilimli tamirdir",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-454",
+    "question": "İnsanlarda p53 proteinin kanser baskılayıcı işlevi nedir?",
+    "options": ["DNA hasarı sonrası hücre döngüsünü durdurmak veya apoptoz başlatmak", "DNA replikasyonunu hızlandırmak", "Hücre büyümesini uyarmak", "Mitotik kontrol noktalarını devre dışı bırakmak"],
+    "answer": "DNA hasarı sonrası hücre döngüsünü durdurmak veya apoptoz başlatmak",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-455",
+    "question": "Epigenetik miras ne anlama gelir?",
+    "options": ["DNA dizisinde değişiklik olmadan kalıtılan gen ekspresyon değişimleri", "Çevreden kazanılan özelliklerin kalıtımı", "Mitokondriyal genler aracılığıyla aktarılan bilgi", "RNA aracılı kalıtım"],
+    "answer": "DNA dizisinde değişiklik olmadan kalıtılan gen ekspresyon değişimleri",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-456",
+    "question": "Plazmid transferi sırasında bakteri hücreleri arasındaki köprüye ne ad verilir?",
+    "options": ["Pili (cinsel pili, F pili)", "Flagella", "Kapsül", "Fimbria"],
+    "answer": "Pili (cinsel pili, F pili)",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-457",
+    "question": "Bitki sekonder metabolitlerinin (alkaloidler, terpenler, fenolikler) temel işlevi nedir?",
+    "options": ["Savunma, tozlaşma için çekme ve UV koruması", "Fotosentez için enerji üretimi", "Besin depolama", "Su taşıma"],
+    "answer": "Savunma, tozlaşma için çekme ve UV koruması",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-458",
+    "question": "Koenzim B12 (Kobalamin) eksikliği hangi hastalığa yol açar?",
+    "options": ["Pernisiyöz anemi", "Beriberi", "Raşitizm", "Skorbüt"],
+    "answer": "Pernisiyöz anemi",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-459",
+    "question": "Çift sarmallı RNA (dsRNA) neden viral enfeksiyon işareti olarak hücre tarafından tanınır?",
+    "options": ["Hücresel RNAlar genellikle tek sarmallı olduğundan dsRNA yabancı kabul edilir", "dsRNA daha büyük olduğundan hücre zarı tarafından algılanır", "dsRNA sitoplazmada bulunmaz", "dsRNA mitokondriyi bozar"],
+    "answer": "Hücresel RNAlar genellikle tek sarmallı olduğundan dsRNA yabancı kabul edilir",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-460",
+    "question": "Hayvan hücrelerinde siklin-CDK kompleksinin hücre döngüsündeki rolü nedir?",
+    "options": ["Kontrol noktalarında hücre döngüsünü ilerletmek", "DNA replikasyonunu başlatmak", "Protein sentezini düzenlemek", "Organellerin çoğalmasını sağlamak"],
+    "answer": "Kontrol noktalarında hücre döngüsünü ilerletmek",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-461",
+    "question": "Hücre içi serbest oksijen radikallerine karşı savunma sağlayan antioksidan enzimler nelerdir?",
+    "options": ["Süperoksit dismutaz, katalaz, glutatyon peroksidaz", "Lipaz, amilaz, pepsin", "Lizozim, elastaz, kollajenaz", "Tirozinaz, laktaz, maltaz"],
+    "answer": "Süperoksit dismutaz, katalaz, glutatyon peroksidaz",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-462",
+    "question": "Glomerüler filtrasyon hızını (GFR) belirleyen temel faktörler nelerdir?",
+    "options": ["Glomerüler kapiller basınç, kolloidal ozmotik basınç ve Bowman kapsül basıncı", "Kalp atım hızı ve kan viskozitesi", "İdrar konsantrasyonu ve elektrolitler", "Renin ve anjiyotensin seviyeleri"],
+    "answer": "Glomerüler kapiller basınç, kolloidal ozmotik basınç ve Bowman kapsül basıncı",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-463",
+    "question": "Kalp glikozitleri (dijitalis) nasıl çalışır?",
+    "options": ["Na⁺/K⁺ ATPaz pompasını inhibe ederek kas kasılmasını güçlendirir", "Kalsiyum kanallarını bloke eder", "Beta reseptörleri uyarır", "ACE enzimini inhibe eder"],
+    "answer": "Na⁺/K⁺ ATPaz pompasını inhibe ederek kas kasılmasını güçlendirir",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-464",
+    "question": "Nöromüsküler kavşakta asetilkolin salınımı için hangi kanallar devreye girer?",
+    "options": ["Voltaj kapılı kalsiyum kanalları", "Sodyum-potasyum pompası", "Ligand kapılı klorür kanalları", "AMPA reseptörleri"],
+    "answer": "Voltaj kapılı kalsiyum kanalları",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-465",
+    "question": "mRNA 3' ucuna poliadenilasyon için sinyal dizisi nedir?",
+    "options": ["AAUAAA dizisi", "AUG dizisi", "TATA kutusu", "GC-zengin dizi"],
+    "answer": "AAUAAA dizisi",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-466",
+    "question": "Glomüler filtrasyon sırasında proteinlerin ve kan hücrelerinin Bowman kapsülüne geçişini engelleyen yapı hangisidir?",
+    "options": ["Bazal membran ve filtrasyon yarıkları", "Endotel delikler", "Podosit ayakçıkları", "Mezengial hücreler"],
+    "answer": "Bazal membran ve filtrasyon yarıkları",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-467",
+    "question": "Fenotipik plastisite ne anlama gelir?",
+    "options": ["Bir organizmanın aynı genotipi ile farklı çevresel koşullara farklı fenotiplerle yanıt verebilme yeteneği", "Genlerin dönüşümlü olarak ifade edilmesi", "Poliploidi sonucu oluşan fenotipik değişim", "Epistatik etki"],
+    "answer": "Bir organizmanın aynı genotipi ile farklı çevresel koşullara farklı fenotiplerle yanıt verebilme yeteneği",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-468",
+    "question": "İnsanlarda Hox genleri hangi gelişimsel süreci yönetir?",
+    "options": ["Vücut ekseninde segmentlerin ön-arka kimliğini belirlemek", "Organlara kan akışını düzenlemek", "Sinir hücrelerinin bağlantı kurmasını sağlamak", "Bağışıklık hücrelerini olgunlaştırmak"],
+    "answer": "Vücut ekseninde segmentlerin ön-arka kimliğini belirlemek",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-469",
+    "question": "Protein yanlış katlanması (misfolding) ile ilişkili nörodejeneratif hastalıklara örnek veriniz.",
+    "options": ["Prion hastalıkları ve Alzheimer hastalığı", "Multiple skleroz ve Parkinson", "ALS ve Huntington", "Epilepsi ve migren"],
+    "answer": "Prion hastalıkları ve Alzheimer hastalığı",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-470",
+    "question": "Alosterik inhibisyonun biyokimyasal mekanizması nasıl işler?",
+    "options": ["Ürün, enzimin alosterik bölgesine bağlanarak konformasyonu değiştirir ve aktiviteyi azaltır", "Substrat bağlanma bölgesini bloke eder", "Enzimi parçalar", "Enzim geninin ifadesini azaltır"],
+    "answer": "Ürün, enzimin alosterik bölgesine bağlanarak konformasyonu değiştirir ve aktiviteyi azaltır",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-471",
+    "question": "Bir ekosistemde biyolojik çeşitliliğin ölçülmesinde kullanılan Shannon-Wiener indeksi neyi ifade eder?",
+    "options": ["Hem tür sayısını hem tür bolluğunu (evenness) dikkate alan çeşitlilik ölçüsü", "Yalnızca tür sayısını ölçen indeks", "Ekosistem büyüklüğünü ölçen indeks", "Besin ağının karmaşıklığını ölçen indeks"],
+    "answer": "Hem tür sayısını hem tür bolluğunu (evenness) dikkate alan çeşitlilik ölçüsü",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-472",
+    "question": "PCNA'nın (Proliferating Cell Nuclear Antigen) DNA replikasyonundaki rolü nedir?",
+    "options": ["DNA polimerazın halka şeklinde kılavuzu olarak sürüklenmeyi önler", "Primaz olarak çalışır", "Ekzonükleaz aktivitesi gösterir", "RNA primeri sentezler"],
+    "answer": "DNA polimerazın halka şeklinde kılavuzu olarak sürüklenmeyi önler",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-473",
+    "question": "Biyofilm oluşumunda bakterilerin birbirleriyle iletişim kurma mekanizması nedir?",
+    "options": ["Quorum sensing (yeterlilik hissi sinyalleşmesi)", "Konjugasyon", "Transformasyon", "Transdüksiyon"],
+    "answer": "Quorum sensing (yeterlilik hissi sinyalleşmesi)",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-474",
+    "question": "Eukaryot hücrelerde transkripsiyon başlamak için hangi temel olay gereklidir?",
+    "options": ["Transkripsiyon faktörlerinin promoter bölgesine bağlanması", "Histonların parçalanması", "Nükleer zarın erimesi", "Ribozom çekirdeğe girmesi"],
+    "answer": "Transkripsiyon faktörlerinin promoter bölgesine bağlanması",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-475",
+    "question": "Bitkilerde floem yüklenmesinin gerçekleştiği hücre tipine ne ad verilir?",
+    "options": ["Arkadaş hücreler (Companion cells)", "Kambiyum hücreleri", "Parankima hücreleri", "Kalluş hücreleri"],
+    "answer": "Arkadaş hücreler (Companion cells)",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-476",
+    "question": "İkincil aktif taşımada enerji nasıl kullanılır?",
+    "options": ["Birincil aktif taşımayla oluşturulan elektrokimyasal gradyan kullanılır", "Doğrudan ATP hidrolizi kullanılır", "NADH oksidasyonu kullanılır", "Işık enerjisi kullanılır"],
+    "answer": "Birincil aktif taşımayla oluşturulan elektrokimyasal gradyan kullanılır",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-477",
+    "question": "Genomik baskı (genomic imprinting) nedir?",
+    "options": ["Hangi ebeveynden geldiğine bağlı olarak bazı genlerin susturulması", "Tüm genlerin eşit ifade edilmesi", "Annenin genlerinin her zaman baskın olması", "Mitotik hata sonucu mozaik genotipi"],
+    "answer": "Hangi ebeveynden geldiğine bağlı olarak bazı genlerin susturulması",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-478",
+    "question": "Alternatif eklemleme (alternative splicing) sayesinde tek bir gen ne kadar protein çeşidi üretebilir?",
+    "options": ["Onlarca veya yüzlerce farklı protein izoformu", "Yalnızca bir protein", "En fazla 4 protein", "Sadece 2 farklı protein"],
+    "answer": "Onlarca veya yüzlerce farklı protein izoformu",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-479",
+    "question": "Reaktif oksijen türleri (ROS) hücrelere hangi yollarla zarar verebilir?",
+    "options": ["DNA hasarı, lipit peroksidasyonu ve protein oksidasyonu", "Sadece DNA hasarı", "Mitokondri zarını eritme", "Ribozomları parçalama"],
+    "answer": "DNA hasarı, lipit peroksidasyonu ve protein oksidasyonu",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-480",
+    "question": "Endosimbiyotik teoriye göre mitokondri ve kloroplastın bakteri atalarını destekleyen kanıtlar nelerdir?",
+    "options": ["Kendi dairesel DNA'ları, 70S ribozomları ve çift zarları", "Hücre zarı proteinleri", "Histon içermeleri", "Mitoz bölünmeleri"],
+    "answer": "Kendi dairesel DNA'ları, 70S ribozomları ve çift zarları",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-481",
+    "question": "Sinaptogenez (sinaps oluşumu) sırasında nöronlar arası hangi moleküller yol gösterici olarak işlev yapar?",
+    "options": ["Nörotrofinler (BDNF, NGF) ve semaforitler", "Monoaminler ve peptit nörotransmitterler", "İyonotropik reseptörler", "Steroid hormonlar"],
+    "answer": "Nörotrofinler (BDNF, NGF) ve semaforitler",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-482",
+    "question": "Koenzim Q (Ubikitin) elektron taşıma zincirinde hangi kompleksler arasında yer alır?",
+    "options": ["Kompleks I ve II'den Kompleks III'e elektron taşır", "Kompleks III'ten Kompleks IV'e", "Sadece Kompleks I ile II arasında", "ATP sentazı uyarır"],
+    "answer": "Kompleks I ve II'den Kompleks III'e elektron taşır",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-483",
+    "question": "Hayvan hücresinde lizozom oluşumundaki zincir nedir?",
+    "options": ["ER → Golgi → erken endozom → lizozom", "Mitokondri → Golgi → lizozom", "Çekirdek → ribozom → lizozom", "Endozom → kloroplast → lizozom"],
+    "answer": "ER → Golgi → erken endozom → lizozom",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-484",
+    "question": "Alosterik enzimlerin substrat konsantrasyonuna yanıtı hangi kinetik eğriyi oluşturur?",
+    "options": ["Sigmoid (S-şekilli) eğri", "Michaelis-Menten hiperbolik eğrisi", "Düz çizgi", "Üstel büyüme eğrisi"],
+    "answer": "Sigmoid (S-şekilli) eğri",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-485",
+    "question": "Bütünleşik stres yanıtı (Integrated Stress Response, ISR) nedir?",
+    "options": ["eIF2α'nın fosforilasyonu ile genel translasyonun inhibe edilmesi", "p53 aktivasyonu ile apoptozun başlatılması", "JNK yolağının aktifleşmesi", "mTOR inhibisyonu ile otofajinin uyarılması"],
+    "answer": "eIF2α'nın fosforilasyonu ile genel translasyonun inhibe edilmesi",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-486",
+    "question": "Tamamlayıcı DNA (cDNA) nasıl elde edilir?",
+    "options": ["mRNA kalıptan ters transkriptaz ile sentezlenir", "DNA polimeraz ile kopyalanır", "Prokaryot genomdan doğrudan izole edilir", "PCR ile çoğaltılır"],
+    "answer": "mRNA kalıptan ters transkriptaz ile sentezlenir",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-487",
+    "question": "Kriyoelektron mikroskopisi (cryo-EM) biyolojide hangi amaca hizmet eder?",
+    "options": ["Protein ve makromoleküler komplekslerin yüksek çözünürlüklü yapılarını belirlemek", "Canlı hücreleri gerçek zamanlı izlemek", "DNA dizileme yapmak", "Hücre bölünmesini takip etmek"],
+    "answer": "Protein ve makromoleküler komplekslerin yüksek çözünürlüklü yapılarını belirlemek",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-488",
+    "question": "İmmünolojik sinaps nedir?",
+    "options": ["T hücresinin antijen sunan hücreye bağlandığında oluşturduğu organize temas bölgesi", "Nöron-bağışıklık hücresi çapraz sinyali", "Sitokin reseptör kümelenmesi", "B hücresinin antijene bağlanma noktası"],
+    "answer": "T hücresinin antijen sunan hücreye bağlandığında oluşturduğu organize temas bölgesi",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-489",
+    "question": "C4 ve CAM bitkilerinin C3 bitkilerinden üstün olduğu koşullar nelerdir?",
+    "options": ["Yüksek ışık, yüksek sıcaklık ve düşük nem koşulları", "Düşük ışık ve yüksek nem koşulları", "Soğuk ve nemli koşullar", "Kışın ve az ışıklı ortamda"],
+    "answer": "Yüksek ışık, yüksek sıcaklık ve düşük nem koşulları",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-490",
+    "question": "Tükürük bezinde amilaz sentezi sinyali hangi yolakla tetiklenir?",
+    "options": ["Parasempatik aktivasyon (asetilkolin) ve muskarinik reseptörler", "Sempatik adrenalin salınımı", "Gastrin hormonu", "İnsülin sinyali"],
+    "answer": "Parasempatik aktivasyon (asetilkolin) ve muskarinik reseptörler",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-491",
+    "question": "Telomeraz enzimi neden kanser hücrelerinde aşırı aktiftir?",
+    "options": ["Hücrenin sınırsız bölünmesi için telomerleri yeniden uzatır", "DNA mutasyonlarını onarır", "Apoptozu engeller", "p53'ü inaktive eder"],
+    "answer": "Hücrenin sınırsız bölünmesi için telomerleri yeniden uzatır",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-492",
+    "question": "Yeni nesil dizileme (NGS) teknolojilerinin Sanger dizilemesine kıyasla en önemli avantajı nedir?",
+    "options": ["Paralel olarak milyonlarca dizi parçasını aynı anda okuyabilmesi", "Daha uzun okuma uzunluğu", "Daha düşük hata oranı", "Daha az biyoinformatik analiz gerektirmesi"],
+    "answer": "Paralel olarak milyonlarca dizi parçasını aynı anda okuyabilmesi",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-493",
+    "question": "Nükleozom konumlandırmasının gen düzenlemesine etkisi nedir?",
+    "options": ["Nükleozomların promoter bölgesini kapaması transkripsiyon faktörü erişimini engeller", "Nükleozomlar genellikle gen aktivasyonunu artırır", "Nükleozomlar sadece heterokromatini etkiler", "Nükleozom konumu değişmez"],
+    "answer": "Nükleozomların promoter bölgesini kapaması transkripsiyon faktörü erişimini engeller",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-494",
+    "question": "Organizmalar arasındaki simbiyotik ilişkilerin evrimsel önemi nedir?",
+    "options": ["Yeni ekolojik nişlerin açılmasına ve ortak evrimin (koevolüsyon) gerçekleşmesine katkı sağlar", "Türlerin yok olmasını hızlandırır", "Genetik çeşitliliği azaltır", "Rekabeti ortadan kaldırır"],
+    "answer": "Yeni ekolojik nişlerin açılmasına ve ortak evrimin (koevolüsyon) gerçekleşmesine katkı sağlar",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-495",
+    "question": "Antibiyotik direncinin bakteri populasyonlarında yayılmasının en hızlı mekanizması nedir?",
+    "options": ["Konjugasyon yoluyla plazmid aktarımı", "Mutasyon", "Transformasyon", "Transpozon hareketi"],
+    "answer": "Konjugasyon yoluyla plazmid aktarımı",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-496",
+    "question": "Ökaryot hücrelerde çekirdek gözenek kompleksinin (NPC) temel işlevi nedir?",
+    "options": ["Çekirdek ile sitoplazma arasındaki seçici madde transportunu düzenlemek", "DNA replikasyonunu başlatmak", "rRNA sentezlemek", "Kromozomları kondanse etmek"],
+    "answer": "Çekirdek ile sitoplazma arasındaki seçici madde transportunu düzenlemek",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-497",
+    "question": "İnsan vücudundaki mikrobiyotanın sağlık üzerindeki kritik rollerinden biri nedir?",
+    "options": ["Bağırsak epitel bariyerini güçlendirmek ve bağışıklık sistemini eğitmek", "Vitamin D sentezlemek", "Kolesterol üretmek", "Hormon salgılamak"],
+    "answer": "Bağırsak epitel bariyerini güçlendirmek ve bağışıklık sistemini eğitmek",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-498",
+    "question": "Mitofaji nedir ve hücresel sağlık açısından önemi nedir?",
+    "options": ["Hasar görmüş mitokondrilerin otofaji yoluyla seçici olarak temizlenmesi", "Mitokondri DNA'sının onarımı", "Yeni mitokondri oluşumu", "Mitokondri iç zarının yenilenmesi"],
+    "answer": "Hasar görmüş mitokondrilerin otofaji yoluyla seçici olarak temizlenmesi",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-499",
+    "question": "Lizozomal depo hastalıklarının (örn. Gaucher, Tay-Sachs) temel nedeni nedir?",
+    "options": ["Lizozomal enzim eksikliği sonucu substratların lizozomlarda birikmesi", "Lizozom zarının parçalanması", "Lizozom oluşumunun durması", "DNA mutasyonu sonucu lizozom genişlemesi"],
+    "answer": "Lizozomal enzim eksikliği sonucu substratların lizozomlarda birikmesi",
+    "difficulty": "hard",
+    "points": 30
+  },
+  {
+    "id": "biyoloji-500",
+    "question": "Bağışıklık sisteminde düzenleyici T hücrelerinin (Treg) temel işlevi nedir?",
+    "options": ["Aşırı bağışıklık tepkilerini ve otoimmüniteyi baskılamak", "Antikor üretimini uyarmak", "Doğal öldürücü hücre aktivitesini artırmak", "İnflamasyon başlatmak"],
+    "answer": "Aşırı bağışıklık tepkilerini ve otoimmüniteyi baskılamak",
+    "difficulty": "hard",
+    "points": 30
   }
 ];
 

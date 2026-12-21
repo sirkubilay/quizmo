@@ -57,6 +57,7 @@ export const CATEGORY_GROUPS = [
       { id: "ingilizce",          name: "İngilizce",           icon: "🗣️", color: "#06b6d4", description: "Gramer ve kelime" },
       { id: "cizgi-filmler",     name: "Çizgi Filmler",       icon: "📺", color: "#a21caf", description: "Animasyon dünyası" },
       { id: "futbol",             name: "Futbol",              icon: "⚽", color: "#16a34a", description: "Güzel oyunun dünyası" },
+      { id: "basketbol",          name: "Basketbol",           icon: "🏀", color: "#ea580c", description: "NBA'den Anadolu'ya basket" },
     ],
   },
 ];

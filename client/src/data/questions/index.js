@@ -33,6 +33,7 @@ import fizik1 from "./fizik-1.js";
 import teknolojiBilgisayar1 from "./teknoloji-bilgisayar-1.js";
 import futbol1 from "./futbol-1.js";
 import biyoloji1 from "./biyoloji-1.js";
+import basketbol1 from "./basketbol-1.js";
 
 const questionBank = {
   "dizi-filmler": diziFiimler,
@@ -129,6 +130,9 @@ const questionBank = {
   ],
   "biyoloji": [
     ...biyoloji1,
+  ],
+  "basketbol": [
+    ...basketbol1,
   ],
 };
 
