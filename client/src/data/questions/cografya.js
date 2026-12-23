@@ -182,7 +182,6 @@ const questions = [
   {id:171,question:"Türkiye'nin en uzun nehri olan Kızılırmak hangi ilde doğar?",options:["Erzurum","Sivas","Kayseri","Tokat"],answer:"Sivas",difficulty:"hard",points:30},
   {id:173,question:"Kapadokya hangi ilde bulunmaktadır?",options:["Kayseri","Aksaray","Nevşehir","Niğde"],answer:"Nevşehir",difficulty:"medium",points:20},
   {id:174,question:"Türkiye'nin yüzölçümü bakımından en büyük ili hangisidir?",options:["Konya","Sivas","Ankara","Erzurum"],answer:"Konya",difficulty:"medium",points:20},
-  {id:175,question:"Türkiye'nin nüfus bakımından en kalabalık ili hangisidir?",options:["Ankara","İzmir","Bursa","İstanbul"],answer:"İstanbul",difficulty:"easy",points:10},
   {id:176,question:"Doğu Anadolu Bölgesi'nin nüfusu en fazla olan ili hangisidir?",options:["Malatya","Van","Erzurum","Elazığ"],answer:"Van",difficulty:"medium",points:20},
   {id:177,question:"Türkiye'de en uzun kıyı şeridine sahip bölge hangisidir?",options:["Karadeniz","Akdeniz","Ege","Marmara"],answer:"Ege",difficulty:"hard",points:30},
   {id:178,question:"Güneydoğu Anadolu Projesi hangi iki nehir üzerindedir?",options:["Kızılırmak-Sakarya","Fırat-Dicle","Fırat-Kızılırmak","Dicle-Sakarya"],answer:"Fırat-Dicle",difficulty:"medium",points:20},
@@ -287,7 +286,6 @@ const questions = [
   {id:290,question:"Birleşik Arap Emirlikleri'nin başkenti hangisidir?",options:["Dubai","Sharjah","Abu Dabi","Ajman"],answer:"Abu Dabi",difficulty:"medium",points:20},
 
   // AFRİKA COĞRAFYASI
-  {id:292,question:"Afrika'nın en uzun nehri hangisidir?",options:["Kongo","Zambezi","Nijer","Nil"],answer:"Nil",difficulty:"easy",points:10},
   {id:295,question:"Afrika'nın en büyük gölü hangisidir?",options:["Malawi Gölü","Tanganika Gölü","Viktorya Gölü","Albert Gölü"],answer:"Viktorya Gölü",difficulty:"easy",points:10},
   {id:296,question:"Nil Nehri hangi iki kolu birleşerek oluşur?",options:["Mavi Nil - Beyaz Nil","Sarı Nil - Yeşil Nil","Nil - Kongo","Nijer - Nil"],answer:"Mavi Nil - Beyaz Nil",difficulty:"medium",points:20},
   {id:298,question:"Nijerya'nın başkenti hangisidir?",options:["Lagos","Kano","Port Harcourt","Abuja"],answer:"Abuja",difficulty:"medium",points:20},
@@ -335,7 +333,6 @@ const questions = [
   // TÜRKİYE'NİN KOMŞULARI VE SINIRLAR
   {id:341,question:"Türkiye ile en uzun kara sınırına sahip ülke hangisidir?",options:["Suriye","İran","Irak","Ermenistan"],answer:"Suriye",difficulty:"medium",points:20},
   {id:343,question:"Türkiye'nin doğusundaki en büyük komşu ülke hangisidir?",options:["Ermenistan","Gürcistan","İran","Azerbaycan"],answer:"İran",difficulty:"easy",points:10},
-  {id:344,question:"Türkiye ile Yunanistan arasındaki deniz sınırı nerededir?",options:["Ege Denizi","Akdeniz","Marmara","İon Denizi"],answer:"Ege Denizi",difficulty:"easy",points:10},
   {id:346,question:"Azerbaycan ile Türkiye'nin ortak sınırı var mıdır?",options:["Evet, Nahçıvan üzerinden","Evet, İran üzerinden","Hayır, sınırları yoktur","Evet, Gürcistan üzerinden"],answer:"Evet, Nahçıvan üzerinden",difficulty:"medium",points:20},
   {id:347,question:"Türkiye'nin Suriye ile olan sınırının uzunluğu yaklaşık kaçtır?",options:["500 km","700 km","900 km","1100 km"],answer:"900 km",difficulty:"hard",points:30},
   {id:350,question:"İpsala Sınır Kapısı hangi ülkeyle arasındadır?",options:["Bulgaristan","Yunanistan","Gürcistan","İran"],answer:"Yunanistan",difficulty:"medium",points:20},
@@ -470,7 +467,6 @@ const questions = [
   {id:475,question:"Türkiye hangi yarımkürelerde yer alır?",options:["Kuzey ve Doğu","Kuzey ve Batı","Güney ve Doğu","Her dört yarımküre"],answer:"Kuzey ve Doğu",difficulty:"medium",points:20},
   {id:476,question:"Dünyanın hangi kıtasında aktif yanardağ yoktur?",options:["Antarktika","Avustralya","Afrika","Güney Amerika"],answer:"Avustralya",difficulty:"hard",points:30},
   {id:477,question:"En fazla ada bulunan ülke hangisidir?",options:["Filipinler","Endonezya","İsveç","Norveç"],answer:"İsveç",difficulty:"hard",points:30},
-  {id:478,question:"Pasifik Okyanusu'nun en derin noktası hangisidir?",options:["Java Çukuru","Mariana Çukuru","Puerto Rico Çukuru","Romanche Çukuru"],answer:"Mariana Çukuru",difficulty:"easy",points:10},
   {id:479,question:"Mariana Çukuru yaklaşık kaç metre derinliğindedir?",options:["8.376 m","9.054 m","10.924 m","11.500 m"],answer:"10.924 m",difficulty:"hard",points:30},
   {id:480,question:"Dünyanın en büyük mercan resifi hangi ülkededir?",options:["Filipinler","Endonezya","Avustralya","Maldivler"],answer:"Avustralya",difficulty:"easy",points:10},
 
@@ -1113,6 +1109,11 @@ const questions = [
   {"id":1370,"question":"Kuş göçleriyle ünlü Sultan Sazlığı hangi ilimizdedir?","options":["Samsun","Balıkesir","Konya","Kayseri"],"answer":"Kayseri","difficulty":"easy","points":10},
   {"id":1371,"question":"Afrika'nın en derin gölü hangisidir?","options":["Malavi","Viktorya","Tanganyika","Çad"],"answer":"Tanganyika","difficulty":"hard","points":30},
   {"id":1372,"question":"Salzburg hangi ülkededir?","options":["Avusturya","İspanya","Yeni Zelanda","Nijerya"],"answer":"Avusturya","difficulty":"easy","points":10},
+  // ── TAMAMLANAN SORULAR
+  {"id":"cografya-3001","question":"Glomma hangi ülkenin en uzun nehridir?","options":["İtalya","Kanada","Yeni Zelanda","Norveç"],"answer":"Norveç","difficulty":"hard","points":30},
+  {"id":"cografya-3002","question":"Ayeyarwady hangi ülkenin en uzun nehridir?","options":["Polonya","Myanmar","Kolombiya","Japonya"],"answer":"Myanmar","difficulty":"hard","points":30},
+  {"id":"cografya-3003","question":"Shinano hangi ülkenin en uzun nehridir?","options":["İrlanda","Japonya","Kolombiya","İtalya"],"answer":"Japonya","difficulty":"hard","points":30},
+  {"id":"cografya-3004","question":"Magdalena hangi ülkenin en uzun nehridir?","options":["Norveç","Japonya","Yeni Zelanda","Kolombiya"],"answer":"Kolombiya","difficulty":"hard","points":30},
 ];
 
 export default questions;

@@ -3634,7 +3634,6 @@ const matematik1 = [
   {"id":"matematik-1629","question":"Çember olmadığı hâlde her yönde genişliği sabit olan şekil hangisidir?","options":["Kare","Yamuk","Reuleaux üçgeni","Elips"],"answer":"Reuleaux üçgeni","difficulty":"hard","points":30},
   {"id":"matematik-1630","question":"Hipotenüsü 41 cm, bir dik kenarı 40 cm olan dik üçgenin öteki dik kenarı kaç cm'dir?","options":["81","9","7","1"],"answer":"9","difficulty":"medium","points":20},
   {"id":"matematik-1631","question":"Tavuk ve tavşanların bulunduğu bir kümeste 30 baş, 82 ayak vardır. Kaç tavşan vardır?","options":["15","21","11","19"],"answer":"11","difficulty":"medium","points":20},
-  {"id":"matematik-1632","question":"sin²x + cos²x ifadesinin değeri kaçtır?","options":["sin 2x","2","0","1"],"answer":"1","difficulty":"hard","points":30},
   {"id":"matematik-1633","question":"52'lik desteden çekilen bir kartın resimli kart (vale, kız, papaz) olma olasılığı kaçtır?","options":["2/13","3/13","1/52","1/2"],"answer":"3/13","difficulty":"medium","points":20},
   {"id":"matematik-1634","question":"İlk terimi 5, ortak farkı 2 olan aritmetik dizinin ilk 12 teriminin toplamı kaçtır?","options":["324","60","204","192"],"answer":"192","difficulty":"hard","points":30},
   {"id":"matematik-1635","question":"Haritaları komşu bölgeler farklı olacak biçimde boyamak için yeterli renk sayısı kaçtır?","options":["5","3","4","7"],"answer":"4","difficulty":"hard","points":30},
@@ -3772,6 +3771,8 @@ const matematik1 = [
   {"id":"matematik-1767","question":"Yarım saatin yarısı kaç dakikadır?","options":["15","30","20","10"],"answer":"15","difficulty":"easy","points":10},
   {"id":"matematik-1768","question":"Enigma şifresinin çözümünde çalışan ve hesaplanabilirlik kuramını kuran matematikçi kimdir?","options":["John Nash","Alan Turing","Öklid","David Hilbert"],"answer":"Alan Turing","difficulty":"medium","points":20},
   {"id":"matematik-1769","question":"6,47 sayısının onda birler basamağında hangi rakam vardır?","options":["4","6","7","0"],"answer":"4","difficulty":"easy","points":10},
+  // ── TAMAMLANAN SORULAR
+  {"id":"matematik-3001","question":"Ardışık ilk 12 pozitif çift sayının toplamı kaçtır?","options":["168","132","156","144"],"answer":"156","difficulty":"hard","points":30},
 ];
 
 export default matematik1;
