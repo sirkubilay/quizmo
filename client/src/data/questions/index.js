@@ -14,7 +14,6 @@ import cumhuriyetTarihi1 from "./cumhuriyet-tarihi-1.js";
 import dunyaTarihi1 from "./dunya-tarihi-1.js";
 import turkMutfagi1 from "./turk-mutfagi-1.js";
 import burclar1 from "./burclar-1.js";
-import kisaltmalar1 from "./kisaltmalar-1.js";
 import universiteler1 from "./universiteler-1.js";
 import muzeler1 from "./muzeler-1.js";
 import dunyaMutfagi1 from "./dunya-mutfagi-1.js";
@@ -38,8 +37,12 @@ import teknolojiBilgisayar1 from "./teknoloji-bilgisayar-1.js";
 import futbol1 from "./futbol-1.js";
 import biyoloji1 from "./biyoloji-1.js";
 import basketbol1 from "./basketbol-1.js";
+import tarih1 from "./tarih-1.js";
 
 const questionBank = {
+  "tarih": [
+    ...tarih1,
+  ],
   "dizi-filmler": diziFiimler,
   "genel-kultur": genelKultur,
   "cografya": cografya,
@@ -74,9 +77,6 @@ const questionBank = {
   ],
   "burclar": [
     ...burclar1,
-  ],
-  "kisaltmalar": [
-    ...kisaltmalar1,
   ],
   "universiteler": [
     ...universiteler1,
@@ -152,25 +152,6 @@ const questionBank = {
   ],
 };
 
-/* ── Tarih: 3 alt kategoriden eşit dağılım ── */
-function getHistoryQuestions(difficulty = null, count = 10) {
-  const HISTORY_KEYS = ["osmanli-tarihi", "cumhuriyet-tarihi", "dunya-tarihi"];
-  const base      = Math.floor(count / 3);
-  const remainder = count % 3;
-
-  const result = [];
-  HISTORY_KEYS.forEach((key, i) => {
-    const need   = base + (i < remainder ? 1 : 0);
-    const pool   = difficulty
-      ? (questionBank[key] || []).filter(q => q.difficulty === difficulty)
-      : (questionBank[key] || []);
-    const picked = [...pool].sort(() => Math.random() - 0.5).slice(0, need);
-    result.push(...picked);
-  });
-
-  return result.sort(() => Math.random() - 0.5);
-}
-
 /* ── Düzgün karıştırma (Fisher-Yates) ── */
 function fisherYates(arr) {
   const a = [...arr];
@@ -228,7 +209,6 @@ function stratifiedSample(pool, count) {
 }
 
 export function getQuestions(categoryId, difficulty = null, count = 10) {
-  if (categoryId === "tarih") return getHistoryQuestions(difficulty, count);
   const all = questionBank[categoryId] || [];
   if (difficulty) {
     return fisherYates(all.filter(q => q.difficulty === difficulty)).slice(0, count);
@@ -237,16 +217,10 @@ export function getQuestions(categoryId, difficulty = null, count = 10) {
 }
 
 export function hasQuestions(categoryId) {
-  if (categoryId === "tarih") return true;
   return !!questionBank[categoryId]?.length;
 }
 
 export function getQuestionCount(categoryId) {
-  if (categoryId === "tarih") {
-    return (questionBank["osmanli-tarihi"]?.length || 0)
-         + (questionBank["cumhuriyet-tarihi"]?.length || 0)
-         + (questionBank["dunya-tarihi"]?.length || 0);
-  }
   return questionBank[categoryId]?.length || 0;
 }
 

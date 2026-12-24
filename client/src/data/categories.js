@@ -4,8 +4,7 @@ export const CATEGORY_GROUPS = [
     name: "🌍 Kültür & Tarih",
     categories: [
       { id: "genel-kultur",       name: "Genel Kültür",        icon: "🌍", color: "#6366f1", description: "Her şeyden biraz" },
-      { id: "kisaltmalar",        name: "Kısaltmalar",         icon: "🔤", color: "#0f766e", description: "Harflerin ardındaki anlam" },
-      { id: "tarih",              name: "Tarih",               icon: "📜", color: "#a16207", description: "Osmanlı, Cumhuriyet & Dünya" },
+      { id: "tarih",              name: "Tarih",               icon: "📜", color: "#a16207", description: "İlk Çağ'dan günümüze tarih" },
       { id: "osmanli-tarihi",     name: "Osmanlı Tarihi",      icon: "🏰", color: "#b45309", description: "İmparatorluğun izleri" },
       { id: "cumhuriyet-tarihi",  name: "Cumhuriyet Tarihi",   icon: "🇹🇷", color: "#dc2626", description: "Modern Türkiye'nin doğuşu" },
       { id: "dunya-tarihi",       name: "Dünya Tarihi",        icon: "🌐", color: "#d97706", description: "Büyük olaylar ve çağlar" },
