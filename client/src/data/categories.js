@@ -4,6 +4,7 @@ export const CATEGORY_GROUPS = [
     name: "🌍 Kültür & Tarih",
     categories: [
       { id: "genel-kultur",       name: "Genel Kültür",        icon: "🌍", color: "#6366f1", description: "Her şeyden biraz" },
+      { id: "kisaltmalar",        name: "Kısaltmalar",         icon: "🔤", color: "#0f766e", description: "Harflerin ardındaki anlam" },
       { id: "tarih",              name: "Tarih",               icon: "📜", color: "#a16207", description: "Osmanlı, Cumhuriyet & Dünya" },
       { id: "osmanli-tarihi",     name: "Osmanlı Tarihi",      icon: "🏰", color: "#b45309", description: "İmparatorluğun izleri" },
       { id: "cumhuriyet-tarihi",  name: "Cumhuriyet Tarihi",   icon: "🇹🇷", color: "#dc2626", description: "Modern Türkiye'nin doğuşu" },
@@ -12,6 +13,7 @@ export const CATEGORY_GROUPS = [
       { id: "ekonomi-finans",     name: "Ekonomi & Finans",    icon: "💰", color: "#ca8a04", description: "Para ve piyasalar" },
       { id: "din-inanc",          name: "Din & İnanç",         icon: "🕌", color: "#7c2d12", description: "Dünya dinleri ve inançlar" },
       { id: "felsefe",            name: "Felsefe",             icon: "🦉", color: "#5b21b6", description: "Düşünce ve bilgelik" },
+      { id: "universiteler",      name: "Üniversiteler",       icon: "🎓", color: "#4338ca", description: "Kampüsler ve akademi" },
     ],
   },
   {
@@ -44,6 +46,7 @@ export const CATEGORY_GROUPS = [
       { id: "mimari-yapilar",     name: "Mimari & Yapılar",    icon: "🏗️", color: "#0891b2", description: "İnsanın yarattıkları" },
       { id: "moda-tasarim",       name: "Moda & Tasarım",      icon: "👗", color: "#ec4899", description: "Stilin dünyası" },
       { id: "mitoloji",           name: "Mitoloji",            icon: "⚡", color: "#8b5cf6", description: "Tanrılar ve efsaneler" },
+      { id: "muzeler",            name: "Müzeler",             icon: "🖼️", color: "#be123c", description: "Eserler ve sergiler" },
     ],
   },
   {
@@ -58,6 +61,7 @@ export const CATEGORY_GROUPS = [
       { id: "cizgi-filmler",     name: "Çizgi Filmler",       icon: "📺", color: "#a21caf", description: "Animasyon dünyası" },
       { id: "futbol",             name: "Futbol",              icon: "⚽", color: "#16a34a", description: "Güzel oyunun dünyası" },
       { id: "basketbol",          name: "Basketbol",           icon: "🏀", color: "#ea580c", description: "NBA'den Anadolu'ya basket" },
+      { id: "burclar",            name: "Burçlar",             icon: "♈", color: "#7e22ce", description: "Zodyak ve gökyüzü" },
     ],
   },
 ];

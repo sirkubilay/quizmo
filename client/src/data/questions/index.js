@@ -13,6 +13,10 @@ import osmanliTarihi1 from "./osmanli-tarihi-1.js";
 import cumhuriyetTarihi1 from "./cumhuriyet-tarihi-1.js";
 import dunyaTarihi1 from "./dunya-tarihi-1.js";
 import turkMutfagi1 from "./turk-mutfagi-1.js";
+import burclar1 from "./burclar-1.js";
+import kisaltmalar1 from "./kisaltmalar-1.js";
+import universiteler1 from "./universiteler-1.js";
+import muzeler1 from "./muzeler-1.js";
 import dunyaMutfagi1 from "./dunya-mutfagi-1.js";
 import turkEdebiyati1 from "./turk-edebiyati-1.js";
 import hayvanlarAlemi1 from "./hayvanlar-alemi-1.js";
@@ -67,6 +71,18 @@ const questionBank = {
   ],
   "dunya-tarihi": [
     ...dunyaTarihi1,
+  ],
+  "burclar": [
+    ...burclar1,
+  ],
+  "kisaltmalar": [
+    ...kisaltmalar1,
+  ],
+  "universiteler": [
+    ...universiteler1,
+  ],
+  "muzeler": [
+    ...muzeler1,
   ],
   "turk-mutfagi": [
     ...turkMutfagi1,
