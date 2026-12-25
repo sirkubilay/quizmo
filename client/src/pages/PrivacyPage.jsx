@@ -4,7 +4,7 @@ import Particles from "../components/Particles";
 const SECTIONS = [
   {
     title: "1. Veri Sorumlusu",
-    content: `Bu Gizlilik Politikası, Altay Interactive tarafından geliştirilen Quizmo uygulaması ("Uygulama") kapsamında uygulanmaktadır. Kişisel verilerinizin işlenmesine ilişkin sorumlu taraf Altay Interactive'dir. İletişim: kubilaybayrak5@gmail.com`,
+    content: `Bu Gizlilik Politikası, Altay Gaming tarafından geliştirilen BİLGE uygulaması ("Uygulama") kapsamında uygulanmaktadır. Kişisel verilerinizin işlenmesine ilişkin sorumlu taraf Altay Gaming'dir. İletişim: kubilaybayrak5@gmail.com`,
   },
   {
     title: "2. Toplanan Veriler",
@@ -62,7 +62,7 @@ export default function PrivacyPage() {
           <div>
             <h1 style={{ fontWeight: 900, fontSize: "1.6rem", margin: 0 }}>🔒 Gizlilik Sözleşmesi</h1>
             <p style={{ color: "rgba(255,255,255,0.4)", fontSize: "0.82rem", marginTop: "4px" }}>
-              Quizmo — Altay Interactive
+              BİLGE — Altay Gaming
             </p>
           </div>
         </div>
@@ -70,7 +70,7 @@ export default function PrivacyPage() {
         {/* Giriş */}
         <div className="glass-card" style={{ padding: "22px 24px", marginBottom: "20px", background: "linear-gradient(135deg,rgba(124,58,237,0.14),rgba(99,102,241,0.08))", border: "1px solid rgba(124,58,237,0.25)" }}>
           <p style={{ color: "rgba(255,255,255,0.7)", fontSize: "0.9rem", lineHeight: 1.7, margin: 0 }}>
-            Quizmo'yu kullandığınız için teşekkür ederiz. Bu Gizlilik Politikası, kişisel verilerinizin nasıl toplandığını, kullanıldığını ve korunduğunu açıklar. Uygulamayı kullanarak bu politikayı kabul etmiş sayılırsınız.
+            BİLGE'yi kullandığınız için teşekkür ederiz. Bu Gizlilik Politikası, kişisel verilerinizin nasıl toplandığını, kullanıldığını ve korunduğunu açıklar. Uygulamayı kullanarak bu politikayı kabul etmiş sayılırsınız.
           </p>
         </div>
 
@@ -91,7 +91,7 @@ export default function PrivacyPage() {
         {/* Footer */}
         <div style={{ marginTop: "36px", textAlign: "center" }}>
           <div style={{ color: "rgba(255,255,255,0.2)", fontSize: "0.75rem" }}>
-            © 2026 Quizmo. Tüm hakları saklıdır.
+            © 2026 BİLGE. Tüm hakları saklıdır.
           </div>
         </div>
       </div>

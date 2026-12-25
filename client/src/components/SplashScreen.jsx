@@ -1,200 +1,150 @@
-import { useEffect, useState } from "react";
+import { useState, useEffect } from "react";
 
-/* ════════════════════════════════════════════════════════
-   TIMING (ms) — tüm hız ayarları tek yerden
-   ════════════════════════════════════════════════════════ */
-const T = {
-  mountain: { delay: 0,    duration: 1300 }, // yavaş dağ çizimi
-  snow:     { delay: 1250, duration: 220  }, // dağ bitmeden hemen önce
-  text:     { delay: 1300, duration: 500  }, // dağ bitince başla
-  circle:   { delay: 1900, duration: 600  }, // metin bittikten sonra
-  fadeOut:  2500,   // daire tamamlanınca solar  (1900+600)
-  complete: 3050,   // onComplete — fade bittikten sonra
-  fadeDur:  550,    // solma süresi (ms)
-};
+// Altay Gaming açılış animasyonu: altın çember çizilir, içinde gece gökyüzü önünde katmanlı,
+// karlı bir dağ yükselir; ardından stüdyo adı belirir.
+const STARS = [
+  [62, 38, 0.9], [78, 30, 0.6], [128, 32, 0.8], [142, 46, 0.5], [54, 56, 0.5],
+  [118, 24, 0.6], [150, 60, 0.7], [70, 50, 0.4], [136, 20, 0.4], [92, 26, 0.5],
+];
 
-/* ════════════════════════════════════════════════════════
-   SVG GEOMETRİSİ
-   ════════════════════════════════════════════════════════ */
-const CX = 100, CY = 100;
-
-const RING_R = 88;
-const RING_C = +(2 * Math.PI * RING_R).toFixed(2); // 552.92
-
-// Dağ çizgisi (sol → sağ, 3 tepe)
-const MOUNTAIN_D   = "M28,132 L55,78 L74,108 L100,52 L126,108 L145,78 L172,132";
-const MOUNTAIN_LEN = 316;
-
-// Kar başlıkları
-const SNOW_MID   = "M93,67 L100,52 L107,67 Z";
-const SNOW_LEFT  = "M49,89 L55,78 L61,89 Z";
-const SNOW_RIGHT = "M139,89 L145,78 L151,89 Z";
-
-/* ════════════════════════════════════════════════════════
-   CSS ANIMASYONLARI
-   ════════════════════════════════════════════════════════ */
-const CSS = `
-  .sp-mountain {
-    stroke-dasharray: ${MOUNTAIN_LEN};
-    stroke-dashoffset: ${MOUNTAIN_LEN};
-    animation: sp-draw ${T.mountain.duration}ms cubic-bezier(0.4, 0, 0.2, 1)
-               ${T.mountain.delay}ms forwards;
-  }
-  /* Kar kapakları: her biri ayrı delay ile aşağıdan yukarıya dolsun */
-  .sp-snow {
-    opacity: 0;
-    transform-box: fill-box;
-    transform-origin: center bottom;  /* üçgenin tabanından büyüsün */
-    animation: sp-snow-rise 400ms ease-out forwards;
-    /* animation-delay her elemanda inline style ile verilir */
-  }
-  .sp-text {
-    opacity: 0;
-    transform-box: fill-box;
-    transform-origin: center bottom;
-    animation: sp-slideup ${T.text.duration}ms cubic-bezier(0.25, 0.46, 0.45, 0.94)
-               ${T.text.delay}ms forwards;
-  }
-  .sp-ring {
-    stroke-dasharray: ${RING_C};
-    stroke-dashoffset: ${RING_C};
-    transform-box: fill-box;
-    transform-origin: center;
-    transform: rotate(-90deg);
-    animation: sp-draw ${T.circle.duration}ms ease-in-out
-               ${T.circle.delay}ms forwards;
-  }
-
-  @keyframes sp-draw { to { stroke-dashoffset: 0; } }
-
-  /* Kar: taban sabit, tepe aşağıdan yukarıya doğru çıkıyor */
-  @keyframes sp-snow-rise {
-    from { opacity: 0; transform: scaleY(0); }
-    to   { opacity: 1; transform: scaleY(1); }
-  }
-
-  @keyframes sp-slideup {
-    from { opacity: 0; transform: translateY(12px); }
-    to   { opacity: 1; transform: translateY(0); }
-  }
-`;
-
-/* ════════════════════════════════════════════════════════
-   COMPONENT
-   ════════════════════════════════════════════════════════ */
-export default function SplashScreen({ onComplete, onDone }) {
-  const finish = onComplete ?? onDone;
-  const [fadingOut, setFadingOut] = useState(false);
+export default function SplashScreen({ onDone }) {
+  const [fade, setFade] = useState(false);
 
   useEffect(() => {
-    const t1 = setTimeout(() => setFadingOut(true), T.fadeOut);
-    const t2 = setTimeout(() => finish?.(),          T.complete);
+    const t1 = setTimeout(() => setFade(true), 2600);
+    const t2 = setTimeout(onDone, 3100);
     return () => { clearTimeout(t1); clearTimeout(t2); };
-  }, [finish]);
+  }, [onDone]);
+
+  const R = 74;
+  const circ = +(2 * Math.PI * R).toFixed(1);
 
   return (
-    <div
-      style={{
-        position: "fixed",
-        inset: 0,
-        zIndex: 9999,
-        /* Ana ekranla aynı arka plan — geçiş yumuşak görünür */
-        background: "linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%)",
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "center",
-        /* Soft geçiş */
-        opacity: fadingOut ? 0 : 1,
-        transition: fadingOut ? `opacity ${T.fadeDur}ms ease-in-out` : "none",
-        pointerEvents: fadingOut ? "none" : "auto",
-      }}
-    >
-      <style>{CSS}</style>
-
-      <svg
-        width="300"
-        height="300"
-        viewBox="0 0 200 200"
-        xmlns="http://www.w3.org/2000/svg"
+    <>
+      <style>{`
+        @keyframes spl-ring { from{stroke-dashoffset:${circ}} to{stroke-dashoffset:0} }
+        @keyframes spl-rise { from{opacity:0;transform:translateY(18px)} to{opacity:1;transform:translateY(0)} }
+        @keyframes spl-fade { from{opacity:0} to{opacity:1} }
+        @keyframes spl-twinkle { 0%,100%{opacity:.25} 50%{opacity:1} }
+        @keyframes spl-shine { 0%{transform:translateX(-60px)} 100%{transform:translateX(80px)} }
+        @keyframes spl-glow { 0%,100%{filter:drop-shadow(0 0 8px rgba(226,183,72,.35))} 50%{filter:drop-shadow(0 0 22px rgba(226,183,72,.7))} }
+        .s-ring  { stroke-dasharray:${circ}; stroke-dashoffset:${circ}; animation:spl-ring 1.1s ease-in-out .2s forwards; }
+        .s-sky   { opacity:0; animation:spl-fade .8s ease .35s forwards; }
+        .s-far   { animation:spl-rise .9s cubic-bezier(.22,1,.36,1) .45s both; }
+        .s-mid   { animation:spl-rise .9s cubic-bezier(.22,1,.36,1) .6s both; }
+        .s-main  { animation:spl-rise 1s cubic-bezier(.22,1,.36,1) .75s both; }
+        .s-mist  { opacity:0; animation:spl-fade 1s ease 1.1s forwards; }
+        .s-star  { opacity:0; animation:spl-twinkle 2.4s ease-in-out infinite; }
+        .s-shine { animation:spl-shine 1.6s ease-in-out 1.4s both; }
+        .s-t1    { opacity:0; animation:spl-fade .6s ease 1.5s forwards; }
+        .s-t2    { opacity:0; animation:spl-fade .6s ease 1.75s forwards; }
+        @media (prefers-reduced-motion: reduce) { .s-star, .s-gold { animation-iteration-count: 1 !important; } }
+        .s-gold  { animation:spl-glow 3s ease-in-out 1.4s infinite; }
+      `}</style>
+      <div
+        style={{
+          position: "fixed", inset: 0, zIndex: 9999,
+          display: "flex", alignItems: "center", justifyContent: "center",
+          background: "radial-gradient(circle at 50% 40%, #0b2a52 0%, #001f3f 45%, #00142a 100%)",
+          opacity: fade ? 0 : 1, pointerEvents: fade ? "none" : "auto", transition: "opacity .5s",
+        }}
       >
-        {/* ══ 3 · Altın daire — 1400ms → 2000ms ══ */}
-        <circle
-          className="sp-ring"
-          cx={CX} cy={CY} r={RING_R}
-          fill="none"
-          stroke="#F5A623"
-          strokeWidth="2.6"
-          strokeLinecap="round"
-        />
+        <svg width="300" height="300" viewBox="0 0 200 200" role="img" aria-label="Altay Gaming">
+          <defs>
+            <linearGradient id="sGold" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stopColor="#f1cf72" />
+              <stop offset=".5" stopColor="#b98a1c" />
+              <stop offset="1" stopColor="#f1cf72" />
+            </linearGradient>
+            <linearGradient id="sSky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stopColor="#081a3a" />
+              <stop offset=".65" stopColor="#14335f" />
+              <stop offset="1" stopColor="#3a5a86" />
+            </linearGradient>
+            <linearGradient id="sFar" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stopColor="#4a6b97" />
+              <stop offset="1" stopColor="#2b4a74" />
+            </linearGradient>
+            <linearGradient id="sMid" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stopColor="#2a4870" />
+              <stop offset="1" stopColor="#13294a" />
+            </linearGradient>
+            <linearGradient id="sLit" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stopColor="#5d7fa8" />
+              <stop offset="1" stopColor="#1d3a62" />
+            </linearGradient>
+            <linearGradient id="sShade" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stopColor="#1a3357" />
+              <stop offset="1" stopColor="#0a1c36" />
+            </linearGradient>
+            <linearGradient id="sSnow" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stopColor="#ffffff" />
+              <stop offset="1" stopColor="#c9d8ea" />
+            </linearGradient>
+            <linearGradient id="sMist" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stopColor="#7d9cc4" stopOpacity="0" />
+              <stop offset="1" stopColor="#9fb8d8" stopOpacity=".55" />
+            </linearGradient>
+            <linearGradient id="sShineG" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stopColor="#fff" stopOpacity="0" />
+              <stop offset=".5" stopColor="#fff" stopOpacity=".55" />
+              <stop offset="1" stopColor="#fff" stopOpacity="0" />
+            </linearGradient>
+            <clipPath id="sCircle"><circle cx="100" cy="86" r={R - 1.5} /></clipPath>
+            <clipPath id="sSnowClip">
+              <path d="M100,34 L86,58 L91,56 L89,64 L96,59 L100,66 L104,60 L110,65 L111,57 L116,60 Z" />
+            </clipPath>
+          </defs>
 
-        {/* ══ 1 · Dağ çizgisi — 0ms → 800ms ══ */}
-        <path
-          className="sp-mountain"
-          d={MOUNTAIN_D}
-          fill="none"
-          stroke="#F5A623"
-          strokeWidth="2.8"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        />
+          {/* Çember içindeki manzara */}
+          <g clipPath="url(#sCircle)">
+            <rect className="s-sky" x="20" y="10" width="160" height="160" fill="url(#sSky)" />
+            {STARS.map(([x, y, r], i) => (
+              <circle key={i} className="s-star" cx={x} cy={y} r={r} fill="#fff" style={{ animationDelay: `${0.8 + i * 0.25}s` }} />
+            ))}
 
-        {/*
-          ══ Kar kapakları ══
-          Çizgi her tepeye ulaştığı anda o tepenin karı aşağıdan yukarı dolar.
-          Delay = çizginin o tepeye kadar geçen süre (1300ms toplam / 316 birim)
-            Sol tepe  (55,78)  : 60.4 / 316 × 1300 ≈ 248ms  → 280ms
-            Orta tepe (100,52) : 157.6/ 316 × 1300 ≈ 649ms  → 680ms
-            Sağ tepe  (145,78) : 254.8/ 316 × 1300 ≈ 1048ms → 1080ms
-        */}
-        <path
-          className="sp-snow"
-          style={{ animationDelay: "280ms" }}
-          d={SNOW_LEFT}
-          fill="white"
-          fillOpacity="0.78"
-        />
-        <path
-          className="sp-snow"
-          style={{ animationDelay: "680ms" }}
-          d={SNOW_MID}
-          fill="white"
-          fillOpacity="0.95"
-        />
-        <path
-          className="sp-snow"
-          style={{ animationDelay: "1080ms" }}
-          d={SNOW_RIGHT}
-          fill="white"
-          fillOpacity="0.78"
-        />
+            {/* Uzak sıradağ */}
+            <path className="s-far" fill="url(#sFar)" opacity=".75"
+              d="M20,118 L42,92 L54,100 L72,80 L88,94 L104,86 L124,70 L142,88 L156,82 L180,104 L180,170 L20,170 Z" />
 
-        {/* ══ 2 · Metin — 800ms → 1300ms ══ */}
-        <text
-          className="sp-text"
-          x={CX} y="153"
-          textAnchor="middle"
-          fill="white"
-          fontFamily="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
-          fontWeight="800"
-          fontSize="21"
-          letterSpacing="6"
-        >
-          ALTAY
-        </text>
+            {/* Orta sıradağ */}
+            <path className="s-mid" fill="url(#sMid)"
+              d="M20,130 L38,108 L50,114 L64,100 L76,110 L140,104 L152,96 L166,108 L180,118 L180,170 L20,170 Z" />
 
-        <text
-          className="sp-text"
-          x={CX} y="166"
-          textAnchor="middle"
-          fill="rgba(255,255,255,0.42)"
-          fontFamily="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
-          fontWeight="500"
-          fontSize="7.5"
-          letterSpacing="3.8"
-        >
-          INTERACTIVE
-        </text>
-      </svg>
-    </div>
+            {/* Ana zirve: aydınlık yamaç + gölge yamaç + kar */}
+            <g className="s-main">
+              <path fill="url(#sShade)" d="M100,34 L118,64 L128,60 L146,84 L158,92 L180,138 L180,172 L94,172 L98,104 L94,84 L99,62 Z" />
+              <path fill="url(#sLit)" d="M20,146 L50,102 L62,108 L78,82 L88,74 L100,34 L99,62 L94,84 L98,104 L94,172 L20,172 Z" />
+              {/* Sırt ve kaya çizgileri */}
+              <path d="M100,34 L99,62 L94,84 L98,104 L95,140" fill="none" stroke="#0a1a33" strokeOpacity=".35" strokeWidth=".8" />
+              <path d="M78,82 L84,96 M128,60 L124,78 M146,84 L140,100 M62,108 L68,118" fill="none" stroke="#0a1a33" strokeOpacity=".3" strokeWidth=".7" strokeLinecap="round" />
+              {/* Kar örtüsü */}
+              <path fill="url(#sSnow)" d="M100,34 L86,58 L91,56 L89,64 L96,59 L100,66 L104,60 L110,65 L111,57 L116,60 Z" />
+              <path fill="#a9bdd6" opacity=".55" d="M100,34 L116,60 L111,57 L110,65 L104,60 L100,66 Z" />
+              <path fill="#eef4fb" opacity=".85" d="M128,60 L122,68 L126,67 L128,72 L131,66 L134,69 Z" />
+              <path fill="#eef4fb" opacity=".8" d="M78,82 L73,90 L77,88 L79,92 L82,87 Z" />
+              {/* Zirvede ışık parlaması */}
+              <g clipPath="url(#sSnowClip)">
+                <rect className="s-shine" x="70" y="30" width="24" height="40" fill="url(#sShineG)" transform="skewX(-20)" />
+              </g>
+            </g>
+
+            {/* Etekte sis */}
+            <rect className="s-mist" x="20" y="118" width="160" height="56" fill="url(#sMist)" />
+          </g>
+
+          {/* Altın çember */}
+          <g className="s-gold">
+            <circle cx="100" cy="86" r={R} fill="none" stroke="url(#sGold)" strokeWidth="2.2" className="s-ring" />
+          </g>
+
+          {/* Stüdyo adı */}
+          <text x="100" y="180" textAnchor="middle" fontFamily="'Arial Black',Impact,system-ui,sans-serif"
+            fontWeight="900" fontSize="15" letterSpacing="6" fill="#ffffff" className="s-t1">ALTAY</text>
+          <text x="100" y="194" textAnchor="middle" fontFamily="system-ui,'Segoe UI',sans-serif"
+            fontWeight="700" fontSize="7.5" letterSpacing="5.5" fill="url(#sGold)" className="s-t2">GAMING</text>
+        </svg>
+      </div>
+    </>
   );
 }

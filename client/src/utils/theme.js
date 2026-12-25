@@ -1,5 +1,13 @@
 export const THEMES = [
   {
+    id: "cini",
+    name: "Turkuaz",
+    emoji: "💠",
+    gradient: "linear-gradient(180deg, #0d2c44 0%, #0a2135 100%)",
+    accent: "#0f9a97",
+    accent2: "#0b7b80",
+  },
+  {
     id: "purple",
     name: "Mor",
     emoji: "🔮",
@@ -75,7 +83,12 @@ export function applyTheme(themeId) {
 }
 
 export function getSavedThemeId() {
-  return localStorage.getItem("quizmo_theme") || "purple";
+  // Eski varsayılan (mor) açılışta kendiliğinden kaydediliyordu; onu bir kez Turkuaz'a taşı
+  if (!localStorage.getItem("quizmo_theme_cini")) {
+    localStorage.setItem("quizmo_theme_cini", "1");
+    if ((localStorage.getItem("quizmo_theme") || "purple") === "purple") return "cini";
+  }
+  return localStorage.getItem("quizmo_theme") || "cini";
 }
 
 /* ── Renk körlüğü ── */

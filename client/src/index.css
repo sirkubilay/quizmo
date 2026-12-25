@@ -7,15 +7,15 @@
 }
 
 :root {
-  --bg-dark: #0f0c29;
-  --bg-mid: #1a1650;
-  --accent: #7c3aed;
-  --accent2: #ec4899;
+  --bg-dark: #0a2135;
+  --bg-mid: #0d2c44;
+  --accent: #0f9a97;
+  --accent2: #0b7b80;
   --text: #f8fafc;
   --text-muted: #94a3b8;
   --card-bg: rgba(255, 255, 255, 0.05);
   --card-border: rgba(255, 255, 255, 0.1);
-  --body-bg: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+  --body-bg: linear-gradient(180deg, #0d2c44 0%, #0a2135 100%);
 }
 
 body {
@@ -76,7 +76,7 @@ body {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, #7c3aed, #ec4899);
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
   color: white;
   border: none;
   padding: 14px 32px;
@@ -102,7 +102,7 @@ body {
 .btn-primary:hover::before { left: 100%; }
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 30px rgba(124, 58, 237, 0.5);
+  box-shadow: 0 10px 30px color-mix(in srgb, var(--accent) 45%, transparent);
 }
 .btn-primary:active { transform: translateY(0); }
 
@@ -158,9 +158,9 @@ body {
 
 .input-field::placeholder { color: rgba(255,255,255,0.35); }
 .input-field:focus {
-  border-color: #7c3aed;
-  background: rgba(124, 58, 237, 0.1);
-  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.2);
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 25%, transparent);
 }
 
 .animate-slide-up { animation: slide-up 0.5s ease forwards; }

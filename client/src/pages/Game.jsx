@@ -109,9 +109,9 @@ function ResultScreen({ score, questions, maxScore, category, onRestart, onHome,
   const [copied, setCopied] = useState(false);
 
   const handleShare = async () => {
-    const text = `${emoji} ${category?.icon || ""} ${category?.name || "Quiz"}\n🎯 ${score} puan · %${pct} başarı\n\nQuizmo'da oyna!`;
+    const text = `${emoji} ${category?.icon || ""} ${category?.name || "Quiz"}\n🎯 ${score} puan · %${pct} başarı\n\nBİLGE'de oyna!`;
     if (navigator.share) {
-      try { await navigator.share({ title: "Quizmo Sonucu", text }); } catch {}
+      try { await navigator.share({ title: "BİLGE Sonucu", text }); } catch {}
     } else {
       navigator.clipboard.writeText(text).catch(() => {});
       setCopied(true);

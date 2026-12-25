@@ -41,7 +41,7 @@ export default function Leaderboard() {
           <div>
             <h2 style={{ fontWeight: 800, fontSize: "1.6rem", margin: 0 }}>🏆 Liderlik Tablosu</h2>
             <p style={{ color: "rgba(255,255,255,0.4)", fontSize: "0.85rem", marginTop: "4px" }}>
-              En iyi Quizmo oyuncuları
+              En iyi BİLGE oyuncuları
             </p>
           </div>
         </div>

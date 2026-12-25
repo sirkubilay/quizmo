@@ -1,0 +1,93 @@
+/* Ana ekran: koyu zemin, düz renkli çizimler; motifler yalnızca logo, iki kart ve şeritte */
+.ana { min-height: 100vh; color: #fff; }
+.ana button { font: inherit; color: inherit; cursor: pointer; border: 0; }
+.ana button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.ana small { font-size: .82rem; font-weight: 600; }
+
+.icerik { max-width: 1000px; margin: 0 auto; padding: 28px 20px 16px; }
+.kahraman { position: relative; overflow: hidden; padding: 16px max(20px, calc((100% - 960px) / 2)); background: linear-gradient(180deg, #123a5c, #0f5a6e); }
+.kahraman > :not(.orgu) { position: relative; }
+.serit { height: 24px; background: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2072%2024'%3E%3Cpath%20d%3D'M0%200H72V24H0Z'%20fill%3D'%23f4b63f'%2F%3E%3Cpath%20d%3D'M0%200L18%2012L0%2024ZM72%200L54%2012L72%2024Z'%20fill%3D'%23c8372d'%2F%3E%3Cpath%20d%3D'M18%2012L36%200L54%2012L36%2024Z'%20fill%3D'%230d7f86'%2F%3E%3Cpath%20d%3D'M36.00%205.00L38.05%207.05L40.95%207.05L40.95%209.95L43.00%2012.00L40.95%2014.05L40.95%2016.95L38.05%2016.95L36.00%2019.00L33.95%2016.95L31.05%2016.95L31.05%2014.05L29.00%2012.00L31.05%209.95L31.05%207.05L33.95%207.05Z'%20fill%3D'%23fff6e6'%2F%3E%3C%2Fsvg%3E") center / 72px 24px repeat-x; }
+.ust { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.ana .oyuncu { display: flex; align-items: center; gap: 12px; padding: 4px; background: none; text-align: left; min-width: 0; }
+.oyuncu-bilgi { display: grid; gap: 6px; min-width: 140px; }
+.oyuncu-ad { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-weight: 800; font-size: .95rem; }
+.oyuncu-ad small { white-space: nowrap; }
+.ana .ayar { width: 48px; height: 48px; flex: none; display: grid; place-items: center; border-radius: 50%; background: rgb(255 255 255 / .08); }
+.ana .ayar:hover { background: rgb(255 255 255 / .16); }
+
+.cubuk { height: 6px; border-radius: 3px; background: rgb(255 255 255 / .14); overflow: hidden; }
+.cubuk i { display: block; height: 100%; border-radius: 3px; transition: width .8s ease; }
+
+.marka { display: flex; align-items: center; justify-content: center; gap: clamp(18px, 3.4vw, 40px); padding: 18px 0 30px; }
+.logo { width: clamp(150px, 19vw, 210px); height: auto; flex: none; }
+.yazi { width: clamp(230px, 40vw, 430px); height: auto; }
+
+.icerik { display: grid; gap: 16px; padding-bottom: 40px; }
+.oyna { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.ana .kart { position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; min-height: 220px; padding: 26px; border-radius: 26px; text-align: left; transition: transform .2s ease; }
+.ana .kart.solo { background: #12918f; }
+.ana .kart.online { background: #c8372d; }
+.kart b { position: relative; max-width: 52%; font-size: clamp(1.5rem, 3.4vw, 2.1rem); font-weight: 900; line-height: 1.1; }
+.orgu { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .07; }
+.resim { position: absolute; right: 18px; bottom: 0; height: 92%; transition: transform .25s ease; }
+.kart.online .resim { bottom: 4%; }
+.kart:hover .resim { transform: scale(1.05); transform-origin: bottom; }
+.git { position: relative; flex: none; width: 52px; height: 52px; display: grid; place-items: center; border-radius: 50%; background: #fff; color: #10272c; transition: transform .2s ease; }
+.git svg { width: 24px; }
+.kart:hover { transform: translateY(-3px); }
+.kart:hover .git { transform: translateX(4px); }
+.kart:active { transform: none; }
+
+.kisayollar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+.ana .kisayollar button { display: flex; align-items: center; gap: 12px; padding: 14px; background: #fff6e6; color: #0f2f45; border-radius: 20px; text-align: left; transition: transform .2s ease; }
+.rozet { flex: none; width: 48px; height: 48px; display: grid; place-items: center; border-radius: 14px; background: #123a5c; color: #fff; }
+.rozet.oda { background: #c8372d; }
+.rozet.katil { background: #0d7f86; }
+.rozet.profil { background: #f4b63f; color: #0f2f45; }
+.ana .kisayollar button:not(:disabled):hover { transform: translateY(-3px); }
+.ana .kisayollar button:disabled { cursor: default; opacity: .6; }
+.kisayollar svg { width: 26px; height: 26px; }
+.kisayollar b { font-weight: 800; line-height: 1.25; }
+.kisayollar small { display: block; }
+
+.gorev, .panel { padding: 24px; background: rgb(255 255 255 / .07); border-radius: 22px; }
+.gorev > div { flex: 1; min-width: 0; }
+.ana h2 { font-size: 1.1rem; font-weight: 800; }
+.gorev p { margin: 4px 0 12px; }
+.gorev .cubuk { margin-bottom: 8px; }
+.paneller { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.panel { display: flex; flex-direction: column; gap: 16px; }
+.ana .metin-dugme { align-self: flex-start; margin-top: auto; padding: 12px 0; background: none; font-weight: 800; color: #f4b63f; }
+.ana .metin-dugme:hover { text-decoration: underline; text-underline-offset: 4px; }
+.ozet { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+.ozet strong { font-size: 2.6rem; font-weight: 900; line-height: 1; }
+.kategoriler { list-style: none; display: grid; gap: 12px; max-height: 250px; overflow-y: auto; }
+.kategoriler li > div:first-child { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 5px; font-weight: 700; }
+.siralama { list-style: none; display: grid; gap: 14px; }
+.siralama li { display: flex; align-items: center; gap: 14px; }
+.siralama span { flex: 1; min-width: 0; font-weight: 700; overflow-wrap: anywhere; }
+.siralama small { display: block; }
+.siralama li > b { font-size: 1.15rem; font-weight: 800; }
+.sira { width: 34px; height: 34px; flex: none; display: grid; place-items: center; border-radius: 50%; font-style: normal; font-weight: 800; background: rgb(255 255 255 / .12); }
+.sira.s1 { background: #f4b63f; color: #0f2f45; }
+
+.alt { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 24px; padding: 12px 20px 28px; font-size: .88rem; }
+.altay { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; }
+.ana .alt button { background: none; padding: 12px 0; }
+.ana .alt button:hover { text-decoration: underline; }
+
+@media (max-width: 700px) {
+  .icerik { padding: 18px 16px; }
+  .kahraman { padding-inline: 16px; }
+  .marka { flex-direction: column; gap: 6px; padding: 4px 0 22px; }
+  .oyna { gap: 12px; }
+  .ana .kart { min-height: 210px; padding: 18px; border-radius: 22px; }
+  .kart b { max-width: none; }
+  .kart .git { width: 44px; height: 44px; }
+  .resim { height: 62%; right: 4px; }
+  .kisayollar { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 12px; }
+  .icerik { gap: 12px; }
+  .paneller { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { .kart, .git, .resim, .kisayollar button, .cubuk i { transition: none; } }

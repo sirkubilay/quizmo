@@ -225,9 +225,9 @@ function GameOverScreen({ players, myId, onHome, onRematch, rematchVoted, rematc
 
   const [copied, setCopied] = useState(false);
   const handleShare = async () => {
-    const text = `${trophy} Multiplayer Quiz\n${myRank}. sıra · ${myP?.score || 0} puan\n\nQuizmo'da oyna!`;
+    const text = `${trophy} Multiplayer Quiz\n${myRank}. sıra · ${myP?.score || 0} puan\n\nBİLGE'de oyna!`;
     if (navigator.share) {
-      try { await navigator.share({ title: "Quizmo Sonucu", text }); } catch {}
+      try { await navigator.share({ title: "BİLGE Sonucu", text }); } catch {}
     } else {
       navigator.clipboard.writeText(text).catch(() => {});
       setCopied(true);
