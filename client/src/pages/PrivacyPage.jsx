@@ -1,5 +1,5 @@
 import { useNavigate } from "react-router-dom";
-import Particles from "../components/Particles";
+import Ust from "../components/Ust";
 
 const SECTIONS = [
   {
@@ -49,27 +49,13 @@ export default function PrivacyPage() {
 
   return (
     <div style={{ minHeight: "100vh", position: "relative", overflow: "hidden" }}>
-      <Particles />
-      <div style={{ position: "fixed", top: "-20%", right: "-10%", width: "500px", height: "500px", borderRadius: "50%", background: "radial-gradient(circle,rgba(124,58,237,0.12) 0%,transparent 70%)", pointerEvents: "none", zIndex: 0 }} />
+      <Ust baslik="Gizlilik sözleşmesi" onGeri={() => navigate(-1)} />
 
       <div style={{ position: "relative", zIndex: 1, maxWidth: "720px", margin: "0 auto", padding: "36px 20px 80px" }}>
 
-        {/* Header */}
-        <div style={{ display: "flex", alignItems: "center", gap: "16px", marginBottom: "36px" }}>
-          <button onClick={() => navigate(-1)} className="btn-secondary" style={{ padding: "10px 16px", flexShrink: 0 }}>
-            ← Geri
-          </button>
-          <div>
-            <h1 style={{ fontWeight: 900, fontSize: "1.6rem", margin: 0 }}>🔒 Gizlilik Sözleşmesi</h1>
-            <p style={{ color: "rgba(255,255,255,0.4)", fontSize: "0.82rem", marginTop: "4px" }}>
-              BİLGE — Altay Gaming
-            </p>
-          </div>
-        </div>
-
         {/* Giriş */}
-        <div className="glass-card" style={{ padding: "22px 24px", marginBottom: "20px", background: "linear-gradient(135deg,rgba(124,58,237,0.14),rgba(99,102,241,0.08))", border: "1px solid rgba(124,58,237,0.25)" }}>
-          <p style={{ color: "rgba(255,255,255,0.7)", fontSize: "0.9rem", lineHeight: 1.7, margin: 0 }}>
+        <div className="glass-card" style={{ padding: "22px 24px", marginBottom: "20px" }}>
+          <p style={{ color: "#b4c6d4", fontSize: "0.9rem", lineHeight: 1.7, margin: 0 }}>
             BİLGE'yi kullandığınız için teşekkür ederiz. Bu Gizlilik Politikası, kişisel verilerinizin nasıl toplandığını, kullanıldığını ve korunduğunu açıklar. Uygulamayı kullanarak bu politikayı kabul etmiş sayılırsınız.
           </p>
         </div>
@@ -78,10 +64,10 @@ export default function PrivacyPage() {
         <div style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
           {SECTIONS.map((sec) => (
             <div key={sec.title} className="glass-card" style={{ padding: "22px 24px" }}>
-              <h3 style={{ fontWeight: 800, fontSize: "1rem", marginBottom: "12px", color: "#c084fc" }}>
+              <h3 style={{ fontWeight: 800, fontSize: "1rem", marginBottom: "12px", color: "#f4b63f" }}>
                 {sec.title}
               </h3>
-              <p style={{ color: "rgba(255,255,255,0.65)", fontSize: "0.88rem", lineHeight: 1.75, margin: 0, whiteSpace: "pre-line" }}>
+              <p style={{ color: "#b4c6d4", fontSize: "0.88rem", lineHeight: 1.75, margin: 0, whiteSpace: "pre-line" }}>
                 {sec.content}
               </p>
             </div>
@@ -90,7 +76,7 @@ export default function PrivacyPage() {
 
         {/* Footer */}
         <div style={{ marginTop: "36px", textAlign: "center" }}>
-          <div style={{ color: "rgba(255,255,255,0.2)", fontSize: "0.75rem" }}>
+          <div style={{ color: "#b4c6d4", fontSize: "0.75rem" }}>
             © 2026 BİLGE. Tüm hakları saklıdır.
           </div>
         </div>

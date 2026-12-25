@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 import { useNavigate } from "react-router-dom";
-import Particles from "../components/Particles";
-import { getLocalStats } from "../utils/stats";
+import Secenekler from "../components/Secenekler";
+import Ust from "../components/Ust";
 import { CATEGORIES } from "../data/categories";
 import { ACHIEVEMENTS, getUnlockedAchievements, getGameHistory } from "../utils/achievements";
 import { THEMES, applyTheme, getSavedThemeId } from "../utils/theme";
@@ -26,16 +26,16 @@ const SERVER = import.meta.env.VITE_SERVER_URL || "http://localhost:3001";
    İSTATİSTİK GRAFIK SEKMESİ
 ══════════════════════════════ */
 const PERIODS = [
-  { id: "daily",   label: "Günlük",    ms: 86400000 },
-  { id: "weekly",  label: "Haftalık",  ms: 7 * 86400000 },
-  { id: "monthly", label: "Aylık",     ms: 30 * 86400000 },
-  { id: "all",     label: "Tümü",      ms: Infinity },
+  { value: "daily",   label: "Günlük",    ms: 86400000 },
+  { value: "weekly",  label: "Haftalık",  ms: 7 * 86400000 },
+  { value: "monthly", label: "Aylık",     ms: 30 * 86400000 },
+  { value: "all",     label: "Tümü",      ms: Infinity },
 ];
 
 const MODES = [
-  { id: "all",    label: "Tümü",        icon: "🎮" },
-  { id: "solo",   label: "Tek Oyuncu",  icon: "👤" },
-  { id: "online", label: "Online",      icon: "🌐" },
+  { value: "all",    label: "Tümü",        icon: "🎮" },
+  { value: "solo",   label: "Tek Oyuncu",  icon: "👤" },
+  { value: "online", label: "Online",      icon: "🌐" },
 ];
 
 function StatsTab() {
@@ -44,7 +44,7 @@ function StatsTab() {
   const allHistory = getGameHistory();
 
   const now     = Date.now();
-  const periodMs = PERIODS.find((p) => p.id === period)?.ms ?? Infinity;
+  const periodMs = PERIODS.find((p) => p.value === period)?.ms ?? Infinity;
   const byPeriod = periodMs === Infinity
     ? allHistory
     : allHistory.filter((g) => now - g.date <= periodMs);
@@ -85,66 +85,13 @@ function StatsTab() {
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
 
-      {/* Periyot seçici */}
-      <div style={{ display: "flex", gap: "8px" }}>
-        {PERIODS.map((p) => (
-          <button
-            key={p.id}
-            onClick={() => setPeriod(p.id)}
-            style={{
-              flex: 1,
-              padding: "9px 4px",
-              borderRadius: "12px",
-              border: period === p.id ? "none" : "1px solid rgba(255,255,255,0.1)",
-              background: period === p.id
-                ? "linear-gradient(135deg, #7c3aed, #6366f1)"
-                : "rgba(255,255,255,0.05)",
-              color: period === p.id ? "white" : "rgba(255,255,255,0.45)",
-              fontFamily: "Nunito, sans-serif",
-              fontWeight: 700,
-              fontSize: "0.78rem",
-              cursor: "pointer",
-              transition: "all 0.2s",
-              boxShadow: period === p.id ? "0 4px 14px rgba(124,58,237,0.4)" : "none",
-            }}
-          >
-            {p.label}
-          </button>
-        ))}
-      </div>
-
-      {/* Mod seçici */}
-      <div style={{ display: "flex", gap: "8px" }}>
-        {MODES.map((m) => (
-          <button
-            key={m.id}
-            onClick={() => setMode(m.id)}
-            style={{
-              flex: 1,
-              padding: "9px 4px",
-              borderRadius: "12px",
-              border: mode === m.id ? "none" : "1px solid rgba(255,255,255,0.1)",
-              background: mode === m.id
-                ? "linear-gradient(135deg, #0ea5e9, #6366f1)"
-                : "rgba(255,255,255,0.05)",
-              color: mode === m.id ? "white" : "rgba(255,255,255,0.45)",
-              fontFamily: "Nunito, sans-serif",
-              fontWeight: 700,
-              fontSize: "0.75rem",
-              cursor: "pointer",
-              transition: "all 0.2s",
-              boxShadow: mode === m.id ? "0 4px 14px rgba(14,165,233,0.35)" : "none",
-            }}
-          >
-            {m.icon} {m.label}
-          </button>
-        ))}
-      </div>
+      <Secenekler kay secenekler={PERIODS} deger={period} onSec={setPeriod} />
+      <Secenekler kay secenekler={MODES} deger={mode} onSec={setMode} />
 
       {/* Özet kartlar */}
       <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "12px" }}>
         {[
-          { label: "Oyun",    value: totalGames,     color: "#6366f1", icon: "🎮" },
+          { label: "Oyun",    value: totalGames,     color: "#5fd6d0", icon: "🎮" },
           { label: "Doğru",   value: totalCorrect,   color: "#10b981", icon: "✅" },
           { label: "Yanlış",  value: totalWrong,     color: "#ef4444", icon: "❌" },
           { label: "Başarı",  value: `%${accuracy}`, color: "#f59e0b", icon: "🎯" },
@@ -152,7 +99,7 @@ function StatsTab() {
           <div key={s.label} className="glass-card" style={{ padding: "18px 16px", textAlign: "center" }}>
             <div style={{ fontSize: "1.6rem", marginBottom: "4px" }}>{s.icon}</div>
             <div style={{ fontWeight: 900, fontSize: "1.55rem", color: s.color }}>{s.value}</div>
-            <div style={{ fontSize: "0.72rem", color: "rgba(255,255,255,0.4)", fontWeight: 600, marginTop: "3px" }}>{s.label}</div>
+            <div style={{ fontSize: "0.72rem", color: "#b4c6d4", fontWeight: 600, marginTop: "3px" }}>{s.label}</div>
           </div>
         ))}
       </div>
@@ -160,8 +107,8 @@ function StatsTab() {
       {/* Kategori bar chart */}
       {catData.length > 0 ? (
         <div className="glass-card" style={{ padding: "22px" }}>
-          <div style={{ fontSize: "0.78rem", fontWeight: 700, color: "rgba(255,255,255,0.45)", textTransform: "uppercase", letterSpacing: "0.5px", marginBottom: "18px" }}>
-            📊 Kategori Performansı
+          <div style={{ fontSize: "0.78rem", fontWeight: 700, color: "#b4c6d4", marginBottom: "18px" }}>
+            Kategori Performansı
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
             {catData.map((cat) => {
@@ -173,13 +120,13 @@ function StatsTab() {
                 <div key={cat.id}>
                   <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "6px" }}>
                     <span style={{ fontSize: "0.85rem", fontWeight: 700 }}>{cat.icon} {cat.name}</span>
-                    <span style={{ fontSize: "0.75rem", color: "rgba(255,255,255,0.45)" }}>
+                    <span style={{ fontSize: "0.75rem", color: "#b4c6d4" }}>
                       {cat.correct}/{total} · %{accPct}
                     </span>
                   </div>
                   <div style={{ height: "10px", background: "rgba(255,255,255,0.07)", borderRadius: "6px", overflow: "hidden", position: "relative" }}>
                     <div style={{ position: "absolute", top: 0, left: 0, height: "100%", width: `${barW}%`, background: "rgba(239,68,68,0.35)", borderRadius: "6px" }} />
-                    <div style={{ position: "absolute", top: 0, left: 0, height: "100%", width: `${correctW}%`, background: cat.color || "#7c3aed", borderRadius: "6px", boxShadow: `0 0 6px ${cat.color || "#7c3aed"}88`, transition: "width 0.8s ease" }} />
+                    <div style={{ position: "absolute", top: 0, left: 0, height: "100%", width: `${correctW}%`, background: cat.color || "#12918f", borderRadius: "6px", boxShadow: `0 0 6px ${cat.color || "#12918f"}88`, transition: "width 0.8s ease" }} />
                   </div>
                 </div>
               );
@@ -189,7 +136,7 @@ function StatsTab() {
       ) : (
         <div className="glass-card" style={{ padding: "40px", textAlign: "center" }}>
           <div style={{ fontSize: "2.5rem", marginBottom: "12px" }}>🎮</div>
-          <div style={{ color: "rgba(255,255,255,0.4)", fontSize: "0.9rem" }}>
+          <div style={{ color: "#b4c6d4", fontSize: "0.9rem" }}>
             {period === "all" && mode === "all" ? "Henüz oyun oynamadın." : "Bu filtrelerle oyun bulunamadı."}<br />
             İstatistikler burada görünecek!
           </div>
@@ -199,8 +146,8 @@ function StatsTab() {
       {/* Son oyunlar */}
       {recent.length > 0 && (
         <div className="glass-card" style={{ padding: "22px" }}>
-          <div style={{ fontSize: "0.78rem", fontWeight: 700, color: "rgba(255,255,255,0.45)", textTransform: "uppercase", letterSpacing: "0.5px", marginBottom: "14px" }}>
-            🕒 Son Oyunlar
+          <div style={{ fontSize: "0.78rem", fontWeight: 700, color: "#b4c6d4", marginBottom: "14px" }}>
+            Son Oyunlar
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
             {recent.map((g, i) => {
@@ -214,11 +161,11 @@ function StatsTab() {
                   <span style={{ fontSize: "1.3rem" }}>{cat?.icon || "🎮"}</span>
                   <div style={{ flex: 1 }}>
                     <div style={{ fontWeight: 700, fontSize: "0.88rem" }}>{cat?.name || g.categoryId}</div>
-                    <div style={{ fontSize: "0.72rem", color: "rgba(255,255,255,0.35)" }}>{date} · {g.isMultiplayer ? "🌐 Online" : "👤 Tek oyunculu"}</div>
+                    <div style={{ fontSize: "0.72rem", color: "#b4c6d4" }}>{date} · {g.isMultiplayer ? "Online" : "Tek oyunculu"}</div>
                   </div>
                   <div style={{ textAlign: "right" }}>
                     <div style={{ fontWeight: 800, fontSize: "0.92rem", color }}>{g.correct}/{total}</div>
-                    <div style={{ fontSize: "0.7rem", color: "rgba(255,255,255,0.35)" }}>%{pct}</div>
+                    <div style={{ fontSize: "0.7rem", color: "#b4c6d4" }}>%{pct}</div>
                   </div>
                 </div>
               );
@@ -250,14 +197,14 @@ function AchievementsTab() {
             <div style={{
               height: "100%",
               width: `${Math.round((unlockedCount / ACHIEVEMENTS.length) * 100)}%`,
-              background: "linear-gradient(90deg, #7c3aed, #ec4899)",
+              background: "#f4b63f",
               borderRadius: "4px",
               transition: "width 0.8s ease",
-              boxShadow: "0 0 8px #7c3aed",
+              boxShadow: "none",
             }} />
           </div>
         </div>
-        <div style={{ fontWeight: 900, fontSize: "1.1rem", color: "#c084fc" }}>
+        <div style={{ fontWeight: 900, fontSize: "1.1rem", color: "#f4b63f" }}>
           %{Math.round((unlockedCount / ACHIEVEMENTS.length) * 100)}
         </div>
       </div>
@@ -291,10 +238,10 @@ function AchievementsTab() {
                 {isUnlocked ? ach.emoji : "🔒"}
               </div>
               <div>
-                <div style={{ fontWeight: 800, fontSize: "0.88rem", color: isUnlocked ? "white" : "rgba(255,255,255,0.5)" }}>
+                <div style={{ fontWeight: 800, fontSize: "0.88rem", color: isUnlocked ? "white" : "#b4c6d4" }}>
                   {ach.name}
                 </div>
-                <div style={{ fontSize: "0.72rem", color: "rgba(255,255,255,0.35)", marginTop: "3px", lineHeight: 1.35 }}>
+                <div style={{ fontSize: "0.72rem", color: "#b4c6d4", marginTop: "3px", lineHeight: 1.35 }}>
                   {ach.description}
                 </div>
               </div>
@@ -345,7 +292,7 @@ function FriendsTab() {
     <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
       {/* Ekle */}
       <div className="glass-card" style={{ padding: "20px" }}>
-        <div style={{ fontSize: "0.78rem", fontWeight: 700, color: "rgba(255,255,255,0.45)", textTransform: "uppercase", letterSpacing: "0.5px", marginBottom: "12px" }}>
+        <div style={{ fontSize: "0.78rem", fontWeight: 700, color: "#b4c6d4", marginBottom: "12px" }}>
           Arkadaş Ekle
         </div>
         <div style={{ display: "flex", gap: "8px" }}>
@@ -360,7 +307,7 @@ function FriendsTab() {
           />
           <button
             onClick={handleAdd}
-            style={{ padding: "11px 18px", borderRadius: "12px", border: "none", background: "linear-gradient(135deg,#7c3aed,#6366f1)", color: "white", fontFamily: "Nunito, sans-serif", fontWeight: 700, fontSize: "0.9rem", cursor: "pointer" }}
+            style={{ padding: "11px 18px", borderRadius: "12px", border: "none", background: "var(--accent)", color: "white", fontFamily: "Nunito, sans-serif", fontWeight: 700, fontSize: "0.9rem", cursor: "pointer" }}
           >
             Ekle
           </button>
@@ -372,11 +319,11 @@ function FriendsTab() {
       {friends.length === 0 ? (
         <div className="glass-card" style={{ padding: "36px", textAlign: "center" }}>
           <div style={{ fontSize: "2.5rem", marginBottom: "10px" }}>👥</div>
-          <div style={{ color: "rgba(255,255,255,0.4)", fontSize: "0.9rem" }}>Henüz arkadaş eklemedin.</div>
+          <div style={{ color: "#b4c6d4", fontSize: "0.9rem" }}>Henüz arkadaş eklemedin.</div>
         </div>
       ) : (
         <div className="glass-card" style={{ padding: "20px" }}>
-          <div style={{ fontSize: "0.78rem", fontWeight: 700, color: "rgba(255,255,255,0.45)", textTransform: "uppercase", letterSpacing: "0.5px", marginBottom: "14px" }}>
+          <div style={{ fontSize: "0.78rem", fontWeight: 700, color: "#b4c6d4", marginBottom: "14px" }}>
             {friends.length} Arkadaş
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
@@ -385,7 +332,7 @@ function FriendsTab() {
                 <div style={{ fontSize: "1.6rem" }}>{getAvatar(f.name)}</div>
                 <div style={{ flex: 1 }}>
                   <div style={{ fontWeight: 700, fontSize: "0.9rem" }}>{f.name}</div>
-                  <div style={{ fontSize: "0.7rem", color: "rgba(255,255,255,0.3)" }}>
+                  <div style={{ fontSize: "0.7rem", color: "#b4c6d4" }}>
                     {new Date(f.addedAt).toLocaleDateString("tr-TR", { day: "numeric", month: "short" })} tarihinde eklendi
                   </div>
                 </div>
@@ -422,7 +369,7 @@ function NameStyleModal({ playerName, activeStyleId, onSelect, onClose }) {
         onClick={(e) => e.stopPropagation()}
         style={{
           width: "100%", maxWidth: "600px",
-          background: "rgba(15,12,41,0.98)",
+          background: "#123a5c",
           border: "1px solid rgba(255,255,255,0.12)",
           borderTopLeftRadius: "28px", borderTopRightRadius: "28px",
           padding: "24px 20px 40px",
@@ -441,8 +388,8 @@ function NameStyleModal({ playerName, activeStyleId, onSelect, onClose }) {
         {/* Başlık */}
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "20px" }}>
           <div>
-            <div style={{ fontWeight: 800, fontSize: "1.1rem" }}>✨ İsim Stili</div>
-            <div style={{ fontSize: "0.72rem", color: "rgba(255,255,255,0.35)", marginTop: "2px" }}>Kullanıcı adının görünüşünü seç</div>
+            <div style={{ fontWeight: 800, fontSize: "1.1rem" }}>İsim Stili</div>
+            <div style={{ fontSize: "0.72rem", color: "#b4c6d4", marginTop: "2px" }}>Kullanıcı adının görünüşünü seç</div>
           </div>
           <button
             onClick={onClose}
@@ -464,13 +411,12 @@ function NameStyleModal({ playerName, activeStyleId, onSelect, onClose }) {
                   padding: "14px 12px",
                   borderRadius: "16px",
                   cursor: "pointer",
-                  border: `2px solid ${selected ? "#7c3aed" : "rgba(255,255,255,0.09)"}`,
+                  border: `2px solid ${selected ? "#f4b63f" : "rgba(255,255,255,0.09)"}`,
                   background: selected
-                    ? "linear-gradient(135deg, rgba(124,58,237,0.25), rgba(99,102,241,0.1))"
+                    ? "rgba(255,255,255,0.14)"
                     : "rgba(255,255,255,0.04)",
                   transition: "all 0.18s",
-                  boxShadow: selected ? "0 4px 18px rgba(124,58,237,0.3)" : "none",
-                  transform: selected ? "scale(1.03)" : "scale(1)",
+                                    transform: selected ? "scale(1.03)" : "scale(1)",
                   display: "flex", flexDirection: "column", alignItems: "center", gap: "8px",
                 }}
               >
@@ -488,10 +434,10 @@ function NameStyleModal({ playerName, activeStyleId, onSelect, onClose }) {
                 {/* Stil adı */}
                 <div style={{ display: "flex", alignItems: "center", gap: "4px" }}>
                   <span style={{ fontSize: "0.85rem" }}>{ns.emoji}</span>
-                  <span style={{ fontSize: "0.7rem", color: selected ? "#c4b5fd" : "rgba(255,255,255,0.45)", fontWeight: 700 }}>{ns.name}</span>
+                  <span style={{ fontSize: "0.7rem", color: selected ? "#f4b63f" : "#b4c6d4", fontWeight: 700 }}>{ns.name}</span>
                 </div>
                 {selected && (
-                  <div style={{ position: "absolute", top: "6px", right: "8px", fontSize: "0.65rem", color: "#c4b5fd", fontWeight: 900 }}>✓</div>
+                  <div style={{ position: "absolute", top: "6px", right: "8px", fontSize: "0.65rem", color: "#f4b63f", fontWeight: 900 }}>✓</div>
                 )}
               </button>
             );
@@ -515,7 +461,7 @@ function ThemesTab() {
 
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-      <div style={{ fontSize: "0.78rem", fontWeight: 700, color: "rgba(255,255,255,0.45)", textTransform: "uppercase", letterSpacing: "0.5px", marginBottom: "4px" }}>
+      <div style={{ fontSize: "0.78rem", fontWeight: 700, color: "#b4c6d4", marginBottom: "4px" }}>
         Renk Teması Seç
       </div>
       {THEMES.map((theme) => {
@@ -527,6 +473,7 @@ function ThemesTab() {
             style={{
               width: "100%",
               padding: "0",
+              background: "none",
               borderRadius: "18px",
               border: `2px solid ${selected ? theme.accent : "rgba(255,255,255,0.1)"}`,
               overflow: "hidden",
@@ -542,8 +489,8 @@ function ThemesTab() {
                 <div style={{ fontSize: "1.8rem" }}>{theme.emoji}</div>
                 <div style={{ textAlign: "left" }}>
                   <div style={{ fontWeight: 800, fontSize: "1rem", color: "white" }}>{theme.name}</div>
-                  <div style={{ fontSize: "0.72rem", color: "rgba(255,255,255,0.5)" }}>
-                    Vurgu: {theme.accent}
+                  <div style={{ fontSize: "0.72rem", color: "#b4c6d4" }}>
+                    
                   </div>
                 </div>
               </div>
@@ -634,19 +581,19 @@ export default function ProfilePage() {
   }[nameStatus];
 
   const nameStatusText = {
-    saved:    "✅ Kaydedildi",
-    taken:    "❌ Bu kullanıcı adı alınmış",
-    checking: "⏳ Kontrol ediliyor...",
-    short:    "⚠️ En az 2 karakter gir",
+    saved:    "Kaydedildi",
+    taken:    "Bu kullanıcı adı alınmış",
+    checking: "Kontrol ediliyor...",
+    short:    "En az 2 karakter gir",
     idle:     "",
   }[nameStatus];
 
   const TABS = [
-    { id: "profil",       label: "👤 Profil"     },
-    { id: "stats",        label: "📊 İstatistik" },
-    { id: "achievements", label: "🏅 Başarım"    },
-    { id: "friends",      label: "👥 Arkadaşlar" },
-    { id: "themes",       label: "🎨 Tema"       },
+    { value: "profil",       label: "Profil"     },
+    { value: "stats",        label: "İstatistik" },
+    { value: "achievements", label: "Başarım"    },
+    { value: "friends",      label: "Arkadaşlar" },
+    { value: "themes",       label: "Tema"       },
   ];
 
   return (
@@ -659,54 +606,12 @@ export default function ProfilePage() {
           onClose={() => setShowNameStyle(false)}
         />
       )}
-      <Particles />
+      <Ust baslik="Profil" onGeri={() => navigate(-1)} />
 
-      <div style={{ position: "fixed", top: "-20%", right: "-10%", width: "500px", height: "500px", borderRadius: "50%", background: "radial-gradient(circle, rgba(6,182,212,0.15) 0%, transparent 70%)", pointerEvents: "none", zIndex: 0 }} />
-      <div style={{ position: "fixed", bottom: "-20%", left: "-10%",  width: "500px", height: "500px", borderRadius: "50%", background: "radial-gradient(circle, rgba(124,58,237,0.15) 0%, transparent 70%)", pointerEvents: "none", zIndex: 0 }} />
 
-      <div style={{ position: "relative", zIndex: 1, maxWidth: "600px", margin: "0 auto", padding: "36px 20px 60px" }}>
+      <div style={{ position: "relative", zIndex: 1, maxWidth: "600px", margin: "0 auto", padding: "22px 16px 50px", display: "flex", flexDirection: "column", gap: "18px" }}>
 
-        {/* Header */}
-        <div style={{ display: "flex", alignItems: "center", gap: "16px", marginBottom: "24px" }}>
-          <button onClick={() => navigate(-1)} className="btn-secondary" style={{ padding: "10px 16px" }}>
-            ← Geri
-          </button>
-          <div>
-            <h2 style={{ fontWeight: 800, fontSize: "1.6rem", margin: 0 }}>👤 Profilim</h2>
-            <p style={{ color: "rgba(255,255,255,0.4)", fontSize: "0.85rem", marginTop: "4px" }}>
-              {name.trim() || "İsimsiz Kahraman"}
-            </p>
-          </div>
-        </div>
-
-        {/* Tab bar */}
-        <div style={{ display: "flex", gap: "6px", marginBottom: "22px", overflowX: "auto", scrollbarWidth: "none" }}>
-          {TABS.map((tab) => (
-            <button
-              key={tab.id}
-              onClick={() => setActiveTab(tab.id)}
-              style={{
-                flexShrink: 0,
-                padding: "9px 16px",
-                borderRadius: "12px",
-                border: activeTab === tab.id ? "none" : "1px solid rgba(255,255,255,0.12)",
-                background: activeTab === tab.id
-                  ? "linear-gradient(135deg, #7c3aed, #6366f1)"
-                  : "rgba(255,255,255,0.06)",
-                color: activeTab === tab.id ? "white" : "rgba(255,255,255,0.55)",
-                fontFamily: "Nunito, sans-serif",
-                fontWeight: 700,
-                fontSize: "0.82rem",
-                cursor: "pointer",
-                transition: "all 0.2s",
-                boxShadow: activeTab === tab.id ? "0 4px 16px rgba(124,58,237,0.4)" : "none",
-                whiteSpace: "nowrap",
-              }}
-            >
-              {tab.label}
-            </button>
-          ))}
-        </div>
+        <Secenekler kay secenekler={TABS} deger={activeTab} onSec={setActiveTab} />
 
         {/* Profil sekmesi */}
         {activeTab === "profil" && (
@@ -721,7 +626,6 @@ export default function ProfilePage() {
                 flexDirection: "column",
                 alignItems: "center",
                 gap: "12px",
-                background: "linear-gradient(135deg, rgba(124,58,237,0.12), rgba(6,182,212,0.08))",
               }}
             >
               <PlayerAvatar emoji={avatar} size={90} float={isPremium} style={{ borderRadius: "50%" }} />
@@ -731,7 +635,7 @@ export default function ProfilePage() {
                   styleId={nameStyleId}
                   style={{ fontWeight: 800, fontSize: "1.15rem" }}
                 />
-                <div style={{ fontSize: "0.78rem", color: "rgba(255,255,255,0.35)", marginTop: "3px" }}>
+                <div style={{ fontSize: "0.78rem", color: "#b4c6d4", marginTop: "3px" }}>
                   {currentMeta?.name || ""}
                   {isPremium && (
                     <span style={{ marginLeft: "6px", color: "#fbbf24", fontWeight: 700 }}>✦ PREMIUM</span>
@@ -745,9 +649,9 @@ export default function ProfilePage() {
                   marginTop: "4px",
                   padding: "8px 18px",
                   borderRadius: "20px",
-                  border: "1.5px solid rgba(167,139,250,0.4)",
-                  background: "rgba(124,58,237,0.12)",
-                  color: "#c4b5fd",
+                  border: "1.5px solid color-mix(in srgb, var(--accent) 40%, transparent)",
+                  background: "color-mix(in srgb, var(--accent) 12%, transparent)",
+                  color: "#f4b63f",
                   fontFamily: "Nunito, sans-serif",
                   fontWeight: 700,
                   fontSize: "0.78rem",
@@ -758,13 +662,13 @@ export default function ProfilePage() {
                   transition: "all 0.2s",
                 }}
               >
-                ✨ İsim Stili
+                İsim Stili
               </button>
             </div>
 
             {/* Kullanıcı Adı */}
             <div className="glass-card" style={{ padding: "22px", marginBottom: "20px" }}>
-              <div style={{ fontSize: "0.78rem", fontWeight: 700, color: "rgba(255,255,255,0.45)", marginBottom: "10px", textTransform: "uppercase", letterSpacing: "0.5px" }}>
+              <div style={{ fontSize: "0.78rem", fontWeight: 700, color: "#b4c6d4", marginBottom: "10px" }}>
                 Kullanıcı Adı
               </div>
               <input
@@ -796,7 +700,7 @@ export default function ProfilePage() {
                 <span style={{ fontSize: "0.72rem", color: nameStatusColor, fontWeight: 600, transition: "color 0.2s" }}>
                   {nameStatusText}
                 </span>
-                <span style={{ fontSize: "0.72rem", color: "rgba(255,255,255,0.25)" }}>
+                <span style={{ fontSize: "0.72rem", color: "#b4c6d4" }}>
                   {name.length}/20
                 </span>
               </div>
@@ -804,8 +708,8 @@ export default function ProfilePage() {
 
             {/* Ücretsiz Avatarlar */}
             <div className="glass-card" style={{ padding: "22px", marginBottom: "16px" }}>
-              <div style={{ fontSize: "0.78rem", fontWeight: 700, color: "rgba(255,255,255,0.45)", textTransform: "uppercase", letterSpacing: "0.5px", marginBottom: "16px" }}>
-                ✅ Ücretsiz Avatarlar
+              <div style={{ fontSize: "0.78rem", fontWeight: 700, color: "#b4c6d4", marginBottom: "16px" }}>
+                Ücretsiz Avatarlar
               </div>
               <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
                 {FREE_AVATARS.map((av) => {
@@ -818,22 +722,21 @@ export default function ProfilePage() {
                       style={{
                         width: "68px", height: "68px", borderRadius: "16px",
                         background: selected
-                          ? "linear-gradient(135deg, rgba(124,58,237,0.4), rgba(6,182,212,0.3))"
+                          ? "#fff6e6"
                           : "rgba(255,255,255,0.06)",
                         border: selected
-                          ? "2px solid rgba(124,58,237,0.8)"
+                          ? "2px solid #f4b63f"
                           : "1.5px solid rgba(255,255,255,0.1)",
                         cursor: "pointer", fontSize: "1.9rem",
                         display: "flex", alignItems: "center", justifyContent: "center",
                         transition: "all 0.2s ease",
                         transform: selected ? "translateY(-3px)" : "translateY(0)",
-                        boxShadow: selected ? "0 8px 24px rgba(124,58,237,0.4)" : "none",
-                        position: "relative",
+                                                position: "relative",
                       }}
                     >
                       {av.emoji}
                       {selected && (
-                        <div style={{ position: "absolute", bottom: "4px", right: "4px", width: "14px", height: "14px", borderRadius: "50%", background: "#7c3aed", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "0.5rem", color: "white", fontWeight: 900 }}>✓</div>
+                        <div style={{ position: "absolute", bottom: "4px", right: "4px", width: "14px", height: "14px", borderRadius: "50%", background: "var(--accent)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "0.5rem", color: "white", fontWeight: 900 }}>✓</div>
                       )}
                     </button>
                   );
@@ -844,8 +747,8 @@ export default function ProfilePage() {
             {/* Premium Avatarlar */}
             <div className="glass-card" style={{ padding: "22px", marginBottom: "24px" }}>
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "16px" }}>
-                <span style={{ fontSize: "0.78rem", fontWeight: 700, color: "rgba(255,255,255,0.45)", textTransform: "uppercase", letterSpacing: "0.5px" }}>
-                  👑 Premium Karakterler
+                <span style={{ fontSize: "0.78rem", fontWeight: 700, color: "#b4c6d4" }}>
+                  Premium Karakterler
                 </span>
                 <span style={{ fontSize: "0.65rem", fontWeight: 800, color: "#fbbf24", background: "rgba(251,191,36,0.12)", border: "1px solid rgba(251,191,36,0.3)", borderRadius: "20px", padding: "2px 9px" }}>
                   DEMO
@@ -874,7 +777,7 @@ export default function ProfilePage() {
                   );
                 })}
               </div>
-              <p style={{ fontSize: "0.75rem", color: "rgba(255,255,255,0.25)", margin: "14px 0 0", textAlign: "center" }}>
+              <p style={{ fontSize: "0.75rem", color: "#b4c6d4", margin: "14px 0 0", textAlign: "center" }}>
                 Premium karakterler yakında satın alınabilecek ✨
               </p>
             </div>

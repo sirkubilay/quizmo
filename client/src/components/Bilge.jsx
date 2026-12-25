@@ -39,6 +39,7 @@ export function Orgu({ id, ...props }) {
 }
 
 const IKON = {
+  geri:   "M19 12H5M11 6l-6 6 6 6",
   ok:     "M5 12h14M13 6l6 6-6 6",
   oda:    "M4 11l8-7 8 7v8a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM12 11v6M9 14h6",
   katil:  "M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4M4 12h11M11 8l4 4-4 4",

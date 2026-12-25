@@ -85,7 +85,9 @@ function getBotLeaderboard(week) {
   }));
 }
 
-export async function getWeeklyTop3() {
+export const getWeeklyTop3 = () => getWeeklyScores(3);
+
+export async function getWeeklyScores(adet) {
   const week = getWeekString();
   try {
     const q    = query(collection(db, "weekly_scores"), where("week", "==", week));
@@ -98,9 +100,9 @@ export async function getWeeklyTop3() {
 
     return [...real, ...bots]
       .sort((a, b) => b.totalScore - a.totalScore)
-      .slice(0, 3);
+      .slice(0, adet);
   } catch (err) {
     console.warn("Haftalık sıralama alınamadı:", err);
-    return getBotLeaderboard(week).slice(0, 3);
+    return getBotLeaderboard(week).slice(0, adet);
   }
 }

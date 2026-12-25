@@ -47,7 +47,7 @@ export default function AchievementToast() {
         transform: `translateX(-50%) translateY(${visible ? "0" : "-130px"})`,
         transition: "transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1)",
         zIndex: 99999,
-        background: `linear-gradient(135deg, rgba(15,12,41,0.96), rgba(30,27,75,0.96))`,
+        background: `linear-gradient(135deg, #123a5c, #123a5c)`,
         border: `1.5px solid ${current.color}77`,
         borderRadius: "22px",
         padding: "16px 22px 16px 18px",
@@ -90,12 +90,12 @@ export default function AchievementToast() {
             marginBottom: "3px",
           }}
         >
-          🏅 Başarım Açıldı!
+          Başarım Açıldı!
         </div>
         <div style={{ fontWeight: 800, color: "white", fontSize: "1rem", lineHeight: 1.2 }}>
           {current.name}
         </div>
-        <div style={{ fontSize: "0.76rem", color: "rgba(255,255,255,0.45)", marginTop: "3px" }}>
+        <div style={{ fontSize: "0.76rem", color: "#b4c6d4", marginTop: "3px" }}>
           {current.description}
         </div>
       </div>
