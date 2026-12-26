@@ -664,7 +664,7 @@ export default function MultiplayerGame() {
     if (phase !== "question" || timeLeft === 0) return;
     if (hiddenOpts.has(idx)) return;
 
-    if (dblAnsActive && !firstWrong) {
+    if (dblAnsActive && firstWrong === null) {
       // Çift cevap: ilk seçimde doğruyu bilemeyiz (server-side cevap gizli)
       // Doğruyu bilmeden çalışamaz — bu jokeri sadece server bilir
       // Basit çözüm: ilk seçimi "deneme" olarak kabul et, yanlışsa ikinci hak ver

@@ -181,12 +181,14 @@ export default function Game() {
     const q = questions[current];
     const isCorrect = optText === q.answer;
 
-    if (dblAnsActive && !firstWrong) {
+    if (dblAnsActive && firstWrong === null) {
       // Çift cevap: ilk seçim
       if (isCorrect) {
         clearInterval(timerRef.current);
         const pts = Math.max(timeLeft * 10, 10) * (dblPtActive ? 2 : 1);
         setScore(s => s + pts);
+        correctRef.current++;
+        if (timeLeft <= 10) fastAnswersRef.current++;
         setSelected(idx);
         setAnswered(true);
         setDblPtActive(false);
