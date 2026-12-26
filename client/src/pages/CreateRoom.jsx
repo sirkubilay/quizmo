@@ -4,6 +4,7 @@ import socket from "../socket";
 import Ust from "../components/Ust";
 import KategoriSec from "../components/KategoriSec";
 import Secenekler from "../components/Secenekler";
+import { SAYILAR, SURELER } from "../data/oyunAyarlari";
 import { getPlayerName } from "../utils/playerName";
 
 const OYUNCU_SAYILARI = [2, 3, 4, 5, 6].map((n) => ({ value: n, label: n }));
@@ -17,6 +18,8 @@ export default function CreateRoom() {
   const [avatar]     = useState(() => localStorage.getItem("quizmo_profile_avatar") || "😊");
   const [selectedCategory, setSelectedCategory] = useState(preCategory);
   const [maxPlayers, setMaxPlayers] = useState(6);
+  const [questionCount, setQuestionCount] = useState(10);
+  const [timePerQuestion, setTimePerQuestion] = useState(20);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
@@ -46,6 +49,8 @@ export default function CreateRoom() {
       playerName: playerName.trim(),
       category: selectedCategory.id,
       maxPlayers,
+      questionCount,
+      timePerQuestion,
       avatar,
     });
   };
@@ -58,7 +63,9 @@ export default function CreateRoom() {
     <>
       <Ust baslik="Oda oluştur" onGeri={() => navigate(-1)} />
       <main className="sayfa">
-        <div className="kutu">
+        <div className="kutu iki-kolon">
+          <Secenekler baslik="Soru sayısı" secenekler={SAYILAR} deger={questionCount} onSec={setQuestionCount} />
+          <Secenekler baslik="Soru süresi" secenekler={SURELER} deger={timePerQuestion} onSec={setTimePerQuestion} />
           <Secenekler baslik="En fazla oyuncu" secenekler={OYUNCU_SAYILARI} deger={maxPlayers} onSec={setMaxPlayers} />
         </div>
         <KategoriSec seciliId={selectedCategory?.id} onSec={handleCatSelect} />

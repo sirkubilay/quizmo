@@ -196,7 +196,7 @@ function QuestionResults({ correctAnswer, results, players, myId, isLast }) {
 /* ══════════════════════════════
    GAME OVER / FİNAL SIRALAMASI
 ══════════════════════════════ */
-function GameOverScreen({ players, myId, onHome, onRematch, rematchVoted, rematchInfo, earnedXP, correctCount, wrongCount }) {
+function GameOverScreen({ players, myId, onHome, onRematch, onLobby, lobbyOpen, rematchVoted, rematchInfo, earnedXP, correctCount, wrongCount }) {
   const sorted  = [...players].sort((a, b) => b.score - a.score);
   const myRank  = sorted.findIndex(p => p.id === myId) + 1;
   const myP     = sorted.find(p => p.id === myId);
@@ -332,7 +332,7 @@ function GameOverScreen({ players, myId, onHome, onRematch, rematchVoted, rematc
       </button>
 
       {/* Yeniden Oyna */}
-      {onRematch && (
+      {onRematch && !lobbyOpen && (
         <button
           className="btn-primary"
           onClick={onRematch}
@@ -344,6 +344,12 @@ function GameOverScreen({ players, myId, onHome, onRematch, rematchVoted, rematc
               ? `${rematchInfo.count}/${rematchInfo.total} hazır…`
               : "Bekleniyor…"
             : "Yeniden Oyna"}
+        </button>
+      )}
+
+      {onLobby && (
+        <button className={lobbyOpen ? "btn-primary" : "btn-secondary"} onClick={onLobby} style={{ padding: "14px", fontSize: "0.95rem" }}>
+          Lobiye Dön
         </button>
       )}
 
@@ -413,6 +419,7 @@ export default function MultiplayerGame() {
 
   /* ─ Rematch ─ */
   const [rematchVoted, setRematchVoted] = useState(false);
+  const [lobbyOpen,    setLobbyOpen]    = useState(false); // biri lobiye döndü
   const [rematchInfo,  setRematchInfo]  = useState(null); // { count, total }
 
   /* ─ UI ─ */
@@ -424,6 +431,7 @@ export default function MultiplayerGame() {
   const correctRef    = useRef(0);
   const wrongRef      = useRef(0);
   const firstTryRef   = useRef(null); // Çift Cevap'ta ilk seçilen şık
+  const hostRef       = useRef(!!isHost); // oda sahibi oyun sırasında değişebilir
   const myId          = socket.id;
 
   const showNotif = (msg) => {
@@ -559,6 +567,19 @@ export default function MultiplayerGame() {
       setPhase("finished");
     };
 
+    const onPlayersUpdated = ({ players: list }) => {
+      hostRef.current = !!list.find(p => p.id === socket.id)?.isHost;
+    };
+
+    const onLobbyOpened = ({ playerName }) => {
+      setLobbyOpen(true);
+      showNotif(`${playerName} lobiye döndü`);
+    };
+
+    const onLobbyState = ({ roomCode: code, room }) => {
+      navigate("/lobby", { state: { roomCode: code, room } });
+    };
+
     const onPlayerLeft = ({ playerName }) => {
       showNotif(`${playerName} oyundan ayrıldı 👋`);
     };
@@ -586,7 +607,7 @@ export default function MultiplayerGame() {
       wrongRef.current   = 0;
 
       // Host yeni soruları gönderir
-      if (isHost) {
+      if (hostRef.current) {
         const questions = getQuestions(categoryId, null, initQCount || 10);
         socket.emit("start_game", { questions });
       }
@@ -598,6 +619,9 @@ export default function MultiplayerGame() {
     socket.on("question_end",         onQuestionEnd);
     socket.on("game_over",            onGameOver);
     socket.on("player_left",          onPlayerLeft);
+    socket.on("players_updated",      onPlayersUpdated);
+    socket.on("lobby_opened",         onLobbyOpened);
+    socket.on("lobby_state",          onLobbyState);
     socket.on("rematch_vote_update",  onRematchVoteUpdate);
     socket.on("rematch_ready",        onRematchReady);
 
@@ -608,6 +632,9 @@ export default function MultiplayerGame() {
       socket.off("question_end",         onQuestionEnd);
       socket.off("game_over",            onGameOver);
       socket.off("player_left",          onPlayerLeft);
+      socket.off("players_updated",      onPlayersUpdated);
+      socket.off("lobby_opened",         onLobbyOpened);
+      socket.off("lobby_state",          onLobbyState);
       socket.off("rematch_vote_update",  onRematchVoteUpdate);
       socket.off("rematch_ready",        onRematchReady);
     };
@@ -777,6 +804,8 @@ export default function MultiplayerGame() {
             myId={myId}
             onHome={() => { socket.disconnect(); navigate("/"); }}
             onRematch={handleRematch}
+            onLobby={isMatchmaking ? null : () => socket.emit("return_to_lobby")}
+            lobbyOpen={lobbyOpen}
             rematchVoted={rematchVoted}
             rematchInfo={rematchInfo}
             earnedXP={earnedXP}

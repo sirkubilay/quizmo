@@ -41,6 +41,9 @@ function generateRoomCode() {
   return code;
 }
 
+/* Oda ayarları: yalnızca izin verilen aralıktaki sayıları kabul et */
+const aralik = (v, min, max, varsayilan) => (Number.isInteger(v) && v >= min && v <= max ? v : varsayilan);
+
 /* Soruyu başlat: doğru cevap olmadan gönder, 21s timeout kur */
 function startQuestion(roomCode, idx) {
   const room = rooms[roomCode];
@@ -187,7 +190,7 @@ io.on("connection", (socket) => {
   console.log(`✅ Bağlandı: ${socket.id}`);
 
   /* ── Oda oluştur ── */
-  socket.on("create_room", ({ playerName, category, maxPlayers, avatar }) => {
+  socket.on("create_room", ({ playerName, category, maxPlayers, avatar, questionCount, timePerQuestion }) => {
     let roomCode;
     do { roomCode = generateRoomCode(); } while (rooms[roomCode]);
 
@@ -195,7 +198,8 @@ io.on("connection", (socket) => {
       code:              roomCode,
       category,
       maxPlayers:        maxPlayers || 8,
-      timePerQuestion:   20,
+      questionCount:     aralik(questionCount, 5, 20, 10),
+      timePerQuestion:   aralik(timePerQuestion, 10, 60, 20),
       players:           [{ id: socket.id, name: playerName, score: 0, isHost: true, isReady: false, avatar: avatar || "😊" }],
       status:            "waiting",
       currentQuestion:   0,
@@ -229,6 +233,45 @@ io.on("connection", (socket) => {
     console.log(`👤 ${playerName} odaya katıldı: ${code}`);
   });
 
+  /* ── Lobi ayarları (sadece host, oyun başlamadan) ── */
+  socket.on("update_settings", ({ category, questionCount, timePerQuestion } = {}) => {
+    const code = socket.roomCode;
+    const room = rooms[code];
+    if (!room || room.status !== "waiting") return;
+    if (!room.players.find(p => p.id === socket.id)?.isHost) return;
+
+    if (typeof category === "string" && category) room.category = category.slice(0, 40);
+    room.questionCount   = aralik(questionCount,   5, 20, room.questionCount || 10);
+    room.timePerQuestion = aralik(timePerQuestion, 10, 60, room.timePerQuestion);
+    io.to(code).emit("settings_updated", {
+      category:        room.category,
+      questionCount:   room.questionCount,
+      timePerQuestion: room.timePerQuestion,
+    });
+  });
+
+  /* ── Oyun bitince lobiye dön: ilk dönen odayı yeniden açar ── */
+  socket.on("return_to_lobby", () => {
+    const code = socket.roomCode;
+    const room = rooms[code];
+    const me   = room?.players.find(p => p.id === socket.id);
+    if (!me || room.status === "playing" || room.players.some(p => p.isBot)) return;
+
+    if (room.status === "finished") {
+      delete rematchVotes[code];
+      room.status          = "waiting";
+      room.currentQuestion = 0;
+      room.questions       = [];
+      room.answers         = {};
+      room.players.forEach(p => { p.score = 0; p.isReady = false; p.inLobby = false; });
+    }
+    me.inLobby = true;
+    io.to(code).emit("lobby_opened", { playerName: me.name });
+    io.to(code).emit("players_updated", { players: room.players });
+    socket.emit("lobby_state", { roomCode: code, room });
+    console.log(`🚪 ${me.name} lobiye döndü: ${code}`);
+  });
+
   /* ── Hazır durumu ── */
   socket.on("toggle_ready", () => {
     const code = socket.roomCode;
@@ -259,6 +302,7 @@ io.on("connection", (socket) => {
       category:        room.category,
       timePerQuestion: room.timePerQuestion,
       questionCount:   room.questions.length,
+      players:         room.players,
     });
     console.log(`🎮 Oyun başladı: ${code} | ${room.questions.length} soru`);
 

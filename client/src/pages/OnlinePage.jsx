@@ -4,12 +4,11 @@ import { CATEGORIES } from "../data/categories";
 import socket from "../socket";
 import { Logo } from "../components/Bilge";
 import Ust from "../components/Ust";
+import { SAYILAR, SURELER } from "../data/oyunAyarlari";
 import KategoriSec from "../components/KategoriSec";
 import Secenekler from "../components/Secenekler";
 import { getPlayerName } from "../utils/playerName";
 
-const SURELER = [15, 20, 30].map((s) => ({ value: s, label: `${s} sn` }));
-const SAYILAR = [5, 10, 15, 20].map((n) => ({ value: n, label: n }));
 const saat = (s) => `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
 
 /* ══════════════════════════════

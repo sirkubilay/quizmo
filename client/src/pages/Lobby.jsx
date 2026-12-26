@@ -3,22 +3,28 @@ import { useNavigate, useLocation } from "react-router-dom";
 import { CATEGORIES } from "../data/categories";
 import { getQuestions } from "../data/questions/index.js";
 import socket from "../socket";
+import { SAYILAR, SURELER } from "../data/oyunAyarlari";
+import KategoriSec from "../components/KategoriSec";
+import Secenekler from "../components/Secenekler";
 import Ust from "../components/Ust";
 import PlayerAvatar from "../components/PlayerAvatar";
 
 export default function Lobby() {
   const navigate = useNavigate();
   const location = useLocation();
-  const { isHost } = location.state || {};
   // Oda kodunu hem state'ten hem room.code'dan al — tutarsızlık olmasın
   const roomCode = location.state?.roomCode || location.state?.room?.code || "";
 
   const [players, setPlayers] = useState(location.state?.room?.players || []);
-  const [category] = useState(location.state?.room?.category || "");
+  const [ayar, setAyar] = useState(() => {
+    const r = location.state?.room || {};
+    return { category: r.category || "", questionCount: r.questionCount || 10, timePerQuestion: r.timePerQuestion || 20 };
+  });
+  const [kategoriAcik, setKategoriAcik] = useState(false);
   const [copied, setCopied] = useState(false);
   const [notification, setNotification] = useState("");
 
-  const catData = CATEGORIES.find((c) => c.id === category);
+  const catData = CATEGORIES.find((c) => c.id === ayar.category);
 
   useEffect(() => {
     if (!roomCode) { navigate("/"); return; }
@@ -35,9 +41,11 @@ export default function Lobby() {
       showNotification(`${newHost} artık oda sahibi 👑`);
     });
 
-    socket.on("game_started", ({ timePerQuestion, questionCount }) => {
+    socket.on("settings_updated", setAyar);
+
+    socket.on("game_started", ({ category, players: list, timePerQuestion, questionCount }) => {
       navigate("/multiplayer-game", {
-        state: { roomCode, category, isHost, isMatchmaking: false, timePerQuestion, questionCount },
+        state: { roomCode, category, isHost: !!list?.find((p) => p.id === socket.id)?.isHost, isMatchmaking: false, timePerQuestion, questionCount },
       });
     });
 
@@ -45,9 +53,10 @@ export default function Lobby() {
       socket.off("players_updated");
       socket.off("player_left");
       socket.off("host_changed");
+      socket.off("settings_updated");
       socket.off("game_started");
     };
-  }, [roomCode, navigate, category]);
+  }, [roomCode, navigate]);
 
   const showNotification = (msg) => {
     setNotification(msg);
@@ -60,10 +69,17 @@ export default function Lobby() {
     setTimeout(() => setCopied(false), 2000);
   };
 
+  // Yalnızca değişen ayar gider; sunucu sonucu bütün odaya geri yollar; ekran o cevapla güncellenir
+  const ayarla = (yeni) => socket.emit("update_settings", yeni);
+  const kategoriSec = (cat) => {
+    ayarla({ category: cat.id });
+    setKategoriAcik(false);
+    window.scrollTo(0, 0);
+  };
   const handleReady = () => socket.emit("toggle_ready");
   const handleStart = () => {
     // Soruları host tarafında seç ve sunucuya gönder
-    const questions = getQuestions(category, null, 10);
+    const questions = getQuestions(ayar.category, null, ayar.questionCount);
     socket.emit("start_game", { questions });
   };
   const handleLeave = () => {
@@ -72,9 +88,19 @@ export default function Lobby() {
   };
 
   const myPlayer     = players.find((p) => p.id === socket.id);
+  const isHost       = !!myPlayer?.isHost;
   const nonHosts     = players.filter((p) => !p.isHost);
   const allReady     = nonHosts.length > 0 && nonHosts.every((p) => p.isReady);
   const canStart     = isHost && players.length >= 2 && allReady;
+
+  if (kategoriAcik && isHost) {
+    return (
+      <>
+        <Ust baslik="Kategori seç" geri="Lobiye dön" onGeri={() => setKategoriAcik(false)} />
+        <main className="sayfa"><KategoriSec seciliId={ayar.category} onSec={kategoriSec} /></main>
+      </>
+    );
+  }
 
   return (
     <>
@@ -91,7 +117,15 @@ export default function Lobby() {
           <div className="kisi">
             <span style={{ fontSize: "1.7rem" }}>{catData.icon}</span>
             <div>{catData.name}</div>
-            <span className="soluk">10 soru</span>
+            {isHost
+              ? <button className="btn-secondary" onClick={() => { setKategoriAcik(true); window.scrollTo(0, 0); }}>Değiştir</button>
+              : <span className="soluk">{ayar.questionCount} soru, {ayar.timePerQuestion} sn</span>}
+          </div>
+        )}
+        {isHost && (
+          <div className="kutu iki-kolon">
+            <Secenekler baslik="Soru sayısı" secenekler={SAYILAR} deger={ayar.questionCount} onSec={(questionCount) => ayarla({ questionCount })} />
+            <Secenekler baslik="Soru süresi" secenekler={SURELER} deger={ayar.timePerQuestion} onSec={(timePerQuestion) => ayarla({ timePerQuestion })} />
           </div>
         )}
 
@@ -101,7 +135,9 @@ export default function Lobby() {
             <div key={p.id} className={p.id === socket.id ? "kisi ben" : "kisi"}>
               <PlayerAvatar emoji={p.avatar || "😊"} size={42} />
               <div>{p.name}{p.id === socket.id && " (sen)"}{p.isHost && <small>Oda sahibi</small>}</div>
-              {!p.isHost && <span>{p.isReady ? "✅ Hazır" : "Bekliyor"}</span>}
+              {p.inLobby === false
+                ? <span className="soluk">Sonuçlara bakıyor</span>
+                : !p.isHost && <span>{p.isReady ? "✅ Hazır" : "Bekliyor"}</span>}
             </div>
           ))}
         </div>
