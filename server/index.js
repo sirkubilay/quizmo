@@ -5,14 +5,16 @@ const cors    = require("cors");
 
 const CLIENT_URL = process.env.CLIENT_URL || "http://localhost:5173";
 const PORT       = process.env.PORT       || 3001;
+// Oyunun yayınlandığı adresler; CLIENT_URL (eski adres ya da yerel) de geçerli kalır
+const ORIGINS    = [CLIENT_URL, "https://bilge-oyun.vercel.app"];
 
 const app = express();
-app.use(cors({ origin: CLIENT_URL }));
+app.use(cors({ origin: ORIGINS }));
 app.use(express.json());
 
 const server = http.createServer(app);
 const io = new Server(server, {
-  cors: { origin: CLIENT_URL, methods: ["GET", "POST"] },
+  cors: { origin: ORIGINS, methods: ["GET", "POST"] },
 });
 
 const rooms             = {};
@@ -250,7 +252,7 @@ io.on("connection", (socket) => {
 
     // Soruları kaydet, skorları sıfırla
     room.questions = Array.isArray(questions) ? questions : [];
-    room.players.forEach(p => { p.score = 0; });
+    room.players.forEach(p => { p.score = 0; p.dblAnsUsed = false; });
     room.status = "playing";
 
     io.to(code).emit("game_started", {
@@ -265,13 +267,23 @@ io.on("connection", (socket) => {
   });
 
   /* ── Oyuncu cevap verdi ── */
-  socket.on("player_answer", ({ answer, doublePts }) => {
+  socket.on("player_answer", ({ answer, doublePts, doubleAns }) => {
     const code = socket.roomCode;
     if (!code || !rooms[code]) return;
 
     const room = rooms[code];
     if (room.status !== "playing") return;
     if (room.answers[socket.id])  return; // zaten cevapladı
+
+    // Çift Cevap jokeri: ilk deneme yanlışsa kaydetme, bir hak daha ver (oyun başına bir kez)
+    const me = room.players.find(p => p.id === socket.id);
+    if (doubleAns && me && !me.dblAnsUsed) {
+      me.dblAnsUsed = true;
+      if (answer !== room.questions[room.currentQuestion]?.answer) {
+        socket.emit("first_try_wrong");
+        return;
+      }
+    }
 
     // Sunucu tarafında geçen süreyi hesapla (hile koruması)
     const tpq          = room.timePerQuestion || 20;

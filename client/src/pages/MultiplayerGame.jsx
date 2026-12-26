@@ -423,6 +423,7 @@ export default function MultiplayerGame() {
   const watchdogRef   = useRef(null); // "results" fazında Q2 gelmezse devreye girer
   const correctRef    = useRef(0);
   const wrongRef      = useRef(0);
+  const firstTryRef   = useRef(null); // Çift Cevap'ta ilk seçilen şık
   const myId          = socket.id;
 
   const showNotif = (msg) => {
@@ -491,6 +492,12 @@ export default function MultiplayerGame() {
       setTimeLeft(timeLimit);
       setSelectedAnswer(null);
       setAnsweredCount(0);
+      setPhase("question");
+    };
+
+    const onFirstTryWrong = () => {
+      setFirstWrong(firstTryRef.current);
+      setSelectedAnswer(null);
       setPhase("question");
     };
 
@@ -587,6 +594,7 @@ export default function MultiplayerGame() {
 
     socket.on("question_start",       onQuestionStart);
     socket.on("player_answered",      onPlayerAnswered);
+    socket.on("first_try_wrong", onFirstTryWrong);
     socket.on("question_end",         onQuestionEnd);
     socket.on("game_over",            onGameOver);
     socket.on("player_left",          onPlayerLeft);
@@ -596,6 +604,7 @@ export default function MultiplayerGame() {
     return () => {
       socket.off("question_start",       onQuestionStart);
       socket.off("player_answered",      onPlayerAnswered);
+      socket.off("first_try_wrong", onFirstTryWrong);
       socket.off("question_end",         onQuestionEnd);
       socket.off("game_over",            onGameOver);
       socket.off("player_left",          onPlayerLeft);
@@ -662,14 +671,15 @@ export default function MultiplayerGame() {
   /* ─ Cevap seç ─ */
   const handleAnswer = (opt, idx) => {
     if (phase !== "question" || timeLeft === 0) return;
-    if (hiddenOpts.has(idx)) return;
+    if (hiddenOpts.has(idx) || idx === firstWrong) return;
 
     if (dblAnsActive && firstWrong === null) {
-      // Çift cevap: ilk seçimde doğruyu bilemeyiz (server-side cevap gizli)
-      // Doğruyu bilmeden çalışamaz — bu jokeri sadece server bilir
-      // Basit çözüm: ilk seçimi "deneme" olarak kabul et, yanlışsa ikinci hak ver
-      setFirstWrong(idx);
-      // Server'a göndermiyoruz henüz — 2. cevabı bekle
+      // Çift cevap: ilk deneme. Sunucu yanlışsa "first_try_wrong" gönderir, doğruysa kaydeder
+      if (selectedAnswer !== null) return;
+      firstTryRef.current = idx;
+      setSelectedAnswer(opt);
+      setPhase("answered");
+      socket.emit("player_answer", { answer: opt, doublePts: dblPtActive, doubleAns: true });
       return;
     }
 
@@ -833,6 +843,7 @@ export default function MultiplayerGame() {
         </div>
 
         <p role="status" style={{ textAlign: "center", fontWeight: 800 }}>
+          {dblAnsActive && !kapali && (firstWrong === null ? "İki şık seçebilirsin. " : "Son bir hakkın var. ")}
           {isAnswered ? "Cevabın kaydedildi. " : timeLeft === 0 ? "Süre doldu. " : ""}
           {answeredCount > 0 && `${answeredCount}/${playerCount || "?"} oyuncu cevapladı`}
         </p>
