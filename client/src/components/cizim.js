@@ -19,12 +19,12 @@ export const lale = (dis, orta) =>
 
 /* Logo: gözleri Selçuklu yıldızı, göğsü lale olan baykuş (200×220) */
 const goz = (x) =>
-  `<circle cx="${x}" cy="84" r="38" fill="#fff6e6" stroke="#17b1ab" stroke-width="7"/><path d="${yildiz(x, 84, 27)}" fill="#123a5c"/><circle cx="${x}" cy="84" r="9.5" fill="#f4b63f"/>`;
-const kanat = '<path d="M14 92C46 104 60 146 46 202C22 184 8 140 14 92Z" fill="#0d7f86"/><path d="M24 122C36 136 41 154 40 172" fill="none" stroke="#7fe0d8" stroke-width="5" stroke-linecap="round"/>';
+  `<circle cx="${x}" cy="84" r="38" fill="#fff6e6" style="stroke:var(--govde)" stroke-width="7"/><path d="${yildiz(x, 84, 27)}" style="fill:var(--ust1)"/><circle cx="${x}" cy="84" r="9.5" fill="#f4b63f"/>`;
+const kanat = '<path d="M14 92C46 104 60 146 46 202C22 184 8 140 14 92Z" style="fill:var(--koyu)"/><path d="M24 122C36 136 41 154 40 172" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/>';
 export const BAYKUS =
-  '<path d="M22 6C44 26 72 32 100 32C128 32 156 26 178 6C190 42 194 82 188 126C180 184 148 216 100 216C52 216 20 184 12 126C6 82 10 42 22 6Z" fill="#17b1ab"/>' +
+  '<path d="M22 6C44 26 72 32 100 32C128 32 156 26 178 6C190 42 194 82 188 126C180 184 148 216 100 216C52 216 20 184 12 126C6 82 10 42 22 6Z" style="fill:var(--govde)"/>' +
   '<path d="M100 112C140 112 156 136 152 164C147 194 128 208 100 208C72 208 53 194 48 164C44 136 60 112 100 112Z" fill="#fff6e6"/>' +
-  `<g transform="translate(100 198) scale(.66)"><path d="M0 0C-16 -30 -46 -34 -62 -28C-52 -8 -26 6 0 0ZM0 0C16 -30 46 -34 62 -28C52 -8 26 6 0 0Z" fill="#17b1ab"/>${lale("#d8402f", "#f4b63f")}</g>` +
+  `<g transform="translate(100 198) scale(.66)"><path d="M0 0C-16 -30 -46 -34 -62 -28C-52 -8 -26 6 0 0ZM0 0C16 -30 46 -34 62 -28C52 -8 26 6 0 0Z" style="fill:var(--govde)"/>${lale("#d8402f", "#f4b63f")}</g>` +
   kanat + `<g transform="matrix(-1 0 0 1 200 0)">${kanat}</g>` + goz(62) + goz(138) +
   '<path d="M100 92C111 100 111 114 100 128C89 114 89 100 100 92Z" fill="#f4b63f"/>' +
-  `<path d="${yildiz(100, 47, 11)}" fill="#f4b63f"/>`;
+  `<path d="${yildiz(100, 47, 11)}" style="fill:var(--benek)"/>`;

@@ -369,7 +369,7 @@ function NameStyleModal({ playerName, activeStyleId, onSelect, onClose }) {
         onClick={(e) => e.stopPropagation()}
         style={{
           width: "100%", maxWidth: "600px",
-          background: "#123a5c",
+          background: "var(--ust1)",
           border: "1px solid rgba(255,255,255,0.12)",
           borderTopLeftRadius: "28px", borderTopRightRadius: "28px",
           padding: "24px 20px 40px",

@@ -8,8 +8,8 @@ export const Logo = (props) => (
 /* Kart resimleri: tek lale / karşılıklı iki yıldız */
 const yaprak = "M0 0C-8 -46 -44 -72 -84 -74C-82 -34 -48 -2 0 0ZM0 0C8 -46 44 -72 84 -74C82 -34 48 -2 0 0Z";
 const RESIM = {
-  solo: `<path d="M100 220V120" stroke="#0a5f66" stroke-width="9"/><g transform="translate(100 222)"><path d="${yaprak}" fill="#0a5f66"/></g><g transform="translate(100 140) scale(1.45)">${lale("#fff6e6", "#f4b63f")}</g>`,
-  online: `<path d="${yildiz(72, 82, 66)}" fill="#fff6e6"/><path d="${yildiz(72, 82, 36)}" fill="#c8372d"/><path d="${yildiz(136, 146, 66)}" fill="#f4b63f" stroke="#c8372d" stroke-width="9"/><path d="${yildiz(136, 146, 36)}" fill="#c8372d"/>`,
+  solo: `<path d="M100 220V120" style="stroke:var(--koyu)" stroke-width="9"/><g transform="translate(100 222)"><path d="${yaprak}" style="fill:var(--koyu)"/></g><g transform="translate(100 140) scale(1.45)">${lale("#fff6e6", "#f4b63f")}</g>`,
+  online: `<path d="${yildiz(72, 82, 66)}" fill="#fff6e6"/><path d="${yildiz(72, 82, 36)}" style="fill:var(--ikinci)"/><path d="${yildiz(136, 146, 66)}" fill="#f4b63f" style="stroke:var(--ikinci)" stroke-width="9"/><path d="${yildiz(136, 146, 36)}" style="fill:var(--ikinci)"/>`,
 };
 export const Resim = ({ ad, ...props }) => (
   <svg viewBox="0 0 200 220" aria-hidden="true" dangerouslySetInnerHTML={{ __html: RESIM[ad] }} {...props} />

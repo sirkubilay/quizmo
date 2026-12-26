@@ -47,7 +47,7 @@ export default function AchievementToast() {
         transform: `translateX(-50%) translateY(${visible ? "0" : "-130px"})`,
         transition: "transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1)",
         zIndex: 99999,
-        background: `linear-gradient(135deg, #123a5c, #123a5c)`,
+        background: `var(--ust1)`,
         border: `1.5px solid ${current.color}77`,
         borderRadius: "22px",
         padding: "16px 22px 16px 18px",

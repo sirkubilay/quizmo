@@ -147,7 +147,7 @@ function SettingsPanel({ onClose, onDeleteRequest }) {
         style={{
           position: "fixed", top: "68px", right: "16px",
           width: "min(360px, calc(100vw - 32px))",
-          background: "#0d2c44",
+          background: "var(--ust1)",
           border: "1px solid rgba(255,255,255,0.14)",
           borderRadius: "22px", backdropFilter: "blur(30px)",
           boxShadow: "0 24px 60px rgba(0,0,0,0.6)",
@@ -213,7 +213,7 @@ function SettingsPanel({ onClose, onDeleteRequest }) {
                   const sel = activeColorblind === mode.id;
                   return (
                     <button key={mode.id} onClick={() => { setActiveColorblind(mode.id); applyColorblindMode(mode.id); }}
-                      style={{ display: "flex", alignItems: "center", gap: "10px", padding: "10px 12px", borderRadius: "11px", cursor: "pointer", border: `1.5px solid ${sel ? "var(--accent)" : "rgba(255,255,255,0.08)"}`, background: sel ? "rgba(20,184,180,0.2)" : "rgba(255,255,255,0.04)", width: "100%", fontFamily: "Nunito, sans-serif", transition: "all 0.2s" }}
+                      style={{ display: "flex", alignItems: "center", gap: "10px", padding: "10px 12px", borderRadius: "11px", cursor: "pointer", border: `1.5px solid ${sel ? "var(--accent)" : "rgba(255,255,255,0.08)"}`, background: sel ? "rgba(255,255,255,0.16)" : "rgba(255,255,255,0.04)", width: "100%", fontFamily: "Nunito, sans-serif", transition: "all 0.2s" }}
                     >
                       <span style={{ fontSize: "1.3rem" }}>{mode.emoji}</span>
                       <div style={{ flex: 1, textAlign: "left" }}>
@@ -344,6 +344,10 @@ export default function HomePage() {
       <header className="kahraman">
         <Orgu id="orgu" className="orgu" />
         <div className="ust">
+          <h1 className="marka">
+            <Logo className="logo" />
+            <BilgeYazi className="yazi" />
+          </h1>
           <button className="oyuncu" onClick={() => navigate("/profile")} aria-label="Profili aç">
             <PlayerAvatar emoji={playerAvatar} size={40} shimmer={false} />
             <span className="oyuncu-bilgi">
@@ -351,18 +355,13 @@ export default function HomePage() {
                 <PlayerName name={playerName || "Misafir"} style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", maxWidth: "120px" }} />
                 <small>Seviye {xpData.level}</small>
               </span>
-              <Cubuk yuzde={(xpData.current / xpData.max) * 100} renk={"#14b8b4"} />
+              <Cubuk yuzde={(xpData.current / xpData.max) * 100} renk="var(--govde)" />
             </span>
           </button>
           <button className="ayar" onClick={() => setShowSettings((v) => !v)} aria-label="Ayarlar" title="Ayarlar" aria-expanded={showSettings}>
             <GearIcon />
           </button>
         </div>
-
-        <h1 className="marka">
-          <Logo className="logo" />
-          <BilgeYazi className="yazi" />
-        </h1>
       </header>
       <div className="serit" aria-hidden="true" />
 

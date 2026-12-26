@@ -729,7 +729,7 @@ export default function MultiplayerGame() {
   const Notification = () => notification ? (
     <div style={{
       position: "fixed", top: "20px", left: "50%", transform: "translateX(-50%)",
-      background: "#123a5c", backdropFilter: "blur(12px)",
+      background: "var(--ust1)", backdropFilter: "blur(12px)",
       border: "1px solid rgba(255,255,255,0.15)", borderRadius: "14px",
       padding: "12px 24px", fontWeight: 700, fontSize: "0.9rem",
       zIndex: 900, whiteSpace: "nowrap",
