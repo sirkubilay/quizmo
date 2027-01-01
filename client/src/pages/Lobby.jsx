@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { useNavigate, useLocation } from "react-router-dom";
 import { CATEGORIES } from "../data/categories";
 import { getQuestions } from "../data/questions/index.js";
+import { odadaGorulenler } from "../utils/odaGorulenler";
 import socket from "../socket";
 import { SAYILAR, SURELER } from "../data/oyunAyarlari";
 import KategoriSec from "../components/KategoriSec";
@@ -77,9 +78,9 @@ export default function Lobby() {
     window.scrollTo(0, 0);
   };
   const handleReady = () => socket.emit("toggle_ready");
-  const handleStart = () => {
-    // Soruları host tarafında seç ve sunucuya gönder
-    const questions = getQuestions(ayar.category, null, ayar.questionCount);
+  const handleStart = async () => {
+    // Soruları host tarafında, odadakilerin görmediklerinden seç ve sunucuya gönder
+    const questions = getQuestions(ayar.category, null, ayar.questionCount, await odadaGorulenler(ayar.category));
     socket.emit("start_game", { questions });
   };
   const handleLeave = () => {

@@ -283,6 +283,27 @@ io.on("connection", (socket) => {
     }
   });
 
+  /* ── Odadakilerin gördüğü soruları topla (sadece host): { kod: kaç kişi } ── */
+  socket.on("collect_seen", async ({ category } = {}, cevap) => {
+    if (typeof cevap !== "function") return;
+    const code = socket.roomCode;
+    const host = rooms[code]?.players.find(p => p.id === socket.id);
+    if (!host?.isHost || typeof category !== "string") return cevap({});
+    let listeler;
+    try {
+      listeler = await io.in(code).timeout(1500).emitWithAck("seen_request", { category });
+    } catch (e) {
+      listeler = e.responses || []; // cevap vermeyen olduysa gelenlerle devam
+    }
+    const sayilar = Object.create(null);
+    for (const l of listeler) {
+      if (!Array.isArray(l)) continue;
+      const kodlar = new Set(l.slice(-4000).filter(k => typeof k === "string" && k.length <= 8));
+      for (const k of kodlar) sayilar[k] = (sayilar[k] || 0) + 1;
+    }
+    cevap(sayilar);
+  });
+
   /* ── Oyunu başlat (sadece host) ── */
   socket.on("start_game", ({ questions } = {}) => {
     const code = socket.roomCode;
@@ -295,7 +316,7 @@ io.on("connection", (socket) => {
 
     // Soruları kaydet, skorları sıfırla
     room.questions = Array.isArray(questions) ? questions : [];
-    room.players.forEach(p => { p.score = 0; p.dblAnsUsed = false; });
+    room.players.forEach(p => { p.score = 0; p.dblAnsUsed = false; p.fiftyUsed = false; });
     room.status = "playing";
 
     io.to(code).emit("game_started", {
@@ -308,6 +329,20 @@ io.on("connection", (socket) => {
 
     // 3 s sonra ilk soru (istemci countdown ile eş zamanlı)
     setTimeout(() => startQuestion(code, 0), 3_000);
+  });
+
+  /* ── Yarı Yarıya jokeri: gizlenecek iki yanlış şıkkı sunucu seçer (oyun başına bir kez) ── */
+  socket.on("use_fifty", () => {
+    const room = rooms[socket.roomCode];
+    if (!room || room.status !== "playing" || room.answers[socket.id]) return;
+    const me = room.players.find(p => p.id === socket.id);
+    const q  = room.questions[room.currentQuestion];
+    if (!me || me.fiftyUsed || !q) return;
+
+    me.fiftyUsed = true;
+    const yanlis = q.options.filter(o => o !== q.answer);
+    while (yanlis.length > 2) yanlis.splice(Math.floor(Math.random() * yanlis.length), 1);
+    socket.emit("fifty_result", { index: room.currentQuestion, hide: yanlis });
   });
 
   /* ── Oyuncu cevap verdi ── */

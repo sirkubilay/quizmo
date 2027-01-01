@@ -1,3 +1,5 @@
+import { kalip, aralikli } from "../../utils/kalip.js";
+import { gorulenler, soruKodu } from "../../utils/gorulenler.js";
 import diziFiimler from "./dizi-filmler.js";
 import genelKultur from "./genel-kultur.js";
 import cografya from "./cografya.js";
@@ -14,7 +16,6 @@ import cumhuriyetTarihi1 from "./cumhuriyet-tarihi-1.js";
 import dunyaTarihi1 from "./dunya-tarihi-1.js";
 import turkMutfagi1 from "./turk-mutfagi-1.js";
 import burclar1 from "./burclar-1.js";
-import universiteler1 from "./universiteler-1.js";
 import muzeler1 from "./muzeler-1.js";
 import dunyaMutfagi1 from "./dunya-mutfagi-1.js";
 import turkEdebiyati1 from "./turk-edebiyati-1.js";
@@ -77,9 +78,6 @@ const questionBank = {
   ],
   "burclar": [
     ...burclar1,
-  ],
-  "universiteler": [
-    ...universiteler1,
   ],
   "muzeler": [
     ...muzeler1,
@@ -163,57 +161,63 @@ function fisherYates(arr) {
 }
 
 /*
-  Zorluk belirtilmediğinde katmanlı örnekleme:
-  kolay / orta / zor'dan eşit pay alınır, sonra karıştırılır.
-  Böylece ilk sorular hep aynı zorlukta gelmiyor.
+  Oyunun sorularını seçer:
+  - zorluk belirtilmediyse kolay / orta / zor'dan eşit pay alınır,
+  - aynı kalıptan ("… hangi ülkedendir?" gibi) her 5 soruda en çok 1 soru çıkar,
+  - havuz yetmezse önce zorluk payı, sonra kalıp sınırı gevşetilir.
 */
-function stratifiedSample(pool, count) {
-  const buckets = {
-    easy:   fisherYates(pool.filter(q => q.difficulty === "easy")),
-    medium: fisherYates(pool.filter(q => q.difficulty === "medium")),
-    hard:   fisherYates(pool.filter(q => q.difficulty === "hard")),
+function secim(pool, count, difficulty) {
+  const enCok = Math.max(1, Math.ceil(count / 5));
+  const havuz = fisherYates(pool);
+  const picked = [], alinan = new Set(), say = {};
+  const al = (uygun, hedef, sinirli = true) => {
+    for (const q of havuz) {
+      if (picked.length >= hedef) return;
+      if (alinan.has(q) || !uygun(q)) continue;
+      const k = kalip(q);
+      if (sinirli && k && (say[k] || 0) >= enCok) continue;
+      if (k) say[k] = (say[k] || 0) + 1;
+      alinan.add(q);
+      picked.push(q);
+    }
   };
-  const base = Math.floor(count / 3);
-  const rem  = count % 3;
-
-  const wantEasy   = base + (rem > 0 ? 1 : 0);
-  const wantMedium = base + (rem > 1 ? 1 : 0);
-  const wantHard   = base;
-
-  const pickedEasy   = buckets.easy  .slice(0, wantEasy);
-  const pickedHard   = buckets.hard  .slice(0, wantHard);
-
-  // Zor soru yetmediyse eksik kısmı ortadan tamamla
-  const hardShortfall = wantHard - pickedHard.length;
-  const usedHardIds   = new Set(pickedHard.map(q => q.id ?? q.question));
-  const extraFromMed  = hardShortfall > 0
-    ? buckets.medium.filter(q => !usedHardIds.has(q.id ?? q.question)).slice(0, hardShortfall)
-    : [];
-
-  const mediumNeeded = wantMedium + hardShortfall - extraFromMed.length;
-  const usedIds      = new Set([...pickedEasy, ...pickedHard, ...extraFromMed].map(q => q.id ?? q.question));
-  const pickedMedium = buckets.medium
-    .filter(q => !usedIds.has(q.id ?? q.question))
-    .slice(0, mediumNeeded);
-
-  const picked = [...pickedEasy, ...pickedMedium, ...extraFromMed, ...pickedHard];
-
-  // Hâlâ eksikse (kolay/orta da bitmişse) kalan havuzdan tamamla
-  if (picked.length < count) {
-    const allUsed = new Set(picked.map(q => q.id ?? q.question));
-    const rest = fisherYates(pool.filter(q => !allUsed.has(q.id ?? q.question)));
-    picked.push(...rest.slice(0, count - picked.length));
+  if (!difficulty) {
+    const base = Math.floor(count / 3), rem = count % 3;
+    const pay = [["hard", base], ["medium", base + (rem > 1 ? 1 : 0)], ["easy", base + (rem > 0 ? 1 : 0)]];
+    for (const [d, n] of pay) al((q) => q.difficulty === d, picked.length + n);
+    al((q) => q.difficulty === "medium", count);
   }
-
-  return fisherYates(picked).slice(0, count);
+  al(() => true, count);
+  al(() => true, count, false);
+  return aralikli(fisherYates(picked));
 }
 
-export function getQuestions(categoryId, difficulty = null, count = 10) {
-  const all = questionBank[categoryId] || [];
-  if (difficulty) {
-    return fisherYates(all.filter(q => q.difficulty === difficulty)).slice(0, count);
+/*
+  Görülmemiş sorular önce gelir. Yetmezse eksik kısım en az kişinin gördüğü,
+  onların içinde de en eski görülen sorularla tamamlanır.
+  odadaki: online oyunda { soru kodu: kaç oyuncu gördü }
+*/
+function gorulmeyenler(categoryId, pool, count, odadaki) {
+  const sira = new Map(gorulenler(categoryId).map((k, i) => [k, i]));
+  const yeni = [], eski = [];
+  for (const q of pool) {
+    const kod = soruKodu(q);
+    const kisi = odadaki ? (odadaki[kod] || 0) : (sira.has(kod) ? 1 : 0);
+    if (kisi) eski.push({ q, kisi, sira: sira.get(kod) ?? -1 });
+    else yeni.push(q);
   }
-  return stratifiedSample(all, count);
+  if (yeni.length >= count) return yeni;
+  eski.sort((a, b) => a.kisi - b.kisi || a.sira - b.sira);
+  return [...yeni, ...eski.slice(0, count - yeni.length).map((e) => e.q)];
+}
+
+export function getQuestions(categoryId, difficulty = null, count = 10, odadaki = null) {
+  const all = gorulmeyenler(
+    categoryId,
+    (questionBank[categoryId] || []).filter(q => !difficulty || q.difficulty === difficulty),
+    count, odadaki,
+  );
+  return secim(all, count, difficulty);
 }
 
 export function hasQuestions(categoryId) {

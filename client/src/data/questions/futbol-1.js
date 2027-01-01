@@ -1,5051 +1,382 @@
 const futbol1 = [
-  {
-    "id": "futbol-1",
-    "question": "Dünya Kupası tarihinde turnuvayı 5 kez kazanan milli takım hangisidir?",
-    "options": [
-      "Almanya",
-      "Brezilya",
-      "İtalya",
-      "Arjantin"
-    ],
-    "answer": "Brezilya",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-2",
-    "question": "2000 yılında UEFA Kupası ve UEFA Süper Kupa'yı kazanarak Avrupa'da kupa kaldıran ilk ve tek Türk futbol takımı hangisidir?",
-    "options": [
-      "Fenerbahçe",
-      "Beşiktaş",
-      "Galatasaray",
-      "Trabzonspor"
-    ],
-    "answer": "Galatasaray",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-3",
-    "question": "Kariyeri boyunca attığı goller ve kazandığı 3 Dünya Kupası ile futbolun efsanesi haline gelen, 'Siyah İnci' lakaplı Brezilyalı futbolcu kimdir?",
-    "options": [
-      "Maradona",
-      "Pelé",
-      "Ronaldo Nazário",
-      "Ronaldinho"
-    ],
-    "answer": "Pelé",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-4",
-    "question": "Türkiye A Milli Futbol Takımı, tarihinin en büyük başarısını elde ederek Dünya 3.'sü olduğu Dünya Kupası turnuvasını hangi yıl oynamıştır?",
-    "options": [
-      "1954",
-      "1996",
-      "2002",
-      "2008"
-    ],
-    "answer": "2002",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-5",
-    "question": "Futbol kariyerinde en çok Ballon d'Or ödülü kazanma rekorunu elinde bulunduran ve 2022 Dünya Kupası'nı Arjantin ile kaldıran efsanevi oyuncu kimdir?",
-    "options": [
-      "Cristiano Ronaldo",
-      "Lionel Messi",
-      "Neymar",
-      "Kylian Mbappé"
-    ],
-    "answer": "Lionel Messi",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-6",
-    "question": "UEFA Şampiyonlar Ligi kupasını müzesine en çok götüren kulüp aşağıdakilerden hangisidir?",
-    "options": [
-      "FC Barcelona",
-      "Real Madrid",
-      "Atletico Madrid",
-      "AC Milan"
-    ],
-    "answer": "Real Madrid",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-7",
-    "question": "Türkiye Süper Lig tarihinde namağlup şampiyon olan ilk ve tek takım hangisidir?",
-    "options": [
-      "Galatasaray",
-      "Fenerbahçe",
-      "Beşiktaş",
-      "Trabzonspor"
-    ],
-    "answer": "Beşiktaş",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-8",
-    "question": "1986 Dünya Kupası'nda İngiltere'ye attığı golle futbol tarihine 'Tanrı'nın Eli' kavramını kazandıran futbolcu kimdir?",
-    "options": [
-      "Diego Maradona",
-      "Mario Kempes",
-      "Gabriel Batistuta",
-      "Hernan Crespo"
-    ],
-    "answer": "Diego Maradona",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-9",
-    "question": "Süper Lig tarihinde bir sezonda attığı 39 golle 'bir sezonda en çok gol atan futbolcu' rekorunu elinde bulunduran eski milli futbolcu kimdir?",
-    "options": [
-      "Tanju Çolak",
-      "Alex de Souza",
-      "Bafetimbi Gomis",
-      "Burak Yılmaz"
-    ],
-    "answer": "Tanju Çolak",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-10",
-    "question": "'Taçsız Kral' lakabıyla bilinen ve Türk futbolunun en ikonik golcülerinden biri olan isim kimdir?",
-    "options": [
-      "Metin Oktay",
-      "Gündüz Kılıç",
-      "Fatih Terim",
-      "Tanju Çolak"
-    ],
-    "answer": "Metin Oktay",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-11",
-    "question": "Tarihte UEFA Avrupa Şampiyonası'nı en fazla kazanan ülke hangisidir?",
-    "options": [
-      "Almanya",
-      "Fransa",
-      "İtalya",
-      "İspanya"
-    ],
-    "answer": "İspanya",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-12",
-    "question": "Fenerbahçe formasıyla özdeşleşen, 2006-07 ve 2010-11 sezonlarında Süper Lig gol kralı olan Brezilyalı efsane kimdir?",
-    "options": [
-      "Alex de Souza",
-      "Deivid de Souza",
-      "Robin Van Persie",
-      "Pierre van Hooijdonk"
-    ],
-    "answer": "Alex de Souza",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-13",
-    "question": "Avrupa kupalarında yarı finale yükselen ilk Türk takımı olan kulüp hangisidir?",
-    "options": [
-      "Bursaspor",
-      "Trabzonspor",
-      "Göztepe",
-      "Eskişehirspor"
-    ],
-    "answer": "Göztepe",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-14",
-    "question": "Dünya Kupası'nda attığı 16 golle 2014'ten 2026'ya kadar turnuva tarihinin en golcü oyuncusu olan Alman santrfor kimdir?",
-    "options": [
-      "Miroslav Klose",
-      "Gerd Müller",
-      "Ronaldo Nazário",
-      "Thomas Müller"
-    ],
-    "answer": "Miroslav Klose",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-15",
-    "question": "Türk futbolunda 'İmparator' lakabıyla anılan, Galatasaray ve A Milli Takım ile sayısız başarılara imza atan teknik direktör kimdir?",
-    "options": [
-      "Mustafa Denizli",
-      "Şenol Güneş",
-      "Fatih Terim",
-      "Aykut Kocaman"
-    ],
-    "answer": "Fatih Terim",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-16",
-    "question": "İngiltere Premier Lig tarihinde sezonu namağlup şampiyon tamamlayarak 'The Invincibles' unvanını alan kulüp hangisidir?",
-    "options": [
-      "Manchester United",
-      "Manchester City",
-      "Chelsea",
-      "Arsenal"
-    ],
-    "answer": "Arsenal",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-17",
-    "question": "Süper Lig tarihinde şampiyonluk sevinci yaşamış ilk Anadolu takımı hangisidir?",
-    "options": [
-      "Bursaspor",
-      "Trabzonspor",
-      "Gençlerbirliği",
-      "Eskişehirspor"
-    ],
-    "answer": "Trabzonspor",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-18",
-    "question": "Zinedine Zidane'ın 2006 Dünya Kupası finalinde İtalyan savunma oyuncusuna kafa atarak kırmızı kart gördüğü maçta, kafayı yiyen İtalyan futbolcu kimdir?",
-    "options": [
-      "Fabio Cannavaro",
-      "Marco Materazzi",
-      "Alessandro Nesta",
-      "Gennaro Gattuso"
-    ],
-    "answer": "Marco Materazzi",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-19",
-    "question": "Futbol dünyasında 'Total Futbol' ekolünün en büyük temsilcisi olan, Ajax ve Barcelona efsanesi Hollandalı futbol dâhisi kimdir?",
-    "options": [
-      "Johan Cruyff",
-      "Marco van Basten",
-      "Ruud Gullit",
-      "Dennis Bergkamp"
-    ],
-    "answer": "Johan Cruyff",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-20",
-    "question": "Türkiye A Milli Futbol Takımı'nın tarihindeki ilk golünü atan ve aynı zamanda felsefi duruşuyla bilinen efsane oyuncu kimdir?",
-    "options": [
-      "Zeki Rıza Sporel",
-      "Lefter Küçükandonyadis",
-      "Metin Oktay",
-      "Süleyman Seba"
-    ],
-    "answer": "Zeki Rıza Sporel",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-21",
-    "question": "2005 yılında İstanbul Atatürk Olimpiyat Stadyumu'nda oynanan ve Milan karşısında 3-0 geriye düşmesine rağmen kupayı kazanan Şampiyonlar Ligi şampiyonu kimdir?",
-    "options": [
-      "Liverpool",
-      "Manchester United",
-      "Chelsea",
-      "Arsenal"
-    ],
-    "answer": "Liverpool",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-22",
-    "question": "UEFA Şampiyonlar Ligi formatına geçildiğinden beri bu kupayı üst üste 3 kez kazanan tek teknik direktör kimdir?",
-    "options": [
-      "Pep Guardiola",
-      "Alex Ferguson",
-      "Zinedine Zidane",
-      "Carlo Ancelotti"
-    ],
-    "answer": "Zinedine Zidane",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-23",
-    "question": "Süper Lig'de Beşiktaş, Fenerbahçe ve Galatasaray'ı da şampiyon yapan ilk ve tek Türk teknik direktör kimdir?",
-    "options": [
-      "Fatih Terim",
-      "Mustafa Denizli",
-      "Şenol Güneş",
-      "Ayhan Koca"
-    ],
-    "answer": "Mustafa Denizli",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-24",
-    "question": "Kariyerinde hem futbol hem de basketbol milli takımında oynayarak 'Sinyor' lakabını alan Fenerbahçeli çok yönlü sporcu kimdir?",
-    "options": [
-      "Can Bartu",
-      "Lefter Küçükandonyadis",
-      "Fikret Arıcan",
-      "Cihat Arman"
-    ],
-    "answer": "Can Bartu",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-25",
-    "question": "İtalya Serie A liginde aynı takımda tam 25 sezon boyunca forma giyen savunma oyuncusu kimdir?",
-    "options": [
-      "Paolo Maldini",
-      "Franco Baresi",
-      "Javier Zanetti",
-      "Francesco Totti"
-    ],
-    "answer": "Paolo Maldini",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-26",
-    "question": "Avrupa Şampiyonası tarihinde turnuva formatında en çok gol atan oyuncu unvanına sahip olan Portekizli efsane kimdir?",
-    "options": [
-      "Cristiano Ronaldo",
-      "Michel Platini",
-      "Alan Shearer",
-      "Luiz Figo"
-    ],
-    "answer": "Cristiano Ronaldo",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-27",
-    "question": "Süper Lig tarihinde en uzun süre gol yememe rekorunu elinde bulunduran kaleci kimdir?",
-    "options": [
-      "Şenol Güneş",
-      "Rüştü Reçber",
-      "Volkan Demirel",
-      "Taffarel"
-    ],
-    "answer": "Şenol Güneş",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-28",
-    "question": "Bir takvim yılında, resmi maçlarda toplam 91 gol atarak kırılması imkansız bir rekoru elinde bulunduran futbolcu kimdir?",
-    "options": [
-      "Cristiano Ronaldo",
-      "Lionel Messi",
-      "Gerd Müller",
-      "Pelé"
-    ],
-    "answer": "Lionel Messi",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-29",
-    "question": "Galatasaray formasıyla kazanılan UEFA Kupası kadrosunun en önemli parçalarından olan, 'Karpatların Maradonası' lakaplı Rumen efsane kimdir?",
-    "options": [
-      "Gheorghe Hagi",
-      "Gheorghe Popescu",
-      "Adrian Mutu",
-      "Dorin Rotariu"
-    ],
-    "answer": "Gheorghe Hagi",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-31",
-    "question": "Fenerbahçe kulübünün kalesini uzun yıllar koruyan, 'Uçan Kaleci' lakaplı, sarı-lacivertli kulübün sembol isimlerinden olan kaleci kimdir?",
-    "options": [
-      "Cihat Arman",
-      "Rüştü Reçber",
-      "Volkan Demirel",
-      "Engin İpekoğlu"
-    ],
-    "answer": "Cihat Arman",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-32",
-    "question": "Afrika kıtasından çıkıp Ballon d'Or ödülünü kazanmayı başaran ilk ve tek futbolcu kimdir?",
-    "options": [
-      "George Weah",
-      "Samuel Eto'o",
-      "Didier Drogba",
-      "Sadio Mané"
-    ],
-    "answer": "George Weah",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-34",
-    "question": "Tarihteki ilk FIFA Dünya Kupası turnuvası 1930 yılında hangi ülkede düzenlenmiştir?",
-    "options": [
-      "Brezilya",
-      "Arjantin",
-      "Uruguay",
-      "Fransa"
-    ],
-    "answer": "Uruguay",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-35",
-    "question": "Fenerbahçe forması giyerken hızı ve kıvraklığı nedeniyle 'Şeytan' lakabını alan, Türk futbolunun unutulmaz kanat ve forvet oyuncusu kimdir?",
-    "options": [
-      "Rıdvan Dilmen",
-      "Oğuz Çetin",
-      "Aykut Kocaman",
-      "Tanju Çolak"
-    ],
-    "answer": "Rıdvan Dilmen",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-37",
-    "question": "Manchester United kulübünü tam 27 yıl boyunca yöneterek İngiliz futbol tarihine adını altın harflerle yazdıran efsanevi İskoç teknik direktör kimdir?",
-    "options": [
-      "Sir Alex Ferguson",
-      "Matt Busby",
-      "Arsène Wenger",
-      "Jose Mourinho"
-    ],
-    "answer": "Sir Alex Ferguson",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-38",
-    "question": "Süper Lig'de Dört Büyüklerin formalarını giymeyi başarmış nadir golcülerden biri hangisidir?",
-    "options": [
-      "Burak Yılmaz",
-      "Tümer Metin",
-      "Mehmet Topal",
-      "Emre Belözoğlu"
-    ],
-    "answer": "Burak Yılmaz",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-39",
-    "question": "1950'li yıllarda 'Altın Takım' olarak bilinen ve futbol dünyasını kasıp kavuran efsanevi Macaristan milli takımının kaptanı ve en büyük yıldızı kimdir?",
-    "options": [
-      "Ferenc Puskás",
-      "Sándor Kocsis",
-      "Nándor Hidegkuti",
-      "Zoltán Czibor"
-    ],
-    "answer": "Ferenc Puskás",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-40",
-    "question": "Fransa milli takımının 1998 Dünya Kupası ve 2000 Avrupa Şampiyonluğu kazanan kadrosunun beyni olan, kel kafası ve muhteşem tekniğiyle bilinen dünya efsanesi kimdir?",
-    "options": [
-      "Zinedine Zidane",
-      "Thierry Henry",
-      "Patrick Vieira",
-      "Didier Deschamps"
-    ],
-    "answer": "Zinedine Zidane",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-41",
-    "question": "A Milli Takım formasıyla EURO 2008'de mucizevi geri dönüşlere imza atarak yarı finale yükselen kadronun teknik direktörü kimdir?",
-    "options": [
-      "Fatih Terim",
-      "Mustafa Denizli",
-      "Şenol Güneş",
-      "Ersun Yanal"
-    ],
-    "answer": "Fatih Terim",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-42",
-    "question": "Şampiyonlar Ligi tarihinde bir sezonda en çok gol atan oyuncu rekorunu elinde bulunduran futbolcu hangisidir?",
-    "options": [
-      "Cristiano Ronaldo",
-      "Lionel Messi",
-      "Robert Lewandowski",
-      "Erling Haaland"
-    ],
-    "answer": "Cristiano Ronaldo",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-43",
-    "question": "Trabzonspor'un uzun yıllar maçlarını oynadığı eski stadyumuna adı verilen spor adamı kimdir?",
-    "options": [
-      "Hüseyin Avni Aker",
-      "Şamil Ekinci",
-      "Ahmet Suat Özyazıcı",
-      "Özkan Sümer"
-    ],
-    "answer": "Hüseyin Avni Aker",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-44",
-    "question": "Fransa milli takımının hem futbolcu hem de teknik direktör olarak Dünya Kupası kazanan ismi kimdir?",
-    "options": [
-      "Didier Deschamps",
-      "Zinedine Zidane",
-      "Laurent Blanc",
-      "Thierry Henry"
-    ],
-    "answer": "Didier Deschamps",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-45",
-    "question": "Şampiyonlar Ligi tarihinin ilk golünü 1992 yılında Club Brugge formasıyla Rangers ağlarına gönderen futbolcu kimdir?",
-    "options": [
-      "Daniel Amokachi",
-      "Jean-Pierre Papin",
-      "Marco van Basten",
-      "Alen Bokšić"
-    ],
-    "answer": "Daniel Amokachi",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-46",
-    "question": "Beşiktaş formasıyla Süper Lig'de gol kralı olan ilk yabancı futbolcu hangisidir?",
-    "options": [
-      "Pascal Nouma",
-      "Demba Ba",
-      "Mario Gomez",
-      "Vincent Aboubakar"
-    ],
-    "answer": "Mario Gomez",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-48",
-    "question": "Fenerbahçe formasıyla Süper Lig tarihinde 100 gol barajını geçen ilk yabancı futbolcu kimdir?",
-    "options": [
-      "Alex de Souza",
-      "Elvir Bolić",
-      "Pierre van Hooijdonk",
-      "Moussa Sow"
-    ],
-    "answer": "Alex de Souza",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-49",
-    "question": "1930 yılındaki ilk Dünya Kupası finalinde Arjantin'i 4-2 mağlup ederek ilk Dünya Kupası'nı kazanan ülke hangisidir?",
-    "options": [
-      "Uruguay",
-      "Brezilya",
-      "İtalya",
-      "Almanya"
-    ],
-    "answer": "Uruguay",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-50",
-    "question": "Avrupa kupalarında çeyrek finale yükselen ilk Türk takımı hangisidir?",
-    "options": [
-      "Galatasaray",
-      "Fenerbahçe",
-      "Beşiktaş",
-      "Göztepe"
-    ],
-    "answer": "Fenerbahçe",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-51",
-    "question": "İngiltere Premier Lig tarihinde 260 golle 'tüm zamanların en golcü oyuncusu' unvanını elinde bulunduran eski santrfor kimdir?",
-    "options": [
-      "Alan Shearer",
-      "Wayne Rooney",
-      "Thierry Henry",
-      "Harry Kane"
-    ],
-    "answer": "Alan Shearer",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-52",
-    "question": "Galatasaray formasıyla Süper Lig tarihinde gol kralı olmayı başaran ilk yabancı futbolcu hangisidir?",
-    "options": [
-      "Tarık Hodzic",
-      "Bafetimbi Gomis",
-      "Milan Baros",
-      "Mario Jardel"
-    ],
-    "answer": "Tarık Hodzic",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-53",
-    "question": "Kariyerinde Ajax, Real Madrid, Milan ve Juventus formaları giyen ve Şampiyonlar Ligi kupasını 3 farklı kulüple kazanan tek futbolcu kimdir?",
-    "options": [
-      "Clarence Seedorf",
-      "Cristiano Ronaldo",
-      "Zlatan Ibrahimović",
-      "Samuel Eto'o"
-    ],
-    "answer": "Clarence Seedorf",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-54",
-    "question": "A Milli Futbol Takımı'nın katıldığı ilk uluslararası turnuva olan 1924 Yaz Olimpiyatları'ndaki teknik direktörü kimdir?",
-    "options": [
-      "Billy Hunter",
-      "Gündüz Kılıç",
-      "Bela Guttmann",
-      "Sandro Puppo"
-    ],
-    "answer": "Billy Hunter",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-55",
-    "question": "1956 yılından itibaren verilmeye başlanan Ballon d'Or ödülünü kazanan ilk futbolcu kimdir?",
-    "options": [
-      "Stanley Matthews",
-      "Alfredo Di Stéfano",
-      "Raymond Kopa",
-      "Duncan Edwards"
-    ],
-    "answer": "Stanley Matthews",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-56",
-    "question": "Süper Lig tarihinde en çok şampiyonluk kazanan teknik direktör hangisidir?",
-    "options": [
-      "Fatih Terim",
-      "Ahmet Suat Özyazıcı",
-      "Mustafa Denizli",
-      "Aykut Kocaman"
-    ],
-    "answer": "Fatih Terim",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-57",
-    "question": "Uluslararası Futbol Tarihi ve İstatistikleri Federasyonu verilerine göre 20. yüzyılın en iyi kalecisi seçilen isim kimdir?",
-    "options": [
-      "Lev Yashin",
-      "Gordon Banks",
-      "Dino Zoff",
-      "Sepp Maier"
-    ],
-    "answer": "Lev Yashin",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-58",
-    "question": "Fenerbahçe kulübünün Süper Lig tarihinde bir sezonda ulaştığı en yüksek gol sayısı hangi teknik direktör döneminde gerçekleşmiştir?",
-    "options": [
-      "Todor Veselinović",
-      "Christoph Daum",
-      "Carlos Alberto Parreira",
-      "Aykut Kocaman"
-    ],
-    "answer": "Todor Veselinović",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-59",
-    "question": "Avrupa Futbol Şampiyonası tarihinin ilk turnuvası olan 1960 şampiyonasında kupayı kazanan ülke hangisidir?",
-    "options": [
-      "Sovyetler Birliği",
-      "Yugoslavya",
-      "Fransa",
-      "İspanya"
-    ],
-    "answer": "Sovyetler Birliği",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-60",
-    "question": "Beşiktaş'ın Süper Lig tarihinde mağlubiyet almadan şampiyon tamamladığı sezon hangisidir?",
-    "options": [
-      "1991-1992",
-      "2002-2003",
-      "1989-1990",
-      "2015-2016"
-    ],
-    "answer": "1991-1992",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-62",
-    "question": "Trabzonspor kulübünün Süper Lig tarihindeki ilk gol kralı olan futbolcu hangisidir?",
-    "options": [
-      "Necmi Perekli",
-      "Hami Mandıralı",
-      "Fatih Tekke",
-      "Burak Yılmaz"
-    ],
-    "answer": "Necmi Perekli",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-63",
-    "question": "Kariyeri boyunca 130'dan fazla gol atarak futbol tarihinin en golcü kalecisi unvanını elinde bulunduran Brezilyalı kimdir?",
-    "options": [
-      "Rogério Ceni",
-      "José Luis Chilavert",
-      "René Higuita",
-      "Jorge Campos"
-    ],
-    "answer": "Rogério Ceni",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-64",
-    "question": "Süper Lig tarihinde hem futbolcu hem de teknik direktör olarak şampiyonluk yaşayan ilk isim kimdir?",
-    "options": [
-      "Aykut Kocaman",
-      "Hamza Hamzaoğlu",
-      "Şenol Güneş",
-      "Sergen Yalçın"
-    ],
-    "answer": "Aykut Kocaman",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-65",
-    "question": "İspanya La Liga tarihinde Lionel Messi'nin ardından en çok gol atan ikinci futbolcu kimdir?",
-    "options": [
-      "Cristiano Ronaldo",
-      "Raúl González",
-      "Karim Benzema",
-      "Hugo Sánchez"
-    ],
-    "answer": "Cristiano Ronaldo",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-66",
-    "question": "Bir futbol maçında, ceza sahası içindeki bir savunma oyuncusunun elle oynaması veya nizami olmayan müdahalesi sonucu hakemin hükmettiği vuruş hangisidir?",
-    "options": [
-      "Penaltı",
-      "Endirekt serbest vuruş",
-      "Korner",
-      "Taç atışı"
-    ],
-    "answer": "Penaltı",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-67",
-    "question": "İtalya Serie A ligi tarihinde en çok maça çıkma rekorunu elinde bulunduran kaleci kimdir?",
-    "options": [
-      "Gianluigi Buffon",
-      "Dino Zoff",
-      "Walter Zenga",
-      "Gianluca Pagliuca"
-    ],
-    "answer": "Gianluigi Buffon",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-68",
-    "question": "A Milli Futbol Takımı formasıyla çıktığı 120 maçla 'milli formayı en çok giyen futbolcu' unvanına sahip olan isim kimdir?",
-    "options": [
-      "Rüştü Reçber",
-      "Hakan Şükür",
-      "Bülent Korkmaz",
-      "Emre Belözoğlu"
-    ],
-    "answer": "Rüştü Reçber",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-69",
-    "question": "Copa America turnuvasını tarihinde en çok kazanan ülke hangisidir?",
-    "options": [
-      "Arjantin",
-      "Uruguay",
-      "Brezilya",
-      "Şili"
-    ],
-    "answer": "Arjantin",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-70",
-    "question": "Süper Lig tarihinde Dört Büyüklerin tamamında profesyonel olarak forma giyen ilk futbolcu kimdir?",
-    "options": [
-      "Sergen Yalçın",
-      "Burak Yılmaz",
-      "Mehmet Topal",
-      "Olcan Adın"
-    ],
-    "answer": "Sergen Yalçın",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-71",
-    "question": "Almanya Bundesliga tarihinde bir sezonda en çok gol atan futbolcu unvanını elinde bulunduran oyuncu hangisidir?",
-    "options": [
-      "Robert Lewandowski",
-      "Gerd Müller",
-      "Timo Werner",
-      "Pierre-Emerick Aubameyang"
-    ],
-    "answer": "Robert Lewandowski",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-72",
-    "question": "Avrupa kupalarında üç farklı turnuvada da şampiyonluk yaşayan ilk İtalyan kulübü hangisidir?",
-    "options": [
-      "Juventus",
-      "AC Milan",
-      "Inter",
-      "AS Roma"
-    ],
-    "answer": "Juventus",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-73",
-    "question": "Galatasaray'ın 2000 yılında UEFA Kupası finalinde karşılaştığı ve penaltılarla mağlup ettiği İngiliz futbol takımı hangisidir?",
-    "options": [
-      "Arsenal",
-      "Leeds United",
-      "Liverpool",
-      "Chelsea"
-    ],
-    "answer": "Arsenal",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-74",
-    "question": "Asya Futbol Konfederasyonu tarafından düzenlenen Asya Kupası'nı tarihinde en çok kazanan milli takım hangisidir?",
-    "options": [
-      "Japonya",
-      "Suudi Arabistan",
-      "İran",
-      "Güney Kore"
-    ],
-    "answer": "Japonya",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-76",
-    "question": "Fransa Ligue 1 tarihinde tüm zamanların en golcü futbolcusu unvanına sahip olan Delio Onnis hangi ülkenin vatandaşıdır?",
-    "options": [
-      "Arjantin",
-      "Fransa",
-      "İtalya",
-      "Uruguay"
-    ],
-    "answer": "Arjantin",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-77",
-    "question": "Süper Lig tarihinde bir sezonda en az gol yiyerek şampiyon olan kaleci ve takımı hangisidir?",
-    "options": [
-      "Şenol Güneş - Trabzonspor",
-      "Rüştü Reçber - Fenerbahçe",
-      "Claudio Taffarel - Galatasaray",
-      "Fernando Muslera - Galatasaray"
-    ],
-    "answer": "Şenol Güneş - Trabzonspor",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-78",
-    "question": "Okyanusya Futbol Konfederasyonu'ndan ayrılarak 2006 yılında Asya Futbol Konfederasyonu'na resmi olarak geçiş yapan ülke hangisidir?",
-    "options": [
-      "Avustralya",
-      "Yeni Zelanda",
-      "Fiji",
-      "Samoa"
-    ],
-    "answer": "Avustralya",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-80",
-    "question": "Futbol kurallarını belirleyen ve bu konuda tek yetkili merci olan kurulun açılımı nedir?",
-    "options": [
-      "International Football Association Board",
-      "International Federation of Association Football",
-      "Intercontinental Football Advisory Bureau",
-      "Independent Football Arbitration Body"
-    ],
-    "answer": "International Football Association Board",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-81",
-    "question": "Türkiye Profesyonel Futbol Ligi resmi olarak hangi yıl kurulmuş ve ilk şampiyonunu belirlemiştir?",
-    "options": [
-      "1959",
-      "1955",
-      "1963",
-      "1950"
-    ],
-    "answer": "1959",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-82",
-    "question": "UEFA Avrupa Ligi turnuvasını tarihinde en çok kazanan futbol kulübü hangisidir?",
-    "options": [
-      "Sevilla",
-      "Inter",
-      "Juventus",
-      "Liverpool"
-    ],
-    "answer": "Sevilla",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-83",
-    "question": "Beşiktaş'ın 2016 yılında açılan stadyumu, açılışında hangi adı taşıyordu?",
-    "options": [
-      "Vodafone Park",
-      "Türk Telekom Stadyumu",
-      "Ülker Stadyumu",
-      "Atatürk Olimpiyat Stadyumu"
-    ],
-    "answer": "Vodafone Park",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-84",
-    "question": "Afrika Uluslar Kupası'nı tarihinde en çok kazanan milli takım hangisidir?",
-    "options": [
-      "Mısır",
-      "Kamerun",
-      "Gana",
-      "Nijerya"
-    ],
-    "answer": "Mısır",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-85",
-    "question": "Fenerbahçe Şükrü Saracoğlu Stadyumu, hangi yıl düzenlenen UEFA Kupası final maçına ev sahipliği yapmıştır?",
-    "options": [
-      "2009",
-      "2005",
-      "2011",
-      "2007"
-    ],
-    "answer": "2009",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-86",
-    "question": "Kariyerinde 4 farklı Dünya Kupası turnuvasında gol atmayı başaran ilk futbolcu kimdir?",
-    "options": [
-      "Miroslav Klose",
-      "Pelé",
-      "Cristiano Ronaldo",
-      "Ronaldo Nazário"
-    ],
-    "answer": "Pelé",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-87",
-    "question": "CONCACAF tarafından düzenlenen Altın Kupa'yı en çok kazanan ülke hangisidir?",
-    "options": [
-      "Meksika",
-      "Amerika Birleşik Devletleri",
-      "Kosta Rika",
-      "Kanada"
-    ],
-    "answer": "Meksika",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-88",
-    "question": "Trabzonspor kulübünün Süper Lig tarihinde elde ettiği toplam şampiyonluk sayısı kaçtır?",
-    "options": [
-      "7",
-      "6",
-      "8",
-      "5"
-    ],
-    "answer": "7",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-90",
-    "question": "UEFA Şampiyonlar Ligi kupasını teknik direktör olarak 5 kez kazanarak bu turnuvayı en çok kazanan teknik adam unvanını elinde bulunduran İtalyan çalıştırıcı kimdir?",
-    "options": [
-      "Carlo Ancelotti",
-      "Pep Guardiola",
-      "Zinedine Zidane",
-      "Sir Alex Ferguson"
-    ],
-    "answer": "Carlo Ancelotti",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-92",
-    "question": "2010 FIFA Dünya Kupası finalinde Hollanda'ya uzatma dakikalarında attığı golle İspanya'yı tarihinin ilk Dünya Şampiyonluğuna taşıyan orta saha oyuncusu kimdir?",
-    "options": [
-      "Andrés Iniesta",
-      "Xavi Hernández",
-      "Cesc Fàbregas",
-      "Xabi Alonso"
-    ],
-    "answer": "Andrés Iniesta",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-94",
-    "question": "Uluslararası futbol ödüllerinde kalecilere verilen ödüle ismi sunulan Lev Yaşin, kariyeri boyunca hangi lakapla anılmıştır?",
-    "options": [
-      "Kara Örümcek",
-      "Uçan Panter",
-      "Demir Duvar",
-      "Ahtapot"
-    ],
-    "answer": "Kara Örümcek",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-95",
-    "question": "Türkiye Süper Ligi'nde 'Üç Büyükler' olarak adlandırılan Beşiktaş, Fenerbahçe ve Galatasaray kulüpleri hangi şehrin takımlarıdır?",
-    "options": [
-      "İstanbul",
-      "Ankara",
-      "İzmir",
-      "Trabzon"
-    ],
-    "answer": "İstanbul",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-96",
-    "question": "İtalya Serie A ekiplerinden AS Roma'da 24 sezon geçirerek kulüp tarihinde en çok forma giyen ve en çok gol atan oyuncu olan efsanevi isim kimdir?",
-    "options": [
-      "Francesco Totti",
-      "Alessandro Del Piero",
-      "Roberto Baggio",
-      "Filippo Inzaghi"
-    ],
-    "answer": "Francesco Totti",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-97",
-    "question": "Beşiktaş'ın 1989-1992 yılları arasında Süper Lig'de üst üste 3 kez şampiyon olmasını sağlayan İngiliz teknik direktör kimdir?",
-    "options": [
-      "Gordon Milne",
-      "Christoph Daum",
-      "John Toshack",
-      "Karl-Heinz Feldkamp"
-    ],
-    "answer": "Gordon Milne",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-98",
-    "question": "1992 yılında düzenlenen Avrupa Futbol Şampiyonası'na Yugoslavya'nın ihraç edilmesi üzerine turnuvaya son anda dahil edilip şampiyon olan ülke hangisidir?",
-    "options": [
-      "Danimarka",
-      "İsveç",
-      "Hollanda",
-      "Yunanistan"
-    ],
-    "answer": "Danimarka",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-101",
-    "question": "Trabzonspor'un başında 1970'li ve 80'li yıllarda 4 Süper Lig şampiyonluğu kazanan teknik direktör kimdir?",
-    "options": [
-      "Ahmet Suat Özyazıcı",
-      "Özkan Sümer",
-      "Şenol Güneş",
-      "Yılmaz Vural"
-    ],
-    "answer": "Ahmet Suat Özyazıcı",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-102",
-    "question": "Futbol dünyasının prestijli bireysel ödülü Ballon d'Or'u tarihte 3 kez üst üste kazanan ilk futbolcu kimdir?",
-    "options": [
-      "Michel Platini",
-      "Johan Cruyff",
-      "Marco van Basten",
-      "Lionel Messi"
-    ],
-    "answer": "Michel Platini",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-103",
-    "question": "Türkiye A Milli Futbol Takımı'nın Dünya üçüncüsü olduğu 2002 FIFA Dünya Kupası turnuvasında kaleyi koruyan ve turnuvanın en iyi kalecilerinden biri seçilen isim kimdir?",
-    "options": [
-      "Rüştü Reçber",
-      "Volkan Demirel",
-      "Engin İpekoğlu",
-      "Hayrettin Demirbaş"
-    ],
-    "answer": "Rüştü Reçber",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-104",
-    "question": "Almanya milli takımı ve Bayern Münih formalarıyla dünya futbolunda 'Libero' rolünün öncüsü olan, 'Kayzer' lakaplı futbol adamı kimdir?",
-    "options": [
-      "Franz Beckenbauer",
-      "Gerd Müller",
-      "Lothar Matthäus",
-      "Karl-Heinz Rummenigge"
-    ],
-    "answer": "Franz Beckenbauer",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-105",
-    "question": "Beşiktaş Kulübü'nde 1984-2000 yılları arasında aralıksız olarak 16 yıl boyunca başkanlık görevini yürüten spor adamı kimdir?",
-    "options": [
-      "Süleyman Seba",
-      "Hakkı Yeten",
-      "Mehmet Üstünkaya",
-      "Yıldırım Demirören"
-    ],
-    "answer": "Süleyman Seba",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-106",
-    "question": "UEFA Şampiyonlar Ligi'nin modern formatına geçildiği 1992 yılından bu yana bu turnuvayı üst üste 3 kez kazanan tek takım hangisidir?",
-    "options": [
-      "Real Madrid",
-      "FC Barcelona",
-      "Bayern Münih",
-      "AC Milan"
-    ],
-    "answer": "Real Madrid",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-109",
-    "question": "Türkiye A Milli Futbol Takımı'nın EURO 2008 çeyrek finalinde Hırvatistan'a karşı 120+2. dakikada attığı golle maçı penaltılara götüren santrfor kimdir?",
-    "options": [
-      "Semih Şentürk",
-      "Nihat Kahveci",
-      "Tuncay Şanlı",
-      "Arda Turan"
-    ],
-    "answer": "Semih Şentürk",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-110",
-    "question": "1950'li yıllarda Ferenc Puskás önderliğinde 'Altın Takım' lakabıyla anılan ve 1954 Dünya Kupası'nda final oynayan milli takım hangisidir?",
-    "options": [
-      "Macaristan",
-      "Uruguay",
-      "Avusturya",
-      "Brezilya"
-    ],
-    "answer": "Macaristan",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-111",
-    "question": "Galatasaray'ın 2000 yılındaki UEFA Kupası finalinde Arsenal'a karşı seri penaltı atışlarında son penaltıyı gole çeviren Rumen defans oyuncusu kimdir?",
-    "options": [
-      "Gheorghe Popescu",
-      "Gheorghe Hagi",
-      "Iulian Filipescu",
-      "Adrian Ilie"
-    ],
-    "answer": "Gheorghe Popescu",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-112",
-    "question": "Kariyeri boyunca Manchester United ve Real Madrid formaları giyen, frikikleri ve kavisli paslarıyla tanınan İngiliz futbol ikonu kimdir?",
-    "options": [
-      "David Beckham",
-      "Steven Gerrard",
-      "Frank Lampard",
-      "Paul Scholes"
-    ],
-    "answer": "David Beckham",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-115",
-    "question": "Beşiktaş'ın 1980'li ve 90'lı yıllardaki kadrosunda yer alan ve taraftarlar tarafından isimleri bir arada bestelenen yerli hücum üçlüsü hangisidir?",
-    "options": [
-      "Metin - Ali - Feyyaz",
-      "Oğuz - Aykut - Rıdvan",
-      "Feyyaz - Les Ferdinand - Amokachi",
-      "Sergen - Oktay - Ertuğrul"
-    ],
-    "answer": "Metin - Ali - Feyyaz",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-119",
-    "question": "Fenerbahçe tarihinin en çok gol atan isimlerinden olan ve Türk futbolunda 'Ordinaryüs' lakabıyla anılan forvet oyuncusu kimdir?",
-    "options": [
-      "Lefter Küçükandonyadis",
-      "Can Bartu",
-      "Basri Dirimlili",
-      "Cihat Arman"
-    ],
-    "answer": "Lefter Küçükandonyadis",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-120",
-    "question": "1996-2018 yılları arasında Arsenal kulübünün teknik direktörlüğünü yürüten Fransız spor adamı kimdir?",
-    "options": [
-      "Arsène Wenger",
-      "Gerard Houllier",
-      "Jacques Santini",
-      "Didier Deschamps"
-    ],
-    "answer": "Arsène Wenger",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-125",
-    "question": "İspanya milli takımı ve FC Barcelona formasıyla 'tiki-taka' oyun tarzının merkezinde yer alan, sonradan Barcelona'yı teknik direktör olarak da çalıştıran eski orta saha oyuncusu kimdir?",
-    "options": [
-      "Xavi Hernández",
-      "Andrés Iniesta",
-      "Sergio Busquets",
-      "Cesc Fàbregas"
-    ],
-    "answer": "Xavi Hernández",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-130",
-    "question": "Beşiktaş'ın Süper Lig şampiyonluklarında pay sahibi olan, frikikleri ve sol ayağıyla tanınan, 2020-2021 sezonunda takımı teknik direktör olarak da şampiyon yapan Türk futbol adamı kimdir?",
-    "options": [
-      "Sergen Yalçın",
-      "Tümer Metin",
-      "Mehmet Özdilek",
-      "Yusuf Şimşek"
-    ],
-    "answer": "Sergen Yalçın",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-137",
-    "question": "Süper Lig tarihinde şampiyonluk yaşayan takımlar dışında, ligi ikinci sırada tamamlamayı başaran ilk Anadolu kulübü hangisidir?",
-    "options": [
-      "Eskişehirspor",
-      "Adanaspor",
-      "Sivasspor",
-      "Gaziantepspor"
-    ],
-    "answer": "Eskişehirspor",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-138",
-    "question": "İngiltere Premier Lig tarihinde 'tüm zamanların en çok asist yapan yabancı oyuncusu' unvanı hangi futbolcuya aittir?",
-    "options": [
-      "Cesc Fàbregas",
-      "Kevin De Bruyne",
-      "Dennis Bergkamp",
-      "David Silva"
-    ],
-    "answer": "Kevin De Bruyne",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-140",
-    "question": "UEFA Şampiyonlar Ligi tarihinde, turnuva modern formatına geçtikten sonra finale yükselmeyi başaran ilk Fransız kulübü hangisidir?",
-    "options": [
-      "Olympique Marsilya",
-      "AS Monaco",
-      "Paris Saint-Germain",
-      "Stade de Reims"
-    ],
-    "answer": "Olympique Marsilya",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-141",
-    "question": "Beşiktaş'ın Süper Lig tarihinde en uzun süre yenilmeme rekoru olan 48 maçlık seri hangi teknik direktör döneminde başlamıştır?",
-    "options": [
-      "Gordon Milne",
-      "Christoph Daum",
-      "Mircea Lucescu",
-      "Şenol Güneş"
-    ],
-    "answer": "Gordon Milne",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-142",
-    "question": "Tarihte hem UEFA Şampiyonlar Ligi'ni, hem Avrupa Futbol Şampiyonası'nı hem de Ballon d'Or ödülünü aynı yıl kazanan ilk futbolcu kimdir?",
-    "options": [
-      "Luis Suárez",
-      "Bobby Charlton",
-      "Michel Platini",
-      "Cristiano Ronaldo"
-    ],
-    "answer": "Cristiano Ronaldo",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-144",
-    "question": "FIFA Dünya Kupası tarihinde tek bir turnuvada en çok gol atan futbolcu unvanı hangi efsanevi oyuncuya aittir?",
-    "options": [
-      "Just Fontaine",
-      "Gerd Müller",
-      "Pelé",
-      "Ronaldo Nazário"
-    ],
-    "answer": "Just Fontaine",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-145",
-    "question": "2024 yılında Berlin'de oynanan Avrupa Futbol Şampiyonası finalinde şampiyonluğa ulaşan milli takım hangisidir?",
-    "options": [
-      "İngiltere",
-      "Fransa",
-      "İspanya",
-      "Hollanda"
-    ],
-    "answer": "İspanya",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-147",
-    "question": "Copa America tarihinde turnuvayı üst üste 3 kez kazanarak bu başarıya ulaşan tek milli takım hangisidir?",
-    "options": [
-      "Arjantin",
-      "Uruguay",
-      "Brezilya",
-      "Şili"
-    ],
-    "answer": "Arjantin",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-149",
-    "question": "İtalya Serie A tarihinde Juventus forması giyerken üst üste iki kez Ballon d'Or kazanan ilk Fransız futbolcu kimdir?",
-    "options": [
-      "Michel Platini",
-      "Zinedine Zidane",
-      "Raymond Kopa",
-      "Jean-Pierre Papin"
-    ],
-    "answer": "Michel Platini",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-150",
-    "question": "Trabzonspor kulübünün Süper Lig tarihinde en çok şampiyonluk yaşayan yerli kalecisi kimdir?",
-    "options": [
-      "Şenol Güneş",
-      "Onur Kıvrak",
-      "Uğurcan Çakır",
-      "Metin Aktaş"
-    ],
-    "answer": "Şenol Güneş",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-151",
-    "question": "Almanya Bundesliga tarihinde, Bayern Münih dışında Şampiyon Kulüpler Kupası/Şampiyonlar Ligi'ni kazanmayı başaran ilk Alman kulübü hangisidir?",
-    "options": [
-      "Borussia Dortmund",
-      "Hamburger SV",
-      "Werder Bremen",
-      "Borussia Mönchengladbach"
-    ],
-    "answer": "Hamburger SV",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-152",
-    "question": "Bir futbol karşılaşmasında ofsayt pozisyonu değerlendirilirken esas alınan kural hangisidir?",
-    "options": [
-      "Pas anında oyuncunun kaleye hem toptan hem de sondan ikinci rakipten yakın olması",
-      "Oyuncunun kaleciyle karşı karşıya kalması",
-      "Topun taç çizgisini tamamen geçmesi",
-      "Oyuncunun ceza sahası içinde faul yapması"
-    ],
-    "answer": "Pas anında oyuncunun kaleye hem toptan hem de sondan ikinci rakipten yakın olması",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-153",
-    "question": "Tarihte ilk kez düzenlenen FIFA Konfederasyonlar Kupası'nı müzesine götüren milli takım hangisidir?",
-    "options": [
-      "Arjantin",
-      "Suudi Arabistan",
-      "Brezilya",
-      "Amerika Birleşik Devletleri"
-    ],
-    "answer": "Arjantin",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-155",
-    "question": "Premier Lig tarihinde 8 kırmızı kartla en çok kırmızı kart gören oyunculardan biri kimdir?",
-    "options": [
-      "Patrick Vieira",
-      "Roy Keane",
-      "John Terry",
-      "Joey Barton"
-    ],
-    "answer": "Patrick Vieira",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-156",
-    "question": "Süper Lig tarihinde 'Üç Büyükler' dışında şampiyonluk yaşayan üçüncü kulüp hangisidir?",
-    "options": [
-      "İstanbul Başakşehir",
-      "Bursaspor",
-      "Sivasspor",
-      "Konyaspor"
-    ],
-    "answer": "İstanbul Başakşehir",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-157",
-    "question": "Şampiyon Kulüpler Kupası / Şampiyonlar Ligi tarihinde iki ayrı finalde hat-trick yapan tek futbolcu kimdir?",
-    "options": [
-      "Ferenc Puskás",
-      "Alfredo Di Stéfano",
-      "Cristiano Ronaldo",
-      "Gerd Müller"
-    ],
-    "answer": "Ferenc Puskás",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-158",
-    "question": "Galatasaray formasıyla Süper Lig'de üst üste 4 yıl şampiyon olunan dönemin kulüp başkanı kimdir?",
-    "options": [
-      "Faruk Süren",
-      "Alp Yalman",
-      "Mehmet Cansun",
-      "Özhan Canaydın"
-    ],
-    "answer": "Faruk Süren",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-159",
-    "question": "1930 yılındaki ilk FIFA Dünya Kupası'nda turnuvanın ve futbol tarihinin ilk golünü atan Fransız futbolcu kimdir?",
-    "options": [
-      "Lucien Laurent",
-      "Guillermo Stábile",
-      "Pedro Cea",
-      "Marcel Langiller"
-    ],
-    "answer": "Lucien Laurent",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-160",
-    "question": "Fenerbahçe forması giyerken Süper Lig'de iki farklı sezonda gol kralı olmayı başaran tek yabancı futbolcu kimdir?",
-    "options": [
-      "Alex de Souza",
-      "Pierre van Hooijdonk",
-      "Elvir Bolić",
-      "Enner Valencia"
-    ],
-    "answer": "Alex de Souza",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-161",
-    "question": "Afrika Uluslar Kupası tarihinde en çok gol atan tüm zamanların en golcü futbolcusu kimdir?",
-    "options": [
-      "Samuel Eto'o",
-      "Laurent Pokou",
-      "Rashidi Yekini",
-      "Didier Drogba"
-    ],
-    "answer": "Samuel Eto'o",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-162",
-    "question": "Süper Lig tarihinde bir sezonda en çok galibiyet alan takım unvanı hangisine aittir?",
-    "options": [
-      "Galatasaray",
-      "Fenerbahçe",
-      "Beşiktaş",
-      "Trabzonspor"
-    ],
-    "answer": "Galatasaray",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-163",
-    "question": "Asya Futbol Konfederasyonu Şampiyonlar Ligi turnuvasını tarihinde en çok kazanan Suudi Arabistan kulübü hangisidir?",
-    "options": [
-      "Al-Hilal",
-      "Al-Ittihad",
-      "Al-Nassr",
-      "Al-Ahli"
-    ],
-    "answer": "Al-Hilal",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-164",
-    "question": "Beşiktaş'ın Süper Lig tarihinde resmi maçlarda en çok forma giyen yabancı futbolcusu unvanı kime aittir?",
-    "options": [
-      "Atiba Hutchinson",
-      "Bobô",
-      "Ricardo Quaresma",
-      "Filip Hološko"
-    ],
-    "answer": "Atiba Hutchinson",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-165",
-    "question": "Fransa Ligue 1 tarihinde üst üste 7 kez şampiyon olarak lig tarihinin en uzun şampiyonluk serisi rekorunu elinde bulunduran kulüp hangisidir?",
-    "options": [
-      "Olympique Lyon",
-      "Paris Saint-Germain",
-      "Saint-Étienne",
-      "Olympique Marsilya"
-    ],
-    "answer": "Olympique Lyon",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-166",
-    "question": "Trabzonspor kulübünün Süper Lig tarihinde elde ettiği ilk şampiyonlukta takımın teknik direktörü kimdir?",
-    "options": [
-      "Ahmet Suat Özyazıcı",
-      "Özkan Sümer",
-      "Şenol Güneş",
-      "Turgay Şeren"
-    ],
-    "answer": "Ahmet Suat Özyazıcı",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-168",
-    "question": "2017-18 sezonunda Galatasaray formasıyla 29 gol atarak Süper Lig gol kralı olan yabancı forvet kimdir?",
-    "options": [
-      "Bafetimbi Gomis",
-      "Mbaye Diagne",
-      "Mario Jardel",
-      "Milan Baroš"
-    ],
-    "answer": "Bafetimbi Gomis",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-169",
-    "question": "Okyanusya Futbol Konfederasyonu Şampiyonlar Ligi turnuvasını tarihinde en çok kazanan Yeni Zelanda kulübü hangisidir?",
-    "options": [
-      "Auckland City",
-      "Waitakere United",
-      "Team Wellington",
-      "Wollongong Wolves"
-    ],
-    "answer": "Auckland City",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-170",
-    "question": "Fenerbahçe'nin Süper Lig tarihinde bir sezonda ulaştığı en yüksek gol sayısı hangi sezonda gerçekleşmiştir?",
-    "options": [
-      "1988-1989",
-      "2004-2005",
-      "1959-1960",
-      "2010-2011"
-    ],
-    "answer": "1988-1989",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-171",
-    "question": "CONCACAF Altın Kupa tarihinde turnuvayı Meksika ve ABD dışında kazanmayı başaran tek ülke hangisidir?",
-    "options": [
-      "Kanada",
-      "Kosta Rika",
-      "Honduras",
-      "Jamaika"
-    ],
-    "answer": "Kanada",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-172",
-    "question": "Futbol karşılaşmalarında oyuncuların formalarının arkasında taşımak zorunda olduğu, hakemin oyuncuyu tanımlamasını sağlayan unsur hangisidir?",
-    "options": [
-      "Sırt Numarası",
-      "Takım Logosu",
-      "Sponsor Amblemi",
-      "Ülke Bayrağı"
-    ],
-    "answer": "Sırt Numarası",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-173",
-    "question": "İspanya La Liga tarihinde Real Madrid formasıyla en çok maça çıkan efsanevi futbolcu kimdir?",
-    "options": [
-      "Raúl González",
-      "Iker Casillas",
-      "Manolo Sanchís",
-      "Sergio Ramos"
-    ],
-    "answer": "Raúl González",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-175",
-    "question": "UEFA Avrupa Ligi turnuvasını üst üste 3 kez kazanarak turnuva tarihinin en uzun serisini yakalayan takım hangisidir?",
-    "options": [
-      "Sevilla",
-      "Atletico Madrid",
-      "Juventus",
-      "Inter"
-    ],
-    "answer": "Sevilla",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-176",
-    "question": "A Milli Futbol Takımı'nın Dünya 3.'sü olduğu 2002 FIFA Dünya Kupası turnuvasında takımın başında yer alan teknik direktör kimdir?",
-    "options": [
-      "Şenol Güneş",
-      "Fatih Terim",
-      "Mustafa Denizli",
-      "Ersun Yanal"
-    ],
-    "answer": "Şenol Güneş",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-177",
-    "question": "İtalya Serie A tarihinde kalesini üst üste en uzun süre gole kapatarak lig rekorunu kıran kaleci kimdir?",
-    "options": [
-      "Gianluigi Buffon",
-      "Sebastiano Rossi",
-      "Dino Zoff",
-      "Gianluigi Donnarumma"
-    ],
-    "answer": "Gianluigi Buffon",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-179",
-    "question": "Kariyeri boyunca Dünya Kupası, Şampiyonlar Ligi, Copa Libertadores ve Ballon d'Or ödüllerinin dördünü birden kazanan tarihteki tek Brezilyalı kimdir?",
-    "options": [
-      "Ronaldinho",
-      "Kaká",
-      "Rivaldo",
-      "Ronaldo Nazário"
-    ],
-    "answer": "Ronaldinho",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-180",
-    "question": "Beşiktaş'ın Süper Lig tarihinde en çok gol atan Türk futbolcusu unvanına sahip eski santrforu kimdir?",
-    "options": [
-      "Feyyaz Uçar",
-      "Ali Gültiken",
-      "Metin Tekin",
-      "Cenk Tosun"
-    ],
-    "answer": "Feyyaz Uçar",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-181",
-    "question": "Fransa Ligue 1 tarihinde bir sezonda en çok gol atan futbolcu unvanını elinde bulunduran efsane oyuncu kimdir?",
-    "options": [
-      "Josip Skoblar",
-      "Zlatan Ibrahimović",
-      "Kylian Mbappé",
-      "Jean-Pierre Papin"
-    ],
-    "answer": "Josip Skoblar",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-182",
-    "question": "Futbol müsabakalarında bir devre bittikten sonra takımların dinlenmesi ve taktik alması için verilen nizami ara kaç dakikadır?",
-    "options": [
-      "15",
-      "10",
-      "20",
-      "5"
-    ],
-    "answer": "15",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-184",
-    "question": "1934 ve 1938 yıllarında üst üste iki kez Dünya Kupası kazanarak turnuva tarihinde bu başarıya ulaşan ilk milli takım hangisidir?",
-    "options": [
-      "İtalya",
-      "Brezilya",
-      "Uruguay",
-      "Almanya"
-    ],
-    "answer": "İtalya",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-185",
-    "question": "Fenerbahçe formasıyla Süper Lig'de toplam 136 gol atarak kulüp tarihinin en golcü yabancı futbolcusu olan isim kimdir?",
-    "options": [
-      "Alex de Souza",
-      "Elvir Bolić",
-      "Moussa Sow",
-      "Deivid de Souza"
-    ],
-    "answer": "Alex de Souza",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-186",
-    "question": "İngiltere Premier Lig tarihinde tek bir kulüp formasıyla en çok maça çıkan futbolcu kimdir?",
-    "options": [
-      "Ryan Giggs",
-      "Paul Scholes",
-      "Gary Neville",
-      "Wayne Rooney"
-    ],
-    "answer": "Ryan Giggs",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-187",
-    "question": "Galatasaray'ın Süper Lig tarihinde elde ettiği ilk şampiyonluk hangi teknik direktör döneminde kazanılmıştır?",
-    "options": [
-      "Gündüz Kılıç",
-      "Brian Birch",
-      "Fatih Terim",
-      "Mustafa Denizli"
-    ],
-    "answer": "Gündüz Kılıç",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-188",
-    "question": "Dünya Kupası tarihinde hem futbolcu hem de teknik direktör olarak şampiyonluk yaşayan ilk kişi kimdir?",
-    "options": [
-      "Mário Zagallo",
-      "Franz Beckenbauer",
-      "Didier Deschamps",
-      "Vittorio Pozzo"
-    ],
-    "answer": "Mário Zagallo",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-190",
-    "question": "1994 FIFA Dünya Kupası finalinde Brezilya'ya karşı penaltı kaçırarak kupanın kaybedilmesine neden olan efsanevi İtalyan futbolcu kimdir?",
-    "options": [
-      "Roberto Baggio",
-      "Franco Baresi",
-      "Daniele Massaro",
-      "Paolo Maldini"
-    ],
-    "answer": "Roberto Baggio",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-191",
-    "question": "Fenerbahçe Spor Kulübü'nün resmi kurucuları arasında yer alan ve kulübün ilk başkanı olan isim kimdir?",
-    "options": [
-      "Ziya Songülen",
-      "Ayetullah Bey",
-      "Necip Okaner",
-      "Galip Kulaksızoğlu"
-    ],
-    "answer": "Ziya Songülen",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-193",
-    "question": "Futbolda bir takımın aynı sezonda ulusal lig, ulusal kupa ve Şampiyonlar Ligi'ni kazanması durumuna ne ad verilir?",
-    "options": [
-      "Üçleme",
-      "Duble",
-      "Grand Slam",
-      "Altın Seri"
-    ],
-    "answer": "Üçleme",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-194",
-    "question": "İtalya Serie A tarihinde bir sezonda en çok gol atan futbolculardan biri olan Arjantinli santrfor kimdir?",
-    "options": [
-      "Gonzalo Higuaín",
-      "Gabriel Batistuta",
-      "Mauro Icardi",
-      "Hernán Crespo"
-    ],
-    "answer": "Gonzalo Higuaín",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-195",
-    "question": "Beşiktaş'ın 2002-2003 sezonunda kazandığı 100. yıl şampiyonluğunda takımın teknik direktörü kimdir?",
-    "options": [
-      "Mircea Lucescu",
-      "Christoph Daum",
-      "Gordon Milne",
-      "Mustafa Denizli"
-    ],
-    "answer": "Mircea Lucescu",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-196",
-    "question": "Avrupa Futbol Şampiyonası tarihinde üst üste iki kez şampiyon olan tek milli takım hangisidir?",
-    "options": [
-      "İspanya",
-      "Almanya",
-      "Fransa",
-      "İtalya"
-    ],
-    "answer": "İspanya",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-197",
-    "question": "Süper Lig tarihinde bir sezonda en yüksek puanla şampiyon olan takım hangisidir?",
-    "options": [
-      "Galatasaray",
-      "Fenerbahçe",
-      "Beşiktaş",
-      "Trabzonspor"
-    ],
-    "answer": "Galatasaray",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-198",
-    "question": "1958 Dünya Kupası finalinde İsveç'e attığı golle, Dünya Kupası finalleri tarihinin en genç golcüsü unvanını alan Brezilyalı kimdir?",
-    "options": [
-      "Pelé",
-      "Garrincha",
-      "Vavá",
-      "Altafini"
-    ],
-    "answer": "Pelé",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-199",
-    "question": "Trabzonspor kulübünün Süper Lig tarihindeki ilk şampiyonluğunu kazandığı sezon hangisidir?",
-    "options": [
-      "1975-1976",
-      "1974-1975",
-      "1979-1980",
-      "1983-1984"
-    ],
-    "answer": "1975-1976",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-200",
-    "question": "Tarihte Ballon d'Or ödülünü kazanan ilk ve tek kaleci hangisidir?",
-    "options": [
-      "Lev Yaşin",
-      "Oliver Kahn",
-      "Gianluigi Buffon",
-      "Iker Casillas"
-    ],
-    "answer": "Lev Yaşin",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-201",
-    "question": "Türkiye A Milli Futbol Takımı'nın tarihindeki ilk resmi maçını oynadığı ve 2-2 berabere kaldığı rakibi hangisidir?",
-    "options": [
-      "Romanya",
-      "Yunanistan",
-      "Mısır",
-      "Bulgaristan"
-    ],
-    "answer": "Romanya",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-202",
-    "question": "Almanya Bundesliga tarihinde 365 golle 'tüm zamanların en golcü futbolcusu' rekorunu elinde bulunduran efsanevi forvet kimdir?",
-    "options": [
-      "Gerd Müller",
-      "Miroslav Klose",
-      "Jupp Heynckes",
-      "Robert Lewandowski"
-    ],
-    "answer": "Gerd Müller",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-203",
-    "question": "Beşiktaş Jimnastik Kulübü'nün kurucuları arasında yer alan ve kulübün 1 numaralı üyesi olan isim kimdir?",
-    "options": [
-      "Mehmet Şamil Şhaplı (Osmanoğlu)",
-      "Hüseyin Bereket",
-      "Şaraf Bey",
-      "Fuat Balkan"
-    ],
-    "answer": "Mehmet Şamil Şhaplı (Osmanoğlu)",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-204",
-    "question": "UEFA Şampiyonlar Ligi formatına geçildiğinden beri turnuva tarihinde en çok asist yapan futbolcu kimdir?",
-    "options": [
-      "Cristiano Ronaldo",
-      "Lionel Messi",
-      "Ryan Giggs",
-      "Neymar"
-    ],
-    "answer": "Cristiano Ronaldo",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-206",
-    "question": "Fransa milli takımı formasıyla çıktığı 145 maçla 'milli formayı en çok giyen Fransız futbolcu' unvanına sahip kaleci kimdir?",
-    "options": [
-      "Lilian Thuram",
-      "Hugo Lloris",
-      "Marcel Desailly",
-      "Bixente Lizarazu"
-    ],
-    "answer": "Hugo Lloris",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-207",
-    "question": "Futbolda bir devrenin nizami süresi uzatmalar hariç kaç dakikadır?",
-    "options": [
-      "45",
-      "40",
-      "50",
-      "35"
-    ],
-    "answer": "45",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-208",
-    "question": "Copa Libertadores kupasını tarihinde 7 kez kazanarak turnuvanın en başarılı takımı unvanını elinde bulunduran Arjantin kulübü hangisidir?",
-    "options": [
-      "Independiente",
-      "Boca Juniors",
-      "River Plate",
-      "Racing Club"
-    ],
-    "answer": "Independiente",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-209",
-    "question": "Galatasaray Spor Kulübü'nün kurucusu ve 1 numaralı üyesi olan tarihi spor adamı kimdir?",
-    "options": [
-      "Ali Sami Yen",
-      "Asım Tevfik Sonumut",
-      "Emin Bülent Serdaroğlu",
-      "Celal İbrahim"
-    ],
-    "answer": "Ali Sami Yen",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-210",
-    "question": "Kariyerinde 3 farklı kulüple La Liga, Serie A ve Eredivisie şampiyonlukları yaşayan Hollandalı efsane orta saha kimdir?",
-    "options": [
-      "Clarence Seedorf",
-      "Edgar Davids",
-      "Ruud Gullit",
-      "Christian Karembeu"
-    ],
-    "answer": "Clarence Seedorf",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-212",
-    "question": "Hollanda'nın 'Total Futbol' felsefesini dünyaya tanıtan ve Ajax'ı 1971'de Şampiyon Kulüpler Kupası şampiyonluğuna taşıyan efsanevi teknik direktör kimdir?",
-    "options": [
-      "Rinus Michels",
-      "Johan Cruyff",
-      "Louis van Gaal",
-      "Guus Hiddink"
-    ],
-    "answer": "Rinus Michels",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-214",
-    "question": "Okyanusya Futbol Konfederasyonu Uluslar Kupası'nı tarihinde en çok kazanan milli takım hangisidir?",
-    "options": [
-      "Yeni Zelanda",
-      "Avustralya",
-      "Tahiti",
-      "Fiji"
-    ],
-    "answer": "Yeni Zelanda",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-215",
-    "question": "Beşiktaş'ın Süper Lig tarihinde en farklı skorla kazandığı maç hangi rakibine karşı oynanmıştır?",
-    "options": [
-      "Adana Demirspor",
-      "Göztepe",
-      "Sakaryaspor",
-      "Ankaragücü"
-    ],
-    "answer": "Adana Demirspor",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-216",
-    "question": "Tarihte resmi maçlarda attığı gollerle 800 gol barajını geçen ilk profesyonel futbolcu kimdir?",
-    "options": [
-      "Cristiano Ronaldo",
-      "Lionel Messi",
-      "Pelé",
-      "Josef Bican"
-    ],
-    "answer": "Cristiano Ronaldo",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-218",
-    "question": "1992 yılında Şampiyon Kulüpler Kupası'nın son şampiyonluğunu Sampdoria'yı 1-0 yenerek kazanan İspanyol kulübü hangisidir?",
-    "options": [
-      "FC Barcelona",
-      "Real Madrid",
-      "Atletico Madrid",
-      "Valencia"
-    ],
-    "answer": "FC Barcelona",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-219",
-    "question": "Galatasaray'ın 2000 yılında kazandığı UEFA Süper Kupa maçında Real Madrid'e karşı altın golü atarak kupayı getiren santrfor kimdir?",
-    "options": [
-      "Mario Jardel",
-      "Hakan Şükür",
-      "Arif Erdem",
-      "Gheorghe Hagi"
-    ],
-    "answer": "Mario Jardel",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-220",
-    "question": "Afrika Uluslar Kupası tarihinde üst üste 3 kez şampiyon olan tek milli takım hangisidir?",
-    "options": [
-      "Mısır",
-      "Kamerun",
-      "Gana",
-      "Fildişi Sahili"
-    ],
-    "answer": "Mısır",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-221",
-    "question": "Sezon öncesinde İstanbul'un büyük kulüpleri arasında düzenlenen TSYD Kupası'ndaki 'TSYD' kısaltmasının açılımı nedir?",
-    "options": [
-      "Türkiye Spor Yazarları Derneği",
-      "Türkiye Spor Vakfı Derneği",
-      "Türkiye Stadyum Yönetimleri Derneği",
-      "Türkiye Sporcular Yardımlaşma Derneği"
-    ],
-    "answer": "Türkiye Spor Yazarları Derneği",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-222",
-    "question": "CONCACAF Şampiyonlar Ligi turnuvasını tarihinde en çok kazanan Meksika kulübü hangisidir?",
-    "options": [
-      "Club América",
-      "Cruz Azul",
-      "Pachuca",
-      "Monterrey"
-    ],
-    "answer": "Club América",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-223",
-    "question": "Süper Lig tarihinde üst üste en çok şampiyonluk kazanma rekoru hangi takıma aittir?",
-    "options": [
-      "Galatasaray",
-      "Fenerbahçe",
-      "Beşiktaş",
-      "Trabzonspor"
-    ],
-    "answer": "Galatasaray",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-224",
-    "question": "İngiltere Premier Lig tarihinde tek bir maçta en çok gol atan ilk futbolcu kimdir?",
-    "options": [
-      "Andy Cole",
-      "Alan Shearer",
-      "Dimitar Berbatov",
-      "Sergio Agüero"
-    ],
-    "answer": "Andy Cole",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-225",
-    "question": "Trabzonspor kulübünün Süper Lig tarihinde en çok gol atan yabancı futbolcusu unvanı kime aittir?",
-    "options": [
-      "Shota Arveladze",
-      "Alexander Sørloth",
-      "Anthony Nwakaeme",
-      "Ibrahima Yattara"
-    ],
-    "answer": "Shota Arveladze",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-231",
-    "question": "Futbol maçlarında bir oyuncunun sarı kartı varken ikinci bir sarı kart görmesi durumunda hakemin uyguladığı ceza hangisidir?",
-    "options": [
-      "Kırmızı kart ile oyundan ihraç",
-      "Direkt serbest vuruş",
-      "Geçici oyun dışı kalma",
-      "Sadece sözlü uyarı"
-    ],
-    "answer": "Kırmızı kart ile oyundan ihraç",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-232",
-    "question": "FIFA Konfederasyonlar Kupası'nı tarihinde en çok kazanan milli takım hangisidir?",
-    "options": [
-      "Brezilya",
-      "Fransa",
-      "Almanya",
-      "Arjantin"
-    ],
-    "answer": "Brezilya",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-235",
-    "question": "Futbolda bir maçın normal süresi kaç dakikadır?",
-    "options": [
-      "90",
-      "80",
-      "100",
-      "120"
-    ],
-    "answer": "90",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-236",
-    "question": "FIFA'nın açılımı nedir?",
-    "options": [
-      "Fédération Internationale de Football Association",
-      "Football International Federation of Athletics",
-      "Federal International Federation of Athletics",
-      "Football Institution For All"
-    ],
-    "answer": "Fédération Internationale de Football Association",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-237",
-    "question": "Bir futbol takımında sahada kaç oyuncu bulunur?",
-    "options": [
-      "11",
-      "10",
-      "9",
-      "12"
-    ],
-    "answer": "11",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-238",
-    "question": "Penaltı noktası kale çizgisinden kaç metre uzaktadır?",
-    "options": [
-      "11",
-      "9",
-      "12",
-      "16"
-    ],
-    "answer": "11",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-239",
-    "question": "Futbolda sarı kart ne anlama gelir?",
-    "options": [
-      "Uyarı",
-      "Oyundan ihraç",
-      "Penaltı",
-      "Serbest vuruş"
-    ],
-    "answer": "Uyarı",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-240",
-    "question": "Dünya Kupası kaç yılda bir düzenlenir?",
-    "options": [
-      "4",
-      "2",
-      "3",
-      "5"
-    ],
-    "answer": "4",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-242",
-    "question": "Şampiyonlar Ligi hangi kıtanın kulüp turnuvasıdır?",
-    "options": [
-      "Avrupa",
-      "Güney Amerika",
-      "Afrika",
-      "Asya"
-    ],
-    "answer": "Avrupa",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-243",
-    "question": "Real Madrid'in forma rengi nedir?",
-    "options": [
-      "Beyaz",
-      "Kırmızı",
-      "Mavi",
-      "Sarı"
-    ],
-    "answer": "Beyaz",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-244",
-    "question": "Lionel Messi hangi ülkenin milli futbolcusudur?",
-    "options": [
-      "Arjantin",
-      "Brezilya",
-      "İspanya",
-      "Fransa"
-    ],
-    "answer": "Arjantin",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-245",
-    "question": "Cristiano Ronaldo hangi ülkenin milli futbolcusudur?",
-    "options": [
-      "Portekiz",
-      "İspanya",
-      "Brezilya",
-      "İtalya"
-    ],
-    "answer": "Portekiz",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-246",
-    "question": "Galatasaray'ın forma renkleri nelerdir?",
-    "options": [
-      "Sarı-Kırmızı",
-      "Mavi-Sarı",
-      "Siyah-Beyaz",
-      "Lacivert-Sarı"
-    ],
-    "answer": "Sarı-Kırmızı",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-247",
-    "question": "Fenerbahçe'nin forma rengi nedir?",
-    "options": [
-      "Sarı-Lacivert",
-      "Kırmızı-Sarı",
-      "Siyah-Beyaz",
-      "Turuncu-Siyah"
-    ],
-    "answer": "Sarı-Lacivert",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-248",
-    "question": "Beşiktaş'ın forma rengi nedir?",
-    "options": [
-      "Siyah-Beyaz",
-      "Kırmızı-Sarı",
-      "Sarı-Lacivert",
-      "Yeşil-Beyaz"
-    ],
-    "answer": "Siyah-Beyaz",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-249",
-    "question": "Trabzonspor'un forma rengi nedir?",
-    "options": [
-      "Bordo-Mavi",
-      "Sarı-Kırmızı",
-      "Siyah-Beyaz",
-      "Yeşil-Sarı"
-    ],
-    "answer": "Bordo-Mavi",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-250",
-    "question": "Dünya Kupası'nın asıl adı nedir?",
-    "options": [
-      "FIFA World Cup",
-      "UEFA World Cup",
-      "FIFA Globe Cup",
-      "World Soccer Cup"
-    ],
-    "answer": "FIFA World Cup",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-251",
-    "question": "Futbolda taç atışı ne zaman yapılır?",
-    "options": [
-      "Top yan çizgiyi geçtiğinde",
-      "Top kale çizgisini geçtiğinde",
-      "Kaleci elinden attığında",
-      "Kornerde"
-    ],
-    "answer": "Top yan çizgiyi geçtiğinde",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-252",
-    "question": "Futbolda kale vuruşu ne zaman yapılır?",
-    "options": [
-      "Top son olarak hücum oyuncusuna değip kale çizgisini geçince",
-      "Top son olarak savunma oyuncusuna değip kale çizgisini geçince",
-      "Taç atışında",
-      "Kornerde"
-    ],
-    "answer": "Top son olarak hücum oyuncusuna değip kale çizgisini geçince",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-253",
-    "question": "Korner atışı ne zaman kullanılır?",
-    "options": [
-      "Top savunma oyuncusunun ayağından kale arkasına geçince",
-      "Top hücum oyuncusunun ayağından kale arkasına geçince",
-      "Penaltıda",
-      "Taçta"
-    ],
-    "answer": "Top savunma oyuncusunun ayağından kale arkasına geçince",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-254",
-    "question": "Bir futbol topunun standart çevresi yaklaşık kaç santimetredir?",
-    "options": [
-      "68-70",
-      "60-65",
-      "72-75",
-      "55-60"
-    ],
-    "answer": "68-70",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-255",
-    "question": "Hangi ülke 2002 Dünya Kupası'nı kazandı?",
-    "options": [
-      "Brezilya",
-      "Almanya",
-      "Fransa",
-      "İtalya"
-    ],
-    "answer": "Brezilya",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-256",
-    "question": "UEFA Avrupa Şampiyonası kaç yılda bir düzenlenir?",
-    "options": [
-      "4",
-      "2",
-      "3",
-      "6"
-    ],
-    "answer": "4",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-257",
-    "question": "Pelé hangi ülkenin futbolcusudur?",
-    "options": [
-      "Brezilya",
-      "Arjantin",
-      "Uruguay",
-      "Kolombiya"
-    ],
-    "answer": "Brezilya",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-258",
-    "question": "Maradona hangi ülkenin futbolcusudur?",
-    "options": [
-      "Arjantin",
-      "Brezilya",
-      "Şili",
-      "Kolombiya"
-    ],
-    "answer": "Arjantin",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-259",
-    "question": "Barcelona'nın ünlü stadyumu hangi ismi taşımaktadır?",
-    "options": [
-      "Camp Nou",
-      "Mestalla",
-      "Camp Barca",
-      "Barcelonet"
-    ],
-    "answer": "Camp Nou",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-260",
-    "question": "Real Madrid'in stadyumunun adı nedir?",
-    "options": [
-      "Santiago Bernabéu",
-      "Wanda Metropolitano",
-      "Camp Nou",
-      "Etihad"
-    ],
-    "answer": "Santiago Bernabéu",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-261",
-    "question": "Hangi ülke 2018 Dünya Kupası'nı kazandı?",
-    "options": [
-      "Fransa",
-      "Hırvatistan",
-      "Belçika",
-      "İngiltere"
-    ],
-    "answer": "Fransa",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-262",
-    "question": "Hangi ülke 2022 Dünya Kupası'nı kazandı?",
-    "options": [
-      "Arjantin",
-      "Fransa",
-      "Fas",
-      "Hırvatistan"
-    ],
-    "answer": "Arjantin",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-263",
-    "question": "Türk Milli Takımı'nın 2002 Dünya Kupası'ndaki final derecesi nedir?",
-    "options": [
-      "3.",
-      "4.",
-      "2.",
-      "5."
-    ],
-    "answer": "3.",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-264",
-    "question": "Futbolda Altın Ayakkabı ödülü neye göre verilir?",
-    "options": [
-      "En çok gol atan oyuncuya",
-      "En iyi kaleciye",
-      "En iyi teknik direktöre",
-      "Şampiyon takımın kaptanına"
-    ],
-    "answer": "En çok gol atan oyuncuya",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-265",
-    "question": "Süper Lig'de şampiyonluğu en fazla kazanan kulüp hangisidir?",
-    "options": [
-      "Galatasaray",
-      "Fenerbahçe",
-      "Beşiktaş",
-      "Trabzonspor"
-    ],
-    "answer": "Galatasaray",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-266",
-    "question": "İngiltere Premier Ligi'nde tarihsel olarak en çok şampiyonluğa sahip kulüp hangisidir?",
-    "options": [
-      "Manchester United",
-      "Liverpool",
-      "Arsenal",
-      "Chelsea"
-    ],
-    "answer": "Manchester United",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-267",
-    "question": "La Liga'yı en çok kazanan kulüp hangisidir?",
-    "options": [
-      "Real Madrid",
-      "Barcelona",
-      "Atletico Madrid",
-      "Valencia"
-    ],
-    "answer": "Real Madrid",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-268",
-    "question": "Serie A'yı en çok kazanan kulüp hangisidir?",
-    "options": [
-      "Juventus",
-      "Inter Milan",
-      "AC Milan",
-      "Roma"
-    ],
-    "answer": "Juventus",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-269",
-    "question": "Bundesliga'yı en çok kazanan kulüp hangisidir?",
-    "options": [
-      "Bayern Münih",
-      "Borussia Dortmund",
-      "Bayer Leverkusen",
-      "Schalke"
-    ],
-    "answer": "Bayern Münih",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-270",
-    "question": "Hatrick ne demektir?",
-    "options": [
-      "Bir oyuncunun maçta 3 gol atması",
-      "Üç pas kombinasyonu",
-      "Kalecinin 3 kurtarış yapması",
-      "3 ardışık köşe vuruşu"
-    ],
-    "answer": "Bir oyuncunun maçta 3 gol atması",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-271",
-    "question": "2002 Dünya Kupası'na ev sahipliği yapan ülkeler hangileridir?",
-    "options": [
-      "Japonya ve Güney Kore",
-      "Japonya ve Çin",
-      "Güney Kore ve Çin",
-      "Japonya ve Tayvan"
-    ],
-    "answer": "Japonya ve Güney Kore",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-272",
-    "question": "Türkiye Kupası'nın resmi adı nedir?",
-    "options": [
-      "Ziraat Türkiye Kupası",
-      "TFF Kupası",
-      "Süper Kupa",
-      "Türk Futbol Kupası"
-    ],
-    "answer": "Ziraat Türkiye Kupası",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-273",
-    "question": "Altın Top ödülü hangi kuruluş tarafından verilmektedir?",
-    "options": [
-      "France Football dergisi",
-      "FIFA",
-      "UEFA",
-      "ESPN"
-    ],
-    "answer": "France Football dergisi",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-274",
-    "question": "Hangi şehirde Chelsea FC bulunmaktadır?",
-    "options": [
-      "Londra",
-      "Manchester",
-      "Liverpool",
-      "Leeds"
-    ],
-    "answer": "Londra",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-275",
-    "question": "FC Barcelona hangi şehirde bulunmaktadır?",
-    "options": [
-      "Barselona",
-      "Madrid",
-      "Sevilla",
-      "Valencia"
-    ],
-    "answer": "Barselona",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-276",
-    "question": "Futbolda ofsayt ne zaman oluşur?",
-    "options": [
-      "Hücum oyuncusu pas anında sondan ikinci rakibin önünde olup oyuna katılırsa",
-      "Hücum oyuncusu kaleciden önce topa değerse",
-      "Savunma duvarının arkasından gol atılırsa",
-      "Top kornerden atılırsa"
-    ],
-    "answer": "Hücum oyuncusu pas anında sondan ikinci rakibin önünde olup oyuna katılırsa",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-277",
-    "question": "Galatasaray UEFA Kupası'nı hangi yıl kazandı?",
-    "options": [
-      "2000",
-      "1999",
-      "2001",
-      "1998"
-    ],
-    "answer": "2000",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-278",
-    "question": "Türkiye futbolu yöneten federasyonun kısaltması nedir?",
-    "options": [
-      "TFF",
-      "TFÖ",
-      "TFD",
-      "TFB"
-    ],
-    "answer": "TFF",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-279",
-    "question": "Portekiz Milli Takımı'nın en golcü oyuncusu kimdir?",
-    "options": [
-      "Cristiano Ronaldo",
-      "Eusébio",
-      "Figo",
-      "Rui Costa"
-    ],
-    "answer": "Cristiano Ronaldo",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-281",
-    "question": "Şampiyonlar Ligi'nin eski adı nedir?",
-    "options": [
-      "Avrupa Şampiyonlar Kupası",
-      "UEFA Kupası",
-      "Avrupa Ligi",
-      "Inter-Cities Fairs Cup"
-    ],
-    "answer": "Avrupa Şampiyonlar Kupası",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-283",
-    "question": "Hangi Türk teknik direktörü Galatasaray ile UEFA Kupası kazandı?",
-    "options": [
-      "Fatih Terim",
-      "Mustafa Denizli",
-      "Graeme Souness",
-      "Mircea Lucescu"
-    ],
-    "answer": "Fatih Terim",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-284",
-    "question": "Fenerbahçe'nin stadyumu hangi eski kulüp başkanının adını taşır?",
-    "options": [
-      "Şükrü Saracoğlu",
-      "Ali Şen",
-      "Ziya Songülen",
-      "Faruk Ilgaz"
-    ],
-    "answer": "Şükrü Saracoğlu",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-285",
-    "question": "Galatasaray'ın yeni stadyumunun adı nedir?",
-    "options": [
-      "Rams Park",
-      "Türk Telekom Stadyumu",
-      "Ali Sami Yen Stadyumu",
-      "Ülker Stadyumu"
-    ],
-    "answer": "Rams Park",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-286",
-    "question": "Neymar hangi ülkenin milli futbolcusudur?",
-    "options": [
-      "Brezilya",
-      "Arjantin",
-      "Uruguay",
-      "Paraguay"
-    ],
-    "answer": "Brezilya",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-287",
-    "question": "Zlatan Ibrahimović hangi ülkenin milli futbolcusudur?",
-    "options": [
-      "İsveç",
-      "Norveç",
-      "Danimarka",
-      "Finlandiya"
-    ],
-    "answer": "İsveç",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-288",
-    "question": "Liverpool'un stadyumunun adı nedir?",
-    "options": [
-      "Anfield",
-      "Old Trafford",
-      "Goodison Park",
-      "Etihad"
-    ],
-    "answer": "Anfield",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-289",
-    "question": "Manchester United'ın stadyumunun adı nedir?",
-    "options": [
-      "Old Trafford",
-      "Anfield",
-      "Etihad Stadium",
-      "Emirates Stadium"
-    ],
-    "answer": "Old Trafford",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-290",
-    "question": "FIFA Dünya Kupası Kupası'nın resmi adı nedir?",
-    "options": [
-      "FIFA World Cup Trophy",
-      "Jules Rimet Trophy",
-      "Golden Cup",
-      "Champion's Cup"
-    ],
-    "answer": "FIFA World Cup Trophy",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-291",
-    "question": "Hangi ülke 1966 Dünya Kupası'nı kazandı?",
-    "options": [
-      "İngiltere",
-      "Almanya",
-      "Brezilya",
-      "İtalya"
-    ],
-    "answer": "İngiltere",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-293",
-    "question": "Copa América hangi kıtanın milli takımlar turnuvasıdır?",
-    "options": [
-      "Güney Amerika",
-      "Kuzey Amerika",
-      "Avrupa",
-      "Afrika"
-    ],
-    "answer": "Güney Amerika",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-294",
-    "question": "EURO 2024 hangi ülkede düzenlendi?",
-    "options": [
-      "Almanya",
-      "Fransa",
-      "İtalya",
-      "İspanya"
-    ],
-    "answer": "Almanya",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-296",
-    "question": "Arsenal'in stadyumunun adı nedir?",
-    "options": [
-      "Emirates Stadium",
-      "Highbury",
-      "Old Trafford",
-      "Stamford Bridge"
-    ],
-    "answer": "Emirates Stadium",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-297",
-    "question": "Kylian Mbappé hangi ülkenin milli futbolcusudur?",
-    "options": [
-      "Fransa",
-      "Belçika",
-      "İsviçre",
-      "Portekiz"
-    ],
-    "answer": "Fransa",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-298",
-    "question": "Erling Haaland hangi ülkenin milli futbolcusudur?",
-    "options": [
-      "Norveç",
-      "İsveç",
-      "Danimarka",
-      "Hollanda"
-    ],
-    "answer": "Norveç",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-302",
-    "question": "Barcelona ile Real Madrid arasındaki derbinin adı nedir?",
-    "options": [
-      "El Clásico",
-      "El Derbi",
-      "La Batalla",
-      "La Rivalry"
-    ],
-    "answer": "El Clásico",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-303",
-    "question": "Galatasaray ile Fenerbahçe arasındaki derbinin popüler adı nedir?",
-    "options": [
-      "Kıtalararası Derbi",
-      "İstanbul Derbisi",
-      "Boğaz Savaşı",
-      "Türk Clásico"
-    ],
-    "answer": "Kıtalararası Derbi",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-304",
-    "question": "VAR sistemi futbola ne için eklenmiştir?",
-    "options": [
-      "Hakem kararlarını video ile incelemek için",
-      "Oyuncu istatistiklerini izlemek için",
-      "Kalecilerin hareketlerini analiz için",
-      "Ofsayt çizgisini çizmek için"
-    ],
-    "answer": "Hakem kararlarını video ile incelemek için",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-305",
-    "question": "Hakan Şükür Dünya Kupası tarihindeki en hızlı golü hangi saniyede attı?",
-    "options": [
-      "11",
-      "8",
-      "15",
-      "20"
-    ],
-    "answer": "11",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-306",
-    "question": "Galatasaray UEFA Süper Kupası'nı 2000 yılında hangi takımı yenerek kazandı?",
-    "options": [
-      "Real Madrid",
-      "Manchester United",
-      "Chelsea",
-      "Bayern Münih"
-    ],
-    "answer": "Real Madrid",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-307",
-    "question": "Fenerbahçe'nin kurulduğu yıl nedir?",
-    "options": [
-      "1907",
-      "1903",
-      "1905",
-      "1910"
-    ],
-    "answer": "1907",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-308",
-    "question": "Galatasaray'ın kurulduğu yıl nedir?",
-    "options": [
-      "1905",
-      "1907",
-      "1903",
-      "1910"
-    ],
-    "answer": "1905",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-309",
-    "question": "Beşiktaş'ın kurulduğu yıl nedir?",
-    "options": [
-      "1903",
-      "1905",
-      "1907",
-      "1910"
-    ],
-    "answer": "1903",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-311",
-    "question": "Türkiye'nin tarihindeki ilk Avrupa kupası galibiyeti hangi kulüp tarafından elde edildi?",
-    "options": [
-      "Galatasaray",
-      "Beşiktaş",
-      "Fenerbahçe",
-      "Trabzonspor"
-    ],
-    "answer": "Galatasaray",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-313",
-    "question": "Ronaldinho kariyerinin zirvesini hangi kulüpte geçirdi?",
-    "options": [
-      "Barcelona",
-      "PSG",
-      "AC Milan",
-      "Atlético Mineiro"
-    ],
-    "answer": "Barcelona",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-314",
-    "question": "Zinedine Zidane hangi ülkenin milli futbolcusudur?",
-    "options": [
-      "Fransa",
-      "Cezayir",
-      "Arjantin",
-      "İspanya"
-    ],
-    "answer": "Fransa",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-315",
-    "question": "Ronaldo Nazário hangi ülkenin milli futbolcusudur?",
-    "options": [
-      "Brezilya",
-      "Portekiz",
-      "Arjantin",
-      "Paraguay"
-    ],
-    "answer": "Brezilya",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-316",
-    "question": "Roberto Carlos hangi pozisyonda oynardı?",
-    "options": [
-      "Sol bek",
-      "Stoper",
-      "Orta saha",
-      "Forvet"
-    ],
-    "answer": "Sol bek",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-317",
-    "question": "Şampiyonlar Ligi tarihinde en fazla gol atan oyuncu kimdir?",
-    "options": [
-      "Cristiano Ronaldo",
-      "Lionel Messi",
-      "Raúl",
-      "Robert Lewandowski"
-    ],
-    "answer": "Cristiano Ronaldo",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-319",
-    "question": "Ronaldo kaç kez Dünya Kupası şampiyonu olmuştur?",
-    "options": [
-      "2",
-      "1",
-      "3",
-      "0"
-    ],
-    "answer": "2",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-320",
-    "question": "2010 Dünya Kupası'nı hangi ülke kazandı?",
-    "options": [
-      "İspanya",
-      "Hollanda",
-      "Almanya",
-      "Uruguay"
-    ],
-    "answer": "İspanya",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-321",
-    "question": "1998 Dünya Kupası'nı hangi ülke kazandı?",
-    "options": [
-      "Fransa",
-      "Brezilya",
-      "Hollanda",
-      "Hırvatistan"
-    ],
-    "answer": "Fransa",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-322",
-    "question": "Tiki-taka futbol stili en çok hangi ülke ile özdeşleşmiştir?",
-    "options": [
-      "İspanya",
-      "Hollanda",
-      "Almanya",
-      "Brezilya"
-    ],
-    "answer": "İspanya",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-323",
-    "question": "Galatasaray'ın 2025'te 75 milyon avro bonservisle kadrosuna katarak Süper Lig transfer rekorunu kırdığı futbolcu kimdir?",
-    "options": [
-      "Victor Osimhen",
-      "Mauro Icardi",
-      "Radamel Falcao",
-      "Leroy Sané"
-    ],
-    "answer": "Victor Osimhen",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-325",
-    "question": "Premier Lig'de en fazla asist yapan oyuncu kimdir?",
-    "options": [
-      "Ryan Giggs",
-      "Wayne Rooney",
-      "Frank Lampard",
-      "Steven Gerrard"
-    ],
-    "answer": "Ryan Giggs",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-326",
-    "question": "İtalya milli takımı kaç kez Dünya Kupası şampiyonu olmuştur?",
-    "options": [
-      "4",
-      "3",
-      "2",
-      "5"
-    ],
-    "answer": "4",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-327",
-    "question": "Almanya milli takımı kaç kez Dünya Kupası şampiyonu olmuştur?",
-    "options": [
-      "4",
-      "3",
-      "5",
-      "2"
-    ],
-    "answer": "4",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-328",
-    "question": "Arjantin milli takımı kaç kez Dünya Kupası şampiyonu olmuştur?",
-    "options": [
-      "3",
-      "2",
-      "4",
-      "1"
-    ],
-    "answer": "3",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-329",
-    "question": "Galatasaray'ın ilk Şampiyonlar Ligi gruplarına katıldığı yıl nedir?",
-    "options": [
-      "1993",
-      "1997",
-      "1999",
-      "2001"
-    ],
-    "answer": "1993",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-331",
-    "question": "Liverpool Anfield'de 'You'll Never Walk Alone' şarkısını kimden almıştır?",
-    "options": [
-      "Gerry and the Pacemakers",
-      "The Beatles",
-      "Oasis",
-      "The Rolling Stones"
-    ],
-    "answer": "Gerry and the Pacemakers",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-332",
-    "question": "Gianluigi Buffon kaleciliği boyunca en fazla maç hangi kulüpte oynadı?",
-    "options": [
-      "Juventus",
-      "PSG",
-      "Parma",
-      "İtalya Milli Takımı"
-    ],
-    "answer": "Juventus",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-333",
-    "question": "Bayern Münih'in stadyumunun adı nedir?",
-    "options": [
-      "Allianz Arena",
-      "Signal Iduna Park",
-      "Volksparkstadion",
-      "Rhein Energie Stadion"
-    ],
-    "answer": "Allianz Arena",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-334",
-    "question": "Borussia Dortmund'un stadyumunun adı nedir?",
-    "options": [
-      "Signal Iduna Park",
-      "Allianz Arena",
-      "RheinEnergieStadion",
-      "Mercedes-Benz Arena"
-    ],
-    "answer": "Signal Iduna Park",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-337",
-    "question": "Luis Suárez 2014 Dünya Kupası'nda hangi olaydan dolayı diskalifiye edildi?",
-    "options": [
-      "Rakibini ısırması",
-      "Hakeme küfür",
-      "Elle gol",
-      "Sahayı terk etmesi"
-    ],
-    "answer": "Rakibini ısırması",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-338",
-    "question": "Zinedine Zidane 2006 Dünya Kupası finalinde hangi olaydan dolayı kırmızı kart gördü?",
-    "options": [
-      "Materazzi'ye kafa vurması",
-      "Hakeme küfür",
-      "Elle gol atma",
-      "Rakibini ısırması"
-    ],
-    "answer": "Materazzi'ye kafa vurması",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-340",
-    "question": "Türkiye Süper Ligi 2023-24 sezonunda kaç takımla oynandı?",
-    "options": [
-      "18",
-      "20",
-      "16",
-      "22"
-    ],
-    "answer": "20",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-341",
-    "question": "Lamine Yamal 2024 Avrupa Şampiyonası'nı kazanırken hangi kulüpte oynuyordu?",
-    "options": [
-      "Barcelona",
-      "Real Madrid",
-      "Atletico Madrid",
-      "Sevilla"
-    ],
-    "answer": "Barcelona",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-343",
-    "question": "Şampiyonlar Ligi 2022-23 sezonunu hangi takım kazandı?",
-    "options": [
-      "Manchester City",
-      "Inter Milan",
-      "Bayern Münih",
-      "Real Madrid"
-    ],
-    "answer": "Manchester City",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-344",
-    "question": "Şampiyonlar Ligi 2023-24 sezonunu hangi takım kazandı?",
-    "options": [
-      "Real Madrid",
-      "Borussia Dortmund",
-      "Bayern Münih",
-      "Manchester City"
-    ],
-    "answer": "Real Madrid",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-347",
-    "question": "Galatasaray'ın Süper Lig tarihindeki en uzun galibiyet serisi kaç maçtır?",
-    "options": [
-      "17",
-      "14",
-      "20",
-      "12"
-    ],
-    "answer": "17",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-348",
-    "question": "İspanya La Liga tarihinde birden fazla kulüpte gol krallığı kazanan oyuncu kimdir?",
-    "options": [
-      "Ronaldo Nazário",
-      "Cristiano Ronaldo",
-      "Lionel Messi",
-      "Karim Benzema"
-    ],
-    "answer": "Ronaldo Nazário",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-349",
-    "question": "Pelé hangi 3 yılda Dünya Kupası şampiyonu olmuştur?",
-    "options": [
-      "1958, 1962, 1970",
-      "1958, 1966, 1970",
-      "1962, 1966, 1970",
-      "1954, 1958, 1970"
-    ],
-    "answer": "1958, 1962, 1970",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-350",
-    "question": "Juventus tarihindeki en golcü oyuncu kimdir?",
-    "options": [
-      "Cristiano Ronaldo",
-      "Alessandro Del Piero",
-      "Michel Platini",
-      "John Charles"
-    ],
-    "answer": "Alessandro Del Piero",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-351",
-    "question": "Premier Lig kaç takımdan oluşmaktadır?",
-    "options": [
-      "20",
-      "18",
-      "16",
-      "22"
-    ],
-    "answer": "20",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-352",
-    "question": "Türkiye'nin Avrupa Şampiyonası'nda elde ettiği en iyi sonuç nedir?",
-    "options": [
-      "Yarı Final",
-      "Çeyrek Final",
-      "Grup Aşaması",
-      "Final"
-    ],
-    "answer": "Yarı Final",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-353",
-    "question": "Hakan Çalhanoğlu hangi İtalyan kulübünde oynamaktadır?",
-    "options": [
-      "Inter Milan",
-      "AC Milan",
-      "Juventus",
-      "Roma"
-    ],
-    "answer": "Inter Milan",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-354",
-    "question": "Arda Güler hangi kulübe transfer oldu?",
-    "options": [
-      "Real Madrid",
-      "Barcelona",
-      "PSG",
-      "Bayern Münih"
-    ],
-    "answer": "Real Madrid",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-356",
-    "question": "Brezilya milli takımının lakabı nedir?",
-    "options": [
-      "Seleção",
-      "La Albiceleste",
-      "Les Bleus",
-      "Die Mannschaft"
-    ],
-    "answer": "Seleção",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-357",
-    "question": "Arjantin milli takımının lakabı nedir?",
-    "options": [
-      "La Albiceleste",
-      "Seleção",
-      "Les Bleus",
-      "La Furia Roja"
-    ],
-    "answer": "La Albiceleste",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-358",
-    "question": "Fransa milli takımının lakabı nedir?",
-    "options": [
-      "Les Bleus",
-      "La Albiceleste",
-      "Die Mannschaft",
-      "La Furia Roja"
-    ],
-    "answer": "Les Bleus",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-359",
-    "question": "Almanya milli takımının lakabı nedir?",
-    "options": [
-      "Die Mannschaft",
-      "Les Bleus",
-      "Seleção",
-      "La Furia Roja"
-    ],
-    "answer": "Die Mannschaft",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-360",
-    "question": "İspanya milli takımının lakabı nedir?",
-    "options": [
-      "La Furia Roja",
-      "La Albiceleste",
-      "Die Mannschaft",
-      "Les Bleus"
-    ],
-    "answer": "La Furia Roja",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-361",
-    "question": "Türkiye milli takımının lakabı nedir?",
-    "options": [
-      "Ay-Yıldızlılar",
-      "Kızıl Şimşekler",
-      "Bozkurtlar",
-      "Aslanlar"
-    ],
-    "answer": "Ay-Yıldızlılar",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-363",
-    "question": "Ronaldinho Ballon d'Or ödülünü hangi yıl kazandı?",
-    "options": [
-      "2005",
-      "2003",
-      "2007",
-      "2004"
-    ],
-    "answer": "2005",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-365",
-    "question": "İspanya hangi yıl üst üste ikinci kez Avrupa Şampiyonu oldu?",
-    "options": [
-      "2012",
-      "2008",
-      "2016",
-      "2004"
-    ],
-    "answer": "2012",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-367",
-    "question": "Galatasaray, 2025-26 sezonu sonu itibarıyla kaç Süper Lig şampiyonluğu kazanmıştır?",
-    "options": [
-      "26",
-      "24",
-      "22",
-      "19"
-    ],
-    "answer": "26",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-368",
-    "question": "Manchester City'nin stadyumunun adı nedir?",
-    "options": [
-      "Etihad Stadium",
-      "Old Trafford",
-      "Anfield",
-      "Emirates Stadium"
-    ],
-    "answer": "Etihad Stadium",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-369",
-    "question": "Erling Haaland Premier Lig'e hangi kulüpten geldi?",
-    "options": [
-      "Borussia Dortmund",
-      "Salzburg",
-      "Molde",
-      "Manchester City"
-    ],
-    "answer": "Borussia Dortmund",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-370",
-    "question": "Türkiye hangi yıl ilk kez EURO'ya katıldı?",
-    "options": [
-      "1996",
-      "1992",
-      "2000",
-      "1988"
-    ],
-    "answer": "1996",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-371",
-    "question": "Süper Lig tarihindeki en yüksek gol rekoru sahibi hangi Türk oyuncudur?",
-    "options": [
-      "Hakan Şükür",
-      "Tanju Çolak",
-      "Bülent Uygun",
-      "Metin Oktay"
-    ],
-    "answer": "Hakan Şükür",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-372",
-    "question": "Hakan Şükür Süper Lig tarihinde toplam kaç gol atmıştır?",
-    "options": [
-      "249",
-      "200",
-      "220",
-      "185"
-    ],
-    "answer": "249",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-373",
-    "question": "Dünya Kupası tarihinde en fazla maça çıkan oyuncu kimdir?",
-    "options": [
-      "Lothar Matthäus",
-      "Miroslav Klose",
-      "Cristiano Ronaldo",
-      "Lionel Messi"
-    ],
-    "answer": "Lionel Messi",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-374",
-    "question": "Real Madrid 2001-02 Şampiyonlar Ligi finalinde 'Gol del Milenio' adı verilen muhteşem voleni atan oyuncu kimdir?",
-    "options": [
-      "Zinedine Zidane",
-      "Raúl",
-      "Ronaldo",
-      "Roberto Carlos"
-    ],
-    "answer": "Zinedine Zidane",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-375",
-    "question": "Türkiye Kupası tarihinde en fazla şampiyonluğa sahip kulüp hangisidir?",
-    "options": [
-      "Galatasaray",
-      "Beşiktaş",
-      "Fenerbahçe",
-      "Trabzonspor"
-    ],
-    "answer": "Galatasaray",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-377",
-    "question": "Kadınlar Ballon d'Or ödülünü (2018) kazanan ilk oyuncu kimdir?",
-    "options": [
-      "Marta",
-      "Megan Rapinoe",
-      "Ada Hegerberg",
-      "Abby Wambach"
-    ],
-    "answer": "Ada Hegerberg",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-378",
-    "question": "1950 Dünya Kupası'nda Brezilya'nın Uruguay'a final niteliğindeki maçta kaybettiği skor nedir?",
-    "options": [
-      "1-2",
-      "0-1",
-      "2-3",
-      "1-3"
-    ],
-    "answer": "1-2",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-379",
-    "question": "Beşiktaş'ın Şampiyonlar Ligi'nde grup aşamasını geçtiği ilk sezon hangisidir?",
-    "options": [
-      "2017-18",
-      "2003-04",
-      "2007-08",
-      "2009-10"
-    ],
-    "answer": "2017-18",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-380",
-    "question": "Premier Lig tarihinde en hızlı gol atan oyuncu kimdir?",
-    "options": [
-      "Shane Long",
-      "James Milner",
-      "Alan Shearer",
-      "Robbie Fowler"
-    ],
-    "answer": "Shane Long",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-382",
-    "question": "Türkiye-Güney Kore 2002 Dünya Kupası 3. yer maçındaki skor nedir?",
-    "options": [
-      "3-2",
-      "2-0",
-      "1-0",
-      "3-1"
-    ],
-    "answer": "3-2",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-383",
-    "question": "1954 Dünya Kupası'nda Batı Almanya'nın Macaristan'ı finalede yenerek kazandığı skor nedir?",
-    "options": [
-      "3-2",
-      "4-2",
-      "2-1",
-      "3-1"
-    ],
-    "answer": "3-2",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-384",
-    "question": "Süper Lig tarihinde tek maçta en fazla gol atan oyuncu kimdir?",
-    "options": [
-      "Tanju Çolak",
-      "Metin Oktay",
-      "Hakan Şükür",
-      "Lefter"
-    ],
-    "answer": "Tanju Çolak",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-385",
-    "question": "Efsanevi Brezilyalı futbolcu Garrincha'nın gerçek adı nedir?",
-    "options": [
-      "Manuel Francisco dos Santos",
-      "Édson Arantes do Nascimento",
-      "Ronaldo de Assis Moreira",
-      "Arthur Antunes Coimbra"
-    ],
-    "answer": "Manuel Francisco dos Santos",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-386",
-    "question": "1974 Dünya Kupası'nda Hollanda'nın 'Toplam Futbol' anlayışını ortaya çıkaran teknik direktör kimdir?",
-    "options": [
-      "Rinus Michels",
-      "Johan Cruyff",
-      "Johan Neeskens",
-      "Wim van Hanegem"
-    ],
-    "answer": "Rinus Michels",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-390",
-    "question": "1986 Dünya Kupası'nda Maradona'nın İngiltere'ye attığı ikonlaştırılmış iki gol hangi dakikalarda geldi?",
-    "options": [
-      "51. ve 55.",
-      "51. ve 63.",
-      "45. ve 70.",
-      "60. ve 80."
-    ],
-    "answer": "51. ve 55.",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-392",
-    "question": "UEFA Şampiyonlar Ligi tarihinde 'Büyük Kulaklar' lakabıyla anılan kupayı kaç kez kazanan kulüp ilk sıradadır?",
-    "options": [
-      "15",
-      "14",
-      "7",
-      "6"
-    ],
-    "answer": "15",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-394",
-    "question": "İtalya Dünya Kupası tarihinde kaç kez finalde kaybetti?",
-    "options": [
-      "2",
-      "1",
-      "3",
-      "0"
-    ],
-    "answer": "2",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-395",
-    "question": "Ajax'ı 1972 ve 1973 yıllarında üst üste Avrupa şampiyonu yapan teknik direktör kimdir?",
-    "options": [
-      "Rinus Michels",
-      "Johan Cruyff",
-      "Stefan Kovacs",
-      "Jack Reynolds"
-    ],
-    "answer": "Stefan Kovacs",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-396",
-    "question": "Fenerbahçe'nin Şampiyonlar Ligi'nde gruptan çıktığı tek sezon hangisidir?",
-    "options": [
-      "2007-08",
-      "2004-05",
-      "2013-14",
-      "2010-11"
-    ],
-    "answer": "2007-08",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-397",
-    "question": "La Liga tarihinde en fazla şampiyonluğa sahip teknik direktör kimdir?",
-    "options": [
-      "Miguel Muñoz",
-      "Johan Cruyff",
-      "Pep Guardiola",
-      "Luis Aragonés"
-    ],
-    "answer": "Miguel Muñoz",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-398",
-    "question": "2014'te BATE Borisov'a karşı bir Şampiyonlar Ligi maçında 5 gol atan Shakhtar Donetsk forveti kimdir?",
-    "options": [
-      "Cristiano Ronaldo",
-      "Lewandowski",
-      "Luiz Adriano",
-      "Messi"
-    ],
-    "answer": "Luiz Adriano",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-399",
-    "question": "1930'dan 2026'ya kadar (2026 dahil) kaç FIFA Dünya Kupası düzenlenmiştir?",
-    "options": [
-      "23",
-      "22",
-      "21",
-      "20"
-    ],
-    "answer": "23",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-400",
-    "question": "Galatasaray 1999-2000 UEFA Kupası finalinde Leeds United'ı hangi turda eledi?",
-    "options": [
-      "Yarı final",
-      "Çeyrek final",
-      "Son 16",
-      "Final"
-    ],
-    "answer": "Yarı final",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-401",
-    "question": "Ligue 1 tarihinde en fazla şampiyonluğa sahip kulüp hangisidir?",
-    "options": [
-      "Saint-Étienne",
-      "Olympique Marseille",
-      "PSG",
-      "Monaco"
-    ],
-    "answer": "PSG",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-405",
-    "question": "Serie A tarihinde arka arkaya en fazla şampiyonluk kazanan kulüp hangisidir ve kaç şampiyonluktur?",
-    "options": [
-      "Juventus - 9",
-      "Inter Milan - 5",
-      "AC Milan - 4",
-      "Roma - 3"
-    ],
-    "answer": "Juventus - 9",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-408",
-    "question": "2014 Dünya Kupası yarı finalinde Almanya'nın Brezilya'yı yendiği tarihi skor nedir?",
-    "options": [
-      "7-1",
-      "6-0",
-      "8-2",
-      "5-0"
-    ],
-    "answer": "7-1",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-409",
-    "question": "Galatasaray, 2000 UEFA Süper Kupası'nda Real Madrid'i nasıl yendi?",
-    "options": [
-      "Uzatmada altın golle 2-1",
-      "Penaltı atışlarıyla",
-      "Normal sürede 3-2",
-      "Normal sürede 1-0"
-    ],
-    "answer": "Uzatmada altın golle 2-1",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-410",
-    "question": "Türk futbol tarihinde ilk olarak İstanbul'da düzenlenen Şampiyonlar Ligi finali hangi yılda gerçekleşmiştir?",
-    "options": [
-      "2005",
-      "2003",
-      "2007",
-      "2009"
-    ],
-    "answer": "2005",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-412",
-    "question": "Dünya Kupası tarihinde tek bir turnuvada en fazla gol atan oyuncu Just Fontaine kaç gol atmıştır?",
-    "options": [
-      "13",
-      "11",
-      "10",
-      "9"
-    ],
-    "answer": "13",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-413",
-    "question": "Türkiye, 2002 Dünya Kupası grup aşamasında hangi ülkelerle mücadele etti?",
-    "options": [
-      "Brezilya, Çin, Kosta Rika",
-      "Japonya, Güney Kore, Senegal",
-      "Brezilya, Güney Kore, ABD",
-      "Arjantin, İngiltere, İsveç"
-    ],
-    "answer": "Brezilya, Çin, Kosta Rika",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-415",
-    "question": "Cristiano Ronaldo Real Madrid'de toplam kaç resmi gol attı?",
-    "options": [
-      "450",
-      "400",
-      "398",
-      "501"
-    ],
-    "answer": "450",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-416",
-    "question": "Lionel Messi Inter Miami'ye geçmeden önce son Avrupa kulübü hangisiydi?",
-    "options": [
-      "PSG",
-      "Barcelona",
-      "Manchester City",
-      "Juventus"
-    ],
-    "answer": "PSG",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-417",
-    "question": "Premier Lig tarihinde en uzun süre gol yememe rekoru hangi kaleciye aittir?",
-    "options": [
-      "Edwin van der Sar",
-      "Peter Schmeichel",
-      "David James",
-      "Petr Čech"
-    ],
-    "answer": "Edwin van der Sar",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-418",
-    "question": "Türkiye Süper Ligi'nde hakemlik yapan ilk kadın hakem kimdir?",
-    "options": [
-      "Tülay Kart",
-      "Lale Orta",
-      "Nazlı Yıldız",
-      "Selin Çetin"
-    ],
-    "answer": "Lale Orta",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-419",
-    "question": "Bayern Münih'in Bundesliga tarihinde en uzun kesintisiz şampiyonluk serisi kaç yıldır?",
-    "options": [
-      "11",
-      "9",
-      "7",
-      "13"
-    ],
-    "answer": "11",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-421",
-    "question": "Fenerbahçe, Şampiyonlar Ligi 2007-08 sezonu çeyrek finalinde hangi takıma elendi?",
-    "options": [
-      "Chelsea",
-      "Arsenal",
-      "Liverpool",
-      "Inter Milan"
-    ],
-    "answer": "Chelsea",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-424",
-    "question": "Zinedine Zidane teknik direktör olarak Real Madrid ile kaç Şampiyonlar Ligi kazandı?",
-    "options": [
-      "3",
-      "2",
-      "1",
-      "4"
-    ],
-    "answer": "3",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-425",
-    "question": "Türkiye, 1954 Dünya Kupası'nda grup play-off maçını hangi ülkeye kaybederek elendi?",
-    "options": [
-      "Batı Almanya",
-      "İsviçre",
-      "Macaristan",
-      "Avusturya"
-    ],
-    "answer": "Batı Almanya",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-427",
-    "question": "Premier Lig tarihinde hat-trick'i en hızlı sürede atan oyuncu kimdir?",
-    "options": [
-      "Sadio Mané",
-      "Robbie Fowler",
-      "Sergio Agüero",
-      "Chris Sutton"
-    ],
-    "answer": "Sadio Mané",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-428",
-    "question": "FIFA Dünya Kupası Altın Top ödülünü kazanan ilk oyuncu kimdir?",
-    "options": [
-      "Paolo Rossi",
-      "Garrincha",
-      "Pelé",
-      "Johan Cruyff"
-    ],
-    "answer": "Paolo Rossi",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-429",
-    "question": "Galatasaray UEFA Kupası'nı hangi sezonda kazandı ve finalin oynanıldığı şehir neresidir?",
-    "options": [
-      "1999-2000, Kopenhag",
-      "1999-2000, Brüksel",
-      "2000-01, Kopenhag",
-      "1998-99, Paris"
-    ],
-    "answer": "1999-2000, Kopenhag",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-431",
-    "question": "Türkiye, EURO 2000'de grubun son maçında hangi ev sahibini yenerek çeyrek finale çıktı?",
-    "options": [
-      "Belçika",
-      "Hollanda",
-      "İsveç",
-      "İtalya"
-    ],
-    "answer": "Belçika",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-432",
-    "question": "Dünya Kupası tarihinde grup aşamasında elenen ilk ev sahibi ülke hangisidir?",
-    "options": [
-      "Güney Afrika",
-      "Japonya",
-      "ABD",
-      "Katar"
-    ],
-    "answer": "Güney Afrika",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-435",
-    "question": "Türkiye 2020 Avrupa Şampiyonası'nda kaçıncı oldu?",
-    "options": [
-      "Grup aşamasında elendi",
-      "Son 16'da elendi",
-      "Çeyrek finale çıktı",
-      "Yarı finale çıktı"
-    ],
-    "answer": "Grup aşamasında elendi",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-437",
-    "question": "Eusébio hangi kulüpte efsane statüsüne erişti?",
-    "options": [
-      "Benfica",
-      "Sporting CP",
-      "Porto",
-      "Boavista"
-    ],
-    "answer": "Benfica",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-440",
-    "question": "El Clasico tarihinin en yüksek skoru nedir?",
-    "options": [
-      "Barcelona 8-0 Real Madrid",
-      "Real Madrid 11-1 Barcelona",
-      "Barcelona 6-2 Real Madrid",
-      "Real Madrid 7-3 Barcelona"
-    ],
-    "answer": "Real Madrid 11-1 Barcelona",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-442",
-    "question": "Türkiye'nin ilk resmi milli maçı hangi yılda oynandı?",
-    "options": [
-      "1923",
-      "1908",
-      "1934",
-      "1950"
-    ],
-    "answer": "1923",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-443",
-    "question": "Futbolda 'Golden Goal' kuralı nedir?",
-    "options": [
-      "Uzatmada ilk golü atan takımın kazanması",
-      "Son 5 dakikada atılan gol",
-      "Penaltıda gol atılması",
-      "İlk yarıda gol atılması"
-    ],
-    "answer": "Uzatmada ilk golü atan takımın kazanması",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-444",
-    "question": "Futbolda oyun süresi 90 dakikadan uzarsa ek süreye kaç dakika eklenir?",
-    "options": [
-      "2x15 dakika",
-      "2x10 dakika",
-      "30 dakika tek seferde",
-      "2x20 dakika"
-    ],
-    "answer": "2x15 dakika",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-445",
-    "question": "Chelsea FC'nin sahibi kimdir?",
-    "options": [
-      "Todd Boehly",
-      "Roman Abramovich",
-      "Şeyh Mansour",
-      "Stan Kroenke"
-    ],
-    "answer": "Todd Boehly",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-446",
-    "question": "Manchester City'nin sahibi kimdir?",
-    "options": [
-      "Şeyh Mansour",
-      "Todd Boehly",
-      "Roman Abramovich",
-      "John Henry"
-    ],
-    "answer": "Şeyh Mansour",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-447",
-    "question": "PSG'nin ait olduğu ülke hangisidir?",
-    "options": [
-      "Fransa",
-      "Katar",
-      "BAE",
-      "İspanya"
-    ],
-    "answer": "Fransa",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-448",
-    "question": "FIFA'nın merkezi hangi şehirdedir?",
-    "options": [
-      "Zürih",
-      "Cenevre",
-      "Brüksel",
-      "Paris"
-    ],
-    "answer": "Zürih",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-449",
-    "question": "UEFA'nın merkezi hangi şehirdedir?",
-    "options": [
-      "Nyon",
-      "Zürih",
-      "Brüksel",
-      "Amsterdam"
-    ],
-    "answer": "Nyon",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-450",
-    "question": "Türkiye Futbol Federasyonu'nun merkezi hangi şehirdedir?",
-    "options": [
-      "Ankara",
-      "İstanbul",
-      "İzmir",
-      "Bursa"
-    ],
-    "answer": "İstanbul",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-451",
-    "question": "FIFA Dünya Kupası'na 2026'dan itibaren kaç takım katılıyor?",
-    "options": [
-      "48",
-      "32",
-      "36",
-      "40"
-    ],
-    "answer": "48",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-452",
-    "question": "2026 FIFA Dünya Kupası hangi ülkelerde düzenlendi?",
-    "options": [
-      "ABD, Kanada, Meksika",
-      "ABD, Meksika, Brezilya",
-      "Kanada, Meksika, Küba",
-      "ABD, Kanada, Kolombiya"
-    ],
-    "answer": "ABD, Kanada, Meksika",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-453",
-    "question": "Beşiktaş'ın stadyumunun adı nedir?",
-    "options": [
-      "Tüpraş Stadyumu",
-      "Ülker Stadyumu",
-      "Rams Park",
-      "Türk Telekom Stadyumu"
-    ],
-    "answer": "Tüpraş Stadyumu",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-454",
-    "question": "Trabzonspor'un stadyumunun adı nedir?",
-    "options": [
-      "Papara Park",
-      "Medical Park Arena",
-      "Senol Güneş Stadyumu",
-      "Bordo Mavi Arena"
-    ],
-    "answer": "Papara Park",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-455",
-    "question": "Türkiye Millî Futbol Takımı, 2026 dahil kaç kez Dünya Kupası'nda oynamıştır?",
-    "options": [
-      "3",
-      "2",
-      "4",
-      "5"
-    ],
-    "answer": "3",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-456",
-    "question": "Robert Lewandowski hangi ülkenin milli futbolcusudur?",
-    "options": [
-      "Polonya",
-      "Almanya",
-      "Çek Cumhuriyeti",
-      "Avusturya"
-    ],
-    "answer": "Polonya",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-457",
-    "question": "Kevin De Bruyne hangi ülkenin milli futbolcusudur?",
-    "options": [
-      "Belçika",
-      "Hollanda",
-      "Fransa",
-      "İsviçre"
-    ],
-    "answer": "Belçika",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-458",
-    "question": "Mohamed Salah hangi ülkenin milli futbolcusudur?",
-    "options": [
-      "Mısır",
-      "Fas",
-      "Nijerya",
-      "Senegal"
-    ],
-    "answer": "Mısır",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-459",
-    "question": "Son Heung-min hangi ülkenin milli futbolcusudur?",
-    "options": [
-      "Güney Kore",
-      "Japonya",
-      "Çin",
-      "Vietnam"
-    ],
-    "answer": "Güney Kore",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-460",
-    "question": "Tottenham Hotspur'un stadyumunun adı nedir?",
-    "options": [
-      "Tottenham Hotspur Stadium",
-      "White Hart Lane",
-      "Emirates Stadium",
-      "Wembley"
-    ],
-    "answer": "Tottenham Hotspur Stadium",
-    "difficulty": "easy",
-    "points": 10
-  },
-  {
-    "id": "futbol-461",
-    "question": "Türkiye 2024 Avrupa Şampiyonası'nda çeyrek finalde hangi ülkeye kaybetti?",
-    "options": [
-      "Hollanda",
-      "Portekiz",
-      "Almanya",
-      "Fransa"
-    ],
-    "answer": "Hollanda",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-463",
-    "question": "Galatasaray 2023-24 sezonu sonunda Süper Lig'de kaç puan topladı?",
-    "options": [
-      "102",
-      "99",
-      "95",
-      "90"
-    ],
-    "answer": "102",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-464",
-    "question": "Pep Guardiola Barcelona'yı teknik direktör olarak kaç yıl yönetti?",
-    "options": [
-      "4",
-      "3",
-      "5",
-      "2"
-    ],
-    "answer": "4",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-465",
-    "question": "Andrea Pirlo hangi pozisyonda oynardı?",
-    "options": [
-      "Derin oyun kurucu (regista)",
-      "Stoper",
-      "Sağ bek",
-      "Sol kanat"
-    ],
-    "answer": "Derin oyun kurucu (regista)",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-466",
-    "question": "Xavi Hernández oyunculuk kariyerinin büyük bölümünü hangi kulüpte geçirdi?",
-    "options": [
-      "Barcelona",
-      "Al-Sadd",
-      "Ajax",
-      "Real Madrid"
-    ],
-    "answer": "Barcelona",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-467",
-    "question": "Andrés Iniesta 2018'de Barcelona'dan ayrıldıktan sonra hangi ülkede futbol oynadı?",
-    "options": [
-      "Japonya",
-      "ABD",
-      "Katar",
-      "Brezilya"
-    ],
-    "answer": "Japonya",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-468",
-    "question": "Türkiye'nin EURO 2008'de attığı toplam gol sayısı kaçtır?",
-    "options": [
-      "11",
-      "8",
-      "13",
-      "9"
-    ],
-    "answer": "8",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-470",
-    "question": "Süper Lig 2022-23 sezonunu kim kazandı?",
-    "options": [
-      "Galatasaray",
-      "Fenerbahçe",
-      "Beşiktaş",
-      "Trabzonspor"
-    ],
-    "answer": "Galatasaray",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-471",
-    "question": "Fenerbahçe 2023-24 sezonu Şampiyonlar Ligi gruplarında yer aldı mı?",
-    "options": [
-      "Hayır, Avrupa Ligi'ne katıldı",
-      "Evet, gruptan çıktı",
-      "Evet, gruptan çıkamadı",
-      "Hayır, Konferans Ligi'ne katıldı"
-    ],
-    "answer": "Hayır, Konferans Ligi'ne katıldı",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-472",
-    "question": "2022 Dünya Kupası'na kaç ülke katılmıştır?",
-    "options": [
-      "32",
-      "36",
-      "48",
-      "24"
-    ],
-    "answer": "32",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-473",
-    "question": "2022 Dünya Kupası ev sahibi ülke hangisidir?",
-    "options": [
-      "Katar",
-      "Suudi Arabistan",
-      "BAE",
-      "Bahreyn"
-    ],
-    "answer": "Katar",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-474",
-    "question": "UEFA Konferans Ligi ilk şampiyonu hangi takımdır?",
-    "options": [
-      "Roma",
-      "Feyenoord",
-      "PAOK",
-      "Villarreal"
-    ],
-    "answer": "Roma",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-475",
-    "question": "Süper Lig 2021-22 sezonunu hangi takım kazandı?",
-    "options": [
-      "Trabzonspor",
-      "Galatasaray",
-      "Fenerbahçe",
-      "Beşiktaş"
-    ],
-    "answer": "Trabzonspor",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-476",
-    "question": "Trabzonspor son Süper Lig şampiyonluğunu kazanmadan önceki şampiyonluğu hangi yıldaydı?",
-    "options": [
-      "1984",
-      "1988",
-      "1992",
-      "1980"
-    ],
-    "answer": "1984",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-477",
-    "question": "Türkiye EURO 2024'te hangi grupta mücadele etti?",
-    "options": [
-      "F Grubu",
-      "A Grubu",
-      "D Grubu",
-      "B Grubu"
-    ],
-    "answer": "F Grubu",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-478",
-    "question": "Arda Güler, Türkiye'nin EURO 2024'teki ilk maçında kaçıncı dakikada gol attı?",
-    "options": [
-      "65",
-      "32",
-      "78",
-      "45"
-    ],
-    "answer": "65",
-    "difficulty": "medium",
-    "points": 20
-  },
-  {
-    "id": "futbol-479",
-    "question": "İlk Avrupa Şampiyonası hangi yıl düzenlendi?",
-    "options": [
-      "1960",
-      "1964",
-      "1968",
-      "1956"
-    ],
-    "answer": "1960",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-480",
-    "question": "Türkiye'nin FIFA dünya sıralamasındaki en yüksek konumu nedir?",
-    "options": [
-      "3.",
-      "5.",
-      "8.",
-      "10."
-    ],
-    "answer": "5.",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-481",
-    "question": "Şampiyonlar Ligi formatında (1992 sonrası) finali kendi stadyumunda oynayan ilk takım hangisidir?",
-    "options": [
-      "Bayern Münih",
-      "Real Madrid",
-      "Atletico Madrid",
-      "Juventus"
-    ],
-    "answer": "Bayern Münih",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-482",
-    "question": "Dünya Kupası finalini en fazla kez kaybeden ülke hangisidir?",
-    "options": [
-      "Hollanda",
-      "Almanya",
-      "Brezilya",
-      "Arjantin"
-    ],
-    "answer": "Almanya",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-483",
-    "question": "Şampiyonlar Ligi'nde 2000-2021 arasında aynı ülkeden iki kulübün oynadığı final sayısı kaçtır?",
-    "options": [
-      "8",
-      "3",
-      "5",
-      "10"
-    ],
-    "answer": "8",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-486",
-    "question": "2002 Dünya Kupası'nda Türkiye-Brezilya maçındaki skor nedir?",
-    "options": [
-      "1-2",
-      "0-2",
-      "1-3",
-      "0-1"
-    ],
-    "answer": "1-2",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-487",
-    "question": "EURO 2024 finalinde İspanya'nın İngiltere'yi yendiği skor nedir?",
-    "options": [
-      "2-1",
-      "3-1",
-      "1-0",
-      "2-0"
-    ],
-    "answer": "2-1",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-490",
-    "question": "Türkiye'nin 2002 Dünya Kupası'nda 3. olduğu maçta Güney Kore'ye golleri kimler attı?",
-    "options": [
-      "Hakan Şükür ve İlhan Mansız",
-      "Hakan Şükür",
-      "İlhan Mansız ve Emre Belözoğlu",
-      "Hakan Şükür, Nihat Kahveci ve İlhan Mansız"
-    ],
-    "answer": "Hakan Şükür ve İlhan Mansız",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-492",
-    "question": "Pelé'nin tüm kariyerinde attığı resmi ve özel maç gol sayısı kaçtır?",
-    "options": [
-      "1283",
-      "1000",
-      "757",
-      "1100"
-    ],
-    "answer": "1283",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-494",
-    "question": "1959'da düzenlenen ilk Türkiye profesyonel futbol liginde şampiyon olan takım hangisidir?",
-    "options": [
-      "Beşiktaş",
-      "Galatasaray",
-      "Fenerbahçe",
-      "Altay"
-    ],
-    "answer": "Fenerbahçe",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-497",
-    "question": "Türk futbolunun 'Sarı Kanaryaları' olarak bilinen kulüp hangisidir?",
-    "options": [
-      "Fenerbahçe",
-      "Ankaragücü",
-      "Bursaspor",
-      "Alanyaspor"
-    ],
-    "answer": "Fenerbahçe",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-499",
-    "question": "Real Madrid 2000-2001 sezonunda 'Galácticos' projesini başlattığında transfer edilen ilk yıldız kimdi?",
-    "options": [
-      "Luis Figo",
-      "Zinedine Zidane",
-      "Ronaldo",
-      "David Beckham"
-    ],
-    "answer": "Luis Figo",
-    "difficulty": "hard",
-    "points": 30
-  },
-  {
-    "id": "futbol-500",
-    "question": "Liverpool tarihinde en çok gol atan oyuncu kimdir?",
-    "options": [
-      "Ian Rush",
-      "Steven Gerrard",
-      "Robbie Fowler",
-      "Mohamed Salah"
-    ],
-    "answer": "Ian Rush",
-    "difficulty": "hard",
-    "points": 30
-  },
-
-  // ── EK SORULAR 501-750 ──────────────────────────────────────────
-
-  // DÜNYA KUPASI - EK
+  {"id":"futbol-1","question":"Dünya Kupası tarihinde turnuvayı 5 kez kazanan milli takım hangisidir?","options":["Almanya","Brezilya","İtalya","Arjantin"],"answer":"Brezilya","difficulty":"easy","points":10},
+  {"id":"futbol-2","question":"2000 yılında UEFA Kupası ve UEFA Süper Kupa'yı kazanarak Avrupa'da kupa kaldıran ilk ve tek Türk futbol takımı hangisidir?","options":["Fenerbahçe","Beşiktaş","Galatasaray","Trabzonspor"],"answer":"Galatasaray","difficulty":"easy","points":10},
+  {"id":"futbol-3","question":"Kariyeri boyunca attığı goller ve kazandığı 3 Dünya Kupası ile futbolun efsanesi haline gelen, 'Siyah İnci' lakaplı Brezilyalı futbolcu kimdir?","options":["Maradona","Pelé","Ronaldo Nazário","Ronaldinho"],"answer":"Pelé","difficulty":"easy","points":10},
+  {"id":"futbol-4","question":"Türkiye A Milli Futbol Takımı, tarihinin en büyük başarısını elde ederek Dünya 3.'sü olduğu Dünya Kupası turnuvasını hangi yıl oynamıştır?","options":["1954","1996","2002","2008"],"answer":"2002","difficulty":"easy","points":10},
+  {"id":"futbol-5","question":"Futbol kariyerinde en çok Ballon d'Or ödülü kazanma rekorunu elinde bulunduran ve 2022 Dünya Kupası'nı Arjantin ile kaldıran efsanevi oyuncu kimdir?","options":["Cristiano Ronaldo","Lionel Messi","Neymar","Kylian Mbappé"],"answer":"Lionel Messi","difficulty":"easy","points":10},
+  {"id":"futbol-6","question":"UEFA Şampiyonlar Ligi kupasını müzesine en çok götüren kulüp aşağıdakilerden hangisidir?","options":["FC Barcelona","Real Madrid","Atletico Madrid","AC Milan"],"answer":"Real Madrid","difficulty":"medium","points":20},
+  {"id":"futbol-7","question":"Türkiye Süper Lig tarihinde namağlup şampiyon olan ilk ve tek takım hangisidir?","options":["Galatasaray","Fenerbahçe","Beşiktaş","Trabzonspor"],"answer":"Beşiktaş","difficulty":"easy","points":10},
+  {"id":"futbol-8","question":"1986 Dünya Kupası'nda İngiltere'ye attığı golle futbol tarihine 'Tanrı'nın Eli' kavramını kazandıran futbolcu kimdir?","options":["Diego Maradona","Mario Kempes","Gabriel Batistuta","Hernan Crespo"],"answer":"Diego Maradona","difficulty":"medium","points":20},
+  {"id":"futbol-9","question":"Süper Lig tarihinde bir sezonda attığı 39 golle 'bir sezonda en çok gol atan futbolcu' rekorunu elinde bulunduran eski milli futbolcu kimdir?","options":["Tanju Çolak","Alex de Souza","Bafetimbi Gomis","Burak Yılmaz"],"answer":"Tanju Çolak","difficulty":"medium","points":20},
+  {"id":"futbol-10","question":"'Taçsız Kral' lakabıyla bilinen ve Türk futbolunun en ikonik golcülerinden biri olan isim kimdir?","options":["Metin Oktay","Gündüz Kılıç","Fatih Terim","Tanju Çolak"],"answer":"Metin Oktay","difficulty":"medium","points":20},
+  {"id":"futbol-11","question":"Tarihte UEFA Avrupa Şampiyonası'nı en fazla kazanan ülke hangisidir?","options":["Almanya","Fransa","İtalya","İspanya"],"answer":"İspanya","difficulty":"medium","points":20},
+  {"id":"futbol-12","question":"Fenerbahçe formasıyla özdeşleşen, 2006-07 ve 2010-11 sezonlarında Süper Lig gol kralı olan Brezilyalı efsane kimdir?","options":["Alex de Souza","Deivid de Souza","Robin Van Persie","Pierre van Hooijdonk"],"answer":"Alex de Souza","difficulty":"medium","points":20},
+  {"id":"futbol-13","question":"Avrupa kupalarında yarı finale yükselen ilk Türk takımı olan kulüp hangisidir?","options":["Bursaspor","Trabzonspor","Göztepe","Eskişehirspor"],"answer":"Göztepe","difficulty":"medium","points":20},
+  {"id":"futbol-14","question":"Dünya Kupası'nda attığı 16 golle 2014'ten 2026'ya kadar turnuva tarihinin en golcü oyuncusu olan Alman santrfor kimdir?","options":["Miroslav Klose","Gerd Müller","Ronaldo Nazário","Thomas Müller"],"answer":"Miroslav Klose","difficulty":"hard","points":30},
+  {"id":"futbol-15","question":"Türk futbolunda 'İmparator' lakabıyla anılan, Galatasaray ve A Milli Takım ile sayısız başarılara imza atan teknik direktör kimdir?","options":["Mustafa Denizli","Şenol Güneş","Fatih Terim","Aykut Kocaman"],"answer":"Fatih Terim","difficulty":"medium","points":20},
+  {"id":"futbol-16","question":"İngiltere Premier Lig tarihinde sezonu namağlup şampiyon tamamlayarak 'The Invincibles' unvanını alan kulüp hangisidir?","options":["Manchester United","Manchester City","Chelsea","Arsenal"],"answer":"Arsenal","difficulty":"hard","points":30},
+  {"id":"futbol-17","question":"Süper Lig tarihinde şampiyonluk sevinci yaşamış ilk Anadolu takımı hangisidir?","options":["Bursaspor","Trabzonspor","Gençlerbirliği","Eskişehirspor"],"answer":"Trabzonspor","difficulty":"medium","points":20},
+  {"id":"futbol-18","question":"2006 Dünya Kupası finalinde Zinedine Zidane'ın kafa attığı İtalyan futbolcu kimdir?","options":["Fabio Cannavaro","Marco Materazzi","Alessandro Nesta","Gennaro Gattuso"],"answer":"Marco Materazzi","difficulty":"medium","points":20},
+  {"id":"futbol-19","question":"Futbol dünyasında 'Total Futbol' ekolünün en büyük temsilcisi olan, Ajax ve Barcelona efsanesi Hollandalı futbol dâhisi kimdir?","options":["Johan Cruyff","Marco van Basten","Ruud Gullit","Dennis Bergkamp"],"answer":"Johan Cruyff","difficulty":"hard","points":30},
+  {"id":"futbol-20","question":"Türkiye A Millî Futbol Takımı'nın tarihindeki ilk golü kim atmıştır?","options":["Zeki Rıza Sporel","Lefter Küçükandonyadis","Metin Oktay","Süleyman Seba"],"answer":"Zeki Rıza Sporel","difficulty":"medium","points":20},
+  {"id":"futbol-21","question":"2005 yılında İstanbul Atatürk Olimpiyat Stadyumu'nda oynanan ve Milan karşısında 3-0 geriye düşmesine rağmen kupayı kazanan Şampiyonlar Ligi şampiyonu kimdir?","options":["Liverpool","Manchester United","Chelsea","Arsenal"],"answer":"Liverpool","difficulty":"medium","points":20},
+  {"id":"futbol-22","question":"UEFA Şampiyonlar Ligi formatına geçildiğinden beri bu kupayı üst üste 3 kez kazanan tek teknik direktör kimdir?","options":["Pep Guardiola","Alex Ferguson","Zinedine Zidane","Carlo Ancelotti"],"answer":"Zinedine Zidane","difficulty":"hard","points":30},
+  {"id":"futbol-23","question":"Süper Lig'de Beşiktaş, Fenerbahçe ve Galatasaray'ı da şampiyon yapan ilk ve tek Türk teknik direktör kimdir?","options":["Fatih Terim","Mustafa Denizli","Şenol Güneş","Ayhan Koca"],"answer":"Mustafa Denizli","difficulty":"medium","points":20},
+  {"id":"futbol-24","question":"Kariyerinde hem futbol hem de basketbol milli takımında oynayarak 'Sinyor' lakabını alan Fenerbahçeli çok yönlü sporcu kimdir?","options":["Can Bartu","Lefter Küçükandonyadis","Fikret Arıcan","Cihat Arman"],"answer":"Can Bartu","difficulty":"medium","points":20},
+  {"id":"futbol-25","question":"İtalya Serie A liginde aynı takımda tam 25 sezon boyunca forma giyen savunma oyuncusu kimdir?","options":["Paolo Maldini","Franco Baresi","Javier Zanetti","Francesco Totti"],"answer":"Paolo Maldini","difficulty":"hard","points":30},
+  {"id":"futbol-26","question":"Avrupa Şampiyonası tarihinde turnuva formatında en çok gol atan oyuncu unvanına sahip olan Portekizli efsane kimdir?","options":["Cristiano Ronaldo","Michel Platini","Alan Shearer","Luiz Figo"],"answer":"Cristiano Ronaldo","difficulty":"hard","points":30},
+  {"id":"futbol-27","question":"Süper Lig tarihinde en uzun süre gol yememe rekorunu elinde bulunduran kaleci kimdir?","options":["Şenol Güneş","Rüştü Reçber","Volkan Demirel","Taffarel"],"answer":"Şenol Güneş","difficulty":"medium","points":20},
+  {"id":"futbol-28","question":"Bir takvim yılında resmî maçlarda 91 gol atarak rekor kıran futbolcu kimdir?","options":["Cristiano Ronaldo","Lionel Messi","Gerd Müller","Pelé"],"answer":"Lionel Messi","difficulty":"hard","points":30},
+  {"id":"futbol-29","question":"Galatasaray formasıyla kazanılan UEFA Kupası kadrosunun en önemli parçalarından olan, 'Karpatların Maradonası' lakaplı Rumen efsane kimdir?","options":["Gheorghe Hagi","Gheorghe Popescu","Adrian Mutu","Dorin Rotariu"],"answer":"Gheorghe Hagi","difficulty":"medium","points":20},
+  {"id":"futbol-31","question":"Fenerbahçe kulübünün kalesini uzun yıllar koruyan, 'Uçan Kaleci' lakaplı, sarı-lacivertli kulübün sembol isimlerinden olan kaleci kimdir?","options":["Cihat Arman","Rüştü Reçber","Volkan Demirel","Engin İpekoğlu"],"answer":"Cihat Arman","difficulty":"medium","points":20},
+  {"id":"futbol-32","question":"Afrika kıtasından çıkıp Ballon d'Or ödülünü kazanmayı başaran ilk ve tek futbolcu kimdir?","options":["George Weah","Samuel Eto'o","Didier Drogba","Sadio Mané"],"answer":"George Weah","difficulty":"hard","points":30},
+  {"id":"futbol-34","question":"Tarihteki ilk FIFA Dünya Kupası turnuvası 1930 yılında hangi ülkede düzenlenmiştir?","options":["Brezilya","Arjantin","Uruguay","Fransa"],"answer":"Uruguay","difficulty":"hard","points":30},
+  {"id":"futbol-35","question":"Fenerbahçe forması giyerken hızı ve kıvraklığı nedeniyle 'Şeytan' lakabını alan, Türk futbolunun unutulmaz kanat ve forvet oyuncusu kimdir?","options":["Rıdvan Dilmen","Oğuz Çetin","Aykut Kocaman","Tanju Çolak"],"answer":"Rıdvan Dilmen","difficulty":"medium","points":20},
+  {"id":"futbol-37","question":"Manchester United kulübünü tam 27 yıl boyunca yöneterek İngiliz futbol tarihine adını altın harflerle yazdıran efsanevi İskoç teknik direktör kimdir?","options":["Sir Alex Ferguson","Matt Busby","Arsène Wenger","Jose Mourinho"],"answer":"Sir Alex Ferguson","difficulty":"hard","points":30},
+  {"id":"futbol-38","question":"Süper Lig'de Dört Büyüklerin formalarını giymeyi başarmış nadir golcülerden biri hangisidir?","options":["Burak Yılmaz","Tümer Metin","Mehmet Topal","Emre Belözoğlu"],"answer":"Burak Yılmaz","difficulty":"medium","points":20},
+  {"id":"futbol-39","question":"1950'li yıllarda 'Altın Takım' olarak bilinen ve futbol dünyasını kasıp kavuran efsanevi Macaristan milli takımının kaptanı ve en büyük yıldızı kimdir?","options":["Ferenc Puskás","Sándor Kocsis","Nándor Hidegkuti","Zoltán Czibor"],"answer":"Ferenc Puskás","difficulty":"hard","points":30},
+  {"id":"futbol-40","question":"1998 Dünya Kupası finalinde Brezilya'ya iki kafa golü atan Fransız yıldız kimdir?","options":["Zinedine Zidane","Thierry Henry","Patrick Vieira","Didier Deschamps"],"answer":"Zinedine Zidane","difficulty":"hard","points":30},
+  {"id":"futbol-41","question":"A Milli Takım formasıyla EURO 2008'de mucizevi geri dönüşlere imza atarak yarı finale yükselen kadronun teknik direktörü kimdir?","options":["Fatih Terim","Mustafa Denizli","Şenol Güneş","Ersun Yanal"],"answer":"Fatih Terim","difficulty":"medium","points":20},
+  {"id":"futbol-42","question":"Şampiyonlar Ligi tarihinde bir sezonda en çok gol atan oyuncu rekorunu elinde bulunduran futbolcu hangisidir?","options":["Cristiano Ronaldo","Lionel Messi","Robert Lewandowski","Erling Haaland"],"answer":"Cristiano Ronaldo","difficulty":"hard","points":30},
+  {"id":"futbol-43","question":"Trabzonspor'un uzun yıllar maçlarını oynadığı eski stadyumuna adı verilen spor adamı kimdir?","options":["Hüseyin Avni Aker","Şamil Ekinci","Ahmet Suat Özyazıcı","Özkan Sümer"],"answer":"Hüseyin Avni Aker","difficulty":"medium","points":20},
+  {"id":"futbol-44","question":"Fransa milli takımının hem futbolcu hem de teknik direktör olarak Dünya Kupası kazanan ismi kimdir?","options":["Didier Deschamps","Zinedine Zidane","Laurent Blanc","Thierry Henry"],"answer":"Didier Deschamps","difficulty":"medium","points":20},
+  {"id":"futbol-45","question":"Şampiyonlar Ligi tarihinin ilk golünü 1992 yılında Club Brugge formasıyla Rangers ağlarına gönderen futbolcu kimdir?","options":["Daniel Amokachi","Jean-Pierre Papin","Marco van Basten","Alen Bokšić"],"answer":"Daniel Amokachi","difficulty":"hard","points":30},
+  {"id":"futbol-46","question":"Beşiktaş formasıyla Süper Lig'de gol kralı olan ilk yabancı futbolcu hangisidir?","options":["Pascal Nouma","Demba Ba","Mario Gomez","Vincent Aboubakar"],"answer":"Mario Gomez","difficulty":"medium","points":20},
+  {"id":"futbol-48","question":"Fenerbahçe formasıyla Süper Lig tarihinde 100 gol barajını geçen ilk yabancı futbolcu kimdir?","options":["Alex de Souza","Elvir Bolić","Pierre van Hooijdonk","Moussa Sow"],"answer":"Alex de Souza","difficulty":"medium","points":20},
+  {"id":"futbol-50","question":"Avrupa kupalarında çeyrek finale yükselen ilk Türk takımı hangisidir?","options":["Galatasaray","Fenerbahçe","Beşiktaş","Göztepe"],"answer":"Galatasaray","difficulty":"hard","points":30},
+  {"id":"futbol-51","question":"İngiltere Premier Lig tarihinde 260 golle 'tüm zamanların en golcü oyuncusu' unvanını elinde bulunduran eski santrfor kimdir?","options":["Alan Shearer","Wayne Rooney","Thierry Henry","Harry Kane"],"answer":"Alan Shearer","difficulty":"medium","points":20},
+  {"id":"futbol-52","question":"Galatasaray formasıyla Süper Lig tarihinde gol kralı olmayı başaran ilk yabancı futbolcu hangisidir?","options":["Tarık Hodzic","Bafetimbi Gomis","Milan Baros","Mario Jardel"],"answer":"Tarık Hodzic","difficulty":"medium","points":20},
+  {"id":"futbol-53","question":"Kariyerinde Ajax, Real Madrid, Milan ve Juventus formaları giyen ve Şampiyonlar Ligi kupasını 3 farklı kulüple kazanan tek futbolcu kimdir?","options":["Clarence Seedorf","Cristiano Ronaldo","Zlatan Ibrahimović","Samuel Eto'o"],"answer":"Clarence Seedorf","difficulty":"hard","points":30},
+  {"id":"futbol-54","question":"A Milli Futbol Takımı'nın katıldığı ilk uluslararası turnuva olan 1924 Yaz Olimpiyatları'ndaki teknik direktörü kimdir?","options":["Billy Hunter","Gündüz Kılıç","Bela Guttmann","Sandro Puppo"],"answer":"Billy Hunter","difficulty":"medium","points":20},
+  {"id":"futbol-55","question":"1956 yılından itibaren verilmeye başlanan Ballon d'Or ödülünü kazanan ilk futbolcu kimdir?","options":["Stanley Matthews","Alfredo Di Stéfano","Raymond Kopa","Duncan Edwards"],"answer":"Stanley Matthews","difficulty":"hard","points":30},
+  {"id":"futbol-56","question":"Süper Lig tarihinde en çok şampiyonluk kazanan teknik direktör hangisidir?","options":["Fatih Terim","Ahmet Suat Özyazıcı","Mustafa Denizli","Aykut Kocaman"],"answer":"Fatih Terim","difficulty":"medium","points":20},
+  {"id":"futbol-57","question":"Uluslararası Futbol Tarihi ve İstatistikleri Federasyonu verilerine göre 20. yüzyılın en iyi kalecisi seçilen isim kimdir?","options":["Lev Yashin","Gordon Banks","Dino Zoff","Sepp Maier"],"answer":"Lev Yashin","difficulty":"hard","points":30},
+  {"id":"futbol-58","question":"Fenerbahçe kulübünün Süper Lig tarihinde bir sezonda ulaştığı en yüksek gol sayısı hangi teknik direktör döneminde gerçekleşmiştir?","options":["Todor Veselinović","Christoph Daum","Carlos Alberto Parreira","Aykut Kocaman"],"answer":"Todor Veselinović","difficulty":"medium","points":20},
+  {"id":"futbol-59","question":"Avrupa Futbol Şampiyonası tarihinin ilk turnuvası olan 1960 şampiyonasında kupayı kazanan ülke hangisidir?","options":["Sovyetler Birliği","Yugoslavya","Fransa","İspanya"],"answer":"Sovyetler Birliği","difficulty":"hard","points":30},
+  {"id":"futbol-60","question":"Beşiktaş'ın Süper Lig tarihinde mağlubiyet almadan şampiyon tamamladığı sezon hangisidir?","options":["1991-1992","2002-2003","1989-1990","2015-2016"],"answer":"1991-1992","difficulty":"medium","points":20},
+  {"id":"futbol-62","question":"Trabzonspor kulübünün Süper Lig tarihindeki ilk gol kralı olan futbolcu hangisidir?","options":["Necmi Perekli","Hami Mandıralı","Fatih Tekke","Burak Yılmaz"],"answer":"Necmi Perekli","difficulty":"medium","points":20},
+  {"id":"futbol-63","question":"Kariyeri boyunca 130'dan fazla gol atarak futbol tarihinin en golcü kalecisi unvanını elinde bulunduran Brezilyalı kimdir?","options":["Rogério Ceni","José Luis Chilavert","René Higuita","Jorge Campos"],"answer":"Rogério Ceni","difficulty":"hard","points":30},
+  {"id":"futbol-65","question":"İspanya La Liga tarihinde Lionel Messi'nin ardından en çok gol atan ikinci futbolcu kimdir?","options":["Cristiano Ronaldo","Raúl González","Karim Benzema","Hugo Sánchez"],"answer":"Cristiano Ronaldo","difficulty":"hard","points":30},
+  {"id":"futbol-66","question":"Bir futbol maçında, ceza sahası içindeki bir savunma oyuncusunun elle oynaması veya nizami olmayan müdahalesi sonucu hakemin hükmettiği vuruş hangisidir?","options":["Penaltı","Endirekt serbest vuruş","Korner","Taç atışı"],"answer":"Penaltı","difficulty":"easy","points":10},
+  {"id":"futbol-67","question":"İtalya Serie A ligi tarihinde en çok maça çıkma rekorunu elinde bulunduran kaleci kimdir?","options":["Gianluigi Buffon","Dino Zoff","Walter Zenga","Gianluca Pagliuca"],"answer":"Gianluigi Buffon","difficulty":"hard","points":30},
+  {"id":"futbol-68","question":"A Milli Futbol Takımı formasıyla çıktığı 120 maçla 'milli formayı en çok giyen futbolcu' unvanına sahip olan isim kimdir?","options":["Rüştü Reçber","Hakan Şükür","Bülent Korkmaz","Emre Belözoğlu"],"answer":"Rüştü Reçber","difficulty":"medium","points":20},
+  {"id":"futbol-69","question":"Copa America turnuvasını tarihinde en çok kazanan ülke hangisidir?","options":["Arjantin","Uruguay","Brezilya","Şili"],"answer":"Arjantin","difficulty":"hard","points":30},
+  {"id":"futbol-70","question":"Süper Lig tarihinde Dört Büyüklerin tamamında profesyonel olarak forma giyen ilk futbolcu kimdir?","options":["Sergen Yalçın","Burak Yılmaz","Mehmet Topal","Olcan Adın"],"answer":"Sergen Yalçın","difficulty":"medium","points":20},
+  {"id":"futbol-71","question":"Almanya Bundesliga tarihinde bir sezonda en çok gol atan futbolcu unvanını elinde bulunduran oyuncu hangisidir?","options":["Robert Lewandowski","Gerd Müller","Timo Werner","Pierre-Emerick Aubameyang"],"answer":"Robert Lewandowski","difficulty":"hard","points":30},
+  {"id":"futbol-72","question":"Avrupa kupalarında üç farklı turnuvada da şampiyonluk yaşayan ilk İtalyan kulübü hangisidir?","options":["Juventus","AC Milan","Inter","AS Roma"],"answer":"Juventus","difficulty":"hard","points":30},
+  {"id":"futbol-73","question":"Galatasaray'ın 2000 yılında UEFA Kupası finalinde karşılaştığı ve penaltılarla mağlup ettiği İngiliz futbol takımı hangisidir?","options":["Arsenal","Leeds United","Liverpool","Chelsea"],"answer":"Arsenal","difficulty":"medium","points":20},
+  {"id":"futbol-74","question":"Asya Futbol Konfederasyonu tarafından düzenlenen Asya Kupası'nı tarihinde en çok kazanan milli takım hangisidir?","options":["Japonya","Suudi Arabistan","İran","Güney Kore"],"answer":"Japonya","difficulty":"hard","points":30},
+  {"id":"futbol-78","question":"Okyanusya Futbol Konfederasyonu'ndan ayrılarak 2006 yılında Asya Futbol Konfederasyonu'na resmi olarak geçiş yapan ülke hangisidir?","options":["Avustralya","Yeni Zelanda","Fiji","Samoa"],"answer":"Avustralya","difficulty":"hard","points":30},
+  {"id":"futbol-81","question":"Türkiye Profesyonel Futbol Ligi resmi olarak hangi yıl kurulmuş ve ilk şampiyonunu belirlemiştir?","options":["1959","1955","1963","1950"],"answer":"1959","difficulty":"medium","points":20},
+  {"id":"futbol-82","question":"UEFA Avrupa Ligi turnuvasını tarihinde en çok kazanan futbol kulübü hangisidir?","options":["Sevilla","Inter","Juventus","Liverpool"],"answer":"Sevilla","difficulty":"hard","points":30},
+  {"id":"futbol-83","question":"Beşiktaş'ın 2016 yılında açılan stadyumu, açılışında hangi adı taşıyordu?","options":["Vodafone Park","Türk Telekom Stadyumu","Ülker Stadyumu","Atatürk Olimpiyat Stadyumu"],"answer":"Vodafone Park","difficulty":"medium","points":20},
+  {"id":"futbol-84","question":"Afrika Uluslar Kupası'nı tarihinde en çok kazanan milli takım hangisidir?","options":["Mısır","Kamerun","Gana","Nijerya"],"answer":"Mısır","difficulty":"hard","points":30},
+  {"id":"futbol-85","question":"Fenerbahçe Şükrü Saracoğlu Stadyumu, hangi yıl düzenlenen UEFA Kupası final maçına ev sahipliği yapmıştır?","options":["2009","2005","2011","2007"],"answer":"2009","difficulty":"medium","points":20},
+  {"id":"futbol-87","question":"CONCACAF tarafından düzenlenen Altın Kupa'yı en çok kazanan ülke hangisidir?","options":["Meksika","Amerika Birleşik Devletleri","Kosta Rika","Kanada"],"answer":"Meksika","difficulty":"hard","points":30},
+  {"id":"futbol-88","question":"Trabzonspor kulübünün Süper Lig tarihinde elde ettiği toplam şampiyonluk sayısı kaçtır?","options":["7","6","8","5"],"answer":"7","difficulty":"medium","points":20},
+  {"id":"futbol-90","question":"UEFA Şampiyonlar Ligi kupasını teknik direktör olarak 5 kez kazanarak bu turnuvayı en çok kazanan teknik adam unvanını elinde bulunduran İtalyan çalıştırıcı kimdir?","options":["Carlo Ancelotti","Pep Guardiola","Zinedine Zidane","Sir Alex Ferguson"],"answer":"Carlo Ancelotti","difficulty":"medium","points":20},
+  {"id":"futbol-92","question":"2010 FIFA Dünya Kupası finalinde Hollanda'ya uzatma dakikalarında attığı golle İspanya'yı tarihinin ilk Dünya Şampiyonluğuna taşıyan orta saha oyuncusu kimdir?","options":["Andrés Iniesta","Xavi Hernández","Cesc Fàbregas","Xabi Alonso"],"answer":"Andrés Iniesta","difficulty":"medium","points":20},
+  {"id":"futbol-94","question":"Uluslararası futbol ödüllerinde kalecilere verilen ödüle ismi sunulan Lev Yaşin, kariyeri boyunca hangi lakapla anılmıştır?","options":["Kara Örümcek","Uçan Panter","Demir Duvar","Ahtapot"],"answer":"Kara Örümcek","difficulty":"hard","points":30},
+  {"id":"futbol-95","question":"Türkiye Süper Ligi'nde 'Üç Büyükler' olarak adlandırılan Beşiktaş, Fenerbahçe ve Galatasaray kulüpleri hangi şehrin takımlarıdır?","options":["İstanbul","Ankara","İzmir","Trabzon"],"answer":"İstanbul","difficulty":"easy","points":10},
+  {"id":"futbol-96","question":"Bütün profesyonel kariyerini AS Roma'da geçiren ve kulübün en golcü oyuncusu olan futbolcu kimdir?","options":["Francesco Totti","Alessandro Del Piero","Roberto Baggio","Filippo Inzaghi"],"answer":"Francesco Totti","difficulty":"medium","points":20},
+  {"id":"futbol-97","question":"Beşiktaş'ın 1989-1992 yılları arasında Süper Lig'de üst üste 3 kez şampiyon olmasını sağlayan İngiliz teknik direktör kimdir?","options":["Gordon Milne","Christoph Daum","John Toshack","Karl-Heinz Feldkamp"],"answer":"Gordon Milne","difficulty":"medium","points":20},
+  {"id":"futbol-98","question":"1992 yılında düzenlenen Avrupa Futbol Şampiyonası'na Yugoslavya'nın ihraç edilmesi üzerine turnuvaya son anda dahil edilip şampiyon olan ülke hangisidir?","options":["Danimarka","İsveç","Hollanda","Yunanistan"],"answer":"Danimarka","difficulty":"hard","points":30},
+  {"id":"futbol-101","question":"Trabzonspor'un başında 1970'li ve 80'li yıllarda 4 Süper Lig şampiyonluğu kazanan teknik direktör kimdir?","options":["Ahmet Suat Özyazıcı","Özkan Sümer","Şenol Güneş","Yılmaz Vural"],"answer":"Ahmet Suat Özyazıcı","difficulty":"medium","points":20},
+  {"id":"futbol-102","question":"Futbol dünyasının prestijli bireysel ödülü Ballon d'Or'u tarihte 3 kez üst üste kazanan ilk futbolcu kimdir?","options":["Michel Platini","Johan Cruyff","Marco van Basten","Lionel Messi"],"answer":"Michel Platini","difficulty":"hard","points":30},
+  {"id":"futbol-103","question":"Türkiye A Milli Futbol Takımı'nın Dünya üçüncüsü olduğu 2002 FIFA Dünya Kupası turnuvasında kaleyi koruyan ve turnuvanın en iyi kalecilerinden biri seçilen isim kimdir?","options":["Rüştü Reçber","Volkan Demirel","Engin İpekoğlu","Hayrettin Demirbaş"],"answer":"Rüştü Reçber","difficulty":"medium","points":20},
+  {"id":"futbol-104","question":"Almanya milli takımı ve Bayern Münih formalarıyla dünya futbolunda 'Libero' rolünün öncüsü olan, 'Kayzer' lakaplı futbol adamı kimdir?","options":["Franz Beckenbauer","Gerd Müller","Lothar Matthäus","Karl-Heinz Rummenigge"],"answer":"Franz Beckenbauer","difficulty":"hard","points":30},
+  {"id":"futbol-105","question":"Beşiktaş Kulübü'nde 1984-2000 yılları arasında aralıksız olarak 16 yıl boyunca başkanlık görevini yürüten spor adamı kimdir?","options":["Süleyman Seba","Hakkı Yeten","Mehmet Üstünkaya","Yıldırım Demirören"],"answer":"Süleyman Seba","difficulty":"medium","points":20},
+  {"id":"futbol-106","question":"UEFA Şampiyonlar Ligi'nin modern formatına geçildiği 1992 yılından bu yana bu turnuvayı üst üste 3 kez kazanan tek takım hangisidir?","options":["Real Madrid","FC Barcelona","Bayern Münih","AC Milan"],"answer":"Real Madrid","difficulty":"hard","points":30},
+  {"id":"futbol-109","question":"Türkiye A Milli Futbol Takımı'nın EURO 2008 çeyrek finalinde Hırvatistan'a karşı 120+2. dakikada attığı golle maçı penaltılara götüren santrfor kimdir?","options":["Semih Şentürk","Nihat Kahveci","Tuncay Şanlı","Arda Turan"],"answer":"Semih Şentürk","difficulty":"easy","points":10},
+  {"id":"futbol-110","question":"1950'li yıllarda Ferenc Puskás önderliğinde 'Altın Takım' lakabıyla anılan ve 1954 Dünya Kupası'nda final oynayan milli takım hangisidir?","options":["Macaristan","Uruguay","Avusturya","Brezilya"],"answer":"Macaristan","difficulty":"hard","points":30},
+  {"id":"futbol-111","question":"Galatasaray'ın 2000 yılındaki UEFA Kupası finalinde Arsenal'a karşı seri penaltı atışlarında son penaltıyı gole çeviren Rumen defans oyuncusu kimdir?","options":["Gheorghe Popescu","Gheorghe Hagi","Iulian Filipescu","Adrian Ilie"],"answer":"Gheorghe Popescu","difficulty":"medium","points":20},
+  {"id":"futbol-112","question":"Kariyeri boyunca Manchester United ve Real Madrid formaları giyen, frikikleri ve kavisli paslarıyla tanınan İngiliz futbol ikonu kimdir?","options":["David Beckham","Steven Gerrard","Frank Lampard","Paul Scholes"],"answer":"David Beckham","difficulty":"hard","points":30},
+  {"id":"futbol-115","question":"Beşiktaş'ın 1980'li ve 90'lı yıllardaki kadrosunda yer alan ve taraftarlar tarafından isimleri bir arada bestelenen yerli hücum üçlüsü hangisidir?","options":["Metin - Ali - Feyyaz","Oğuz - Aykut - Rıdvan","Feyyaz - Les Ferdinand - Amokachi","Sergen - Oktay - Ertuğrul"],"answer":"Metin - Ali - Feyyaz","difficulty":"medium","points":20},
+  {"id":"futbol-119","question":"Fenerbahçe tarihinin en çok gol atan isimlerinden olan ve Türk futbolunda 'Ordinaryüs' lakabıyla anılan forvet oyuncusu kimdir?","options":["Lefter Küçükandonyadis","Can Bartu","Basri Dirimlili","Cihat Arman"],"answer":"Lefter Küçükandonyadis","difficulty":"medium","points":20},
+  {"id":"futbol-120","question":"1996-2018 yılları arasında Arsenal kulübünün teknik direktörlüğünü yürüten Fransız spor adamı kimdir?","options":["Arsène Wenger","Gerard Houllier","Jacques Santini","Didier Deschamps"],"answer":"Arsène Wenger","difficulty":"hard","points":30},
+  {"id":"futbol-125","question":"İspanya milli takımı ve FC Barcelona formasıyla 'tiki-taka' oyun tarzının merkezinde yer alan, sonradan Barcelona'yı teknik direktör olarak da çalıştıran eski orta saha oyuncusu kimdir?","options":["Xavi Hernández","Andrés Iniesta","Sergio Busquets","Cesc Fàbregas"],"answer":"Xavi Hernández","difficulty":"hard","points":30},
+  {"id":"futbol-130","question":"Beşiktaş'ın Süper Lig şampiyonluklarında pay sahibi olan, frikikleri ve sol ayağıyla tanınan, 2020-2021 sezonunda takımı teknik direktör olarak da şampiyon yapan Türk futbol adamı kimdir?","options":["Sergen Yalçın","Tümer Metin","Mehmet Özdilek","Yusuf Şimşek"],"answer":"Sergen Yalçın","difficulty":"medium","points":20},
+  {"id":"futbol-137","question":"Süper Lig tarihinde şampiyonluk yaşayan takımlar dışında, ligi ikinci sırada tamamlamayı başaran ilk Anadolu kulübü hangisidir?","options":["Eskişehirspor","Adanaspor","Sivasspor","Gaziantepspor"],"answer":"Eskişehirspor","difficulty":"hard","points":30},
+  {"id":"futbol-138","question":"İngiltere Premier Lig tarihinde 'tüm zamanların en çok asist yapan yabancı oyuncusu' unvanı hangi futbolcuya aittir?","options":["Cesc Fàbregas","Kevin De Bruyne","Dennis Bergkamp","David Silva"],"answer":"Kevin De Bruyne","difficulty":"medium","points":20},
+  {"id":"futbol-140","question":"UEFA Şampiyonlar Ligi tarihinde, turnuva modern formatına geçtikten sonra finale yükselmeyi başaran ilk Fransız kulübü hangisidir?","options":["Olympique Marsilya","AS Monaco","Paris Saint-Germain","Stade de Reims"],"answer":"Olympique Marsilya","difficulty":"hard","points":30},
+  {"id":"futbol-141","question":"Beşiktaş'ın Süper Lig tarihinde en uzun süre yenilmeme rekoru olan 48 maçlık seri hangi teknik direktör döneminde başlamıştır?","options":["Gordon Milne","Christoph Daum","Mircea Lucescu","Şenol Güneş"],"answer":"Gordon Milne","difficulty":"medium","points":20},
+  {"id":"futbol-142","question":"Tarihte hem UEFA Şampiyonlar Ligi'ni, hem Avrupa Futbol Şampiyonası'nı hem de Ballon d'Or ödülünü aynı yıl kazanan ilk futbolcu kimdir?","options":["Luis Suárez","Bobby Charlton","Michel Platini","Cristiano Ronaldo"],"answer":"Cristiano Ronaldo","difficulty":"hard","points":30},
+  {"id":"futbol-144","question":"FIFA Dünya Kupası tarihinde tek bir turnuvada en çok gol atan futbolcu unvanı hangi efsanevi oyuncuya aittir?","options":["Just Fontaine","Gerd Müller","Pelé","Ronaldo Nazário"],"answer":"Just Fontaine","difficulty":"hard","points":30},
+  {"id":"futbol-145","question":"2024 yılında Berlin'de oynanan Avrupa Futbol Şampiyonası finalinde şampiyonluğa ulaşan milli takım hangisidir?","options":["İngiltere","Fransa","İspanya","Hollanda"],"answer":"İspanya","difficulty":"easy","points":10},
+  {"id":"futbol-147","question":"Copa America tarihinde turnuvayı üst üste 3 kez kazanarak bu başarıya ulaşan tek milli takım hangisidir?","options":["Arjantin","Uruguay","Brezilya","Şili"],"answer":"Arjantin","difficulty":"hard","points":30},
+  {"id":"futbol-149","question":"İtalya Serie A tarihinde Juventus forması giyerken üst üste iki kez Ballon d'Or kazanan ilk Fransız futbolcu kimdir?","options":["Michel Platini","Zinedine Zidane","Raymond Kopa","Jean-Pierre Papin"],"answer":"Michel Platini","difficulty":"hard","points":30},
+  {"id":"futbol-150","question":"Trabzonspor kulübünün Süper Lig tarihinde en çok şampiyonluk yaşayan yerli kalecisi kimdir?","options":["Şenol Güneş","Onur Kıvrak","Uğurcan Çakır","Metin Aktaş"],"answer":"Şenol Güneş","difficulty":"medium","points":20},
+  {"id":"futbol-151","question":"Almanya Bundesliga tarihinde, Bayern Münih dışında Şampiyon Kulüpler Kupası/Şampiyonlar Ligi'ni kazanmayı başaran ilk Alman kulübü hangisidir?","options":["Borussia Dortmund","Hamburger SV","Werder Bremen","Borussia Mönchengladbach"],"answer":"Hamburger SV","difficulty":"hard","points":30},
+  {"id":"futbol-153","question":"Tarihte ilk kez düzenlenen FIFA Konfederasyonlar Kupası'nı müzesine götüren milli takım hangisidir?","options":["Arjantin","Suudi Arabistan","Brezilya","Amerika Birleşik Devletleri"],"answer":"Arjantin","difficulty":"hard","points":30},
+  {"id":"futbol-155","question":"Premier Lig tarihinde 8 kırmızı kartla en çok kırmızı kart gören oyunculardan biri kimdir?","options":["Patrick Vieira","Roy Keane","John Terry","Joey Barton"],"answer":"Patrick Vieira","difficulty":"hard","points":30},
+  {"id":"futbol-156","question":"Süper Lig tarihinde 'Üç Büyükler' dışında şampiyonluk yaşayan üçüncü kulüp hangisidir?","options":["İstanbul Başakşehir","Bursaspor","Sivasspor","Konyaspor"],"answer":"İstanbul Başakşehir","difficulty":"medium","points":20},
+  {"id":"futbol-157","question":"Şampiyon Kulüpler Kupası / Şampiyonlar Ligi tarihinde iki ayrı finalde hat-trick yapan tek futbolcu kimdir?","options":["Ferenc Puskás","Alfredo Di Stéfano","Cristiano Ronaldo","Gerd Müller"],"answer":"Ferenc Puskás","difficulty":"hard","points":30},
+  {"id":"futbol-158","question":"Galatasaray formasıyla Süper Lig'de üst üste 4 yıl şampiyon olunan dönemin kulüp başkanı kimdir?","options":["Faruk Süren","Alp Yalman","Mehmet Cansun","Özhan Canaydın"],"answer":"Faruk Süren","difficulty":"medium","points":20},
+  {"id":"futbol-159","question":"1930 yılındaki ilk FIFA Dünya Kupası'nda turnuvanın ve futbol tarihinin ilk golünü atan Fransız futbolcu kimdir?","options":["Lucien Laurent","Guillermo Stábile","Pedro Cea","Marcel Langiller"],"answer":"Lucien Laurent","difficulty":"hard","points":30},
+  {"id":"futbol-160","question":"Fenerbahçe forması giyerken Süper Lig'de iki farklı sezonda gol kralı olmayı başaran tek yabancı futbolcu kimdir?","options":["Alex de Souza","Pierre van Hooijdonk","Elvir Bolić","Enner Valencia"],"answer":"Alex de Souza","difficulty":"medium","points":20},
+  {"id":"futbol-161","question":"Afrika Uluslar Kupası tarihinde en çok gol atan tüm zamanların en golcü futbolcusu kimdir?","options":["Samuel Eto'o","Laurent Pokou","Rashidi Yekini","Didier Drogba"],"answer":"Samuel Eto'o","difficulty":"hard","points":30},
+  {"id":"futbol-162","question":"Süper Lig tarihinde bir sezonda en çok galibiyet alan takım unvanı hangisine aittir?","options":["Galatasaray","Fenerbahçe","Beşiktaş","Trabzonspor"],"answer":"Galatasaray","difficulty":"medium","points":20},
+  {"id":"futbol-163","question":"Asya Futbol Konfederasyonu Şampiyonlar Ligi turnuvasını tarihinde en çok kazanan Suudi Arabistan kulübü hangisidir?","options":["Al-Hilal","Al-Ittihad","Al-Nassr","Al-Ahli"],"answer":"Al-Hilal","difficulty":"hard","points":30},
+  {"id":"futbol-164","question":"Beşiktaş'ın Süper Lig tarihinde resmi maçlarda en çok forma giyen yabancı futbolcusu unvanı kime aittir?","options":["Atiba Hutchinson","Bobô","Ricardo Quaresma","Filip Hološko"],"answer":"Atiba Hutchinson","difficulty":"medium","points":20},
+  {"id":"futbol-165","question":"Fransa Ligue 1 tarihinde üst üste 7 kez şampiyon olarak lig tarihinin en uzun şampiyonluk serisi rekorunu elinde bulunduran kulüp hangisidir?","options":["Olympique Lyon","Paris Saint-Germain","Saint-Étienne","Olympique Marsilya"],"answer":"Olympique Lyon","difficulty":"hard","points":30},
+  {"id":"futbol-166","question":"Trabzonspor kulübünün Süper Lig tarihinde elde ettiği ilk şampiyonlukta takımın teknik direktörü kimdir?","options":["Ahmet Suat Özyazıcı","Özkan Sümer","Şenol Güneş","Turgay Şeren"],"answer":"Ahmet Suat Özyazıcı","difficulty":"medium","points":20},
+  {"id":"futbol-168","question":"2017-18 sezonunda Galatasaray formasıyla 29 gol atarak Süper Lig gol kralı olan yabancı forvet kimdir?","options":["Bafetimbi Gomis","Mbaye Diagne","Mario Jardel","Milan Baroš"],"answer":"Bafetimbi Gomis","difficulty":"medium","points":20},
+  {"id":"futbol-169","question":"Okyanusya Futbol Konfederasyonu Şampiyonlar Ligi turnuvasını tarihinde en çok kazanan Yeni Zelanda kulübü hangisidir?","options":["Auckland City","Waitakere United","Team Wellington","Wollongong Wolves"],"answer":"Auckland City","difficulty":"hard","points":30},
+  {"id":"futbol-170","question":"Fenerbahçe'nin Süper Lig tarihinde bir sezonda ulaştığı en yüksek gol sayısı hangi sezonda gerçekleşmiştir?","options":["1988-1989","2004-2005","1959-1960","2010-2011"],"answer":"1988-1989","difficulty":"medium","points":20},
+  {"id":"futbol-171","question":"CONCACAF Altın Kupa tarihinde turnuvayı Meksika ve ABD dışında kazanmayı başaran tek ülke hangisidir?","options":["Kanada","Kosta Rika","Honduras","Jamaika"],"answer":"Kanada","difficulty":"hard","points":30},
+  {"id":"futbol-172","question":"Futbol karşılaşmalarında oyuncuların formalarının arkasında taşımak zorunda olduğu, hakemin oyuncuyu tanımlamasını sağlayan unsur hangisidir?","options":["Sırt Numarası","Takım Logosu","Sponsor Amblemi","Ülke Bayrağı"],"answer":"Sırt Numarası","difficulty":"easy","points":10},
+  {"id":"futbol-173","question":"İspanya La Liga tarihinde Real Madrid formasıyla en çok maça çıkan efsanevi futbolcu kimdir?","options":["Raúl González","Iker Casillas","Manolo Sanchís","Sergio Ramos"],"answer":"Raúl González","difficulty":"hard","points":30},
+  {"id":"futbol-175","question":"UEFA Avrupa Ligi turnuvasını üst üste 3 kez kazanarak turnuva tarihinin en uzun serisini yakalayan takım hangisidir?","options":["Sevilla","Atletico Madrid","Juventus","Inter"],"answer":"Sevilla","difficulty":"hard","points":30},
+  {"id":"futbol-176","question":"A Milli Futbol Takımı'nın Dünya 3.'sü olduğu 2002 FIFA Dünya Kupası turnuvasında takımın başında yer alan teknik direktör kimdir?","options":["Şenol Güneş","Fatih Terim","Mustafa Denizli","Ersun Yanal"],"answer":"Şenol Güneş","difficulty":"medium","points":20},
+  {"id":"futbol-177","question":"İtalya Serie A tarihinde kalesini üst üste en uzun süre gole kapatarak lig rekorunu kıran kaleci kimdir?","options":["Gianluigi Buffon","Sebastiano Rossi","Dino Zoff","Gianluigi Donnarumma"],"answer":"Gianluigi Buffon","difficulty":"hard","points":30},
+  {"id":"futbol-179","question":"Kariyeri boyunca Dünya Kupası, Şampiyonlar Ligi, Copa Libertadores ve Ballon d'Or ödüllerinin dördünü birden kazanan tarihteki tek Brezilyalı kimdir?","options":["Ronaldinho","Kaká","Rivaldo","Ronaldo Nazário"],"answer":"Ronaldinho","difficulty":"hard","points":30},
+  {"id":"futbol-180","question":"Beşiktaş'ın Süper Lig tarihinde en çok gol atan Türk futbolcusu unvanına sahip eski santrforu kimdir?","options":["Feyyaz Uçar","Ali Gültiken","Metin Tekin","Cenk Tosun"],"answer":"Feyyaz Uçar","difficulty":"medium","points":20},
+  {"id":"futbol-181","question":"Fransa Ligue 1 tarihinde bir sezonda en çok gol atan futbolcu unvanını elinde bulunduran efsane oyuncu kimdir?","options":["Josip Skoblar","Zlatan Ibrahimović","Kylian Mbappé","Jean-Pierre Papin"],"answer":"Josip Skoblar","difficulty":"hard","points":30},
+  {"id":"futbol-182","question":"Futbol müsabakalarında bir devre bittikten sonra takımların dinlenmesi ve taktik alması için verilen nizami ara kaç dakikadır?","options":["15","10","20","5"],"answer":"15","difficulty":"easy","points":10},
+  {"id":"futbol-184","question":"1934 ve 1938 yıllarında üst üste iki kez Dünya Kupası kazanarak turnuva tarihinde bu başarıya ulaşan ilk milli takım hangisidir?","options":["İtalya","Brezilya","Uruguay","Almanya"],"answer":"İtalya","difficulty":"hard","points":30},
+  {"id":"futbol-185","question":"Fenerbahçe formasıyla Süper Lig'de toplam 136 gol atarak kulüp tarihinin en golcü yabancı futbolcusu olan isim kimdir?","options":["Alex de Souza","Elvir Bolić","Moussa Sow","Deivid de Souza"],"answer":"Alex de Souza","difficulty":"medium","points":20},
+  {"id":"futbol-186","question":"İngiltere Premier Lig tarihinde tek bir kulüp formasıyla en çok maça çıkan futbolcu kimdir?","options":["Ryan Giggs","Paul Scholes","Gary Neville","Wayne Rooney"],"answer":"Ryan Giggs","difficulty":"hard","points":30},
+  {"id":"futbol-187","question":"Galatasaray'ın Süper Lig tarihinde elde ettiği ilk şampiyonluk hangi teknik direktör döneminde kazanılmıştır?","options":["Gündüz Kılıç","Brian Birch","Fatih Terim","Mustafa Denizli"],"answer":"Gündüz Kılıç","difficulty":"medium","points":20},
+  {"id":"futbol-188","question":"Dünya Kupası tarihinde hem futbolcu hem de teknik direktör olarak şampiyonluk yaşayan ilk kişi kimdir?","options":["Mário Zagallo","Franz Beckenbauer","Didier Deschamps","Vittorio Pozzo"],"answer":"Mário Zagallo","difficulty":"hard","points":30},
+  {"id":"futbol-190","question":"1994 FIFA Dünya Kupası finalinde Brezilya'ya karşı penaltı kaçırarak kupanın kaybedilmesine neden olan efsanevi İtalyan futbolcu kimdir?","options":["Roberto Baggio","Franco Baresi","Daniele Massaro","Paolo Maldini"],"answer":"Roberto Baggio","difficulty":"hard","points":30},
+  {"id":"futbol-191","question":"Fenerbahçe Spor Kulübü'nün resmi kurucuları arasında yer alan ve kulübün ilk başkanı olan isim kimdir?","options":["Ziya Songülen","Ayetullah Bey","Necip Okaner","Galip Kulaksızoğlu"],"answer":"Ziya Songülen","difficulty":"medium","points":20},
+  {"id":"futbol-193","question":"Futbolda bir takımın aynı sezonda ulusal lig, ulusal kupa ve Şampiyonlar Ligi'ni kazanması durumuna ne ad verilir?","options":["Üçleme","Duble","Grand Slam","Altın Seri"],"answer":"Üçleme","difficulty":"easy","points":10},
+  {"id":"futbol-194","question":"İtalya Serie A tarihinde bir sezonda en çok gol atan futbolculardan biri olan Arjantinli santrfor kimdir?","options":["Gonzalo Higuaín","Gabriel Batistuta","Mauro Icardi","Hernán Crespo"],"answer":"Gonzalo Higuaín","difficulty":"medium","points":20},
+  {"id":"futbol-195","question":"Beşiktaş'ın 2002-2003 sezonunda kazandığı 100. yıl şampiyonluğunda takımın teknik direktörü kimdir?","options":["Mircea Lucescu","Christoph Daum","Gordon Milne","Mustafa Denizli"],"answer":"Mircea Lucescu","difficulty":"medium","points":20},
+  {"id":"futbol-196","question":"Avrupa Futbol Şampiyonası tarihinde üst üste iki kez şampiyon olan tek milli takım hangisidir?","options":["İspanya","Almanya","Fransa","İtalya"],"answer":"İspanya","difficulty":"hard","points":30},
+  {"id":"futbol-197","question":"Süper Lig tarihinde bir sezonda en yüksek puanla şampiyon olan takım hangisidir?","options":["Galatasaray","Fenerbahçe","Beşiktaş","Trabzonspor"],"answer":"Galatasaray","difficulty":"medium","points":20},
+  {"id":"futbol-198","question":"1958 Dünya Kupası finalinde İsveç'e attığı golle, Dünya Kupası finalleri tarihinin en genç golcüsü unvanını alan Brezilyalı kimdir?","options":["Pelé","Garrincha","Vavá","Altafini"],"answer":"Pelé","difficulty":"hard","points":30},
+  {"id":"futbol-199","question":"Trabzonspor kulübünün Süper Lig tarihindeki ilk şampiyonluğunu kazandığı sezon hangisidir?","options":["1975-1976","1974-1975","1979-1980","1983-1984"],"answer":"1975-1976","difficulty":"medium","points":20},
+  {"id":"futbol-200","question":"Tarihte Ballon d'Or ödülünü kazanan ilk ve tek kaleci hangisidir?","options":["Lev Yaşin","Oliver Kahn","Gianluigi Buffon","Iker Casillas"],"answer":"Lev Yaşin","difficulty":"hard","points":30},
+  {"id":"futbol-201","question":"Türkiye A Milli Futbol Takımı'nın tarihindeki ilk resmi maçını oynadığı ve 2-2 berabere kaldığı rakibi hangisidir?","options":["Romanya","Yunanistan","Mısır","Bulgaristan"],"answer":"Romanya","difficulty":"medium","points":20},
+  {"id":"futbol-202","question":"Almanya Bundesliga tarihinde 365 golle 'tüm zamanların en golcü futbolcusu' rekorunu elinde bulunduran efsanevi forvet kimdir?","options":["Gerd Müller","Miroslav Klose","Jupp Heynckes","Robert Lewandowski"],"answer":"Gerd Müller","difficulty":"hard","points":30},
+  {"id":"futbol-206","question":"Fransa milli takımı formasıyla çıktığı 145 maçla 'milli formayı en çok giyen Fransız futbolcu' unvanına sahip kaleci kimdir?","options":["Lilian Thuram","Hugo Lloris","Marcel Desailly","Bixente Lizarazu"],"answer":"Hugo Lloris","difficulty":"hard","points":30},
+  {"id":"futbol-207","question":"Futbolda bir devrenin nizami süresi uzatmalar hariç kaç dakikadır?","options":["45","40","50","35"],"answer":"45","difficulty":"easy","points":10},
+  {"id":"futbol-208","question":"Copa Libertadores kupasını tarihinde 7 kez kazanarak turnuvanın en başarılı takımı unvanını elinde bulunduran Arjantin kulübü hangisidir?","options":["Independiente","Boca Juniors","River Plate","Racing Club"],"answer":"Independiente","difficulty":"hard","points":30},
+  {"id":"futbol-209","question":"Galatasaray Spor Kulübü'nün kurucusu ve 1 numaralı üyesi olan tarihi spor adamı kimdir?","options":["Ali Sami Yen","Asım Tevfik Sonumut","Emin Bülent Serdaroğlu","Celal İbrahim"],"answer":"Ali Sami Yen","difficulty":"medium","points":20},
+  {"id":"futbol-210","question":"Kariyerinde 3 farklı kulüple La Liga, Serie A ve Eredivisie şampiyonlukları yaşayan Hollandalı efsane orta saha kimdir?","options":["Clarence Seedorf","Edgar Davids","Ruud Gullit","Christian Karembeu"],"answer":"Clarence Seedorf","difficulty":"hard","points":30},
+  {"id":"futbol-212","question":"Hollanda'nın 'Total Futbol' felsefesini dünyaya tanıtan ve Ajax'ı 1971'de Şampiyon Kulüpler Kupası şampiyonluğuna taşıyan efsanevi teknik direktör kimdir?","options":["Rinus Michels","Johan Cruyff","Louis van Gaal","Guus Hiddink"],"answer":"Rinus Michels","difficulty":"hard","points":30},
+  {"id":"futbol-214","question":"Okyanusya Futbol Konfederasyonu Uluslar Kupası'nı tarihinde en çok kazanan milli takım hangisidir?","options":["Yeni Zelanda","Avustralya","Tahiti","Fiji"],"answer":"Yeni Zelanda","difficulty":"hard","points":30},
+  {"id":"futbol-215","question":"Beşiktaş'ın Süper Lig tarihinde en farklı skorla kazandığı maç hangi rakibine karşı oynanmıştır?","options":["Adana Demirspor","Göztepe","Sakaryaspor","Ankaragücü"],"answer":"Adana Demirspor","difficulty":"medium","points":20},
+  {"id":"futbol-218","question":"1992 yılında Şampiyon Kulüpler Kupası'nın son şampiyonluğunu Sampdoria'yı 1-0 yenerek kazanan İspanyol kulübü hangisidir?","options":["FC Barcelona","Real Madrid","Atletico Madrid","Valencia"],"answer":"FC Barcelona","difficulty":"hard","points":30},
+  {"id":"futbol-219","question":"Galatasaray'ın 2000 yılında kazandığı UEFA Süper Kupa maçında Real Madrid'e karşı altın golü atarak kupayı getiren santrfor kimdir?","options":["Mario Jardel","Hakan Şükür","Arif Erdem","Gheorghe Hagi"],"answer":"Mario Jardel","difficulty":"medium","points":20},
+  {"id":"futbol-220","question":"Afrika Uluslar Kupası tarihinde üst üste 3 kez şampiyon olan tek milli takım hangisidir?","options":["Mısır","Kamerun","Gana","Fildişi Sahili"],"answer":"Mısır","difficulty":"hard","points":30},
+  {"id":"futbol-221","question":"Sezon öncesinde İstanbul'un büyük kulüpleri arasında düzenlenen TSYD Kupası'ndaki 'TSYD' kısaltmasının açılımı nedir?","options":["Türkiye Spor Yazarları Derneği","Türkiye Spor Vakfı Derneği","Türkiye Stadyum Yönetimleri Derneği","Türkiye Sporcular Yardımlaşma Derneği"],"answer":"Türkiye Spor Yazarları Derneği","difficulty":"medium","points":20},
+  {"id":"futbol-222","question":"CONCACAF Şampiyonlar Ligi turnuvasını tarihinde en çok kazanan Meksika kulübü hangisidir?","options":["Club América","Cruz Azul","Pachuca","Monterrey"],"answer":"Club América","difficulty":"hard","points":30},
+  {"id":"futbol-223","question":"Süper Lig tarihinde üst üste en çok şampiyonluk kazanma rekoru hangi takıma aittir?","options":["Galatasaray","Fenerbahçe","Beşiktaş","Trabzonspor"],"answer":"Galatasaray","difficulty":"medium","points":20},
+  {"id":"futbol-224","question":"İngiltere Premier Lig tarihinde tek bir maçta en çok gol atan ilk futbolcu kimdir?","options":["Andy Cole","Alan Shearer","Dimitar Berbatov","Sergio Agüero"],"answer":"Andy Cole","difficulty":"hard","points":30},
+  {"id":"futbol-225","question":"Trabzonspor kulübünün Süper Lig tarihinde en çok gol atan yabancı futbolcusu unvanı kime aittir?","options":["Shota Arveladze","Alexander Sørloth","Anthony Nwakaeme","Ibrahima Yattara"],"answer":"Shota Arveladze","difficulty":"medium","points":20},
+  {"id":"futbol-231","question":"Futbol maçlarında bir oyuncunun sarı kartı varken ikinci bir sarı kart görmesi durumunda hakemin uyguladığı ceza hangisidir?","options":["Kırmızı kart ile oyundan ihraç","Direkt serbest vuruş","Geçici oyun dışı kalma","Sadece sözlü uyarı"],"answer":"Kırmızı kart ile oyundan ihraç","difficulty":"easy","points":10},
+  {"id":"futbol-232","question":"FIFA Konfederasyonlar Kupası'nı tarihinde en çok kazanan milli takım hangisidir?","options":["Brezilya","Fransa","Almanya","Arjantin"],"answer":"Brezilya","difficulty":"hard","points":30},
+  {"id":"futbol-235","question":"Futbolda bir maçın normal süresi kaç dakikadır?","options":["90","80","100","120"],"answer":"90","difficulty":"easy","points":10},
+  {"id":"futbol-236","question":"FIFA'nın açılımı nedir?","options":["Fédération Internationale de Football Association","Football International Federation of Athletics","Federal International Federation of Athletics","Football Institution For All"],"answer":"Fédération Internationale de Football Association","difficulty":"easy","points":10},
+  {"id":"futbol-237","question":"Bir futbol takımında sahada kaç oyuncu bulunur?","options":["11","10","9","12"],"answer":"11","difficulty":"easy","points":10},
+  {"id":"futbol-238","question":"Penaltı noktası kale çizgisinden kaç metre uzaktadır?","options":["11","9","12","16"],"answer":"11","difficulty":"easy","points":10},
+  {"id":"futbol-239","question":"Futbolda sarı kart ne anlama gelir?","options":["Uyarı","Oyundan ihraç","Penaltı","Serbest vuruş"],"answer":"Uyarı","difficulty":"easy","points":10},
+  {"id":"futbol-240","question":"Dünya Kupası kaç yılda bir düzenlenir?","options":["4","2","3","5"],"answer":"4","difficulty":"easy","points":10},
+  {"id":"futbol-242","question":"Şampiyonlar Ligi hangi kıtanın kulüp turnuvasıdır?","options":["Avrupa","Güney Amerika","Afrika","Asya"],"answer":"Avrupa","difficulty":"easy","points":10},
+  {"id":"futbol-243","question":"Real Madrid'in forma rengi nedir?","options":["Beyaz","Kırmızı","Mavi","Sarı"],"answer":"Beyaz","difficulty":"easy","points":10},
+  {"id":"futbol-244","question":"Lionel Messi hangi ülkenin milli futbolcusudur?","options":["Arjantin","Brezilya","İspanya","Fransa"],"answer":"Arjantin","difficulty":"easy","points":10},
+  {"id":"futbol-245","question":"Cristiano Ronaldo hangi ülkenin milli futbolcusudur?","options":["Portekiz","İspanya","Brezilya","İtalya"],"answer":"Portekiz","difficulty":"easy","points":10},
+  {"id":"futbol-246","question":"Galatasaray'ın forma renkleri nelerdir?","options":["Sarı-Kırmızı","Mavi-Sarı","Siyah-Beyaz","Lacivert-Sarı"],"answer":"Sarı-Kırmızı","difficulty":"easy","points":10},
+  {"id":"futbol-247","question":"Fenerbahçe'nin forma rengi nedir?","options":["Sarı-Lacivert","Kırmızı-Sarı","Siyah-Beyaz","Turuncu-Siyah"],"answer":"Sarı-Lacivert","difficulty":"easy","points":10},
+  {"id":"futbol-248","question":"Beşiktaş'ın forma rengi nedir?","options":["Siyah-Beyaz","Kırmızı-Sarı","Sarı-Lacivert","Yeşil-Beyaz"],"answer":"Siyah-Beyaz","difficulty":"easy","points":10},
+  {"id":"futbol-249","question":"Trabzonspor'un forma rengi nedir?","options":["Bordo-Mavi","Sarı-Kırmızı","Siyah-Beyaz","Yeşil-Sarı"],"answer":"Bordo-Mavi","difficulty":"easy","points":10},
+  {"id":"futbol-250","question":"Dünya Kupası'nın asıl adı nedir?","options":["FIFA World Cup","UEFA World Cup","FIFA Globe Cup","World Soccer Cup"],"answer":"FIFA World Cup","difficulty":"easy","points":10},
+  {"id":"futbol-251","question":"Futbolda taç atışı ne zaman yapılır?","options":["Top yan çizgiyi geçtiğinde","Top kale çizgisini geçtiğinde","Kaleci elinden attığında","Kornerde"],"answer":"Top yan çizgiyi geçtiğinde","difficulty":"easy","points":10},
+  {"id":"futbol-252","question":"Futbolda kale vuruşu ne zaman yapılır?","options":["Top son olarak hücum oyuncusuna değip kale çizgisini geçince","Top son olarak savunma oyuncusuna değip kale çizgisini geçince","Taç atışında","Kornerde"],"answer":"Top son olarak hücum oyuncusuna değip kale çizgisini geçince","difficulty":"easy","points":10},
+  {"id":"futbol-253","question":"Korner atışı ne zaman kullanılır?","options":["Top savunma oyuncusunun ayağından kale arkasına geçince","Top hücum oyuncusunun ayağından kale arkasına geçince","Penaltıda","Taçta"],"answer":"Top savunma oyuncusunun ayağından kale arkasına geçince","difficulty":"easy","points":10},
+  {"id":"futbol-254","question":"Bir futbol topunun standart çevresi yaklaşık kaç santimetredir?","options":["68-70","60-65","72-75","55-60"],"answer":"68-70","difficulty":"easy","points":10},
+  {"id":"futbol-255","question":"Hangi ülke 2002 Dünya Kupası'nı kazandı?","options":["Brezilya","Almanya","Fransa","İtalya"],"answer":"Brezilya","difficulty":"easy","points":10},
+  {"id":"futbol-256","question":"UEFA Avrupa Şampiyonası kaç yılda bir düzenlenir?","options":["4","2","3","6"],"answer":"4","difficulty":"easy","points":10},
+  {"id":"futbol-257","question":"Pelé hangi ülkenin futbolcusudur?","options":["Brezilya","Arjantin","Uruguay","Kolombiya"],"answer":"Brezilya","difficulty":"easy","points":10},
+  {"id":"futbol-258","question":"Maradona hangi ülkenin futbolcusudur?","options":["Arjantin","Brezilya","Şili","Kolombiya"],"answer":"Arjantin","difficulty":"easy","points":10},
+  {"id":"futbol-259","question":"Barcelona'nın ünlü stadyumu hangi ismi taşımaktadır?","options":["Camp Nou","Mestalla","Camp Barca","Barcelonet"],"answer":"Camp Nou","difficulty":"easy","points":10},
+  {"id":"futbol-260","question":"Real Madrid'in stadyumunun adı nedir?","options":["Santiago Bernabéu","Wanda Metropolitano","Camp Nou","Etihad"],"answer":"Santiago Bernabéu","difficulty":"easy","points":10},
+  {"id":"futbol-261","question":"Hangi ülke 2018 Dünya Kupası'nı kazandı?","options":["Fransa","Hırvatistan","Belçika","İngiltere"],"answer":"Fransa","difficulty":"easy","points":10},
+  {"id":"futbol-262","question":"Hangi ülke 2022 Dünya Kupası'nı kazandı?","options":["Arjantin","Fransa","Fas","Hırvatistan"],"answer":"Arjantin","difficulty":"easy","points":10},
+  {"id":"futbol-264","question":"Futbolda Altın Ayakkabı ödülü neye göre verilir?","options":["En çok gol atan oyuncuya","En iyi kaleciye","En iyi teknik direktöre","Şampiyon takımın kaptanına"],"answer":"En çok gol atan oyuncuya","difficulty":"easy","points":10},
+  {"id":"futbol-265","question":"Süper Lig'de şampiyonluğu en fazla kazanan kulüp hangisidir?","options":["Galatasaray","Fenerbahçe","Beşiktaş","Trabzonspor"],"answer":"Galatasaray","difficulty":"easy","points":10},
+  {"id":"futbol-266","question":"Premier Lig'in kurulduğu 1992'den bu yana en çok şampiyon olan kulüp hangisidir?","options":["Manchester United","Liverpool","Arsenal","Chelsea"],"answer":"Manchester United","difficulty":"easy","points":10},
+  {"id":"futbol-267","question":"La Liga'yı en çok kazanan kulüp hangisidir?","options":["Real Madrid","Barcelona","Atletico Madrid","Valencia"],"answer":"Real Madrid","difficulty":"easy","points":10},
+  {"id":"futbol-268","question":"Serie A'yı en çok kazanan kulüp hangisidir?","options":["Juventus","Inter Milan","AC Milan","Roma"],"answer":"Juventus","difficulty":"easy","points":10},
+  {"id":"futbol-269","question":"Bundesliga'yı en çok kazanan kulüp hangisidir?","options":["Bayern Münih","Borussia Dortmund","Bayer Leverkusen","Schalke"],"answer":"Bayern Münih","difficulty":"easy","points":10},
+  {"id":"futbol-270","question":"Futbolda 'hat-trick' ne demektir?","options":["Bir oyuncunun maçta 3 gol atması","Üç pas kombinasyonu","Kalecinin 3 kurtarış yapması","3 ardışık köşe vuruşu"],"answer":"Bir oyuncunun maçta 3 gol atması","difficulty":"easy","points":10},
+  {"id":"futbol-271","question":"2002 Dünya Kupası'na ev sahipliği yapan ülkeler hangileridir?","options":["Japonya ve Güney Kore","Japonya ve Çin","Güney Kore ve Çin","Japonya ve Tayvan"],"answer":"Japonya ve Güney Kore","difficulty":"easy","points":10},
+  {"id":"futbol-273","question":"Altın Top ödülü hangi kuruluş tarafından verilmektedir?","options":["France Football dergisi","FIFA","UEFA","ESPN"],"answer":"France Football dergisi","difficulty":"easy","points":10},
+  {"id":"futbol-274","question":"Hangi şehirde Chelsea FC bulunmaktadır?","options":["Londra","Manchester","Liverpool","Leeds"],"answer":"Londra","difficulty":"easy","points":10},
+  {"id":"futbol-275","question":"FC Barcelona hangi şehirde bulunmaktadır?","options":["Barselona","Madrid","Sevilla","Valencia"],"answer":"Barselona","difficulty":"easy","points":10},
+  {"id":"futbol-276","question":"Futbolda ofsayt ne zaman oluşur?","options":["Hücum oyuncusu pas anında sondan ikinci rakibin önünde olup oyuna katılırsa","Hücum oyuncusu kaleciden önce topa değerse","Savunma duvarının arkasından gol atılırsa","Top kornerden atılırsa"],"answer":"Hücum oyuncusu pas anında sondan ikinci rakibin önünde olup oyuna katılırsa","difficulty":"easy","points":10},
+  {"id":"futbol-278","question":"Türkiye futbolu yöneten federasyonun kısaltması nedir?","options":["TFF","TFÖ","TFD","TFB"],"answer":"TFF","difficulty":"easy","points":10},
+  {"id":"futbol-279","question":"Portekiz Milli Takımı'nın en golcü oyuncusu kimdir?","options":["Cristiano Ronaldo","Eusébio","Figo","Rui Costa"],"answer":"Cristiano Ronaldo","difficulty":"easy","points":10},
+  {"id":"futbol-281","question":"Şampiyonlar Ligi'nin eski adı nedir?","options":["Şampiyon Kulüpler Kupası","UEFA Kupası","Avrupa Ligi","Inter-Cities Fairs Cup"],"answer":"Şampiyon Kulüpler Kupası","difficulty":"easy","points":10},
+  {"id":"futbol-284","question":"Fenerbahçe'nin stadyumu hangi eski kulüp başkanının adını taşır?","options":["Şükrü Saracoğlu","Ali Şen","Ziya Songülen","Faruk Ilgaz"],"answer":"Şükrü Saracoğlu","difficulty":"easy","points":10},
+  {"id":"futbol-285","question":"Galatasaray'ın yeni stadyumunun adı nedir?","options":["Rams Park","Vodafone Park","Ülker Stadyumu","Papara Park"],"answer":"Rams Park","difficulty":"easy","points":10},
+  {"id":"futbol-286","question":"Neymar hangi ülkenin milli futbolcusudur?","options":["Brezilya","Arjantin","Uruguay","Paraguay"],"answer":"Brezilya","difficulty":"easy","points":10},
+  {"id":"futbol-287","question":"Zlatan Ibrahimović hangi ülkenin milli futbolcusudur?","options":["İsveç","Norveç","Danimarka","Finlandiya"],"answer":"İsveç","difficulty":"easy","points":10},
+  {"id":"futbol-288","question":"Liverpool'un stadyumunun adı nedir?","options":["Anfield","Old Trafford","Goodison Park","Etihad"],"answer":"Anfield","difficulty":"easy","points":10},
+  {"id":"futbol-289","question":"Manchester United'ın stadyumunun adı nedir?","options":["Old Trafford","Anfield","Etihad Stadium","Emirates Stadium"],"answer":"Old Trafford","difficulty":"easy","points":10},
+  {"id":"futbol-291","question":"Hangi ülke 1966 Dünya Kupası'nı kazandı?","options":["İngiltere","Almanya","Brezilya","İtalya"],"answer":"İngiltere","difficulty":"easy","points":10},
+  {"id":"futbol-293","question":"Copa América hangi kıtanın milli takımlar turnuvasıdır?","options":["Güney Amerika","Kuzey Amerika","Avrupa","Afrika"],"answer":"Güney Amerika","difficulty":"easy","points":10},
+  {"id":"futbol-294","question":"EURO 2024 hangi ülkede düzenlendi?","options":["Almanya","Fransa","İtalya","İspanya"],"answer":"Almanya","difficulty":"easy","points":10},
+  {"id":"futbol-296","question":"Arsenal'in stadyumunun adı nedir?","options":["Emirates Stadium","Highbury","Old Trafford","Stamford Bridge"],"answer":"Emirates Stadium","difficulty":"easy","points":10},
+  {"id":"futbol-297","question":"Kylian Mbappé hangi ülkenin milli futbolcusudur?","options":["Fransa","Belçika","İsviçre","Portekiz"],"answer":"Fransa","difficulty":"easy","points":10},
+  {"id":"futbol-298","question":"Erling Haaland hangi ülkenin milli futbolcusudur?","options":["Norveç","İsveç","Danimarka","Hollanda"],"answer":"Norveç","difficulty":"easy","points":10},
+  {"id":"futbol-302","question":"Barcelona ile Real Madrid arasındaki derbinin adı nedir?","options":["El Clásico","El Derbi","La Batalla","La Rivalry"],"answer":"El Clásico","difficulty":"easy","points":10},
+  {"id":"futbol-303","question":"Galatasaray ile Fenerbahçe arasındaki derbinin popüler adı nedir?","options":["Kıtalararası Derbi","İstanbul Derbisi","Boğaz Savaşı","Türk Clásico"],"answer":"Kıtalararası Derbi","difficulty":"easy","points":10},
+  {"id":"futbol-304","question":"VAR sistemi futbola ne için eklenmiştir?","options":["Hakem kararlarını video ile incelemek için","Oyuncu istatistiklerini izlemek için","Kalecilerin hareketlerini analiz için","Ofsayt çizgisini çizmek için"],"answer":"Hakem kararlarını video ile incelemek için","difficulty":"easy","points":10},
+  {"id":"futbol-305","question":"Hakan Şükür Dünya Kupası tarihindeki en hızlı golü hangi saniyede attı?","options":["11","8","15","20"],"answer":"11","difficulty":"medium","points":20},
+  {"id":"futbol-306","question":"Galatasaray UEFA Süper Kupası'nı 2000 yılında hangi takımı yenerek kazandı?","options":["Real Madrid","Manchester United","Chelsea","Bayern Münih"],"answer":"Real Madrid","difficulty":"medium","points":20},
+  {"id":"futbol-307","question":"Fenerbahçe'nin kurulduğu yıl nedir?","options":["1907","1903","1905","1910"],"answer":"1907","difficulty":"medium","points":20},
+  {"id":"futbol-308","question":"Galatasaray'ın kurulduğu yıl nedir?","options":["1905","1907","1903","1910"],"answer":"1905","difficulty":"medium","points":20},
+  {"id":"futbol-309","question":"Beşiktaş'ın kurulduğu yıl nedir?","options":["1903","1905","1907","1910"],"answer":"1903","difficulty":"medium","points":20},
+  {"id":"futbol-313","question":"Ronaldinho kariyerinin zirvesini hangi kulüpte geçirdi?","options":["Barcelona","PSG","AC Milan","Atlético Mineiro"],"answer":"Barcelona","difficulty":"medium","points":20},
+  {"id":"futbol-314","question":"Zinedine Zidane hangi ülkenin milli futbolcusudur?","options":["Fransa","Cezayir","Arjantin","İspanya"],"answer":"Fransa","difficulty":"medium","points":20},
+  {"id":"futbol-315","question":"Ronaldo Nazário hangi ülkenin milli futbolcusudur?","options":["Brezilya","Portekiz","Arjantin","Paraguay"],"answer":"Brezilya","difficulty":"medium","points":20},
+  {"id":"futbol-316","question":"Roberto Carlos hangi pozisyonda oynardı?","options":["Sol bek","Stoper","Orta saha","Forvet"],"answer":"Sol bek","difficulty":"medium","points":20},
+  {"id":"futbol-317","question":"Şampiyonlar Ligi tarihinde en fazla gol atan oyuncu kimdir?","options":["Cristiano Ronaldo","Lionel Messi","Raúl","Robert Lewandowski"],"answer":"Cristiano Ronaldo","difficulty":"medium","points":20},
+  {"id":"futbol-319","question":"Brezilyalı Ronaldo (Ronaldo Nazário) kaç kez Dünya Kupası şampiyonu olmuştur?","options":["2","1","3","0"],"answer":"2","difficulty":"medium","points":20},
+  {"id":"futbol-320","question":"2010 Dünya Kupası'nı hangi ülke kazandı?","options":["İspanya","Hollanda","Almanya","Uruguay"],"answer":"İspanya","difficulty":"medium","points":20},
+  {"id":"futbol-321","question":"1998 Dünya Kupası'nı hangi ülke kazandı?","options":["Fransa","Brezilya","Hollanda","Hırvatistan"],"answer":"Fransa","difficulty":"medium","points":20},
+  {"id":"futbol-322","question":"Tiki-taka futbol stili en çok hangi ülke ile özdeşleşmiştir?","options":["İspanya","Hollanda","Almanya","Brezilya"],"answer":"İspanya","difficulty":"medium","points":20},
+  {"id":"futbol-323","question":"Galatasaray'ın 2025'te 75 milyon avro bonservisle kadrosuna katarak Süper Lig transfer rekorunu kırdığı futbolcu kimdir?","options":["Victor Osimhen","Mauro Icardi","Radamel Falcao","Leroy Sané"],"answer":"Victor Osimhen","difficulty":"medium","points":20},
+  {"id":"futbol-325","question":"Premier Lig'de en fazla asist yapan oyuncu kimdir?","options":["Ryan Giggs","Wayne Rooney","Frank Lampard","Steven Gerrard"],"answer":"Ryan Giggs","difficulty":"medium","points":20},
+  {"id":"futbol-326","question":"İtalya milli takımı kaç kez Dünya Kupası şampiyonu olmuştur?","options":["4","3","2","5"],"answer":"4","difficulty":"medium","points":20},
+  {"id":"futbol-327","question":"Almanya milli takımı kaç kez Dünya Kupası şampiyonu olmuştur?","options":["4","3","5","2"],"answer":"4","difficulty":"medium","points":20},
+  {"id":"futbol-328","question":"Arjantin milli takımı kaç kez Dünya Kupası şampiyonu olmuştur?","options":["3","2","4","1"],"answer":"3","difficulty":"medium","points":20},
+  {"id":"futbol-329","question":"Galatasaray'ın ilk Şampiyonlar Ligi gruplarına katıldığı yıl nedir?","options":["1993","1997","1999","2001"],"answer":"1993","difficulty":"medium","points":20},
+  {"id":"futbol-331","question":"Liverpool Anfield'de 'You'll Never Walk Alone' şarkısını kimden almıştır?","options":["Gerry and the Pacemakers","The Beatles","Oasis","The Rolling Stones"],"answer":"Gerry and the Pacemakers","difficulty":"medium","points":20},
+  {"id":"futbol-332","question":"Gianluigi Buffon kaleciliği boyunca en fazla maç hangi kulüpte oynadı?","options":["Juventus","PSG","Parma","İtalya Milli Takımı"],"answer":"Juventus","difficulty":"medium","points":20},
+  {"id":"futbol-333","question":"Bayern Münih'in stadyumunun adı nedir?","options":["Allianz Arena","Signal Iduna Park","Volksparkstadion","Rhein Energie Stadion"],"answer":"Allianz Arena","difficulty":"medium","points":20},
+  {"id":"futbol-334","question":"Borussia Dortmund'un stadyumunun adı nedir?","options":["Signal Iduna Park","Allianz Arena","RheinEnergieStadion","Mercedes-Benz Arena"],"answer":"Signal Iduna Park","difficulty":"medium","points":20},
+  {"id":"futbol-337","question":"Luis Suárez 2014 Dünya Kupası'nda hangi olaydan dolayı diskalifiye edildi?","options":["Rakibini ısırması","Hakeme küfür","Elle gol","Sahayı terk etmesi"],"answer":"Rakibini ısırması","difficulty":"medium","points":20},
+  {"id":"futbol-340","question":"Türkiye Süper Ligi 2023-24 sezonunda kaç takımla oynandı?","options":["18","20","16","22"],"answer":"20","difficulty":"medium","points":20},
+  {"id":"futbol-341","question":"Lamine Yamal 2024 Avrupa Şampiyonası'nı kazanırken hangi kulüpte oynuyordu?","options":["Barcelona","Real Madrid","Atletico Madrid","Sevilla"],"answer":"Barcelona","difficulty":"medium","points":20},
+  {"id":"futbol-343","question":"Şampiyonlar Ligi 2022-23 sezonunu hangi takım kazandı?","options":["Manchester City","Inter Milan","Bayern Münih","Real Madrid"],"answer":"Manchester City","difficulty":"medium","points":20},
+  {"id":"futbol-344","question":"Şampiyonlar Ligi 2023-24 sezonunu hangi takım kazandı?","options":["Real Madrid","Borussia Dortmund","Bayern Münih","Manchester City"],"answer":"Real Madrid","difficulty":"medium","points":20},
+  {"id":"futbol-347","question":"Galatasaray'ın Süper Lig tarihindeki en uzun galibiyet serisi kaç maçtır?","options":["17","14","20","12"],"answer":"17","difficulty":"medium","points":20},
+  {"id":"futbol-348","question":"İspanya La Liga tarihinde birden fazla kulüpte gol krallığı kazanan oyuncu kimdir?","options":["Ronaldo Nazário","Cristiano Ronaldo","Lionel Messi","Karim Benzema"],"answer":"Ronaldo Nazário","difficulty":"medium","points":20},
+  {"id":"futbol-349","question":"Pelé hangi 3 yılda Dünya Kupası şampiyonu olmuştur?","options":["1958, 1962, 1970","1958, 1966, 1970","1962, 1966, 1970","1954, 1958, 1970"],"answer":"1958, 1962, 1970","difficulty":"medium","points":20},
+  {"id":"futbol-350","question":"Juventus tarihindeki en golcü oyuncu kimdir?","options":["Cristiano Ronaldo","Alessandro Del Piero","Michel Platini","John Charles"],"answer":"Alessandro Del Piero","difficulty":"medium","points":20},
+  {"id":"futbol-351","question":"Premier Lig kaç takımdan oluşmaktadır?","options":["20","18","16","22"],"answer":"20","difficulty":"medium","points":20},
+  {"id":"futbol-352","question":"Türkiye'nin Avrupa Şampiyonası'nda elde ettiği en iyi sonuç nedir?","options":["Yarı Final","Çeyrek Final","Grup Aşaması","Final"],"answer":"Yarı Final","difficulty":"medium","points":20},
+  {"id":"futbol-353","question":"Hakan Çalhanoğlu hangi İtalyan kulübünde oynamaktadır?","options":["Inter Milan","AC Milan","Juventus","Roma"],"answer":"Inter Milan","difficulty":"medium","points":20},
+  {"id":"futbol-354","question":"Arda Güler hangi kulübe transfer oldu?","options":["Real Madrid","Barcelona","PSG","Bayern Münih"],"answer":"Real Madrid","difficulty":"medium","points":20},
+  {"id":"futbol-356","question":"Brezilya milli takımının lakabı nedir?","options":["Seleção","La Albiceleste","Les Bleus","Die Mannschaft"],"answer":"Seleção","difficulty":"medium","points":20},
+  {"id":"futbol-357","question":"Arjantin milli takımının lakabı nedir?","options":["La Albiceleste","Seleção","Les Bleus","La Furia Roja"],"answer":"La Albiceleste","difficulty":"medium","points":20},
+  {"id":"futbol-358","question":"Fransa milli takımının lakabı nedir?","options":["Les Bleus","La Albiceleste","Die Mannschaft","La Furia Roja"],"answer":"Les Bleus","difficulty":"medium","points":20},
+  {"id":"futbol-359","question":"Almanya milli takımının lakabı nedir?","options":["Die Mannschaft","Les Bleus","Seleção","La Furia Roja"],"answer":"Die Mannschaft","difficulty":"medium","points":20},
+  {"id":"futbol-360","question":"İspanya milli takımının lakabı nedir?","options":["La Furia Roja","La Albiceleste","Die Mannschaft","Les Bleus"],"answer":"La Furia Roja","difficulty":"medium","points":20},
+  {"id":"futbol-361","question":"Türkiye milli takımının lakabı nedir?","options":["Ay-Yıldızlılar","Kızıl Şimşekler","Bozkurtlar","Aslanlar"],"answer":"Ay-Yıldızlılar","difficulty":"medium","points":20},
+  {"id":"futbol-363","question":"Ronaldinho Ballon d'Or ödülünü hangi yıl kazandı?","options":["2005","2003","2007","2004"],"answer":"2005","difficulty":"medium","points":20},
+  {"id":"futbol-365","question":"İspanya hangi yıl üst üste ikinci kez Avrupa Şampiyonu oldu?","options":["2012","2008","2016","2004"],"answer":"2012","difficulty":"medium","points":20},
+  {"id":"futbol-367","question":"Galatasaray, 2025-26 sezonu sonu itibarıyla kaç Süper Lig şampiyonluğu kazanmıştır?","options":["26","24","22","19"],"answer":"26","difficulty":"medium","points":20},
+  {"id":"futbol-368","question":"Manchester City'nin stadyumunun adı nedir?","options":["Etihad Stadium","Old Trafford","Anfield","Emirates Stadium"],"answer":"Etihad Stadium","difficulty":"medium","points":20},
+  {"id":"futbol-369","question":"Erling Haaland Premier Lig'e hangi kulüpten geldi?","options":["Borussia Dortmund","Salzburg","Molde","Manchester City"],"answer":"Borussia Dortmund","difficulty":"medium","points":20},
+  {"id":"futbol-370","question":"Türkiye hangi yıl ilk kez EURO'ya katıldı?","options":["1996","1992","2000","1988"],"answer":"1996","difficulty":"medium","points":20},
+  {"id":"futbol-371","question":"Süper Lig tarihindeki en yüksek gol rekoru sahibi hangi Türk oyuncudur?","options":["Hakan Şükür","Tanju Çolak","Bülent Uygun","Metin Oktay"],"answer":"Hakan Şükür","difficulty":"medium","points":20},
+  {"id":"futbol-372","question":"Hakan Şükür Süper Lig tarihinde toplam kaç gol atmıştır?","options":["249","200","220","185"],"answer":"249","difficulty":"medium","points":20},
+  {"id":"futbol-373","question":"Dünya Kupası tarihinde en fazla maça çıkan oyuncu kimdir?","options":["Lothar Matthäus","Miroslav Klose","Cristiano Ronaldo","Lionel Messi"],"answer":"Lionel Messi","difficulty":"medium","points":20},
+  {"id":"futbol-374","question":"2002 Şampiyonlar Ligi finalinde Bayer Leverkusen'e unutulmaz vole golünü atan Real Madridli futbolcu kimdir?","options":["Zinedine Zidane","Raúl","Ronaldo","Roberto Carlos"],"answer":"Zinedine Zidane","difficulty":"hard","points":30},
+  {"id":"futbol-375","question":"Türkiye Kupası tarihinde en fazla şampiyonluğa sahip kulüp hangisidir?","options":["Galatasaray","Beşiktaş","Fenerbahçe","Trabzonspor"],"answer":"Galatasaray","difficulty":"hard","points":30},
+  {"id":"futbol-377","question":"Kadınlar Ballon d'Or ödülünü (2018) kazanan ilk oyuncu kimdir?","options":["Marta","Megan Rapinoe","Ada Hegerberg","Abby Wambach"],"answer":"Ada Hegerberg","difficulty":"hard","points":30},
+  {"id":"futbol-378","question":"1950 Dünya Kupası'nda Brezilya'nın Uruguay'a final niteliğindeki maçta kaybettiği skor nedir?","options":["1-2","0-1","2-3","1-3"],"answer":"1-2","difficulty":"hard","points":30},
+  {"id":"futbol-379","question":"Beşiktaş'ın Şampiyonlar Ligi'nde grup aşamasını geçtiği ilk sezon hangisidir?","options":["2017-18","2003-04","2007-08","2009-10"],"answer":"2017-18","difficulty":"hard","points":30},
+  {"id":"futbol-380","question":"Premier Lig tarihinde en hızlı gol atan oyuncu kimdir?","options":["Shane Long","James Milner","Alan Shearer","Robbie Fowler"],"answer":"Shane Long","difficulty":"hard","points":30},
+  {"id":"futbol-382","question":"Türkiye-Güney Kore 2002 Dünya Kupası 3. yer maçındaki skor nedir?","options":["3-2","2-0","1-0","3-1"],"answer":"3-2","difficulty":"hard","points":30},
+  {"id":"futbol-383","question":"Batı Almanya, 1954 Dünya Kupası finalinde Macaristan'ı hangi skorla yendi?","options":["3-2","4-2","2-1","3-1"],"answer":"3-2","difficulty":"hard","points":30},
+  {"id":"futbol-384","question":"Süper Lig tarihinde tek maçta en fazla gol atan oyuncu kimdir?","options":["Tanju Çolak","Metin Oktay","Hakan Şükür","Lefter"],"answer":"Tanju Çolak","difficulty":"hard","points":30},
+  {"id":"futbol-385","question":"Efsanevi Brezilyalı futbolcu Garrincha'nın gerçek adı nedir?","options":["Manuel Francisco dos Santos","Édson Arantes do Nascimento","Ronaldo de Assis Moreira","Arthur Antunes Coimbra"],"answer":"Manuel Francisco dos Santos","difficulty":"hard","points":30},
+  {"id":"futbol-390","question":"1986 Dünya Kupası'nda Maradona'nın İngiltere'ye attığı ikonlaştırılmış iki gol hangi dakikalarda geldi?","options":["51. ve 55.","51. ve 63.","45. ve 70.","60. ve 80."],"answer":"51. ve 55.","difficulty":"hard","points":30},
+  {"id":"futbol-392","question":"Real Madrid, 2024 yılına kadar (2024 dahil) Avrupa'nın en büyük kulüp kupasını kaç kez kazanmıştır?","options":["15","14","7","6"],"answer":"15","difficulty":"hard","points":30},
+  {"id":"futbol-394","question":"İtalya Dünya Kupası tarihinde kaç kez finalde kaybetti?","options":["2","1","3","0"],"answer":"2","difficulty":"hard","points":30},
+  {"id":"futbol-395","question":"Ajax'ı 1972 ve 1973 yıllarında üst üste Avrupa şampiyonu yapan teknik direktör kimdir?","options":["Rinus Michels","Johan Cruyff","Stefan Kovacs","Jack Reynolds"],"answer":"Stefan Kovacs","difficulty":"hard","points":30},
+  {"id":"futbol-396","question":"Fenerbahçe'nin Şampiyonlar Ligi'nde gruptan çıktığı tek sezon hangisidir?","options":["2007-08","2004-05","2013-14","2010-11"],"answer":"2007-08","difficulty":"hard","points":30},
+  {"id":"futbol-397","question":"La Liga tarihinde en fazla şampiyonluğa sahip teknik direktör kimdir?","options":["Miguel Muñoz","Johan Cruyff","Pep Guardiola","Luis Aragonés"],"answer":"Miguel Muñoz","difficulty":"hard","points":30},
+  {"id":"futbol-398","question":"2014'te BATE Borisov'a karşı bir Şampiyonlar Ligi maçında 5 gol atan Shakhtar Donetsk forveti kimdir?","options":["Cristiano Ronaldo","Lewandowski","Luiz Adriano","Messi"],"answer":"Luiz Adriano","difficulty":"hard","points":30},
+  {"id":"futbol-399","question":"1930'dan 2026'ya kadar (2026 dahil) kaç FIFA Dünya Kupası düzenlenmiştir?","options":["23","22","21","20"],"answer":"23","difficulty":"hard","points":30},
+  {"id":"futbol-400","question":"Galatasaray 1999-2000 UEFA Kupası finalinde Leeds United'ı hangi turda eledi?","options":["Yarı final","Çeyrek final","Son 16","Final"],"answer":"Yarı final","difficulty":"hard","points":30},
+  {"id":"futbol-401","question":"Ligue 1 tarihinde en fazla şampiyonluğa sahip kulüp hangisidir?","options":["Saint-Étienne","Olympique Marseille","PSG","Monaco"],"answer":"PSG","difficulty":"hard","points":30},
+  {"id":"futbol-405","question":"Serie A'yı arka arkaya dokuz kez kazanarak rekor kıran kulüp hangisidir?","options":["Juventus","Inter","AC Milan","Roma"],"answer":"Juventus","difficulty":"hard","points":30},
+  {"id":"futbol-408","question":"2014 Dünya Kupası yarı finalinde Almanya'nın Brezilya'yı yendiği tarihi skor nedir?","options":["7-1","6-0","8-2","5-0"],"answer":"7-1","difficulty":"hard","points":30},
+  {"id":"futbol-410","question":"İstanbul ilk kez hangi yıl Şampiyonlar Ligi finaline ev sahipliği yaptı?","options":["2005","2003","2007","2009"],"answer":"2005","difficulty":"hard","points":30},
+  {"id":"futbol-412","question":"Dünya Kupası tarihinde tek bir turnuvada en fazla gol atan oyuncu Just Fontaine kaç gol atmıştır?","options":["13","11","10","9"],"answer":"13","difficulty":"hard","points":30},
+  {"id":"futbol-413","question":"Türkiye, 2002 Dünya Kupası grup aşamasında hangi ülkelerle mücadele etti?","options":["Brezilya, Çin, Kosta Rika","Japonya, Güney Kore, Senegal","Brezilya, Güney Kore, ABD","Arjantin, İngiltere, İsveç"],"answer":"Brezilya, Çin, Kosta Rika","difficulty":"hard","points":30},
+  {"id":"futbol-415","question":"Cristiano Ronaldo Real Madrid'de toplam kaç resmi gol attı?","options":["450","400","398","501"],"answer":"450","difficulty":"hard","points":30},
+  {"id":"futbol-416","question":"Lionel Messi Inter Miami'ye geçmeden önce son Avrupa kulübü hangisiydi?","options":["PSG","Barcelona","Manchester City","Juventus"],"answer":"PSG","difficulty":"hard","points":30},
+  {"id":"futbol-417","question":"Premier Lig tarihinde en uzun süre gol yememe rekoru hangi kaleciye aittir?","options":["Edwin van der Sar","Peter Schmeichel","David James","Petr Čech"],"answer":"Edwin van der Sar","difficulty":"hard","points":30},
+  {"id":"futbol-418","question":"Türkiye Süper Ligi'nde hakemlik yapan ilk kadın hakem kimdir?","options":["Tülay Kart","Lale Orta","Nazlı Yıldız","Selin Çetin"],"answer":"Lale Orta","difficulty":"hard","points":30},
+  {"id":"futbol-419","question":"Bayern Münih'in Bundesliga tarihinde en uzun kesintisiz şampiyonluk serisi kaç yıldır?","options":["11","9","7","13"],"answer":"11","difficulty":"hard","points":30},
+  {"id":"futbol-421","question":"Fenerbahçe, Şampiyonlar Ligi 2007-08 sezonu çeyrek finalinde hangi takıma elendi?","options":["Chelsea","Arsenal","Liverpool","Inter Milan"],"answer":"Chelsea","difficulty":"hard","points":30},
+  {"id":"futbol-424","question":"Zinedine Zidane teknik direktör olarak Real Madrid ile kaç Şampiyonlar Ligi kazandı?","options":["3","2","1","4"],"answer":"3","difficulty":"hard","points":30},
+  {"id":"futbol-425","question":"Türkiye, 1954 Dünya Kupası'nda grup play-off maçını hangi ülkeye kaybederek elendi?","options":["Batı Almanya","İsviçre","Macaristan","Avusturya"],"answer":"Batı Almanya","difficulty":"hard","points":30},
+  {"id":"futbol-427","question":"Premier Lig tarihinde hat-trick'i en hızlı sürede atan oyuncu kimdir?","options":["Sadio Mané","Robbie Fowler","Sergio Agüero","Chris Sutton"],"answer":"Sadio Mané","difficulty":"hard","points":30},
+  {"id":"futbol-428","question":"FIFA Dünya Kupası Altın Top ödülünü kazanan ilk oyuncu kimdir?","options":["Paolo Rossi","Garrincha","Pelé","Johan Cruyff"],"answer":"Paolo Rossi","difficulty":"hard","points":30},
+  {"id":"futbol-429","question":"Galatasaray 2000 UEFA Kupası finalini hangi şehirde kazandı?","options":["Kopenhag","Brüksel","Paris","Rotterdam"],"answer":"Kopenhag","difficulty":"hard","points":30},
+  {"id":"futbol-431","question":"Türkiye, EURO 2000'de grubun son maçında hangi ev sahibini yenerek çeyrek finale çıktı?","options":["Belçika","Hollanda","İsveç","İtalya"],"answer":"Belçika","difficulty":"hard","points":30},
+  {"id":"futbol-432","question":"Dünya Kupası tarihinde grup aşamasında elenen ilk ev sahibi ülke hangisidir?","options":["Güney Afrika","Japonya","ABD","Katar"],"answer":"Güney Afrika","difficulty":"hard","points":30},
+  {"id":"futbol-435","question":"Türkiye 2020 Avrupa Şampiyonası'nda kaçıncı oldu?","options":["Grup aşamasında elendi","Son 16'da elendi","Çeyrek finale çıktı","Yarı finale çıktı"],"answer":"Grup aşamasında elendi","difficulty":"hard","points":30},
+  {"id":"futbol-437","question":"Eusébio hangi kulüpte efsane statüsüne erişti?","options":["Benfica","Sporting CP","Porto","Boavista"],"answer":"Benfica","difficulty":"hard","points":30},
+  {"id":"futbol-440","question":"El Clasico tarihinin en yüksek skoru nedir?","options":["Barcelona 8-0 Real Madrid","Real Madrid 11-1 Barcelona","Barcelona 6-2 Real Madrid","Real Madrid 7-3 Barcelona"],"answer":"Real Madrid 11-1 Barcelona","difficulty":"hard","points":30},
+  {"id":"futbol-442","question":"Türkiye'nin ilk resmi milli maçı hangi yılda oynandı?","options":["1923","1908","1934","1950"],"answer":"1923","difficulty":"hard","points":30},
+  {"id":"futbol-443","question":"Futbolda 'Golden Goal' kuralı nedir?","options":["Uzatmada ilk golü atan takımın kazanması","Son 5 dakikada atılan gol","Penaltıda gol atılması","İlk yarıda gol atılması"],"answer":"Uzatmada ilk golü atan takımın kazanması","difficulty":"easy","points":10},
+  {"id":"futbol-444","question":"Futbolda oyun süresi 90 dakikadan uzarsa ek süreye kaç dakika eklenir?","options":["2x15 dakika","2x10 dakika","30 dakika tek seferde","2x20 dakika"],"answer":"2x15 dakika","difficulty":"easy","points":10},
+  {"id":"futbol-446","question":"Manchester City'nin sahibi kimdir?","options":["Şeyh Mansour","Todd Boehly","Roman Abramovich","John Henry"],"answer":"Şeyh Mansour","difficulty":"easy","points":10},
+  {"id":"futbol-448","question":"FIFA'nın merkezi hangi şehirdedir?","options":["Zürih","Cenevre","Brüksel","Paris"],"answer":"Zürih","difficulty":"easy","points":10},
+  {"id":"futbol-449","question":"UEFA'nın merkezi hangi şehirdedir?","options":["Nyon","Zürih","Brüksel","Amsterdam"],"answer":"Nyon","difficulty":"easy","points":10},
+  {"id":"futbol-450","question":"Türkiye Futbol Federasyonu'nun merkezi hangi şehirdedir?","options":["Ankara","İstanbul","İzmir","Bursa"],"answer":"İstanbul","difficulty":"easy","points":10},
+  {"id":"futbol-451","question":"FIFA Dünya Kupası'na 2026'dan itibaren kaç takım katılıyor?","options":["48","32","36","40"],"answer":"48","difficulty":"easy","points":10},
+  {"id":"futbol-452","question":"2026 FIFA Dünya Kupası hangi ülkelerde düzenlendi?","options":["ABD, Kanada, Meksika","ABD, Meksika, Brezilya","Kanada, Meksika, Küba","ABD, Kanada, Kolombiya"],"answer":"ABD, Kanada, Meksika","difficulty":"easy","points":10},
+  {"id":"futbol-453","question":"Beşiktaş'ın stadyumunun adı nedir?","options":["Tüpraş Stadyumu","Ülker Stadyumu","Rams Park","Türk Telekom Stadyumu"],"answer":"Tüpraş Stadyumu","difficulty":"easy","points":10},
+  {"id":"futbol-455","question":"Türkiye Millî Futbol Takımı, 2026 dahil kaç kez Dünya Kupası'nda oynamıştır?","options":["3","2","4","5"],"answer":"3","difficulty":"easy","points":10},
+  {"id":"futbol-456","question":"Robert Lewandowski hangi ülkenin milli futbolcusudur?","options":["Polonya","Almanya","Çek Cumhuriyeti","Avusturya"],"answer":"Polonya","difficulty":"easy","points":10},
+  {"id":"futbol-457","question":"Kevin De Bruyne hangi ülkenin milli futbolcusudur?","options":["Belçika","Hollanda","Fransa","İsviçre"],"answer":"Belçika","difficulty":"easy","points":10},
+  {"id":"futbol-458","question":"Mohamed Salah hangi ülkenin milli futbolcusudur?","options":["Mısır","Fas","Nijerya","Senegal"],"answer":"Mısır","difficulty":"easy","points":10},
+  {"id":"futbol-459","question":"Son Heung-min hangi ülkenin milli futbolcusudur?","options":["Güney Kore","Japonya","Çin","Vietnam"],"answer":"Güney Kore","difficulty":"easy","points":10},
+  {"id":"futbol-460","question":"Tottenham Hotspur'un stadyumunun adı nedir?","options":["Tottenham Hotspur Stadium","White Hart Lane","Emirates Stadium","Wembley"],"answer":"Tottenham Hotspur Stadium","difficulty":"easy","points":10},
+  {"id":"futbol-461","question":"Türkiye 2024 Avrupa Şampiyonası'nda çeyrek finalde hangi ülkeye kaybetti?","options":["Hollanda","Portekiz","Almanya","Fransa"],"answer":"Hollanda","difficulty":"medium","points":20},
+  {"id":"futbol-463","question":"Galatasaray 2023-24 sezonu sonunda Süper Lig'de kaç puan topladı?","options":["102","99","95","90"],"answer":"102","difficulty":"medium","points":20},
+  {"id":"futbol-464","question":"Pep Guardiola Barcelona'yı teknik direktör olarak kaç yıl yönetti?","options":["4","3","5","2"],"answer":"4","difficulty":"medium","points":20},
+  {"id":"futbol-465","question":"Andrea Pirlo hangi pozisyonda oynardı?","options":["Derin oyun kurucu (regista)","Stoper","Sağ bek","Sol kanat"],"answer":"Derin oyun kurucu (regista)","difficulty":"medium","points":20},
+  {"id":"futbol-466","question":"Xavi Hernández oyunculuk kariyerinin büyük bölümünü hangi kulüpte geçirdi?","options":["Barcelona","Al-Sadd","Ajax","Real Madrid"],"answer":"Barcelona","difficulty":"medium","points":20},
+  {"id":"futbol-467","question":"Andrés Iniesta 2018'de Barcelona'dan ayrıldıktan sonra hangi ülkede futbol oynadı?","options":["Japonya","ABD","Katar","Brezilya"],"answer":"Japonya","difficulty":"medium","points":20},
+  {"id":"futbol-468","question":"Türkiye'nin EURO 2008'de attığı toplam gol sayısı kaçtır?","options":["11","8","13","9"],"answer":"8","difficulty":"medium","points":20},
+  {"id":"futbol-470","question":"Süper Lig 2022-23 sezonunu kim kazandı?","options":["Galatasaray","Fenerbahçe","Beşiktaş","Trabzonspor"],"answer":"Galatasaray","difficulty":"medium","points":20},
+  {"id":"futbol-472","question":"2022 Dünya Kupası'na kaç ülke katılmıştır?","options":["32","36","48","24"],"answer":"32","difficulty":"medium","points":20},
+  {"id":"futbol-473","question":"2022 Dünya Kupası ev sahibi ülke hangisidir?","options":["Katar","Suudi Arabistan","BAE","Bahreyn"],"answer":"Katar","difficulty":"medium","points":20},
+  {"id":"futbol-474","question":"UEFA Konferans Ligi ilk şampiyonu hangi takımdır?","options":["Roma","Feyenoord","PAOK","Villarreal"],"answer":"Roma","difficulty":"medium","points":20},
+  {"id":"futbol-475","question":"Süper Lig 2021-22 sezonunu hangi takım kazandı?","options":["Trabzonspor","Galatasaray","Fenerbahçe","Beşiktaş"],"answer":"Trabzonspor","difficulty":"medium","points":20},
+  {"id":"futbol-476","question":"Trabzonspor son Süper Lig şampiyonluğunu kazanmadan önceki şampiyonluğu hangi yıldaydı?","options":["1984","1988","1992","1980"],"answer":"1984","difficulty":"medium","points":20},
+  {"id":"futbol-477","question":"Türkiye EURO 2024'te hangi grupta mücadele etti?","options":["F Grubu","A Grubu","D Grubu","B Grubu"],"answer":"F Grubu","difficulty":"medium","points":20},
+  {"id":"futbol-478","question":"Arda Güler, Türkiye'nin EURO 2024'teki ilk maçında kaçıncı dakikada gol attı?","options":["65","32","78","45"],"answer":"65","difficulty":"medium","points":20},
+  {"id":"futbol-479","question":"İlk Avrupa Şampiyonası hangi yıl düzenlendi?","options":["1960","1964","1968","1956"],"answer":"1960","difficulty":"hard","points":30},
+  {"id":"futbol-480","question":"Türkiye'nin FIFA dünya sıralamasındaki en yüksek konumu nedir?","options":["3.","5.","8.","10."],"answer":"5.","difficulty":"hard","points":30},
+  {"id":"futbol-481","question":"Şampiyonlar Ligi formatında (1992 sonrası) finali kendi stadyumunda oynayan ilk takım hangisidir?","options":["Bayern Münih","Real Madrid","Atletico Madrid","Juventus"],"answer":"Bayern Münih","difficulty":"hard","points":30},
+  {"id":"futbol-486","question":"2002 Dünya Kupası grup maçında Türkiye, Brezilya'ya hangi skorla yenildi?","options":["1-2","0-2","1-3","0-1"],"answer":"1-2","difficulty":"hard","points":30},
+  {"id":"futbol-487","question":"EURO 2024 finalinde İspanya'nın İngiltere'yi yendiği skor nedir?","options":["2-1","3-1","1-0","2-0"],"answer":"2-1","difficulty":"hard","points":30},
+  {"id":"futbol-490","question":"Türkiye'nin 2002 Dünya Kupası'nda 3. olduğu maçta Güney Kore'ye golleri kimler attı?","options":["Hakan Şükür ve İlhan Mansız","Hakan Şükür","İlhan Mansız ve Emre Belözoğlu","Hakan Şükür, Nihat Kahveci ve İlhan Mansız"],"answer":"Hakan Şükür ve İlhan Mansız","difficulty":"hard","points":30},
+  {"id":"futbol-492","question":"Pelé'nin tüm kariyerinde attığı resmi ve özel maç gol sayısı kaçtır?","options":["1283","1000","757","1100"],"answer":"1283","difficulty":"hard","points":30},
+  {"id":"futbol-494","question":"1959'da düzenlenen ilk Türkiye profesyonel futbol liginde şampiyon olan takım hangisidir?","options":["Beşiktaş","Galatasaray","Fenerbahçe","Altay"],"answer":"Fenerbahçe","difficulty":"hard","points":30},
+  {"id":"futbol-497","question":"Türk futbolunun 'Sarı Kanaryaları' olarak bilinen kulüp hangisidir?","options":["Fenerbahçe","Ankaragücü","Bursaspor","Alanyaspor"],"answer":"Fenerbahçe","difficulty":"hard","points":30},
+  {"id":"futbol-499","question":"Real Madrid 2000-2001 sezonunda 'Galácticos' projesini başlattığında transfer edilen ilk yıldız kimdi?","options":["Luis Figo","Zinedine Zidane","Ronaldo","David Beckham"],"answer":"Luis Figo","difficulty":"hard","points":30},
+  {"id":"futbol-500","question":"Liverpool tarihinde en çok gol atan oyuncu kimdir?","options":["Ian Rush","Steven Gerrard","Robbie Fowler","Mohamed Salah"],"answer":"Ian Rush","difficulty":"hard","points":30},
   {"id":"futbol-503","question":"Dünya Kupası tarihinde yarı finale çıkan ilk Afrika ülkesi hangisidir?","options":["Nijerya","Gana","Fas","Güney Afrika"],"answer":"Fas","difficulty":"easy","points":10},
   {"id":"futbol-504","question":"2022 Dünya Kupası'nda Arjantin yarı finalde hangi ülkeyi eledi?","options":["Hollanda","Brezilya","Fransa","Hırvatistan"],"answer":"Hırvatistan","difficulty":"medium","points":20},
   {"id":"futbol-505","question":"Dünya Kupası tarihinde en fazla kez yarı finale çıkan ülke hangisidir?","options":["Brezilya","Almanya","İtalya","Arjantin"],"answer":"Almanya","difficulty":"medium","points":20},
   {"id":"futbol-506","question":"1950 Dünya Kupası finalinin oynanmamasının nedeni nedir?","options":["Savaş","Format gereği final maçı yoktu, grup sistemiyle belirlendi","Hava şartları","Siyasi sorun"],"answer":"Format gereği final maçı yoktu, grup sistemiyle belirlendi","difficulty":"hard","points":30},
   {"id":"futbol-507","question":"Dünya Kupası tarihinde 'Maracanazo' olarak bilinen maç hangisidir?","options":["Almanya-Brezilya 7-1","Uruguay-Brezilya 2-1 (1950)","Arjantin-Hollanda 3-1 (1978)","İtalya-Brezilya 3-2 (1982)"],"answer":"Uruguay-Brezilya 2-1 (1950)","difficulty":"hard","points":30},
   {"id":"futbol-508","question":"2018 Dünya Kupası'nda en fazla gol atan oyuncu kimdir?","options":["Cristiano Ronaldo","Romelu Lukaku","Harry Kane","Kylian Mbappé"],"answer":"Harry Kane","difficulty":"medium","points":20},
-  {"id":"futbol-510","question":"Kylian Mbappé 2018 Dünya Kupası'nda hangi rekorla tarihe geçti?","options":["En genç finalist","Finalde gol atan 2. genç oyuncu (Pele'den sonra)","En çok asist","En hızlı gol"],"answer":"Finalde gol atan 2. genç oyuncu (Pele'den sonra)","difficulty":"hard","points":30},
-
-  // ŞAMPİYONLAR LİGİ - EK
-  {"id":"futbol-513","question":"Aşağıdaki maçlardan hangisi Şampiyonlar Ligi tarihinin en farklı skorlu maçlarından biridir?","options":["Liverpool 8-0 Beşiktaş","Borussia Dortmund 8-4 Legia","Barcelona 7-0 Celtic","Arsenal 7-0 Slavia Prag"],"answer":"Liverpool 8-0 Beşiktaş","difficulty":"hard","points":30},
+  {"id":"futbol-513","question":"Beşiktaş, 2007'de Şampiyonlar Ligi'nde Liverpool'a deplasmanda hangi skorla yenildi?","options":["8-0","6-0","5-0","7-1"],"answer":"8-0","difficulty":"hard","points":30},
   {"id":"futbol-514","question":"Şampiyonlar Ligi finalinde en fazla gol atan oyuncu kimdir?","options":["Cristiano Ronaldo","Raúl","Sergio Ramos","Gareth Bale"],"answer":"Cristiano Ronaldo","difficulty":"medium","points":20},
-  {"id":"futbol-515","question":"'Miracle of Istanbul' olarak bilinen 2005 finalinde Liverpool hangi skordan geri döndü?","options":["1-0","2-0","3-0","4-0"],"answer":"3-0","difficulty":"easy","points":10},
   {"id":"futbol-517","question":"2024 Şampiyonlar Ligi finalinde Real Madrid'in gollerini kim attı?","options":["Carvajal ve Vinicius Jr.","Rodrygo ve Joselu","Bellingham ve Vinicius Jr.","Kroos ve Rodrygo"],"answer":"Carvajal ve Vinicius Jr.","difficulty":"medium","points":20},
   {"id":"futbol-518","question":"Şampiyonlar Ligi tarihinde en fazla final oynayan kulüp hangisidir?","options":["Bayern Münih","AC Milan","Liverpool","Real Madrid"],"answer":"Real Madrid","difficulty":"easy","points":10},
   {"id":"futbol-519","question":"İnter Milan Şampiyonlar Ligi'ni kaç kez kazanmıştır?","options":["2","3","4","5"],"answer":"3","difficulty":"medium","points":20},
-
-  // AVRUPA LİGLERİ - EK
-  {"id":"futbol-521","question":"La Liga tarihinde tek sezonda en fazla gol atan oyuncu kimdir?","options":["Cristiano Ronaldo (48 gol)","Lionel Messi (50 gol)","Hugo Sanchez","Telmo Zarra"],"answer":"Lionel Messi (50 gol)","difficulty":"medium","points":20},
+  {"id":"futbol-521","question":"La Liga tarihinde tek sezonda en fazla gol atan oyuncu kimdir?","options":["Cristiano Ronaldo","Lionel Messi","Hugo Sánchez","Telmo Zarra"],"answer":"Lionel Messi","difficulty":"medium","points":20},
   {"id":"futbol-522","question":"Premier Lig tarihinde tek sezonda en fazla gol atan oyuncu kimdir?","options":["Thierry Henry","Mohamed Salah","Andy Cole","Erling Haaland"],"answer":"Erling Haaland","difficulty":"medium","points":20},
   {"id":"futbol-523","question":"Erling Haaland 2022-23 sezonunda Premier Lig'de kaç gol attı?","options":["32","34","36","38"],"answer":"36","difficulty":"hard","points":30},
   {"id":"futbol-525","question":"Lewandowski Bundesliga'da tek sezonda kaç gol attı (rekor)?","options":["36","38","40","41"],"answer":"41","difficulty":"hard","points":30},
   {"id":"futbol-528","question":"Liverpool 2019-20 sezonunda Premier Lig'i kaç puanla kazandı?","options":["92","96","97","99"],"answer":"99","difficulty":"medium","points":20},
   {"id":"futbol-529","question":"Manchester City 2017-18 sezonunda Premier Lig'de kaç puan yaptı (rekor)?","options":["95","98","100","102"],"answer":"100","difficulty":"medium","points":20},
-
-  // OYUNCULAR - EK
   {"id":"futbol-531","question":"Cristiano Ronaldo'nun milli takım kariyerinde attığı gol sayısı 2024 sonu itibarıyla kaçtır?","options":["135","120","127","150"],"answer":"135","difficulty":"medium","points":20},
   {"id":"futbol-532","question":"Lionel Messi hangi kulüpte profesyonel kariyerine başlamıştır?","options":["Newell's Old Boys","River Plate","Barcelona","Boca Juniors"],"answer":"Barcelona","difficulty":"easy","points":10},
   {"id":"futbol-533","question":"Messi Barcelona'da kaç La Liga şampiyonluğu kazanmıştır?","options":["8","9","10","11"],"answer":"10","difficulty":"medium","points":20},
@@ -5061,32 +392,23 @@ const futbol1 = [
   {"id":"futbol-544","question":"Mohamed Salah, Premier Lig'deki ilk iki gol krallığını hangi sezonlarda kazanmıştır?","options":["2016-17 ve 2018-19","2017-18 ve 2018-19","2017-18 ve 2021-22","2018-19 ve 2021-22"],"answer":"2017-18 ve 2018-19","difficulty":"hard","points":30},
   {"id":"futbol-545","question":"Karim Benzema 2022 Ballon d'Or'u kazandığında kaç yaşındaydı?","options":["32","33","34","35"],"answer":"34","difficulty":"medium","points":20},
   {"id":"futbol-546","question":"Alexia Putellas üst üste kaç kez Ballon d'Or kazanmıştır?","options":["1","2","3","4"],"answer":"2","difficulty":"medium","points":20},
-  {"id":"futbol-547","question":"Robert Lewandowski hangi Ballon d'Or töreninde favoriyken ödülü alamadı (iptal edildi)?","options":["2018","2019","2020","2021"],"answer":"2020","difficulty":"hard","points":30},
+  {"id":"futbol-547","question":"Robert Lewandowski'nin favori gösterildiği hangi yılın Ballon d'Or töreni iptal edildi?","options":["2018","2019","2020","2021"],"answer":"2020","difficulty":"hard","points":30},
   {"id":"futbol-548","question":"Phil Foden 2023-24 sezonunda hangi ödülü kazandı?","options":["Altın Ayakkabı","PFA Yılın Oyuncusu","Ballon d'Or","Altın Eldiven"],"answer":"PFA Yılın Oyuncusu","difficulty":"medium","points":20},
   {"id":"futbol-549","question":"Rodri 2024 Ballon d'Or'unu hangi performansıyla kazandı?","options":["Euro 2024 ve Premier Lig şampiyonluğu","Premier Lig gol krallığı","Dünya Kupası","Copa America"],"answer":"Euro 2024 ve Premier Lig şampiyonluğu","difficulty":"medium","points":20},
   {"id":"futbol-550","question":"Neymar hangi yılda PSG'ye transferinde dünya rekoru kırmıştır?","options":["2015","2016","2017","2018"],"answer":"2017","difficulty":"easy","points":10},
-
-  // TÜRK FUTBOLU - EK
   {"id":"futbol-552","question":"Fenerbahçe 2024-25 sezonunda Şampiyonlar Ligi 3. ön eleme turunda hangi takıma elendi?","options":["Lille","Celtic","Olympiakos","Lugano"],"answer":"Lille","difficulty":"hard","points":30},
   {"id":"futbol-554","question":"Trabzonspor 2021-22 sezonunda şampiyonluk kazanırken kaç maç kaybetti?","options":["1","2","3","4"],"answer":"3","difficulty":"hard","points":30},
   {"id":"futbol-556","question":"Süper Lig tarihinde en fazla maç oynayan yabancı oyuncu kimdir?","options":["Fernando Muslera","Alex de Souza","Atiba Hutchinson","Roberto Carlos"],"answer":"Fernando Muslera","difficulty":"medium","points":20},
-  {"id":"futbol-557","question":"Türkiye'nin Euro 2024'te gruptan çıkmayı başarıp başarmadığı nedir?","options":["Evet, çeyrek finale çıktı","Evet, yarı finale çıktı","Hayır, gruptan çıkamadı","Evet ama son 16'da elendi"],"answer":"Evet, çeyrek finale çıktı","difficulty":"easy","points":10},
   {"id":"futbol-561","question":"Arda Güler Euro 2024'te hangi takıma karşı ilk golünü attı?","options":["Avusturya","Çekya","Gürcistan","Portekiz"],"answer":"Gürcistan","difficulty":"medium","points":20},
   {"id":"futbol-563","question":"Türkiye Milli Takımı'nın Euro 2024'teki teknik direktörü kimdi?","options":["Şenol Güneş","Abdullah Avcı","Hamza Hamzaoğlu","Vincenzo Montella"],"answer":"Vincenzo Montella","difficulty":"easy","points":10},
   {"id":"futbol-564","question":"Galatasaray'ın 2023-24 Şampiyonlar Ligi grubundaki rakipleri kimlerdi?","options":["Bayern Münih-Kopenhag-Manchester United","Bayern Münih-Barcelona-Inter","Porto-Barcelona-Liverpool","Chelsea-AC Milan-Dinamo Zagreb"],"answer":"Bayern Münih-Kopenhag-Manchester United","difficulty":"hard","points":30},
-  {"id":"futbol-565","question":"Ahmet Çalık hangi trajik olayla hayatını kaybetmiştir?","options":["Saha içi kaza","Trafik kazası","Hastalık","Deprem"],"answer":"Trafik kazası","difficulty":"medium","points":20},
-
-  // AVRUPA ŞAMPİYONASI - EK
-  {"id":"futbol-567","question":"Euro 2024'te İspanya'nın final rakibi kimdi?","options":["Fransa","Almanya","İngiltere","Hollanda"],"answer":"İngiltere","difficulty":"easy","points":10},
   {"id":"futbol-569","question":"Euro 2020 (2021) şampiyonu hangi takımdır?","options":["Fransa","İngiltere","İtalya","Belçika"],"answer":"İtalya","difficulty":"easy","points":10},
   {"id":"futbol-570","question":"Euro 2020'de İngiltere finale geldi; penaltı kaçıran üç oyuncu kimlerdi?","options":["Kane-Rashford-Saka","Rashford-Sancho-Saka","Maguire-Rashford-Saka","Grealish-Rashford-Saka"],"answer":"Rashford-Sancho-Saka","difficulty":"medium","points":20},
   {"id":"futbol-571","question":"Euro 2016'yı hangi ülke kazandı?","options":["Fransa","İspanya","Portekiz","Almanya"],"answer":"Portekiz","difficulty":"easy","points":10},
   {"id":"futbol-572","question":"Euro 2016 finalinde Portekiz'in en büyük yıldızı Ronaldo neden sahadan çıktı?","options":["Kırmızı kart","Sakatlık","Taktiksel değişiklik","Yorgunluk"],"answer":"Sakatlık","difficulty":"medium","points":20},
-  {"id":"futbol-573","question":"Euro 2024 Altın Topu (Player of the Tournament) kim aldı?","options":["Rodri","Lamine Yamal","Nico Williams","Dani Olmo"],"answer":"Rodri","difficulty":"medium","points":20},
+  {"id":"futbol-573","question":"Euro 2024'te turnuvanın en iyi oyuncusu kim seçildi?","options":["Rodri","Lamine Yamal","Nico Williams","Dani Olmo"],"answer":"Rodri","difficulty":"medium","points":20},
   {"id":"futbol-574","question":"Euro 2024 en iyi genç oyuncu ödülünü kim aldı?","options":["Lamine Yamal","Jamal Musiala","Florian Wirtz","Jude Bellingham"],"answer":"Lamine Yamal","difficulty":"medium","points":20},
   {"id":"futbol-575","question":"Avrupa Şampiyonası finalini altın golle kazanan ilk ülke hangisidir?","options":["Almanya","Fransa","Çekya","İtalya"],"answer":"Almanya","difficulty":"hard","points":30},
-
-  // COPA AMERICA & DİĞER TURNUVALAR
   {"id":"futbol-576","question":"2024 Copa America'yı hangi ülke kazandı?","options":["Brezilya","Uruguay","Kolombiya","Arjantin"],"answer":"Arjantin","difficulty":"easy","points":10},
   {"id":"futbol-577","question":"Copa America 2024'te finalin oynadığı yer neresidir?","options":["Miami","New York","Chicago","Los Angeles"],"answer":"Miami","difficulty":"medium","points":20},
   {"id":"futbol-578","question":"Messi Copa America 2024'te kaç gol attı?","options":["1","2","3","4"],"answer":"1","difficulty":"hard","points":30},
@@ -5095,97 +417,60 @@ const futbol1 = [
   {"id":"futbol-581","question":"2021 UEFA Uluslar Ligi finalini hangi takım kazandı?","options":["İspanya","Fransa","Belçika","İtalya"],"answer":"Fransa","difficulty":"medium","points":20},
   {"id":"futbol-582","question":"AFC Asya Kupası 2023'ü hangi ülke kazandı?","options":["Japonya","Güney Kore","İran","Katar"],"answer":"Katar","difficulty":"medium","points":20},
   {"id":"futbol-585","question":"2022-23 UEFA Avrupa Ligi şampiyonu kimdir?","options":["Arsenal","Juventus","Roma","Sevilla"],"answer":"Sevilla","difficulty":"medium","points":20},
-
-  // TAKTİK & ANTRENÖRLER
-  {"id":"futbol-586","question":"Pep Guardiola'nın futbol felsefesinin temeli olan sistem nedir?","options":["Catenaccio","4-4-2","Tiki-taka / Pozisyonel oyun","Gegenpressing"],"answer":"Tiki-taka / Pozisyonel oyun","difficulty":"medium","points":20},
-  {"id":"futbol-587","question":"Jurgen Klopp'un Liverpool'da uyguladığı yüksek baskı sisteminin adı nedir?","options":["Tiki-taka","Catenaccio","Gegenpressing","Total Football"],"answer":"Gegenpressing","difficulty":"medium","points":20},
-  {"id":"futbol-588","question":"Jose Mourinho'nun kariyerindeki en büyük başarısı olan 'treble' hangi kulüpte geldi?","options":["Chelsea","Real Madrid","Manchester United","Inter Milan"],"answer":"Inter Milan","difficulty":"medium","points":20},
+  {"id":"futbol-587","question":"Jürgen Klopp'un Liverpool'da uyguladığı yoğun karşı baskı anlayışının adı nedir?","options":["Tiki-taka","Catenaccio","Gegenpressing","Total Football"],"answer":"Gegenpressing","difficulty":"medium","points":20},
+  {"id":"futbol-588","question":"José Mourinho 'üçleme'yi (lig, kupa, Şampiyonlar Ligi) hangi kulüpte kazandı?","options":["Chelsea","Real Madrid","Manchester United","Inter Milan"],"answer":"Inter Milan","difficulty":"medium","points":20},
   {"id":"futbol-589","question":"Carlo Ancelotti kaç farklı ülke liginde şampiyonluk kazanmıştır?","options":["3","4","5","6"],"answer":"5","difficulty":"hard","points":30},
   {"id":"futbol-590","question":"Arsene Wenger Arsenal'ı kaç yıl yönetmiştir?","options":["18","20","22","24"],"answer":"22","difficulty":"medium","points":20},
   {"id":"futbol-594","question":"Thomas Tuchel hangi kulüpte Şampiyonlar Ligi kazandı?","options":["Paris Saint-Germain","Borussia Dortmund","Chelsea","Bayern Münih"],"answer":"Chelsea","difficulty":"easy","points":10},
-  {"id":"futbol-595","question":"Xabi Alonso 2023-24 sezonunda Bayer Leverkusen'i yenilgisiz şampiyon etti; toplam yenilgisiz maç sayısı nedir?","options":["42","48","51","49"],"answer":"51","difficulty":"hard","points":30},
-
-  // TARİHSEL FUTBOL
+  {"id":"futbol-595","question":"Xabi Alonso'nun Bayer Leverkusen'i 2023-24 sezonunda bütün kulvarlarda kaç maç üst üste yenilmedi?","options":["42","48","51","49"],"answer":"51","difficulty":"hard","points":30},
   {"id":"futbol-596","question":"Pelé Dünya Kupası'nda kaç gol atmıştır?","options":["10","12","15","17"],"answer":"12","difficulty":"medium","points":20},
   {"id":"futbol-597","question":"Johan Cruyff'un futbola kazandırdığı hareketin adı nedir?","options":["Cruyff Turn","Elastico","Rabona","Trivela"],"answer":"Cruyff Turn","difficulty":"easy","points":10},
-  {"id":"futbol-598","question":"Franz Beckenbauer'ın mevkii neydi?","options":["Forvet","Orta saha","Stoper / Libero","Kaleci"],"answer":"Stoper / Libero","difficulty":"easy","points":10},
+  {"id":"futbol-598","question":"Franz Beckenbauer'ın mevkii neydi?","options":["Forvet","Orta saha","Libero","Kaleci"],"answer":"Libero","difficulty":"easy","points":10},
   {"id":"futbol-599","question":"Eusébio hangi ülkeyi temsil etmiştir?","options":["Angola","Mozambik","Brezilya","Portekiz"],"answer":"Portekiz","difficulty":"medium","points":20},
   {"id":"futbol-600","question":"1970 Dünya Kupası'nın en iyi oyuncusu seçilen isim kimdir?","options":["Gerd Müller","Bobby Charlton","Pelé","Johan Cruyff"],"answer":"Pelé","difficulty":"medium","points":20},
   {"id":"futbol-601","question":"George Best hangi kulüpte efsane olmuştur?","options":["Liverpool","Arsenal","Tottenham","Manchester United"],"answer":"Manchester United","difficulty":"easy","points":10},
-  {"id":"futbol-602","question":"Diego Maradona'nın 1986 Dünya Kupası'nda attığı 'Yüzyılın Golü' hangi dakikada atıldı?","options":["51","55","62","68"],"answer":"55","difficulty":"hard","points":30},
-
-  // TRANSFERLER & REKORLAR
-  {"id":"futbol-606","question":"Futbol tarihindeki en pahalı transfer hangi oyuncu için yapılmıştır?","options":["Neymar (222M)","Kylian Mbappé","Cristiano Ronaldo","Antione Griezmann"],"answer":"Neymar (222M)","difficulty":"easy","points":10},
+  {"id":"futbol-606","question":"Futbol tarihinin en yüksek bonservisi hangi oyuncu için ödenmiştir?","options":["Neymar","Kylian Mbappé","Cristiano Ronaldo","Antoine Griezmann"],"answer":"Neymar","difficulty":"easy","points":10},
   {"id":"futbol-607","question":"Neymar'ın PSG'ye transferindeki bedel nedir?","options":["180 milyon Euro","200 milyon Euro","222 milyon Euro","250 milyon Euro"],"answer":"222 milyon Euro","difficulty":"medium","points":20},
-  {"id":"futbol-608","question":"Kylian Mbappé Real Madrid'e serbest olarak mı transfer oldu, yoksa ücretli mi?","options":["222 milyon Euro","Serbest transfer","150 milyon Euro","100 milyon Euro"],"answer":"Serbest transfer","difficulty":"easy","points":10},
   {"id":"futbol-609","question":"Premier Lig'in en pahalı transferi hangi oyuncu için yapılmıştır (2024 itibarıyla)?","options":["Moisés Caicedo","Antony","Jack Grealish","Harry Maguire"],"answer":"Moisés Caicedo","difficulty":"medium","points":20},
   {"id":"futbol-610","question":"Declan Rice Arsenal'a kaç milyon pound'a transfer olmuştur?","options":["90","100","105","115"],"answer":"105","difficulty":"hard","points":30},
   {"id":"futbol-611","question":"Jude Bellingham Real Madrid'e kaç milyon Euro'ya transfer olmuştur?","options":["103","120","130","150"],"answer":"103","difficulty":"hard","points":30},
-  {"id":"futbol-612","question":"Arda Güler, Fenerbahçe'den Real Madrid'e yaklaşık kaç milyon avroya transfer olmuştur?","options":["20M","35M","40M","50M"],"answer":"20M","difficulty":"medium","points":20},
-  {"id":"futbol-614","question":"Saudi Pro League hangi yıl büyük yatırımlarla dikkat çekmeye başladı?","options":["2020","2021","2022","2023"],"answer":"2023","difficulty":"easy","points":10},
-  {"id":"futbol-615","question":"Ronaldo Saudi Pro League'de hangi takımda oynamaktadır?","options":["Al-Hilal","Al-Ittihad","Al-Ahli","Al-Nassr"],"answer":"Al-Nassr","difficulty":"easy","points":10},
-
-  // HAKEMLER & KURALLAR
+  {"id":"futbol-612","question":"Arda Güler, Fenerbahçe'den Real Madrid'e yaklaşık kaç milyon avroya transfer olmuştur?","options":["20","35","40","50"],"answer":"20","difficulty":"medium","points":20},
   {"id":"futbol-616","question":"VAR sistemi FIFA Dünya Kupası'nda ilk kez hangi yıl kullanıldı?","options":["2018","2014","2010","2022"],"answer":"2018","difficulty":"medium","points":20},
   {"id":"futbol-617","question":"Futbolda 'golden goal' kuralı ne zaman kaldırıldı?","options":["2002","2003","2004","2006"],"answer":"2004","difficulty":"hard","points":30},
-  {"id":"futbol-619","question":"FIFA'da 'handball' kuralında 'doğal kol pozisyonu' kriteri ne zaman netleştirildi?","options":["2018","2019","2020","2021"],"answer":"2019","difficulty":"hard","points":30},
-  {"id":"futbol-620","question":"Futbolda 'Panenka' penaltı tekniği adını hangi oyuncudan alır?","options":["Dirk Kuijt","Barry John","Antonín Panenka (Euro 1976)","Johan Cruyff"],"answer":"Antonín Panenka (Euro 1976)","difficulty":"medium","points":20},
-
-  // KULÜPLER DÜNYADAN
-  {"id":"futbol-621","question":"Ajax'ın çıkardığı en önemli oyuncu kadrosundan oluşan 1995 Şampiyonlar Ligi şampiyonu kadrosunda kimler yer almaktaydı?","options":["Cruyff-Neeskens-Rep","Bergkamp-Overmars-Litmanen","Seedorf-Davids-Kluivert","Koeman-Rijkaard-van Basten"],"answer":"Seedorf-Davids-Kluivert","difficulty":"hard","points":30},
+  {"id":"futbol-620","question":"Futbolda 'Panenka' penaltısı adını hangi ülkenin oyuncusundan alır?","options":["Hollanda","Galler","Çekoslovakya","Macaristan"],"answer":"Çekoslovakya","difficulty":"medium","points":20},
   {"id":"futbol-622","question":"AC Milan'ın 1989-90 döneminde 'Grande Milan' olarak anılan takımının teknik direktörü kimdi?","options":["Fabio Capello","Arrigo Sacchi","Carlo Ancelotti","Sven-Göran Eriksson"],"answer":"Arrigo Sacchi","difficulty":"hard","points":30},
-  {"id":"futbol-623","question":"Celtic ve Rangers arasındaki derbi nasıl adlandırılır?","options":["Edinburgh Derby","The Old Firm","Scottish Clasico","Tartan Derby"],"answer":"The Old Firm","difficulty":"easy","points":10},
+  {"id":"futbol-623","question":"Celtic ile Rangers arasındaki derbi hangi adla bilinir?","options":["Edinburgh Derbisi","Old Firm","El Clásico","Merseyside Derbisi"],"answer":"Old Firm","difficulty":"easy","points":10},
   {"id":"futbol-624","question":"Boca Juniors - River Plate derbisi nasıl adlandırılır?","options":["Buenos Aires Derby","El Gran Clásico","El Superclásico","La Batalla"],"answer":"El Superclásico","difficulty":"easy","points":10},
   {"id":"futbol-625","question":"Flamengo'nun Brezilya'da ev sahipliği yaptığı stadyum hangisidir?","options":["Morumbi","Arena Corinthians","Maracanã","Mineirão"],"answer":"Maracanã","difficulty":"medium","points":20},
   {"id":"futbol-626","question":"Benfica tarihinde Şampiyonlar Ligi'ni kaç kez kazanmıştır?","options":["1","2","3","4"],"answer":"2","difficulty":"medium","points":20},
   {"id":"futbol-627","question":"Porto Şampiyonlar Ligi'ni kaç kez kazanmıştır?","options":["1","2","3","4"],"answer":"2","difficulty":"medium","points":20},
   {"id":"futbol-628","question":"Celtic 1967'de Şampiyonlar Kupası'nı kazandığında bu takıma ne denir?","options":["The Bhoys","The Lisbon Lions","The Green Machine","The Celtic Pride"],"answer":"The Lisbon Lions","difficulty":"hard","points":30},
-  {"id":"futbol-629","question":"Cruzeiro ve Atletico Mineiro arasındaki Brezilya'nın en büyük derbilerinden biri nasıl adlandırılır?","options":["Superclasico Mineiro","Clásico Mineiro","Derby das Gerais","Mineiro Derby"],"answer":"Clásico Mineiro","difficulty":"hard","points":30},
   {"id":"futbol-630","question":"MLS (Major League Soccer) ilk sezonunu hangi yılda oynadı?","options":["1993","1994","1995","1996"],"answer":"1996","difficulty":"medium","points":20},
-
-  // MILLI TAKIMLAR - EK
   {"id":"futbol-631","question":"Brezilya milli takımının en fazla cap'e sahip oyuncusu kimdir?","options":["Cafu","Neymar","Thiago Silva","Ronaldo"],"answer":"Cafu","difficulty":"hard","points":30},
-  {"id":"futbol-632","question":"Almanya milli takımının en fazla kez Dünya Kupası'na katılan oyuncusu kimdir?","options":["Oliver Kahn","Miroslav Klose","Lothar Matthäus","Sepp Maier"],"answer":"Lothar Matthäus","difficulty":"medium","points":20},
   {"id":"futbol-634","question":"İspanya 2010 Dünya Kupası finalinde hangi ülkeyi yendi?","options":["Almanya","Brezilya","Hollanda","Arjantin"],"answer":"Hollanda","difficulty":"easy","points":10},
   {"id":"futbol-635","question":"Hollanda'nın 'Total Football' felsefesi hangi on yılda doruk noktasına ulaştı?","options":["1960'lar","1970'ler","1980'ler","1990'lar"],"answer":"1970'ler","difficulty":"easy","points":10},
   {"id":"futbol-636","question":"İtalya 'Catenaccio' sistemini uluslararası arenaya taşıyan teknik direktör kimdir?","options":["Enzo Bearzot","Arrigo Sacchi","Helenio Herrera","Giovanni Trapattoni"],"answer":"Helenio Herrera","difficulty":"hard","points":30},
   {"id":"futbol-638","question":"Japonya milli takımı Dünya Kupası'na ilk kez hangi yılda katıldı?","options":["1990","1994","1998","2002"],"answer":"1998","difficulty":"medium","points":20},
   {"id":"futbol-639","question":"Avustralya milli futbol takımının lakabı nedir?","options":["The Kangaroos","The Wallabies","The Socceroos","The Aussies"],"answer":"The Socceroos","difficulty":"easy","points":10},
-  {"id":"futbol-640","question":"Senegal Dünya Kupası tarihinde en fazla hangi turu geçmiştir?","options":["Grup aşaması","Son 16","Çeyrek final","Yarı final"],"answer":"Çeyrek final","difficulty":"medium","points":20},
-
-  // STAT & ALTYAPI
+  {"id":"futbol-640","question":"Senegal'in Dünya Kupası'ndaki en iyi derecesi hangisidir?","options":["Grup aşaması","Son 16","Çeyrek final","Yarı final"],"answer":"Çeyrek final","difficulty":"medium","points":20},
   {"id":"futbol-641","question":"Dünyanın en büyük futbol stadyumu hangisidir?","options":["Camp Nou","Wembley","Maracanã","Rungrado May Day (Pyongyang)"],"answer":"Rungrado May Day (Pyongyang)","difficulty":"hard","points":30},
   {"id":"futbol-642","question":"Camp Nou'nun 2023'te başlayan yenileme çalışmaları öncesindeki kapasitesi yaklaşık kaçtı?","options":["80.000","90.000","98.000","105.000"],"answer":"98.000","difficulty":"medium","points":20},
-  {"id":"futbol-643","question":"Atatürk Olimpiyat Stadyumu'nun kapasitesi kaçtır?","options":["60.000","72.000","76.000","80.000"],"answer":"76.000","difficulty":"medium","points":20},
-  {"id":"futbol-644","question":"Allianz Arena'nın renk değişen dış kaplaması neyi sembolize eder?","options":["Bavyera yöresini","Kırmızı=Bayern, Mavi=1860, Beyaz=Almanya Milli Takımı","Ay ışığını","Bayern tarihini"],"answer":"Kırmızı=Bayern, Mavi=1860, Beyaz=Almanya Milli Takımı","difficulty":"hard","points":30},
-  {"id":"futbol-645","question":"Santiago Bernabéu'nun 2023 renovasyonu sonrası en büyük yeniliği nedir?","options":["Kapasite artışı","Katlanabilir çatı (retractable roof)","Yeni soyunma odaları","Müze genişlemesi"],"answer":"Katlanabilir çatı (retractable roof)","difficulty":"medium","points":20},
-
-  // FUTBOL EKONOMİSİ
-  {"id":"futbol-646","question":"Deloitte Football Money League'ye göre en yüksek gelire sahip kulüp hangisidir (son yıllarda)?","options":["Manchester City","Barcelona","Real Madrid","Paris Saint-Germain"],"answer":"Real Madrid","difficulty":"medium","points":20},
-  {"id":"futbol-647","question":"Premier Lig'in yıllık yayın geliri yaklaşık ne kadardır?","options":["1 milyar Pound","2 milyar Pound","3 milyar Pound'dan fazla","500 milyon Pound"],"answer":"3 milyar Pound'dan fazla","difficulty":"hard","points":30},
   {"id":"futbol-648","question":"FFP (Financial Fair Play) kurallarını hangi organizasyon uygulamaktadır?","options":["FIFA","IOC","UEFA","FIFPRO"],"answer":"UEFA","difficulty":"easy","points":10},
-  {"id":"futbol-649","question":"Manchester City'nin sahibi hangi ülkeden gelmektedir?","options":["Suudi Arabistan","BAE (Abu Dhabi)","Katar","Rusya"],"answer":"BAE (Abu Dhabi)","difficulty":"easy","points":10},
   {"id":"futbol-650","question":"PSG'nin sahibi hangi ülkeden gelmektedir?","options":["BAE","Suudi Arabistan","Katar","Rusya"],"answer":"Katar","difficulty":"easy","points":10},
-
-  // ÇEŞITLI KONULAR
   {"id":"futbol-651","question":"Futbolun resmi kurallarını (Laws of the Game) düzenleyen kuruluş hangisidir?","options":["FIFA","UEFA","IFAB","AFC"],"answer":"IFAB","difficulty":"medium","points":20},
   {"id":"futbol-653","question":"Futbolda 'free kick' verildiğinde duvar minimum kaç metre uzakta olmak zorundadır?","options":["7,32 m","9,15 m","10 m","11 m"],"answer":"9,15 m","difficulty":"medium","points":20},
   {"id":"futbol-655","question":"FIFA Kulüpler Dünya Kupası'nı en fazla kazanan kulüp hangisidir?","options":["Barcelona","Real Madrid","Bayern Münih","AC Milan"],"answer":"Real Madrid","difficulty":"medium","points":20},
-  {"id":"futbol-658","question":"'Tiki-taka' kavramı futbol literatürüne hangi dönemde girmiştir?","options":["1990'lar","2000'ler","2006-2010 arası","1980'ler"],"answer":"2006-2010 arası","difficulty":"hard","points":30},
   {"id":"futbol-659","question":"'Regista' kavramı futbolda hangi pozisyonu tanımlar?","options":["Santrafor","Derin oyun kurucu","Kanat oyuncusu","Kaleci"],"answer":"Derin oyun kurucu","difficulty":"hard","points":30},
   {"id":"futbol-660","question":"'False 9' taktik kavramını modern futbola kazandıran Guardiola Barcelona'sında bu rolü en başarılı hangi oyuncu oynadı?","options":["David Villa","Pedro","Lionel Messi","Thierry Henry"],"answer":"Lionel Messi","difficulty":"medium","points":20},
-
-  // EKLENTİ SORULARI
   {"id":"futbol-663","question":"Fenerbahçe, Avrupa Ligi'nde en fazla hangi aşamaya çıkmıştır?","options":["Grup aşaması","Yarı final","Final","Çeyrek final"],"answer":"Yarı final","difficulty":"medium","points":20},
   {"id":"futbol-666","question":"Türkiye'de TFF Süper Kupa'yı en fazla kazanan kulüp hangisidir?","options":["Fenerbahçe","Galatasaray","Beşiktaş","Trabzonspor"],"answer":"Galatasaray","difficulty":"medium","points":20},
-  {"id":"futbol-667","question":"İngiltere Premier Ligi'nde yabancı mülkiyete geçen ilk kulüp hangisidir?","options":["Chelsea","Manchester City","Aston Villa","Fulham"],"answer":"Fulham","difficulty":"hard","points":30},
   {"id":"futbol-668","question":"'Bosman Kuralı' futbolda hangi değişikliği getirmiştir?","options":["Maaş tavanı","Sözleşmesi biten oyuncuların serbest transfer olabilmesi","Yabancı oyuncu limiti","Bonservis ücreti"],"answer":"Sözleşmesi biten oyuncuların serbest transfer olabilmesi","difficulty":"medium","points":20},
   {"id":"futbol-669","question":"Real Madrid, 2023-24 Şampiyonlar Ligi çeyrek finalinde hangi takımı penaltılarla eledi?","options":["Manchester City","Barcelona","Bayern Münih","Atletico Madrid"],"answer":"Manchester City","difficulty":"medium","points":20},
   {"id":"futbol-670","question":"Atalanta, 2023-24 Avrupa Ligi finalinde hangi takımı yenerek şampiyon oldu?","options":["Marseille","Roma","Bayer Leverkusen","Juventus"],"answer":"Bayer Leverkusen","difficulty":"medium","points":20},
   {"id":"futbol-671","question":"Jamal Musiala hangi takımın oyuncusudur?","options":["Borussia Dortmund","Bayern Münih","Bayer Leverkusen","RB Leipzig"],"answer":"Bayern Münih","difficulty":"easy","points":10},
   {"id":"futbol-672","question":"Florian Wirtz, 2025'te hangi takımdan Liverpool'a transfer olmuştur?","options":["Borussia Dortmund","RB Leipzig","Bayer Leverkusen","Wolfsburg"],"answer":"Bayer Leverkusen","difficulty":"medium","points":20},
   {"id":"futbol-673","question":"2024-25 Şampiyonlar Ligi yeni formatında kaç takım yer almaktadır?","options":["24","32","36","40"],"answer":"36","difficulty":"medium","points":20},
-  {"id":"futbol-674","question":"Yeni ŞL formatında her takım kaç maç oynamaktadır (ilk tur)?","options":["6","8","10","12"],"answer":"8","difficulty":"medium","points":20},
+  {"id":"futbol-674","question":"Şampiyonlar Ligi'nin 2024'te başlayan yeni formatında her takım lig aşamasında kaç maç oynar?","options":["6","8","10","12"],"answer":"8","difficulty":"medium","points":20},
   {"id":"futbol-675","question":"Real Madrid'in tüm zamanların en golcü oyuncusu kimdir?","options":["Raúl","Cristiano Ronaldo","Karim Benzema","Alfredo Di Stéfano"],"answer":"Cristiano Ronaldo","difficulty":"easy","points":10},
   {"id":"futbol-676","question":"Barcelona'nın tüm zamanların en golcü oyuncusu kimdir?","options":["Ronaldinho","Samuel Eto'o","Lionel Messi","Laszlo Kubala"],"answer":"Lionel Messi","difficulty":"easy","points":10},
   {"id":"futbol-677","question":"Bayern Münih'in tüm zamanların en golcü oyuncusu kimdir?","options":["Karl-Heinz Rummenigge","Gerd Müller","Robert Lewandowski","Thomas Müller"],"answer":"Gerd Müller","difficulty":"medium","points":20},
@@ -5196,7 +481,6 @@ const futbol1 = [
   {"id":"futbol-683","question":"AC Milan'ın tüm zamanların en golcü oyuncusu kimdir?","options":["Gunnar Nordahl","Pippo Inzaghi","Andriy Shevchenko","Marco van Basten"],"answer":"Gunnar Nordahl","difficulty":"hard","points":30},
   {"id":"futbol-684","question":"PSG'nin tüm zamanların en golcü oyuncusu kimdir?","options":["Zlatan Ibrahimovic","Neymar","Kylian Mbappé","Cavani"],"answer":"Kylian Mbappé","difficulty":"medium","points":20},
   {"id":"futbol-685","question":"Atletico Madrid'in tüm zamanların en golcü oyuncusu kimdir?","options":["Fernando Torres","Diego Forlan","Luis Aragones","Antoine Griezmann"],"answer":"Antoine Griezmann","difficulty":"hard","points":30},
-  {"id":"futbol-688","question":"Galatasaray'ın tüm zamanların en golcü oyuncusu kimdir?","options":["Metin Oktay","Hakan Şükür","Tanju Çolak","Bafétimbi Gomis"],"answer":"Metin Oktay","difficulty":"easy","points":10},
   {"id":"futbol-690","question":"Trabzonspor'un tüm zamanların en golcü oyuncusu kimdir?","options":["Hami Mandıralı","Fatih Tekke","Burak Yılmaz","Hüseyin Çimşir"],"answer":"Hami Mandıralı","difficulty":"hard","points":30},
   {"id":"futbol-691","question":"FIFA Best Men's Player 2023 ödülünü kim kazandı?","options":["Erling Haaland","Kylian Mbappé","Lionel Messi","Vinicius Jr."],"answer":"Lionel Messi","difficulty":"medium","points":20},
   {"id":"futbol-692","question":"FIFA Best Women's Player 2023 ödülünü kim kazandı?","options":["Sam Kerr","Aitana Bonmatí","Ada Hegerberg","Alexandra Popp"],"answer":"Aitana Bonmatí","difficulty":"medium","points":20},
@@ -5207,14 +491,10 @@ const futbol1 = [
   {"id":"futbol-697","question":"Kadın futbolunda Marta Vieira da Silva kaç kez FIFA Yılın Oyuncusu seçilmiştir?","options":["4","5","6","7"],"answer":"6","difficulty":"hard","points":30},
   {"id":"futbol-698","question":"Megan Rapinoe hangi ülkenin milli takımında oynamıştır?","options":["Kanada","İngiltere","Almanya","ABD"],"answer":"ABD","difficulty":"easy","points":10},
   {"id":"futbol-699","question":"NWSL (Ulusal Kadın Futbol Ligi) hangi ülkede yer almaktadır?","options":["İngiltere","Almanya","İspanya","ABD"],"answer":"ABD","difficulty":"easy","points":10},
-  {"id":"futbol-700","question":"Ada Hegerberg hangi kulüpte oynamaktadır?","options":["Barcelona","Chelsea","Arsenal","Lyon"],"answer":"Lyon","difficulty":"medium","points":20},
   {"id":"futbol-703","question":"Fenerbahçe 2007-08 sezonunda Şampiyonlar Ligi'nde hangi aşamaya kadar çıktı?","options":["Grup aşaması","Son 16","Çeyrek final","Yarı final"],"answer":"Çeyrek final","difficulty":"medium","points":20},
-  {"id":"futbol-705","question":"'Sarı-Lacivert' renkleri hangi Türk kulübünü temsil eder?","options":["Galatasaray","Beşiktaş","Fenerbahçe","Trabzonspor"],"answer":"Fenerbahçe","difficulty":"easy","points":10},
-  {"id":"futbol-706","question":"'Bordo-Mavi' renkleri hangi Türk kulübünü temsil eder?","options":["Beşiktaş","Bursaspor","Trabzonspor","Kasımpaşa"],"answer":"Trabzonspor","difficulty":"easy","points":10},
-  {"id":"futbol-707","question":"Süper Lig'de en uzun süreli teknik direktör kimdir?","options":["Fatih Terim","Şenol Güneş","Mustafa Denizli","Aykut Kocaman"],"answer":"Fatih Terim","difficulty":"easy","points":10},
   {"id":"futbol-709","question":"TFF hangi yılda kurulmuştur?","options":["1923","1951","1962","1975"],"answer":"1923","difficulty":"hard","points":30},
   {"id":"futbol-713","question":"Lionel Messi Inter Miami'ye hangi yılda transfer oldu?","options":["2022","2023","2024","2025"],"answer":"2023","difficulty":"easy","points":10},
-  {"id":"futbol-714","question":"David Beckham hangi MLS kulübünün sahibidir?","options":["LA Galaxy","New York City FC","Inter Miami","Seattle Sounders"],"answer":"Inter Miami","difficulty":"easy","points":10},
+  {"id":"futbol-714","question":"David Beckham hangi MLS kulübünün ortaklarındandır?","options":["LA Galaxy","New York City FC","Inter Miami","Seattle Sounders"],"answer":"Inter Miami","difficulty":"easy","points":10},
   {"id":"futbol-715","question":"Cristiano Ronaldo, Portekiz Milli Takımı'ndaki ilk golünü EURO 2004'te hangi takıma karşı attı?","options":["İspanya","Yunanistan","İskoçya","Polonya"],"answer":"Yunanistan","difficulty":"hard","points":30},
   {"id":"futbol-719","question":"2022 Dünya Kupası'nda Altın Eldiven ödülünü kim kazandı?","options":["Hugo Lloris","Yann Sommer","Emiliano Martinez","Dominik Livakovic"],"answer":"Emiliano Martinez","difficulty":"medium","points":20},
   {"id":"futbol-720","question":"Cristiano Ronaldo, 2022 dahil Dünya Kupası turnuvalarında toplam kaç gol atmıştır?","options":["5","6","7","8"],"answer":"8","difficulty":"medium","points":20},
@@ -5224,12 +504,11 @@ const futbol1 = [
   {"id":"futbol-724","question":"2022 Dünya Kupası'nda Kore hangi ülkeyi yenerek son 16'ya çıktı?","options":["Portekiz","İspanya","Uruguay","Gana"],"answer":"Portekiz","difficulty":"medium","points":20},
   {"id":"futbol-725","question":"2022 Dünya Kupası'nda 'turnuvanın en güzel golü' seçilen golü hangi oyuncu attı?","options":["Richarlison","Kylian Mbappé","İlkay Gündoğan","Lionel Messi"],"answer":"Richarlison","difficulty":"medium","points":20},
   {"id":"futbol-726","question":"Premier Lig 2024-25 sezonunu hangi takım kazandı?","options":["Arsenal","Manchester City","Liverpool","Chelsea"],"answer":"Liverpool","difficulty":"easy","points":10},
-  {"id":"futbol-727","question":"Mo Salah 2024-25 sezonunda Liverpool'daki sözleşmesini yeniledi mi?","options":["Evet","Hayır, ayrıldı","Evet, kısa vadeli","Bilgi yok"],"answer":"Evet","difficulty":"easy","points":10},
   {"id":"futbol-728","question":"Lamine Yamal Euro 2024'te gol attığında kaç yaşındaydı?","options":["15","16","17","18"],"answer":"16","difficulty":"easy","points":10},
   {"id":"futbol-729","question":"Nico Williams Euro 2024'te hangi pozisyonda oynadı?","options":["Santrafor","Sol kanat","Orta alan","Sol bek"],"answer":"Sol kanat","difficulty":"easy","points":10},
   {"id":"futbol-730","question":"Dani Olmo 2024 yılında hangi kulübe transfer oldu?","options":["Real Madrid","Atletico Madrid","Bayern Münih","Barcelona"],"answer":"Barcelona","difficulty":"medium","points":20},
   {"id":"futbol-731","question":"Frenkie de Jong hangi pozisyonda oynamaktadır?","options":["Stoper","Orta alan","Sol bek","Forvet"],"answer":"Orta alan","difficulty":"easy","points":10},
-  {"id":"futbol-732","question":"Ruben Amorim Manchester United'a hangi kulübden transfer oldu?","options":["Porto","Benfica","Sporting CP","Braga"],"answer":"Sporting CP","difficulty":"medium","points":20},
+  {"id":"futbol-732","question":"Ruben Amorim, Manchester United'ın başına hangi kulüpten geldi?","options":["Porto","Benfica","Sporting CP","Braga"],"answer":"Sporting CP","difficulty":"medium","points":20},
   {"id":"futbol-733","question":"2024-25 sezonunda Bundesliga şampiyonu kimdir?","options":["Borussia Dortmund","Bayer Leverkusen","Bayern Münih","RB Leipzig"],"answer":"Bayern Münih","difficulty":"easy","points":10},
   {"id":"futbol-734","question":"Serie A 2024-25 şampiyonu kimdir?","options":["Juventus","AC Milan","Napoli","Inter Milan"],"answer":"Napoli","difficulty":"easy","points":10},
   {"id":"futbol-735","question":"La Liga 2024-25 şampiyonu kimdir?","options":["Real Madrid","Barcelona","Atletico Madrid","Girona"],"answer":"Barcelona","difficulty":"easy","points":10},
@@ -5242,16 +521,12 @@ const futbol1 = [
   {"id":"futbol-747","question":"Ivan Toney hangi kulübe transfer oldu?","options":["Chelsea","Arsenal","Barcelona","Al-Ahli"],"answer":"Al-Ahli","difficulty":"hard","points":30},
   {"id":"futbol-748","question":"2024-25 sezonunda Şampiyonlar Ligi'ni hangi takım kazandı?","options":["Real Madrid","PSG","Bayern Münih","Arsenal"],"answer":"PSG","difficulty":"easy","points":10},
   {"id":"futbol-749","question":"Galatasaray, 2024-25 Avrupa Ligi lig aşamasında hangi İngiliz takımını evinde 3-2 yendi?","options":["Tottenham","Manchester United","Chelsea","Newcastle United"],"answer":"Tottenham","difficulty":"medium","points":20},
-  // ── Spor kategorisinden tasinanlar
   {"id":"futbol-s1","question":"2014 Dünya Kupası'nı hangi ülke kazanmıştır?","options":["Arjantin","Brezilya","Almanya","Fransa"],"answer":"Almanya","difficulty":"easy","points":10},
   {"id":"futbol-s2","question":"2006 Dünya Kupası'nı hangi ülke kazanmıştır?","options":["Fransa","Almanya","İtalya","Portekiz"],"answer":"İtalya","difficulty":"easy","points":10},
-  {"id":"futbol-s3","question":"Türkiye 2002 Dünya Kupası'nda 3. olduğunda hangi ülkeyi yenmiştir?","options":["İngiltere","Japonya","Senegal","Güney Kore"],"answer":"Güney Kore","difficulty":"medium","points":20},
   {"id":"futbol-s4","question":"Dünya Kupası'nı ev sahibi olarak kazanan son ülke hangisidir?","options":["Brezilya","Almanya","Fransa","İngiltere"],"answer":"Fransa","difficulty":"hard","points":30},
   {"id":"futbol-s5","question":"Dünya Kupası'nda en fazla turnuvaya katılan ülke hangisidir?","options":["Almanya","İtalya","Brezilya","Arjantin"],"answer":"Brezilya","difficulty":"medium","points":20},
-  {"id":"futbol-s6","question":"1982 Dünya Kupası'nda 10-1 biten, bir takımın 10 gol attığı tek Dünya Kupası maçı hangisidir?","options":["Almanya-Brezilya","Macaristan-El Salvador","İspanya-Bulgaristan","Fransa-Paraguay"],"answer":"Macaristan-El Salvador","difficulty":"hard","points":30},
-  {"id":"futbol-s7","question":"'Maradona'nın Tanrı'nın Eli' golü hangi turnuvada atılmıştır?","options":["1982","1986","1990","1994"],"answer":"1986","difficulty":"easy","points":10},
-  {"id":"futbol-s8","question":"1986 Dünya Kupası finalinde Arjantin hangi ülkeyi yenmiştir?","options":["Almanya","Brezilya","Fransa","İtalya"],"answer":"Almanya","difficulty":"medium","points":20},
-  {"id":"futbol-s9","question":"2005 Şampiyonlar Ligi finalinde Liverpool'un geri döndüğü maç hangi ülkede oynanmıştır?","options":["Türkiye","İspanya","Fransa","Almanya"],"answer":"Türkiye","difficulty":"medium","points":20},
+  {"id":"futbol-s6","question":"Dünya Kupası'nda bir takımın 10 gol attığı tek maç (1982, 10-1) hangisidir?","options":["Almanya-Brezilya","Macaristan-El Salvador","İspanya-Bulgaristan","Fransa-Paraguay"],"answer":"Macaristan-El Salvador","difficulty":"hard","points":30},
+  {"id":"futbol-s8","question":"1986 Dünya Kupası finalinde Arjantin hangi ülkeyi yenmiştir?","options":["Batı Almanya","Brezilya","Fransa","İtalya"],"answer":"Batı Almanya","difficulty":"medium","points":20},
   {"id":"futbol-s10","question":"Şampiyonlar Ligi marşı hangi yıl bestelenmiştir?","options":["1988","1992","1994","1996"],"answer":"1992","difficulty":"hard","points":30},
   {"id":"futbol-s11","question":"Türkiye'nin 2002 Dünya Kupası'ndaki en golcü oyuncusu kimdi?","options":["Emre Belözoğlu","İlhan Mansız","Hakan Şükür","Nihat Kahveci"],"answer":"İlhan Mansız","difficulty":"medium","points":20},
   {"id":"futbol-s12","question":"Türkiye Euro 2008'de yarı finalde hangi ülkeye elendi?","options":["Almanya","İspanya","Rusya","Hırvatistan"],"answer":"Almanya","difficulty":"medium","points":20},
@@ -5259,7 +534,6 @@ const futbol1 = [
   {"id":"futbol-s14","question":"Arsenal hangi sezonda yenilmeden şampiyon olmuştur?","options":["2001-02","2003-04","2005-06","1997-98"],"answer":"2003-04","difficulty":"medium","points":20},
   {"id":"futbol-s15","question":"La Liga tarihinde en fazla gol atan Türk oyuncu kimdir?","options":["Nihat Kahveci","Arda Turan","Enes Ünal","Emre Belözoğlu"],"answer":"Nihat Kahveci","difficulty":"medium","points":20},
   {"id":"futbol-s16","question":"Real Madrid'in efsanevi 'Galaktikolar' dönemi hangi yıllara dayanır?","options":["1995-2000","2000-2006","2007-2010","2010-2014"],"answer":"2000-2006","difficulty":"medium","points":20},
-  {"id":"futbol-s17","question":"Zinedine Zidane, 2002 Şampiyonlar Ligi finalindeki ünlü vole golünü hangi takıma attı?","options":["Bayer Leverkusen","Arsenal","Juventus","Barcelona"],"answer":"Bayer Leverkusen","difficulty":"medium","points":20},
   {"id":"futbol-s18","question":"Napoli, 2023'teki şampiyonluğundan önce Serie A'yı en son hangi yıl kazanmıştı?","options":["1987","1988","1990","1991"],"answer":"1990","difficulty":"hard","points":30},
   {"id":"futbol-s19","question":"2023-24 Bundesliga şampiyonu kimdir?","options":["Bayern Münih","Borussia Dortmund","Bayer Leverkusen","RB Leipzig"],"answer":"Bayer Leverkusen","difficulty":"medium","points":20},
   {"id":"futbol-s20","question":"Brezilyalı Ronaldo Dünya Kupası'nda toplam kaç gol atmıştır?","options":["12","15","16","17"],"answer":"15","difficulty":"medium","points":20},
@@ -5271,27 +545,24 @@ const futbol1 = [
   {"id":"futbol-s26","question":"Michel Platini Euro 1984'te kaç gol attı?","options":["7","8","9","10"],"answer":"9","difficulty":"hard","points":30},
   {"id":"futbol-s27","question":"FIFA hangi yılda kurulmuştur?","options":["1900","1904","1908","1912"],"answer":"1904","difficulty":"medium","points":20},
   {"id":"futbol-s28","question":"UEFA hangi yılda kurulmuştur?","options":["1950","1954","1958","1962"],"answer":"1954","difficulty":"medium","points":20},
-  {"id":"futbol-s29","question":"Kale direğinin eni kaç metredir?","options":["7,22 m","7,32 m","7,42 m","7,52 m"],"answer":"7,32 m","difficulty":"medium","points":20},
+  {"id":"futbol-s29","question":"Futbol kalesinin genişliği kaç metredir?","options":["7,22 m","7,32 m","7,42 m","7,52 m"],"answer":"7,32 m","difficulty":"medium","points":20},
   {"id":"futbol-s30","question":"Emre Belözoğlu'nun oynadığı yabancı takımlar arasında olmayan hangisidir?","options":["Inter Milan","Newcastle","Juventus","Atletico Madrid"],"answer":"Juventus","difficulty":"hard","points":30},
   {"id":"futbol-s31","question":"Cenk Tosun hangi İngiliz Premier Lig kulübünde oynamıştır?","options":["Aston Villa","Everton","West Ham","Burnley"],"answer":"Everton","difficulty":"medium","points":20},
-  {"id":"futbol-s32","question":"Jack Grealish hangi kulübe kaç milyon Sterlin'e transfer olmuştur?","options":["Man City'e 90 milyon","Man City'e 100 milyon","Chelsea'ye 90 milyon","Arsenal'e 100 milyon"],"answer":"Man City'e 100 milyon","difficulty":"medium","points":20},
   {"id":"futbol-s33","question":"AC Milan kaç kez Şampiyonlar Ligi kazanmıştır?","options":["5","6","7","8"],"answer":"7","difficulty":"medium","points":20},
-  {"id":"futbol-s34","question":"Ajax Amsterdam hangi ülkenin kulübüdür?","options":["Danimarka","Belçika","Hollanda","İsveç"],"answer":"Hollanda","difficulty":"easy","points":10},
-  {"id":"futbol-s35","question":"Celtic ve Rangers rivalliği hangi şehirde yaşanır?","options":["Edinburgh","Dublin","Glasgow","Manchester"],"answer":"Glasgow","difficulty":"medium","points":20},
+  {"id":"futbol-s35","question":"Celtic ve Rangers hangi şehrin takımlarıdır?","options":["Edinburgh","Dublin","Glasgow","Manchester"],"answer":"Glasgow","difficulty":"medium","points":20},
   {"id":"futbol-s36","question":"Borussia Dortmund'un stadyumunun eski adı neydi?","options":["Allianz Arena","Signal Iduna Park","Westfalenstadion","BVB Stadion"],"answer":"Westfalenstadion","difficulty":"medium","points":20},
   {"id":"futbol-s37","question":"'El Derbi' olarak bilinen Madrid derbisi hangi iki takım arasındadır?","options":["Real-Barcelona","Real-Atletico","Atletico-Getafe","Real-Villarreal"],"answer":"Real-Atletico","difficulty":"medium","points":20},
   {"id":"futbol-s38","question":"'Derby della Madonnina' hangi iki takım arasındadır?","options":["Juventus-Torino","Roma-Lazio","AC Milan-Inter","Napoli-Roma"],"answer":"AC Milan-Inter","difficulty":"medium","points":20},
   {"id":"futbol-s39","question":"'Derby d'Italia' hangi iki takım arasındadır?","options":["AC Milan-Inter","Juventus-Napoli","Juventus-Inter","Roma-Lazio"],"answer":"Juventus-Inter","difficulty":"medium","points":20},
   {"id":"futbol-s40","question":"Sevilla UEFA Avrupa Ligi'ni kaç kez kazanmıştır?","options":["5","6","7","8"],"answer":"7","difficulty":"hard","points":30},
-  {"id":"futbol-s41","question":"Erling Haaland kaç yaşında Man City'e transfer olmuştur?","options":["21","22","23","24"],"answer":"21","difficulty":"medium","points":20},
-  {"id":"futbol-s42","question":"'Sert rekabet' anlamına gelen 'El Gran Derbi' hangi iki İspanyol kulübü arasındadır?","options":["Real Madrid-Atletico","Barcelona-Espanyol","Sevilla-Real Betis","Valencia-Villarreal"],"answer":"Sevilla-Real Betis","difficulty":"hard","points":30},
+  {"id":"futbol-s42","question":"'El Gran Derbi' hangi iki İspanyol kulübü arasında oynanır?","options":["Real Madrid-Atletico","Barcelona-Espanyol","Sevilla-Real Betis","Valencia-Villarreal"],"answer":"Sevilla-Real Betis","difficulty":"hard","points":30},
   {"id":"futbol-s43","question":"Portekiz Ligi'ni en fazla kazanan kulüp hangisidir?","options":["Benfica","Porto","Sporting","Braga"],"answer":"Benfica","difficulty":"medium","points":20},
   {"id":"futbol-s44","question":"Hollanda Ligi'ni en fazla kazanan kulüp hangisidir?","options":["Feyenoord","PSV","AZ Alkmaar","Ajax"],"answer":"Ajax","difficulty":"easy","points":10},
   {"id":"futbol-s45","question":"FIFA Dünya Kupası maskotu 2022 Katar için neydi?","options":["Fuleco","La'eeb","Zabivaka","Striker"],"answer":"La'eeb","difficulty":"hard","points":30},
   {"id":"futbol-s46","question":"Premier Lig hangi yılda kurulmuştur?","options":["1988","1990","1992","1994"],"answer":"1992","difficulty":"medium","points":20},
   {"id":"futbol-s47","question":"La Liga hangi yılda kurulmuştur?","options":["1929","1935","1940","1945"],"answer":"1929","difficulty":"medium","points":20},
   {"id":"futbol-s48","question":"Bundesliga hangi yılda kurulmuştur?","options":["1958","1963","1967","1970"],"answer":"1963","difficulty":"medium","points":20},
-  {"id":"futbol-s49","question":"Serie A hangi yılda kurulmuştur?","options":["1898","1909","1929","1945"],"answer":"1929","difficulty":"medium","points":20},
+  {"id":"futbol-s49","question":"Serie A hangi yılda kurulmuştur?","options":["1935","1945","1929","1950"],"answer":"1929","difficulty":"medium","points":20},
   {"id":"futbol-s50","question":"2009 yılında altı kupa birden kazanarak futbol tarihinin ilk 'sextuple'ını yapan kulüp hangisidir?","options":["Real Madrid","Bayern Münih","Barcelona","Manchester City"],"answer":"Barcelona","difficulty":"hard","points":30},
   {"id":"futbol-s51","question":"Barcelona 2009'da Sextuple yaparken teknik direktörleri kimdi?","options":["Luis Enrique","Pep Guardiola","Johan Cruyff","Frank Rijkaard"],"answer":"Pep Guardiola","difficulty":"medium","points":20},
   {"id":"futbol-s52","question":"Türk futbolunda 'Şike Davası' hangi yılda gündeme gelmiştir?","options":["2009","2010","2011","2012"],"answer":"2011","difficulty":"medium","points":20},
@@ -5299,7 +570,7 @@ const futbol1 = [
   {"id":"futbol-s54","question":"Futbolda 'Sarı Kart' sistemi hangi yılda uygulamaya başlandı?","options":["1966","1970","1974","1978"],"answer":"1970","difficulty":"medium","points":20},
   {"id":"futbol-s55","question":"Sarı ve Kırmızı Kart sistemini icat eden hakem kimdir?","options":["Jack Taylor","Ken Aston","Robert Kitson","Clive Thomas"],"answer":"Ken Aston","difficulty":"hard","points":30},
   {"id":"futbol-s56","question":"Türkiye, 2022 Dünya Kupası Elemeleri play-off yarı finalinde hangi ülkeye elendi?","options":["Portekiz","Hollanda","İtalya","İspanya"],"answer":"Portekiz","difficulty":"medium","points":20},
-  {"id":"futbol-s57","question":"Galatasaray, Şampiyon Kulüpler Kupası'nda (bugünkü Şampiyonlar Ligi) yarı finale çıkmış mıdır?","options":["Evet, 1988-89","Evet, 1993-94","Hayır, hiç çıkamamıştır","Evet, 2000-01"],"answer":"Evet, 1988-89","difficulty":"hard","points":30},
+  {"id":"futbol-s57","question":"Galatasaray, Şampiyon Kulüpler Kupası'nda hangi sezonda yarı final oynadı?","options":["1988-89","1993-94","2000-01","2012-13"],"answer":"1988-89","difficulty":"hard","points":30},
   {"id":"futbol-s58","question":"Hangi teknik direktör hem Şampiyonlar Ligi'ni hem de Dünya Kupası'nı kazanmıştır?","options":["Pep Guardiola","Didier Deschamps","Marcello Lippi","Zinedine Zidane"],"answer":"Marcello Lippi","difficulty":"hard","points":30},
   {"id":"futbol-s59","question":"2018 Dünya Kupası'nda Hırvatistan kaçıncı olmuştur?","options":["1.","2.","3.","4."],"answer":"2.","difficulty":"easy","points":10},
   {"id":"futbol-s60","question":"Luka Modric hangi ülkenin milli futbolcusudur?","options":["Slovenya","Sırbistan","Hırvatistan","Bosna"],"answer":"Hırvatistan","difficulty":"easy","points":10},
@@ -5332,12 +603,11 @@ const futbol1 = [
   {"id":"futbol-s87","question":"Fas, 2022 Dünya Kupası'nda son 16 ve çeyrek finalde hangi ülkeleri eleyerek yarı finale çıktı?","options":["İspanya-Portekiz","İspanya-Belçika","Belçika-Portekiz","İtalya-Fransa"],"answer":"İspanya-Portekiz","difficulty":"medium","points":20},
   {"id":"futbol-s88","question":"Otto Rehhagel hangi milli takımı Avrupa Şampiyonu yaptı?","options":["İzlanda","Danimarka","Yunanistan","Letonya"],"answer":"Yunanistan","difficulty":"medium","points":20},
   {"id":"futbol-s89","question":"'Yüzyılın Maçı' olarak adlandırılan 1970 Dünya Kupası yarı finali hangi takımlar arasındaydı?","options":["Brezilya-Arjantin","İtalya-Almanya","Brezilya-İtalya","Arjantin-Almanya"],"answer":"İtalya-Almanya","difficulty":"medium","points":20},
-  {"id":"futbol-s90","question":"'Yüzyılın Maçı'nın skoru neydi?","options":["3-2","4-3","5-3","4-2"],"answer":"4-3","difficulty":"hard","points":30},
+  {"id":"futbol-s90","question":"'Yüzyılın Maçı' denen 1970 Dünya Kupası yarı finalini İtalya, Batı Almanya'ya karşı hangi skorla kazandı?","options":["3-2","4-3","5-3","4-2"],"answer":"4-3","difficulty":"hard","points":30},
   {"id":"futbol-s91","question":"Roma, 2018 Şampiyonlar Ligi çeyrek finali rövanşında Barcelona'yı hangi skorla yenerek turu geçti?","options":["3-0","2-0","4-1","3-1"],"answer":"3-0","difficulty":"hard","points":30},
   {"id":"futbol-s92","question":"Türkiye'nin Senegal'i eleyerek 2002 Dünya Kupası yarı finaline çıktığı maçta skor neydi?","options":["1-0","2-1","2-0","3-0"],"answer":"1-0","difficulty":"medium","points":20},
   {"id":"futbol-s93","question":"Pele kaç yaşında ilk Dünya Kupası'nı kazanmıştır?","options":["15","16","17","18"],"answer":"17","difficulty":"medium","points":20},
   {"id":"futbol-s94","question":"Maradona 1986 Dünya Kupası'nda kaç gol atmıştır?","options":["4","5","6","7"],"answer":"5","difficulty":"medium","points":20},
-  {"id":"futbol-s95","question":"Franz Beckenbauer'ın sahada oynadığı pozisyon neydi?","options":["Kaleci","Stoper","Libero","Forvet"],"answer":"Libero","difficulty":"medium","points":20},
   {"id":"futbol-s96","question":"George Best hangi ülkenin futbolcusudur?","options":["İngiltere","İrlanda","Kuzey İrlanda","İskoçya"],"answer":"Kuzey İrlanda","difficulty":"medium","points":20},
   {"id":"futbol-s97","question":"Paolo Maldini tüm profesyonel kariyerini hangi kulüpte geçirmiştir?","options":["Juventus","Inter","Roma","AC Milan"],"answer":"AC Milan","difficulty":"easy","points":10},
   {"id":"futbol-s98","question":"Roberto Baggio'nun lakabı nedir?","options":["Il Divino Codino","Il Fenomeno","Il Principino","Il Grande"],"answer":"Il Divino Codino","difficulty":"hard","points":30},
@@ -5346,12 +616,11 @@ const futbol1 = [
   {"id":"futbol-s101","question":"Manchester United'ın eski adı nedir?","options":["Newton Heath","Manchester FC","Lancashire FC","United FC"],"answer":"Newton Heath","difficulty":"hard","points":30},
   {"id":"futbol-s102","question":"Arsenal, 1886'da Londra'nın hangi semtinde kurulmuştur?","options":["Woolwich","Tottenham","Fulham","Chelsea"],"answer":"Woolwich","difficulty":"hard","points":30},
   {"id":"futbol-s103","question":"Borussia Dortmund BVB olarak da anılır. BVB neyin kısaltmasıdır?","options":["Ballspielverein Borussia","Bayern Verein Borussia","Bundesliga Verein Borussia","Borussia Vereins Bundesliga"],"answer":"Ballspielverein Borussia","difficulty":"hard","points":30},
-  {"id":"futbol-s104","question":"Juventus'un lakabı nedir?","options":["I Rossoneri","La Vecchia Signora","Gli Azzurri","I Bianconeri"],"answer":"La Vecchia Signora","difficulty":"medium","points":20},
+  {"id":"futbol-s104","question":"Juventus'un lakabı nedir?","options":["I Rossoneri","La Vecchia Signora","Gli Azzurri","I Nerazzurri"],"answer":"La Vecchia Signora","difficulty":"medium","points":20},
   {"id":"futbol-s105","question":"Ajax'ın adı nereden gelmektedir?","options":["Mitolojik Yunan kahramanından","Amsterdam şehrinden","Hollandaca Güç anlamından","Kurucu soyisminden"],"answer":"Mitolojik Yunan kahramanından","difficulty":"medium","points":20},
   {"id":"futbol-s106","question":"'Bosman Davası' hangi yılda karara bağlanmıştır?","options":["1993","1995","1997","1999"],"answer":"1995","difficulty":"hard","points":30},
   {"id":"futbol-s107","question":"Jean-Marc Bosman hangi ülkenin futbolcusudur?","options":["Fransa","Hollanda","Belçika","Lüksemburg"],"answer":"Belçika","difficulty":"hard","points":30},
   {"id":"futbol-s108","question":"Florian Wirtz hangi ülkenin futbolcusudur?","options":["Avusturya","İsviçre","Almanya","Fransa"],"answer":"Almanya","difficulty":"easy","points":10},
-  {"id":"futbol-s109","question":"Kenan Yıldız hangi takımda oynamaktadır?","options":["Galatasaray","Real Madrid","Juventus","Barcelona"],"answer":"Juventus","difficulty":"easy","points":10},
   {"id":"futbol-s110","question":"Orkun Kökçü, 2025'te Benfica'dan hangi Türk takımına transfer olmuştur?","options":["Beşiktaş","Galatasaray","Fenerbahçe","Trabzonspor"],"answer":"Beşiktaş","difficulty":"medium","points":20},
   {"id":"futbol-s111","question":"İngiltere FA Kupası'nı en fazla kazanan takım hangisidir?","options":["Liverpool","Chelsea","Arsenal","Manchester United"],"answer":"Arsenal","difficulty":"medium","points":20},
   {"id":"futbol-s112","question":"Arsenal FA Kupası'nı kaç kez kazanmıştır?","options":["13","14","15","16"],"answer":"14","difficulty":"hard","points":30},
@@ -5362,32 +631,29 @@ const futbol1 = [
   {"id":"futbol-s117","question":"Beşiktaş, 2024 itibarıyla Türkiye Kupası'nı kaç kez kazanmıştır?","options":["9","10","11","12"],"answer":"11","difficulty":"hard","points":30},
   {"id":"futbol-s118","question":"Romelu Lukaku hangi ülkenin futbolcusudur?","options":["Hollanda","Belçika","Fransa","İtalya"],"answer":"Belçika","difficulty":"easy","points":10},
   {"id":"futbol-s119","question":"Harry Kane hangi ülkenin futbolcusudur?","options":["Galler","İrlanda","Kuzey İrlanda","İngiltere"],"answer":"İngiltere","difficulty":"easy","points":10},
-  {"id":"futbol-s120","question":"Harry Kane Premier Lig gol rekorunu kırmadan hangi takıma transfer oldu?","options":["Real Madrid","PSG","Al Nassr","Bayern Münih"],"answer":"Bayern Münih","difficulty":"easy","points":10},
+  {"id":"futbol-s120","question":"Harry Kane 2023'te Tottenham'dan hangi takıma transfer oldu?","options":["Real Madrid","PSG","Al Nassr","Bayern Münih"],"answer":"Bayern Münih","difficulty":"easy","points":10},
   {"id":"futbol-s121","question":"CONCACAF hangi bölgeyi kapsar?","options":["Güney Amerika","Kuzey ve Orta Amerika+Karayipler","Asya","Afrika"],"answer":"Kuzey ve Orta Amerika+Karayipler","difficulty":"medium","points":20},
   {"id":"futbol-s122","question":"CONMEBOL hangi bölgeyi kapsar?","options":["Kuzey Amerika","Orta Amerika","Güney Amerika","Karayipler"],"answer":"Güney Amerika","difficulty":"easy","points":10},
   {"id":"futbol-s123","question":"CAF hangi kıtayı temsil eder?","options":["Asya","Avrupa","Afrika","Okyanusya"],"answer":"Afrika","difficulty":"easy","points":10},
   {"id":"futbol-s124","question":"OFC hangi bölgeyi kapsar?","options":["Güneydoğu Asya","Orta Asya","Yeni Zelanda ve Pasifik Adaları","Orta Doğu"],"answer":"Yeni Zelanda ve Pasifik Adaları","difficulty":"medium","points":20},
-  {"id":"futbol-s125","question":"Premier Lig'de hattrick yapan en genç oyuncu kimdir?","options":["Michael Owen","Wayne Rooney","Jack Wilshere","Harvey Elliott"],"answer":"Michael Owen","difficulty":"hard","points":30},
-  {"id":"futbol-s126","question":"Premier Lig maçlarında VAR kararları hangi merkezde incelenir?","options":["Londra","Manchester","Stockley Park","Wembley"],"answer":"Stockley Park","difficulty":"hard","points":30},
+  {"id":"futbol-s125","question":"Premier Lig'de hat-trick yapan en genç oyuncu kimdir?","options":["Michael Owen","Wayne Rooney","Jack Wilshere","Harvey Elliott"],"answer":"Michael Owen","difficulty":"hard","points":30},
+  {"id":"futbol-s126","question":"Premier Lig maçlarında VAR kararları hangi merkezde incelenir?","options":["Old Trafford","St George's Park","Stockley Park","Elland Road"],"answer":"Stockley Park","difficulty":"hard","points":30},
   {"id":"futbol-s127","question":"Türkiye'de VAR sistemi Süper Lig'de ne zaman başlamıştır?","options":["2018-19","2019-20","2020-21","2017-18"],"answer":"2018-19","difficulty":"medium","points":20},
   {"id":"futbol-s128","question":"Türkiye, Euro 2024'te Gürcistan'ı hangi skorla yenmiştir?","options":["2-0","3-0","3-1","4-1"],"answer":"3-1","difficulty":"medium","points":20},
   {"id":"futbol-s129","question":"Euro 2024'te Avusturya'ya iki gol atarak Türkiye'yi çeyrek finale taşıyan oyuncu kimdir?","options":["Merih Demiral","Arda Güler","Kenan Yıldız","Ferdi Kadıoğlu"],"answer":"Merih Demiral","difficulty":"medium","points":20},
   {"id":"futbol-s130","question":"Türkiye, Euro 2024 çeyrek finalinde Hollanda'ya hangi skorla yenildi?","options":["1-0","2-1","0-1","0-2"],"answer":"2-1","difficulty":"medium","points":20},
-  {"id":"futbol-s131","question":"2024 ŞL finalinin skoru neydi?","options":["1-0","2-0","2-1","3-0"],"answer":"2-0","difficulty":"medium","points":20},
+  {"id":"futbol-s131","question":"2024 Şampiyonlar Ligi finali hangi skorla bitti?","options":["1-0","2-0","2-1","3-0"],"answer":"2-0","difficulty":"medium","points":20},
   {"id":"futbol-s132","question":"Hangi ülke 2034 Dünya Kupası'na ev sahipliği yapacaktır?","options":["ABD","Suudi Arabistan","Hindistan","Japonya"],"answer":"Suudi Arabistan","difficulty":"medium","points":20},
   {"id":"futbol-s133","question":"2030 Dünya Kupası'nın ana ev sahibi ülkeleri hangileridir?","options":["Arjantin-Uruguay-Paraguay","İspanya-Portekiz-Fas","İtalya-Yunanistan-Mısır","Brezilya-Arjantin"],"answer":"İspanya-Portekiz-Fas","difficulty":"hard","points":30},
   {"id":"futbol-s134","question":"Nihat Kahveci Euro 2008 Çeyrek finalinde Çekya'ya attığı 2 gol hangi dakikalar?","options":["87-89","88-92","89-90+4","90-90+3"],"answer":"87-89","difficulty":"hard","points":30},
   {"id":"futbol-s135","question":"Metin Oktay hangi kulüpte oynamıştır?","options":["Fenerbahçe","Galatasaray","Beşiktaş","Trabzonspor"],"answer":"Galatasaray","difficulty":"easy","points":10},
   {"id":"futbol-s136","question":"Türk futbol tarihinde milli takımın en fazla golünü atan oyuncu kimdir?","options":["İlhan Mansız","Hasan Şaş","Hakan Şükür","Burak Yılmaz"],"answer":"Hakan Şükür","difficulty":"easy","points":10},
-  {"id":"futbol-s137","question":"Pep Guardiola'nın ilk menajerlık yaptığı büyük takım hangisidir?","options":["Manchester City","Bayern Münih","Barcelona B","Barcelona"],"answer":"Barcelona B","difficulty":"hard","points":30},
   {"id":"futbol-s138","question":"1885'te Arbroath'ın Bon Accord'u yendiği, futbol tarihinin en farklı skorlu maçlarından biri kaç kaç bitmiştir?","options":["26-0","31-0","36-0","46-0"],"answer":"36-0","difficulty":"hard","points":30},
-  {"id":"futbol-s139","question":"Türkiye'de 'Süper Lig' dışında ikinci seviye lig nedir?","options":["1. Lig","TFF 1. Lig","Birinci Lig","Türkiye İkinci Futbol Ligi"],"answer":"TFF 1. Lig","difficulty":"easy","points":10},
   {"id":"futbol-s140","question":"İlk FIFA Dünya Kupası'nın final maçında hangi iki takım oynamıştır?","options":["Arjantin-Uruguay","Brezilya-Uruguay","Arjantin-Brezilya","Uruguay-Peru"],"answer":"Arjantin-Uruguay","difficulty":"medium","points":20},
   {"id":"futbol-s141","question":"Dünya Kupası'nda ilk penaltı atışlarıyla şampiyon olan ülke hangisidir?","options":["Brezilya","Almanya","Fransa","İtalya"],"answer":"Brezilya","difficulty":"hard","points":30},
   {"id":"futbol-s142","question":"Maradona'nın 'El Pibe de Oro' lakabı ne anlama gelir?","options":["Altın Çocuk","Tanrının Eli","Futbol Tanrısı","Boca Çocuğu"],"answer":"Altın Çocuk","difficulty":"medium","points":20},
   {"id":"futbol-s143","question":"2022 Dünya Kupası Altın Top (Golden Ball) ödülü kime verilmiştir?","options":["Kylian Mbappé","Luka Modrić","Lionel Messi","Cristiano Ronaldo"],"answer":"Lionel Messi","difficulty":"easy","points":10},
   {"id":"futbol-s144","question":"Dünya Kupası tarihinde hat-trick yaparak final kazanmaya katkıda bulunan tek oyuncu kimdir?","options":["Ronaldo","Pelé","Geoff Hurst","Gerd Müller"],"answer":"Geoff Hurst","difficulty":"hard","points":30},
-  // ── EK SORULAR
   {"id":"futbol-1001","question":"Türkiye'nin 2002 Dünya Kupası çeyrek finalinde Senegal'e altın gol atan oyuncusu kimdir?","options":["Ümit Davala","İlhan Mansız","Hasan Şaş","Hakan Şükür"],"answer":"İlhan Mansız","difficulty":"medium","points":20},
   {"id":"futbol-1002","question":"2010 yılındaki Avrupa kulüpler şampiyonluğu finalini (Şampiyon Kulüpler Kupası / Şampiyonlar Ligi) hangi takım kazandı?","options":["Inter","Porto","Ajax","Bayern Münih"],"answer":"Inter","difficulty":"medium","points":20},
   {"id":"futbol-1003","question":"Peñarol hangi ülkenin futbol kulübüdür?","options":["Brezilya","Uruguay","Japonya","Güney Afrika"],"answer":"Uruguay","difficulty":"medium","points":20},
@@ -5668,8 +934,704 @@ const futbol1 = [
   {"id":"futbol-1278","question":"2018 Dünya Kupası'nda turnuvanın en iyi oyuncusuna verilen Altın Top'u kim kazandı?","options":["Romário","Zinedine Zidane","Luka Modrić","Oliver Kahn"],"answer":"Luka Modrić","difficulty":"hard","points":30},
   {"id":"futbol-1279","question":"Liverpool hangi yılda kuruldu?","options":["1891","1892","1896","1893"],"answer":"1892","difficulty":"hard","points":30},
   {"id":"futbol-1280","question":"Fenerbahçe'nin 2006-07 şampiyonluğunda takımın teknik direktörü kimdi?","options":["Okan Buruk","Zico","Carlos Alberto Parreira","Ertuğrul Sağlam"],"answer":"Zico","difficulty":"medium","points":20},
-  // ── TAMAMLANAN SORULAR
   {"id":"futbol-3001","question":"Futbolda topun bacak arasından geçirilmesine Türkçede ne ad verilir?","options":["Plase","Vole","Rövaşata","Beşlik"],"answer":"Beşlik","difficulty":"medium","points":20},
+  {"id":"futbol-3002","question":"SC Corinthians Paulista hangi ülkenin futbol kulübüdür?","options":["İsveç","Japonya","Slovenya","Brezilya"],"answer":"Brezilya","difficulty":"easy","points":10},
+  {"id":"futbol-3005","question":"Alessandro Del Piero, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Manchester City","Sydney FC","Portsmouth","Fluminense"],"answer":"Sydney FC","difficulty":"medium","points":20},
+  {"id":"futbol-3006","question":"Borussia Mönchengladbach hangi ülkenin futbol kulübüdür?","options":["Fas","Almanya","Yunanistan","Kolombiya"],"answer":"Almanya","difficulty":"easy","points":10},
+  {"id":"futbol-3008","question":"David de Gea, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Borussia Mönchengladbach","Villarreal","Sporting CP","Fiorentina"],"answer":"Fiorentina","difficulty":"medium","points":20},
+  {"id":"futbol-3009","question":"Bruno Alves hangi ülkenin A millî futbol takımında oynadı?","options":["Kamerun","İrlanda","Arjantin","Portekiz"],"answer":"Portekiz","difficulty":"medium","points":20},
+  {"id":"futbol-3010","question":"Sami Khedira, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Kawasaki Frontale","West Bromwich Albion","Stuttgart","Birmingham City"],"answer":"Stuttgart","difficulty":"medium","points":20},
+  {"id":"futbol-3011","question":"Ibrahim Afellay hangi ülkenin A millî futbol takımında oynadı?","options":["Almanya","Nijerya","Hollanda","Şili"],"answer":"Hollanda","difficulty":"hard","points":30},
+  {"id":"futbol-3013","question":"Gheorghe Hagi hangi ülkenin A millî futbol takımında oynadı?","options":["Portekiz","Belçika","ABD","Romanya"],"answer":"Romanya","difficulty":"medium","points":20},
+  {"id":"futbol-3014","question":"Club Brugge KV hangi ülkenin futbol kulübüdür?","options":["Belçika","İspanya","Meksika","ABD"],"answer":"Belçika","difficulty":"medium","points":20},
+  {"id":"futbol-3019","question":"Alfredo Di Stéfano, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Espanyol","Albirex Niigata","Santos","Urawa Red Diamonds"],"answer":"Espanyol","difficulty":"medium","points":20},
+  {"id":"futbol-3020","question":"Pepe Reina futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Kaleci","Orta saha","Forvet"],"answer":"Kaleci","difficulty":"medium","points":20},
+  {"id":"futbol-3021","question":"Hristo Stoiçkov, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Wolfsburg","Tokyo Verdy","Barcelona","Feyenoord"],"answer":"Barcelona","difficulty":"medium","points":20},
+  {"id":"futbol-3026","question":"Hidetoshi Nakata futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Forvet","Orta saha","Defans"],"answer":"Orta saha","difficulty":"medium","points":20},
+  {"id":"futbol-3027","question":"Jordan Henderson futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Defans","Kaleci","Orta saha"],"answer":"Orta saha","difficulty":"medium","points":20},
+  {"id":"futbol-3029","question":"Paul Pogba futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Forvet","Orta saha","Kaleci"],"answer":"Orta saha","difficulty":"easy","points":10},
+  {"id":"futbol-3030","question":"1. FC Union Berlin iç saha maçlarını hangi stadyumda oynamasıyla bilinir?","options":["De Vijverberg","Estadio Jalisco","Stadion An der Alten Försterei","Sendai Stadyumu"],"answer":"Stadion An der Alten Försterei","difficulty":"medium","points":20},
+  {"id":"futbol-3032","question":"Patrick Kluivert hangi ülkenin A millî futbol takımında oynadı?","options":["İspanya","Hollanda","İrlanda","Şili"],"answer":"Hollanda","difficulty":"hard","points":30},
+  {"id":"futbol-3033","question":"Filipe Luís hangi ülkenin A millî futbol takımında oynadı?","options":["Norveç","Slovenya","Kanada","Brezilya"],"answer":"Brezilya","difficulty":"hard","points":30},
+  {"id":"futbol-3035","question":"Kolo Touré hangi ülkenin A millî futbol takımında oynadı?","options":["Fildişi Sahili","Arjantin","Meksika","Rusya"],"answer":"Fildişi Sahili","difficulty":"hard","points":30},
+  {"id":"futbol-3038","question":"Ronaldinho, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Getafe","Fluminense","Crvena zvezda","Vissel Kobe"],"answer":"Fluminense","difficulty":"medium","points":20},
+  {"id":"futbol-3040","question":"Mario Mandžukić, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Chelsea","Feyenoord","Wolfsburg","Cardiff City"],"answer":"Wolfsburg","difficulty":"medium","points":20},
+  {"id":"futbol-3041","question":"Mesut Özil, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Schalke 04","FC Tokyo","Galatasaray","Portsmouth"],"answer":"Schalke 04","difficulty":"medium","points":20},
+  {"id":"futbol-3046","question":"Mateo Kovačić, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Borussia Dortmund","Manchester City","Club América","Bournemouth"],"answer":"Manchester City","difficulty":"hard","points":30},
+  {"id":"futbol-3048","question":"Atlético Madrid hangi yıl kuruldu?","options":["1903","1923","1892","1914"],"answer":"1903","difficulty":"medium","points":20},
+  {"id":"futbol-3049","question":"Tomáš Rosický, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Mallorca","Borussia Dortmund","Albirex Niigata","FC Tokyo"],"answer":"Borussia Dortmund","difficulty":"hard","points":30},
+  {"id":"futbol-3050","question":"Zico, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Fiorentina","Cardiff City","Reading","Kashima Antlers"],"answer":"Kashima Antlers","difficulty":"medium","points":20},
+  {"id":"futbol-3051","question":"Emirates Stadyumu hangi yıl açıldı?","options":["1988","2006","1997","2015"],"answer":"2006","difficulty":"medium","points":20},
+  {"id":"futbol-3052","question":"Ole Gunnar Solskjær hangi ülkenin A millî futbol takımında oynadı?","options":["Avusturya","Norveç","Hollanda","Nijerya"],"answer":"Norveç","difficulty":"medium","points":20},
+  {"id":"futbol-3053","question":"Olivier Giroud futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Defans","Orta saha","Forvet"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3055","question":"Juan Mata hangi ülkenin A millî futbol takımında oynadı?","options":["Finlandiya","Almanya","İspanya","Romanya"],"answer":"İspanya","difficulty":"medium","points":20},
+  {"id":"futbol-3059","question":"Edgar Davids hangi ülkenin A millî futbol takımında oynadı?","options":["Fransa","Hollanda","İtalya","Macaristan"],"answer":"Hollanda","difficulty":"hard","points":30},
+  {"id":"futbol-3060","question":"Dele Alli, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Getafe","Southampton","Wigan Athletic","Beşiktaş"],"answer":"Beşiktaş","difficulty":"medium","points":20},
+  {"id":"futbol-3061","question":"Martin Ødegaard, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Santos","Leicester City","Antalyaspor","Arsenal"],"answer":"Arsenal","difficulty":"hard","points":30},
+  {"id":"futbol-3062","question":"Lukas Podolski hangi ülkenin A millî futbol takımında oynadı?","options":["ABD","Almanya","Hırvatistan","İtalya"],"answer":"Almanya","difficulty":"easy","points":10},
+  {"id":"futbol-3063","question":"Fredrik Ljungberg, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Chelsea","Celtic","Sydney FC","Wigan Athletic"],"answer":"Celtic","difficulty":"medium","points":20},
+  {"id":"futbol-3064","question":"Rafael van der Vaart, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Athletic Bilbao","West Bromwich Albion","Ajax","Fiorentina"],"answer":"Ajax","difficulty":"medium","points":20},
+  {"id":"futbol-3065","question":"Futbolcu Philipp Lahm hangi şehirde doğdu?","options":["Batı Berlin","Mönchengladbach","Frankfurt","Münih"],"answer":"Münih","difficulty":"medium","points":20},
+  {"id":"futbol-3068","question":"Robert Lewandowski futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Orta saha","Kaleci","Forvet"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3069","question":"Antonio Valencia hangi ülkenin A millî futbol takımında oynadı?","options":["Ekvador","İspanya","ABD","Mısır"],"answer":"Ekvador","difficulty":"medium","points":20},
+  {"id":"futbol-3071","question":"AS Roma hangi yıl kuruldu?","options":["1921","1933","1908","1927"],"answer":"1927","difficulty":"medium","points":20},
+  {"id":"futbol-3072","question":"Mario Gómez, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Lazio","Vissel Kobe","Beşiktaş","Celtic"],"answer":"Beşiktaş","difficulty":"medium","points":20},
+  {"id":"futbol-3073","question":"Málaga CF hangi ülkenin futbol kulübüdür?","options":["Belçika","İspanya","İrlanda","ABD"],"answer":"İspanya","difficulty":"medium","points":20},
+  {"id":"futbol-3075","question":"Thiago Motta, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Chelsea","Cerro Porteño","Schalke 04","Atlético Madrid"],"answer":"Atlético Madrid","difficulty":"hard","points":30},
+  {"id":"futbol-3076","question":"Diego Forlán, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Beşiktaş","Urawa Red Diamonds","Internacional","Saint-Étienne"],"answer":"Internacional","difficulty":"medium","points":20},
+  {"id":"futbol-3079","question":"Michael Laudrup, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Watford","Espanyol","Werder Bremen","Lazio"],"answer":"Lazio","difficulty":"medium","points":20},
+  {"id":"futbol-3081","question":"Jürgen Klinsmann futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Orta saha","Kaleci","Defans"],"answer":"Forvet","difficulty":"medium","points":20},
+  {"id":"futbol-3084","question":"Hertha BSC hangi ülkenin futbol kulübüdür?","options":["Almanya","Belçika","İsveç","Kamerun"],"answer":"Almanya","difficulty":"medium","points":20},
+  {"id":"futbol-3086","question":"Alessandro Nesta hangi ülkenin A millî futbol takımında oynadı?","options":["Macaristan","Polonya","Arjantin","İtalya"],"answer":"İtalya","difficulty":"hard","points":30},
+  {"id":"futbol-3087","question":"Arjen Robben, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Antalyaspor","Atlético Madrid","Vissel Kobe","Chelsea"],"answer":"Chelsea","difficulty":"medium","points":20},
+  {"id":"futbol-3088","question":"David Beckham, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Milan","Avispa Fukuoka","Fulham","Aston Villa"],"answer":"Milan","difficulty":"medium","points":20},
+  {"id":"futbol-3091","question":"Emmanuel Adebayor, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Crystal Palace","Stuttgart","Hellas Verona","Vasco da Gama"],"answer":"Crystal Palace","difficulty":"medium","points":20},
+  {"id":"futbol-3092","question":"Roberto Mancini, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Leicester City","Villarreal","Cruzeiro","Everton"],"answer":"Leicester City","difficulty":"medium","points":20},
+  {"id":"futbol-3093","question":"Nemanja Vidić futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Kaleci","Forvet","Orta saha"],"answer":"Defans","difficulty":"easy","points":10},
+  {"id":"futbol-3094","question":"Rudi Völler, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Bournemouth","Arsenal","Werder Bremen","Saint-Étienne"],"answer":"Werder Bremen","difficulty":"hard","points":30},
+  {"id":"futbol-3095","question":"Udinese Calcio hangi ülkenin futbol kulübüdür?","options":["İtalya","Polonya","İspanya","İsveç"],"answer":"İtalya","difficulty":"easy","points":10},
+  {"id":"futbol-3097","question":"Andriy Şevçenko futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Orta saha","Defans","Forvet","Kaleci"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3098","question":"Jérôme Boateng, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Manchester City","Hajduk Split","Wigan Athletic","Schalke 04"],"answer":"Manchester City","difficulty":"medium","points":20},
+  {"id":"futbol-3100","question":"West Ham United FC iç saha maçlarını hangi stadyumda oynamasıyla bilinir?","options":["Azersun Arena","Spartak Stadı","Londra Stadyumu","Seramik Stadyumu"],"answer":"Londra Stadyumu","difficulty":"medium","points":20},
+  {"id":"futbol-3101","question":"Futbolcu Bernardo Silva hangi şehirde doğdu?","options":["Buenos Aires","Rosario","Rio de Janeiro","Lizbon"],"answer":"Lizbon","difficulty":"hard","points":30},
+  {"id":"futbol-3102","question":"Atalanta BC hangi ülkenin futbol kulübüdür?","options":["Ukrayna","İtalya","Norveç","Arjantin"],"answer":"İtalya","difficulty":"easy","points":10},
+  {"id":"futbol-3103","question":"Villarreal CF hangi ülkenin futbol kulübüdür?","options":["Uruguay","Brezilya","İspanya","İtalya"],"answer":"İspanya","difficulty":"easy","points":10},
+  {"id":"futbol-3109","question":"Theo Walcott, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Sydney FC","Manchester City","Avispa Fukuoka","Southampton"],"answer":"Southampton","difficulty":"medium","points":20},
+  {"id":"futbol-3110","question":"Dani Alves, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Barcelona","Bayer 04 Leverkusen","Omiya Ardija","Sunderland"],"answer":"Barcelona","difficulty":"medium","points":20},
+  {"id":"futbol-3114","question":"Borussia Dortmund hangi ülkenin futbol kulübüdür?","options":["Brezilya","Almanya","Fransa","Meksika"],"answer":"Almanya","difficulty":"easy","points":10},
+  {"id":"futbol-3116","question":"AFC Ajax hangi ülkenin futbol kulübüdür?","options":["İrlanda","Hollanda","Çekya","Almanya"],"answer":"Hollanda","difficulty":"easy","points":10},
+  {"id":"futbol-3117","question":"RB Leipzig hangi yıl kuruldu?","options":["2009","1992","2004","2000"],"answer":"2009","difficulty":"medium","points":20},
+  {"id":"futbol-3120","question":"Thierry Henry futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Kaleci","Defans","Orta saha"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3121","question":"Old Trafford hangi yıl açıldı?","options":["1907","1903","1910","1923"],"answer":"1910","difficulty":"medium","points":20},
+  {"id":"futbol-3122","question":"Deco, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Club América","Crystal Palace","Fluminense","Fiorentina"],"answer":"Fluminense","difficulty":"medium","points":20},
+  {"id":"futbol-3125","question":"Patrice Evra, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Fulham","Burnley","Saint-Étienne","Nice"],"answer":"Nice","difficulty":"medium","points":20},
+  {"id":"futbol-3126","question":"Edinson Cavani, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Tottenham Hotspur","Milan","Napoli","Independiente"],"answer":"Napoli","difficulty":"medium","points":20},
+  {"id":"futbol-3128","question":"Philipp Lahm hangi ülkenin A millî futbol takımında oynadı?","options":["Uruguay","İsviçre","Kamerun","Almanya"],"answer":"Almanya","difficulty":"easy","points":10},
+  {"id":"futbol-3129","question":"Andrey Arşavin, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Beşiktaş","Hajduk Split","CSKA Moskova","Arsenal"],"answer":"Arsenal","difficulty":"medium","points":20},
+  {"id":"futbol-3130","question":"Pekin Ulusal Stadyumu hangi yıl açıldı?","options":["2016","2002","2008","1999"],"answer":"2008","difficulty":"hard","points":30},
+  {"id":"futbol-3132","question":"Roberto Carlos, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Atlético Madrid","Everton","Feyenoord","Fenerbahçe"],"answer":"Fenerbahçe","difficulty":"medium","points":20},
+  {"id":"futbol-3134","question":"Dani Alves futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Kaleci","Forvet","Orta saha"],"answer":"Defans","difficulty":"easy","points":10},
+  {"id":"futbol-3135","question":"Vincent Kompany, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Manchester City","Crystal Palace","Nice","FC Porto"],"answer":"Manchester City","difficulty":"medium","points":20},
+  {"id":"futbol-3137","question":"Marcus Rashford, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Málaga","Cruzeiro","Manchester United","Albirex Niigata"],"answer":"Manchester United","difficulty":"medium","points":20},
+  {"id":"futbol-3139","question":"Ruud Gullit, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Botafogo","Omiya Ardija","Feyenoord","Rangers"],"answer":"Feyenoord","difficulty":"medium","points":20},
+  {"id":"futbol-3140","question":"Michael Owen futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Defans","Forvet","Orta saha"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3141","question":"Julián Álvarez, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Atlético Madrid","CSKA Moskova","Sporting CP","Portsmouth"],"answer":"Atlético Madrid","difficulty":"medium","points":20},
+  {"id":"futbol-3142","question":"Xabi Alonso futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Forvet","Defans","Orta saha"],"answer":"Orta saha","difficulty":"easy","points":10},
+  {"id":"futbol-3143","question":"Mesut Özil hangi ülkenin A millî futbol takımında oynadı?","options":["Almanya","Portekiz","Polonya","Norveç"],"answer":"Almanya","difficulty":"easy","points":10},
+  {"id":"futbol-3145","question":"Andreas Brehme, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Ajax","FC Tokyo","Getafe","Kaiserslautern"],"answer":"Kaiserslautern","difficulty":"hard","points":30},
+  {"id":"futbol-3147","question":"Manuel Neuer futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Forvet","Orta saha","Defans"],"answer":"Kaleci","difficulty":"easy","points":10},
+  {"id":"futbol-3151","question":"FC Internazionale Milano hangi ülkenin futbol kulübüdür?","options":["İtalya","Arjantin","Finlandiya","ABD"],"answer":"İtalya","difficulty":"easy","points":10},
+  {"id":"futbol-3153","question":"Paul Scholes, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Málaga","Manchester United","Levante","Hajduk Split"],"answer":"Manchester United","difficulty":"medium","points":20},
+  {"id":"futbol-3155","question":"Jupp Heynckes hangi ülkenin A millî futbol takımında oynadı?","options":["Nijerya","Almanya","İrlanda","Ukrayna"],"answer":"Almanya","difficulty":"hard","points":30},
+  {"id":"futbol-3156","question":"Futbolcu Edin Džeko hangi şehirde doğdu?","options":["Saraybosna","Kyoto","Saitama","Batı Berlin"],"answer":"Saraybosna","difficulty":"medium","points":20},
+  {"id":"futbol-3157","question":"Diego Costa futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Forvet","Defans","Orta saha"],"answer":"Forvet","difficulty":"medium","points":20},
+  {"id":"futbol-3158","question":"Futbolcu Frank Rijkaard hangi şehirde doğdu?","options":["Chiba","Frankfurt","Tokyo","Amsterdam"],"answer":"Amsterdam","difficulty":"medium","points":20},
+  {"id":"futbol-3159","question":"UC Sampdoria hangi ülkenin futbol kulübüdür?","options":["Yunanistan","Fransa","Mısır","İtalya"],"answer":"İtalya","difficulty":"easy","points":10},
+  {"id":"futbol-3160","question":"Andrea Barzagli, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Wolfsburg","FC Porto","Fiorentina","Sydney FC"],"answer":"Wolfsburg","difficulty":"hard","points":30},
+  {"id":"futbol-3161","question":"Giuseppe Meazza hangi ülkenin A millî futbol takımında oynadı?","options":["İtalya","Nijerya","Çekya","Avusturya"],"answer":"İtalya","difficulty":"medium","points":20},
+  {"id":"futbol-3162","question":"Frank de Boer hangi ülkenin A millî futbol takımında oynadı?","options":["Polonya","Şili","Fas","Hollanda"],"answer":"Hollanda","difficulty":"hard","points":30},
+  {"id":"futbol-3163","question":"HNK Hajduk Split hangi ülkenin futbol kulübüdür?","options":["Hırvatistan","Kamerun","Arjantin","Slovenya"],"answer":"Hırvatistan","difficulty":"hard","points":30},
+  {"id":"futbol-3165","question":"Steven Gerrard futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Kaleci","Defans","Orta saha"],"answer":"Orta saha","difficulty":"easy","points":10},
+  {"id":"futbol-3166","question":"Paul Breitner hangi ülkenin A millî futbol takımında oynadı?","options":["Avustralya","Ukrayna","Çekya","Almanya"],"answer":"Almanya","difficulty":"hard","points":30},
+  {"id":"futbol-3169","question":"Paolo Rossi, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Hellas Verona","Newcastle United","Yokohama F. Marinos","Albirex Niigata"],"answer":"Hellas Verona","difficulty":"medium","points":20},
+  {"id":"futbol-3170","question":"Per Mertesacker hangi ülkenin A millî futbol takımında oynadı?","options":["Portekiz","Almanya","Hollanda","Brezilya"],"answer":"Almanya","difficulty":"medium","points":20},
+  {"id":"futbol-3173","question":"Marco van Basten hangi ülkenin A millî futbol takımında oynadı?","options":["Şili","Fas","Hollanda","Rusya"],"answer":"Hollanda","difficulty":"easy","points":10},
+  {"id":"futbol-3174","question":"Denis Çerışev hangi ülkenin A millî futbol takımında oynadı?","options":["Avustralya","Finlandiya","Belçika","Rusya"],"answer":"Rusya","difficulty":"hard","points":30},
+  {"id":"futbol-3175","question":"İgor Akinfeyev hangi ülkenin A millî futbol takımında oynadı?","options":["Finlandiya","Polonya","Japonya","Rusya"],"answer":"Rusya","difficulty":"medium","points":20},
+  {"id":"futbol-3176","question":"Cafu, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Independiente","Júbilo Iwata","Tokyo Verdy","Milan"],"answer":"Milan","difficulty":"medium","points":20},
+  {"id":"futbol-3177","question":"Newcastle United FC iç saha maçlarını hangi stadyumda oynamasıyla bilinir?","options":["A. Le Coq Arena","De Adelaarshorst","St James' Park","Estádio Nacional"],"answer":"St James' Park","difficulty":"medium","points":20},
+  {"id":"futbol-3178","question":"Parma Calcio 1913 hangi ülkenin futbol kulübüdür?","options":["İtalya","Uruguay","Belçika","Brezilya"],"answer":"İtalya","difficulty":"easy","points":10},
+  {"id":"futbol-3179","question":"Hernán Crespo futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Defans","Orta saha","Forvet"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3181","question":"Ivan Rakitić hangi ülkenin A millî futbol takımında oynadı?","options":["Hırvatistan","Yunanistan","Brezilya","İtalya"],"answer":"Hırvatistan","difficulty":"easy","points":10},
+  {"id":"futbol-3183","question":"Nicolas Anelka futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Defans","Orta saha","Kaleci"],"answer":"Forvet","difficulty":"medium","points":20},
+  {"id":"futbol-3184","question":"Diego Godín hangi ülkenin A millî futbol takımında oynadı?","options":["Uruguay","Kolombiya","Hırvatistan","İsviçre"],"answer":"Uruguay","difficulty":"medium","points":20},
+  {"id":"futbol-3187","question":"John Terry, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Fluminense","Mallorca","Albirex Niigata","Aston Villa"],"answer":"Aston Villa","difficulty":"medium","points":20},
+  {"id":"futbol-3189","question":"Fabio Cannavaro hangi ülkenin A millî futbol takımında oynadı?","options":["Japonya","İtalya","Senegal","Almanya"],"answer":"İtalya","difficulty":"easy","points":10},
+  {"id":"futbol-3191","question":"Samuel Umtiti, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Barcelona","Vasco da Gama","Urawa Red Diamonds","Chelsea"],"answer":"Barcelona","difficulty":"medium","points":20},
+  {"id":"futbol-3193","question":"Rudi Völler hangi ülkenin A millî futbol takımında oynadı?","options":["Uruguay","Almanya","Avustralya","Nijerya"],"answer":"Almanya","difficulty":"hard","points":30},
+  {"id":"futbol-3194","question":"Tomáš Rosický hangi ülkenin A millî futbol takımında oynadı?","options":["Romanya","Çekya","Yunanistan","İtalya"],"answer":"Çekya","difficulty":"hard","points":30},
+  {"id":"futbol-3196","question":"FC St. Pauli iç saha maçlarını hangi stadyumda oynamasıyla bilinir?","options":["The Hawthorns","Torino Olimpiyat Stadyumu","Millerntor-Stadion","Tovuz Şehir Stadyumu"],"answer":"Millerntor-Stadion","difficulty":"hard","points":30},
+  {"id":"futbol-3197","question":"Gordon Banks hangi ülkenin A millî futbol takımında oynadı?","options":["İspanya","İngiltere","Kamerun","Uruguay"],"answer":"İngiltere","difficulty":"hard","points":30},
+  {"id":"futbol-3198","question":"Filippo Inzaghi hangi ülkenin A millî futbol takımında oynadı?","options":["İtalya","Ukrayna","İrlanda","Çekya"],"answer":"İtalya","difficulty":"medium","points":20},
+  {"id":"futbol-3200","question":"Olympique de Marseille hangi yıl kuruldu?","options":["1912","1899","1906","1881"],"answer":"1899","difficulty":"medium","points":20},
+  {"id":"futbol-3202","question":"Xabi Alonso, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Cardiff City","Omiya Ardija","Everton","Real Sociedad"],"answer":"Real Sociedad","difficulty":"medium","points":20},
+  {"id":"futbol-3203","question":"Bastian Schweinsteiger hangi ülkenin A millî futbol takımında oynadı?","options":["Macaristan","Çekya","Avusturya","Almanya"],"answer":"Almanya","difficulty":"medium","points":20},
+  {"id":"futbol-3206","question":"Antonio Di Natale hangi ülkenin A millî futbol takımında oynadı?","options":["Çekya","Almanya","İtalya","Sırbistan"],"answer":"İtalya","difficulty":"hard","points":30},
+  {"id":"futbol-3207","question":"Dennis Bergkamp, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Benfica","Arsenal","Cardiff City","Sydney FC"],"answer":"Arsenal","difficulty":"medium","points":20},
+  {"id":"futbol-3209","question":"Alessandro Nesta, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Utrecht","Espanyol","Lazio","Fluminense"],"answer":"Lazio","difficulty":"hard","points":30},
+  {"id":"futbol-3211","question":"Darijo Srna hangi ülkenin A millî futbol takımında oynadı?","options":["Hırvatistan","Slovenya","İsveç","Nijerya"],"answer":"Hırvatistan","difficulty":"hard","points":30},
+  {"id":"futbol-3212","question":"Mario Mandžukić futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Defans","Kaleci","Orta saha"],"answer":"Forvet","difficulty":"medium","points":20},
+  {"id":"futbol-3216","question":"Henrih Mhitaryan hangi ülkenin A millî futbol takımında oynadı?","options":["Çekya","Kanada","Ermenistan","Macaristan"],"answer":"Ermenistan","difficulty":"medium","points":20},
+  {"id":"futbol-3217","question":"FC København hangi ülkenin futbol kulübüdür?","options":["Macaristan","Danimarka","Şili","Japonya"],"answer":"Danimarka","difficulty":"medium","points":20},
+  {"id":"futbol-3218","question":"Carlos Tevez, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Independiente","Burnley","West Ham United","Sunderland"],"answer":"West Ham United","difficulty":"medium","points":20},
+  {"id":"futbol-3219","question":"David Villa, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Vissel Kobe","Botafogo","Reading","Getafe"],"answer":"Vissel Kobe","difficulty":"medium","points":20},
+  {"id":"futbol-3220","question":"Aston Villa FC hangi yıl kuruldu?","options":["1869","1874","1859","1879"],"answer":"1874","difficulty":"medium","points":20},
+  {"id":"futbol-3221","question":"Sami Khedira hangi ülkenin A millî futbol takımında oynadı?","options":["Almanya","Hırvatistan","Şili","Norveç"],"answer":"Almanya","difficulty":"medium","points":20},
+  {"id":"futbol-3222","question":"1. FC Köln hangi ülkenin futbol kulübüdür?","options":["İsveç","İspanya","Danimarka","Almanya"],"answer":"Almanya","difficulty":"medium","points":20},
+  {"id":"futbol-3223","question":"Futbolcu Patrick Vieira hangi şehirde doğdu?","options":["Marsilya","Paris","Dakar","Rio de Janeiro"],"answer":"Dakar","difficulty":"medium","points":20},
+  {"id":"futbol-3224","question":"Per Mertesacker, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Antalyaspor","Feyenoord","Werder Bremen","Blackburn Rovers"],"answer":"Werder Bremen","difficulty":"medium","points":20},
+  {"id":"futbol-3225","question":"VfL Wolfsburg hangi ülkenin futbol kulübüdür?","options":["Almanya","İsviçre","İspanya","Fransa"],"answer":"Almanya","difficulty":"easy","points":10},
+  {"id":"futbol-3227","question":"Michael Carrick, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Fulham","JEF United Ichihara Chiba","Birmingham City","Osasuna"],"answer":"Birmingham City","difficulty":"medium","points":20},
+  {"id":"futbol-3229","question":"Everton FC hangi yıl kuruldu?","options":["1878","1886","1872","1867"],"answer":"1878","difficulty":"medium","points":20},
+  {"id":"futbol-3231","question":"Karl-Heinz Rummenigge hangi ülkenin A millî futbol takımında oynadı?","options":["Almanya","Çekya","İsveç","Norveç"],"answer":"Almanya","difficulty":"medium","points":20},
+  {"id":"futbol-3232","question":"Futbolcu Manuel Neuer hangi şehirde doğdu?","options":["Batı Berlin","Gelsenkirchen","Mönchengladbach","Stuttgart"],"answer":"Gelsenkirchen","difficulty":"medium","points":20},
+  {"id":"futbol-3237","question":"Ronald Koeman hangi ülkenin A millî futbol takımında oynadı?","options":["Finlandiya","Hollanda","Hırvatistan","Sırbistan"],"answer":"Hollanda","difficulty":"medium","points":20},
+  {"id":"futbol-3238","question":"Futbolcu Ricardo Quaresma hangi şehirde doğdu?","options":["Roma","Meksiko","Lizbon","Milano"],"answer":"Lizbon","difficulty":"medium","points":20},
+  {"id":"futbol-3239","question":"Jack Wilshere hangi ülkenin A millî futbol takımında oynadı?","options":["Japonya","Senegal","Uruguay","İngiltere"],"answer":"İngiltere","difficulty":"hard","points":30},
+  {"id":"futbol-3242","question":"Marco van Basten futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Orta saha","Defans","Forvet"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3243","question":"Paul Gascoigne hangi ülkenin A millî futbol takımında oynadı?","options":["Fransa","İngiltere","Polonya","Senegal"],"answer":"İngiltere","difficulty":"hard","points":30},
+  {"id":"futbol-3245","question":"Zico hangi ülkenin A millî futbol takımında oynadı?","options":["Avustralya","Arjantin","Danimarka","Brezilya"],"answer":"Brezilya","difficulty":"medium","points":20},
+  {"id":"futbol-3246","question":"Salvatore Schillaci, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Júbilo Iwata","Galatasaray","Nice","Botafogo"],"answer":"Júbilo Iwata","difficulty":"medium","points":20},
+  {"id":"futbol-3248","question":"Peter Schmeichel, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Newell's Old Boys","Swansea City","Aston Villa","Newcastle United"],"answer":"Aston Villa","difficulty":"medium","points":20},
+  {"id":"futbol-3252","question":"İlkay Gündoğan futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Orta saha","Defans","Forvet","Kaleci"],"answer":"Orta saha","difficulty":"medium","points":20},
+  {"id":"futbol-3253","question":"Michel Platini, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Monaco","Utrecht","Borussia Dortmund","Saint-Étienne"],"answer":"Saint-Étienne","difficulty":"medium","points":20},
+  {"id":"futbol-3254","question":"Phil Foden hangi ülkenin A millî futbol takımında oynadı?","options":["Avusturya","İngiltere","Kanada","Almanya"],"answer":"İngiltere","difficulty":"medium","points":20},
+  {"id":"futbol-3255","question":"Frank Rijkaard hangi ülkenin A millî futbol takımında oynadı?","options":["Belçika","Brezilya","İsveç","Hollanda"],"answer":"Hollanda","difficulty":"medium","points":20},
+  {"id":"futbol-3256","question":"Claudio Marchisio hangi ülkenin A millî futbol takımında oynadı?","options":["İtalya","Ukrayna","Finlandiya","Polonya"],"answer":"İtalya","difficulty":"hard","points":30},
+  {"id":"futbol-3257","question":"Marta, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Middlesbrough","Vasco da Gama","Galatasaray","Kawasaki Frontale"],"answer":"Vasco da Gama","difficulty":"medium","points":20},
+  {"id":"futbol-3258","question":"Samuel Umtiti futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Kaleci","Orta saha","Defans"],"answer":"Defans","difficulty":"medium","points":20},
+  {"id":"futbol-3259","question":"Pavel Nedvěd, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Club Nacional de Fútbol","Swansea City","Corinthians Paulista","Lazio"],"answer":"Lazio","difficulty":"medium","points":20},
+  {"id":"futbol-3260","question":"Michael Owen, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Newcastle United","FC Nürnberg","Feyenoord","Werder Bremen"],"answer":"Newcastle United","difficulty":"medium","points":20},
+  {"id":"futbol-3261","question":"Leonardo Araújo hangi ülkenin A millî futbol takımında oynadı?","options":["Çekya","Romanya","Brezilya","Ukrayna"],"answer":"Brezilya","difficulty":"hard","points":30},
+  {"id":"futbol-3264","question":"Gary Lineker futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Orta saha","Forvet","Kaleci"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3265","question":"Arda Turan, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Galatasaray","FC Nürnberg","Nice","Utrecht"],"answer":"Galatasaray","difficulty":"medium","points":20},
+  {"id":"futbol-3266","question":"Hristo Stoiçkov futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Orta saha","Defans","Kaleci","Forvet"],"answer":"Forvet","difficulty":"medium","points":20},
+  {"id":"futbol-3267","question":"Ruud van Nistelrooy, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Bournemouth","Newcastle United","Milan","Málaga"],"answer":"Málaga","difficulty":"medium","points":20},
+  {"id":"futbol-3268","question":"Gareth Bale, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Southampton","Bayer 04 Leverkusen","CSKA Moskova","Cerezo Osaka"],"answer":"Southampton","difficulty":"medium","points":20},
+  {"id":"futbol-3271","question":"Ivan Rakitić futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Orta saha","Forvet","Kaleci"],"answer":"Orta saha","difficulty":"easy","points":10},
+  {"id":"futbol-3272","question":"Samir Nasri, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Bolton Wanderers","Blackburn Rovers","Antalyaspor","Botafogo"],"answer":"Antalyaspor","difficulty":"medium","points":20},
+  {"id":"futbol-3273","question":"George Best, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Southampton","Ajax","Fulham","Swansea City"],"answer":"Fulham","difficulty":"medium","points":20},
+  {"id":"futbol-3274","question":"Zlatan Ibrahimović, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Beşiktaş","Barcelona","Athletic Bilbao","Botafogo"],"answer":"Barcelona","difficulty":"medium","points":20},
+  {"id":"futbol-3275","question":"Paolo Rossi hangi ülkenin A millî futbol takımında oynadı?","options":["Sırbistan","İtalya","Uruguay","Senegal"],"answer":"İtalya","difficulty":"medium","points":20},
+  {"id":"futbol-3276","question":"Giuseppe Meazza futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Orta saha","Kaleci","Forvet","Defans"],"answer":"Forvet","difficulty":"medium","points":20},
+  {"id":"futbol-3277","question":"Marek Hamšík, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Newcastle United","Bayer 04 Leverkusen","Trabzonspor","Beşiktaş"],"answer":"Trabzonspor","difficulty":"medium","points":20},
+  {"id":"futbol-3278","question":"Jérôme Boateng hangi ülkenin A millî futbol takımında oynadı?","options":["Almanya","Mısır","İrlanda","Yunanistan"],"answer":"Almanya","difficulty":"easy","points":10},
+  {"id":"futbol-3280","question":"Jürgen Klinsmann, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Tottenham Hotspur","FC Tokyo","Newell's Old Boys","Fenerbahçe"],"answer":"Tottenham Hotspur","difficulty":"medium","points":20},
+  {"id":"futbol-3283","question":"Christian Eriksen, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Leicester City","Borussia Dortmund","Bolton Wanderers","Tottenham Hotspur"],"answer":"Tottenham Hotspur","difficulty":"medium","points":20},
+  {"id":"futbol-3285","question":"Roberto Rivellino hangi ülkenin A millî futbol takımında oynadı?","options":["Brezilya","Hırvatistan","Arjantin","Sırbistan"],"answer":"Brezilya","difficulty":"hard","points":30},
+  {"id":"futbol-3286","question":"Park Ji-sung hangi ülkenin A millî futbol takımında oynadı?","options":["Kanada","Mısır","Finlandiya","Güney Kore"],"answer":"Güney Kore","difficulty":"medium","points":20},
+  {"id":"futbol-3287","question":"Nottingham Forest FC iç saha maçlarını hangi stadyumda oynamasıyla bilinir?","options":["Veltins-Arena","Estadio Municipal de Butarque","City Ground","Grbavica Stadyumu"],"answer":"City Ground","difficulty":"medium","points":20},
+  {"id":"futbol-3288","question":"Oliver Kahn hangi ülkenin A millî futbol takımında oynadı?","options":["Almanya","Norveç","Arjantin","Çekya"],"answer":"Almanya","difficulty":"easy","points":10},
+  {"id":"futbol-3290","question":"Klaas-Jan Huntelaar, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Schalke 04","Santos","Vasco da Gama","Nottingham Forest"],"answer":"Schalke 04","difficulty":"medium","points":20},
+  {"id":"futbol-3293","question":"FK Dinamo Moskva hangi ülkenin futbol kulübüdür?","options":["Rusya","Nijerya","Senegal","Romanya"],"answer":"Rusya","difficulty":"medium","points":20},
+  {"id":"futbol-3294","question":"Harry Maguire futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Forvet","Defans","Orta saha"],"answer":"Defans","difficulty":"medium","points":20},
+  {"id":"futbol-3295","question":"VfB Stuttgart hangi ülkenin futbol kulübüdür?","options":["Uruguay","Danimarka","Brezilya","Almanya"],"answer":"Almanya","difficulty":"easy","points":10},
+  {"id":"futbol-3296","question":"Marco van Basten, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Ajax","Partizan","Melbourne Victory","Chelsea"],"answer":"Ajax","difficulty":"medium","points":20},
+  {"id":"futbol-3297","question":"Andriy Şevçenko, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Independiente","Fluminense","Wolfsburg","Chelsea"],"answer":"Chelsea","difficulty":"medium","points":20},
+  {"id":"futbol-3298","question":"Luis Suárez futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Defans","Orta saha","Kaleci"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3300","question":"Giorgio Chiellini futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Forvet","Defans","Orta saha"],"answer":"Defans","difficulty":"medium","points":20},
+  {"id":"futbol-3301","question":"Claude Makélélé, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Chelsea","Partizan","Nottingham Forest","Swansea City"],"answer":"Chelsea","difficulty":"hard","points":30},
+  {"id":"futbol-3302","question":"Dirk Kuyt, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Levante","Utrecht","Vasco da Gama","Independiente"],"answer":"Utrecht","difficulty":"medium","points":20},
+  {"id":"futbol-3304","question":"Alisson futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Orta saha","Forvet","Defans","Kaleci"],"answer":"Kaleci","difficulty":"medium","points":20},
+  {"id":"futbol-3306","question":"Camp Nou hangi ülkededir?","options":["İspanya","Norveç","Nijerya","İrlanda"],"answer":"İspanya","difficulty":"easy","points":10},
+  {"id":"futbol-3308","question":"FK Dinamo Kyiv hangi ülkenin futbol kulübüdür?","options":["Ukrayna","Meksika","Çekya","Macaristan"],"answer":"Ukrayna","difficulty":"easy","points":10},
+  {"id":"futbol-3309","question":"Futbolcu İlkay Gündoğan hangi şehirde doğdu?","options":["Batı Berlin","Gelsenkirchen","Münih","Mönchengladbach"],"answer":"Gelsenkirchen","difficulty":"medium","points":20},
+  {"id":"futbol-3310","question":"Mats Hummels futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Defans","Orta saha","Kaleci"],"answer":"Defans","difficulty":"medium","points":20},
+  {"id":"futbol-3313","question":"Romário hangi ülkenin A millî futbol takımında oynadı?","options":["Kamerun","Brezilya","İsviçre","Nijerya"],"answer":"Brezilya","difficulty":"easy","points":10},
+  {"id":"futbol-3314","question":"Stade Rennais FC hangi ülkenin futbol kulübüdür?","options":["Kamerun","Sırbistan","Fransa","Rusya"],"answer":"Fransa","difficulty":"hard","points":30},
+  {"id":"futbol-3315","question":"Mark van Bommel hangi ülkenin A millî futbol takımında oynadı?","options":["Hollanda","Finlandiya","Hırvatistan","Macaristan"],"answer":"Hollanda","difficulty":"hard","points":30},
+  {"id":"futbol-3316","question":"Jadon Sancho hangi ülkenin A millî futbol takımında oynadı?","options":["Rusya","Kolombiya","Kamerun","İngiltere"],"answer":"İngiltere","difficulty":"hard","points":30},
+  {"id":"futbol-3317","question":"Jesús Navas, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Manchester City","Rangers","Corinthians Paulista","Galatasaray"],"answer":"Manchester City","difficulty":"medium","points":20},
+  {"id":"futbol-3318","question":"Vincent Kompany futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Defans","Orta saha","Kaleci"],"answer":"Defans","difficulty":"medium","points":20},
+  {"id":"futbol-3319","question":"Andrea Pirlo futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Orta saha","Defans","Forvet","Kaleci"],"answer":"Orta saha","difficulty":"easy","points":10},
+  {"id":"futbol-3320","question":"Vélodrome Stadyumu hangi ülkededir?","options":["Norveç","Fransa","Portekiz","Almanya"],"answer":"Fransa","difficulty":"hard","points":30},
+  {"id":"futbol-3322","question":"FK Crvena zvezda hangi yıl kuruldu?","options":["1949","1945","1934","1940"],"answer":"1945","difficulty":"medium","points":20},
+  {"id":"futbol-3323","question":"Dani Alves hangi ülkenin A millî futbol takımında oynadı?","options":["Finlandiya","Brezilya","Arjantin","Sırbistan"],"answer":"Brezilya","difficulty":"easy","points":10},
+  {"id":"futbol-3324","question":"Romelu Lukaku futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Kaleci","Defans","Orta saha"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3325","question":"Gennaro Gattuso hangi ülkenin A millî futbol takımında oynadı?","options":["Belçika","Finlandiya","İtalya","Fransa"],"answer":"İtalya","difficulty":"medium","points":20},
+  {"id":"futbol-3327","question":"Allianz Arena hangi yıl açıldı?","options":["1991","2005","2015","1985"],"answer":"2005","difficulty":"medium","points":20},
+  {"id":"futbol-3328","question":"Bobby Charlton hangi ülkenin A millî futbol takımında oynadı?","options":["İngiltere","ABD","Kanada","Meksika"],"answer":"İngiltere","difficulty":"easy","points":10},
+  {"id":"futbol-3329","question":"Gary Neville hangi ülkenin A millî futbol takımında oynadı?","options":["İspanya","Fas","İngiltere","Yunanistan"],"answer":"İngiltere","difficulty":"medium","points":20},
+  {"id":"futbol-3331","question":"Kenny Dalglish hangi ülkenin A millî futbol takımında oynadı?","options":["İskoçya","Senegal","Romanya","Avusturya"],"answer":"İskoçya","difficulty":"hard","points":30},
+  {"id":"futbol-3333","question":"Dimitri Payet, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Júbilo Iwata","Saint-Étienne","Partizan","Crvena zvezda"],"answer":"Saint-Étienne","difficulty":"hard","points":30},
+  {"id":"futbol-3334","question":"Valencia CF hangi ülkenin futbol kulübüdür?","options":["İspanya","Almanya","Fransa","İsviçre"],"answer":"İspanya","difficulty":"easy","points":10},
+  {"id":"futbol-3335","question":"Milan Baroš, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Twente","Manchester City","Cardiff City","Antalyaspor"],"answer":"Antalyaspor","difficulty":"hard","points":30},
+  {"id":"futbol-3337","question":"FCSB hangi ülkenin futbol kulübüdür?","options":["İsveç","Portekiz","Romanya","Polonya"],"answer":"Romanya","difficulty":"medium","points":20},
+  {"id":"futbol-3341","question":"Toby Alderweireld, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Espanyol","Tottenham Hotspur","Aston Villa","Bournemouth"],"answer":"Tottenham Hotspur","difficulty":"hard","points":30},
+  {"id":"futbol-3342","question":"Raphaël Varane futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Defans","Forvet","Orta saha"],"answer":"Defans","difficulty":"medium","points":20},
+  {"id":"futbol-3346","question":"Klaas-Jan Huntelaar futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Forvet","Defans","Orta saha"],"answer":"Forvet","difficulty":"medium","points":20},
+  {"id":"futbol-3349","question":"Claudio Bravo hangi ülkenin A millî futbol takımında oynadı?","options":["Mısır","Slovenya","Şili","Hırvatistan"],"answer":"Şili","difficulty":"hard","points":30},
+  {"id":"futbol-3350","question":"Nani hangi ülkenin A millî futbol takımında oynadı?","options":["Avusturya","Macaristan","Portekiz","Mısır"],"answer":"Portekiz","difficulty":"medium","points":20},
+  {"id":"futbol-3352","question":"Michael Owen hangi ülkenin A millî futbol takımında oynadı?","options":["İngiltere","Polonya","İrlanda","Kamerun"],"answer":"İngiltere","difficulty":"easy","points":10},
+  {"id":"futbol-3353","question":"Santi Cazorla, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Newell's Old Boys","Barcelona","Villarreal","Borussia Dortmund"],"answer":"Villarreal","difficulty":"medium","points":20},
+  {"id":"futbol-3355","question":"Gerard Piqué, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["FC Nürnberg","Manchester United","Urawa Red Diamonds","Utrecht"],"answer":"Manchester United","difficulty":"medium","points":20},
+  {"id":"futbol-3356","question":"Son Heung-min futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Orta saha","Kaleci","Defans","Forvet"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3357","question":"Giuseppe Meazza, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Atalanta","Crystal Palace","Cerezo Osaka","Bolton Wanderers"],"answer":"Atalanta","difficulty":"medium","points":20},
+  {"id":"futbol-3358","question":"Eden Hazard, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Nice","Chelsea","Club América","Ajax"],"answer":"Chelsea","difficulty":"medium","points":20},
+  {"id":"futbol-3361","question":"Theo Walcott hangi ülkenin A millî futbol takımında oynadı?","options":["Kolombiya","Japonya","İngiltere","Almanya"],"answer":"İngiltere","difficulty":"medium","points":20},
+  {"id":"futbol-3363","question":"Gennaro Gattuso, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Cerro Porteño","Botafogo","Manchester City","Rangers"],"answer":"Rangers","difficulty":"medium","points":20},
+  {"id":"futbol-3366","question":"Alessandro Del Piero hangi ülkenin A millî futbol takımında oynadı?","options":["Norveç","Japonya","İtalya","Hollanda"],"answer":"İtalya","difficulty":"easy","points":10},
+  {"id":"futbol-3368","question":"Didier Deschamps, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Urawa Red Diamonds","Blackburn Rovers","Chelsea","Schalke 04"],"answer":"Chelsea","difficulty":"medium","points":20},
+  {"id":"futbol-3370","question":"Paul Pogba, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Aston Villa","Trabzonspor","Leicester City","Manchester United"],"answer":"Manchester United","difficulty":"medium","points":20},
+  {"id":"futbol-3371","question":"Ricardo Quaresma hangi ülkenin A millî futbol takımında oynadı?","options":["Nijerya","Macaristan","Almanya","Portekiz"],"answer":"Portekiz","difficulty":"medium","points":20},
+  {"id":"futbol-3373","question":"Nicklas Bendtner, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Chelsea","Espanyol","Sunderland","West Bromwich Albion"],"answer":"Sunderland","difficulty":"hard","points":30},
+  {"id":"futbol-3376","question":"Jordi Alba, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Barcelona","Yokohama F. Marinos","Crystal Palace","Blackburn Rovers"],"answer":"Barcelona","difficulty":"medium","points":20},
+  {"id":"futbol-3377","question":"Futbolcu Philippe Coutinho hangi şehirde doğdu?","options":["Rio de Janeiro","Quibdó","Reykjavík","Sheffield"],"answer":"Rio de Janeiro","difficulty":"medium","points":20},
+  {"id":"futbol-3378","question":"Diego Milito, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Club Nacional de Fútbol","Borussia Mönchengladbach","Real Zaragoza","Manchester City"],"answer":"Real Zaragoza","difficulty":"hard","points":30},
+  {"id":"futbol-3379","question":"André Schürrle, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Arsenal","Hajduk Split","Atalanta","Fulham"],"answer":"Fulham","difficulty":"medium","points":20},
+  {"id":"futbol-3380","question":"Ashley Young hangi ülkenin A millî futbol takımında oynadı?","options":["İngiltere","İtalya","Portekiz","Rusya"],"answer":"İngiltere","difficulty":"medium","points":20},
+  {"id":"futbol-3383","question":"James Milner hangi ülkenin A millî futbol takımında oynadı?","options":["İngiltere","İspanya","Meksika","İsviçre"],"answer":"İngiltere","difficulty":"hard","points":30},
+  {"id":"futbol-3385","question":"Diego Forlán hangi ülkenin A millî futbol takımında oynadı?","options":["Uruguay","Norveç","Şili","Japonya"],"answer":"Uruguay","difficulty":"easy","points":10},
+  {"id":"futbol-3386","question":"Phil Foden, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Manchester City","Hellas Verona","Melbourne Victory","Cardiff City"],"answer":"Manchester City","difficulty":"medium","points":20},
+  {"id":"futbol-3387","question":"FC Internazionale Milano hangi yıl kuruldu?","options":["1889","1908","1886","1918"],"answer":"1908","difficulty":"medium","points":20},
+  {"id":"futbol-3388","question":"Éric Abidal, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Monaco","Cardiff City","Bolton Wanderers","Portsmouth"],"answer":"Monaco","difficulty":"medium","points":20},
+  {"id":"futbol-3391","question":"Frank Rijkaard, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Fluminense","Utrecht","Trabzonspor","Ajax"],"answer":"Ajax","difficulty":"medium","points":20},
+  {"id":"futbol-3392","question":"Fernando Torres, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Borussia Mönchengladbach","Atlético Madrid","Swansea City","Sporting CP"],"answer":"Atlético Madrid","difficulty":"medium","points":20},
+  {"id":"futbol-3393","question":"Andrey Arşavin hangi ülkenin A millî futbol takımında oynadı?","options":["Çekya","Rusya","Fas","Danimarka"],"answer":"Rusya","difficulty":"medium","points":20},
+  {"id":"futbol-3394","question":"FK Spartak Moskva hangi ülkenin futbol kulübüdür?","options":["Nijerya","Rusya","Kanada","Norveç"],"answer":"Rusya","difficulty":"medium","points":20},
+  {"id":"futbol-3395","question":"R. Standard de Liège hangi ülkenin futbol kulübüdür?","options":["Belçika","Arjantin","Portekiz","Şili"],"answer":"Belçika","difficulty":"medium","points":20},
+  {"id":"futbol-3397","question":"Roberto Baggio, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Blackburn Rovers","Wigan Athletic","Fiorentina","Yokohama FC"],"answer":"Fiorentina","difficulty":"medium","points":20},
+  {"id":"futbol-3399","question":"Futbolcu Mesut Özil hangi şehirde doğdu?","options":["Mönchengladbach","Münih","Batı Berlin","Gelsenkirchen"],"answer":"Gelsenkirchen","difficulty":"medium","points":20},
+  {"id":"futbol-3400","question":"Davor Šuker hangi ülkenin A millî futbol takımında oynadı?","options":["Portekiz","Kamerun","İspanya","Hırvatistan"],"answer":"Hırvatistan","difficulty":"medium","points":20},
+  {"id":"futbol-3402","question":"Giovanni van Bronckhorst, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Athletic Bilbao","Rangers","Eintracht Frankfurt","Manchester City"],"answer":"Rangers","difficulty":"hard","points":30},
+  {"id":"futbol-3403","question":"Botafogo FR hangi ülkenin futbol kulübüdür?","options":["Brezilya","Arjantin","Japonya","Hırvatistan"],"answer":"Brezilya","difficulty":"hard","points":30},
+  {"id":"futbol-3404","question":"Pepe Reina, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Leicester City","Villarreal","Middlesbrough","FC Tokyo"],"answer":"Villarreal","difficulty":"medium","points":20},
+  {"id":"futbol-3406","question":"Diogo Jota, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Napoli","Southampton","FC Porto","FC Köln"],"answer":"FC Porto","difficulty":"medium","points":20},
+  {"id":"futbol-3407","question":"OGC Nice hangi ülkenin futbol kulübüdür?","options":["Fransa","Danimarka","Slovenya","İsveç"],"answer":"Fransa","difficulty":"medium","points":20},
+  {"id":"futbol-3408","question":"Phil Jones, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Manchester United","Fiorentina","Avispa Fukuoka","FC Nürnberg"],"answer":"Manchester United","difficulty":"hard","points":30},
+  {"id":"futbol-3411","question":"Ashley Cole, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Fluminense","Newell's Old Boys","Sporting CP","Crystal Palace"],"answer":"Crystal Palace","difficulty":"medium","points":20},
+  {"id":"futbol-3412","question":"1. FSV Mainz 05 hangi ülkenin futbol kulübüdür?","options":["Almanya","Şili","Senegal","Hollanda"],"answer":"Almanya","difficulty":"medium","points":20},
+  {"id":"futbol-3414","question":"Alexandre Pato hangi ülkenin A millî futbol takımında oynadı?","options":["Kanada","Romanya","Brezilya","Kolombiya"],"answer":"Brezilya","difficulty":"hard","points":30},
+  {"id":"futbol-3417","question":"Cole Palmer hangi ülkenin A millî futbol takımında oynadı?","options":["Çekya","Senegal","Kamerun","İngiltere"],"answer":"İngiltere","difficulty":"medium","points":20},
+  {"id":"futbol-3419","question":"FC Porto hangi yıl kuruldu?","options":["1893","1903","1900","1882"],"answer":"1893","difficulty":"medium","points":20},
+  {"id":"futbol-3420","question":"Thierry Henry, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Hajduk Split","Mallorca","Monaco","Everton"],"answer":"Monaco","difficulty":"medium","points":20},
+  {"id":"futbol-3424","question":"Antonio Valencia, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Partizan","Kawasaki Frontale","Chelsea","Wigan Athletic"],"answer":"Wigan Athletic","difficulty":"medium","points":20},
+  {"id":"futbol-3426","question":"Ruud Gullit hangi ülkenin A millî futbol takımında oynadı?","options":["Hollanda","Arjantin","Fransa","Kanada"],"answer":"Hollanda","difficulty":"medium","points":20},
+  {"id":"futbol-3427","question":"Mario Kempes futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Orta saha","Forvet","Kaleci","Defans"],"answer":"Forvet","difficulty":"medium","points":20},
+  {"id":"futbol-3428","question":"Edinson Cavani hangi ülkenin A millî futbol takımında oynadı?","options":["Fas","Uruguay","Sırbistan","İsveç"],"answer":"Uruguay","difficulty":"easy","points":10},
+  {"id":"futbol-3432","question":"Adil Rami, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Fenerbahçe","Espanyol","Leicester City","Levante"],"answer":"Fenerbahçe","difficulty":"hard","points":30},
+  {"id":"futbol-3433","question":"Nicolas Anelka, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["West Bromwich Albion","Feyenoord","FC Porto","Espanyol"],"answer":"West Bromwich Albion","difficulty":"medium","points":20},
+  {"id":"futbol-3435","question":"FC Schalke 04 hangi ülkenin futbol kulübüdür?","options":["Almanya","Brezilya","Romanya","Hırvatistan"],"answer":"Almanya","difficulty":"easy","points":10},
+  {"id":"futbol-3437","question":"Oliver Kahn, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Antalyaspor","Karlsruher SC","Leeds United","Cerezo Osaka"],"answer":"Karlsruher SC","difficulty":"medium","points":20},
+  {"id":"futbol-3438","question":"ACF Fiorentina hangi ülkenin futbol kulübüdür?","options":["İtalya","Fransa","Rusya","İspanya"],"answer":"İtalya","difficulty":"easy","points":10},
+  {"id":"futbol-3439","question":"Emre Can, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Borussia Dortmund","FC Nürnberg","Southampton","Kashima Antlers"],"answer":"Borussia Dortmund","difficulty":"hard","points":30},
+  {"id":"futbol-3442","question":"Erling Haaland futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Defans","Orta saha","Kaleci"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3443","question":"Gonzalo Higuaín futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Orta saha","Defans","Kaleci","Forvet"],"answer":"Forvet","difficulty":"medium","points":20},
+  {"id":"futbol-3444","question":"Kevin Keegan futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Orta saha","Forvet","Kaleci"],"answer":"Forvet","difficulty":"medium","points":20},
+  {"id":"futbol-3445","question":"Futbolcu Johan Cruyff hangi şehirde doğdu?","options":["Amsterdam","Liverpool","Shizuoka","Batı Berlin"],"answer":"Amsterdam","difficulty":"medium","points":20},
+  {"id":"futbol-3448","question":"Manchester United FC hangi yıl kuruldu?","options":["1870","1883","1863","1878"],"answer":"1878","difficulty":"medium","points":20},
+  {"id":"futbol-3449","question":"Lukas Podolski, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Stuttgart","Burnley","Antalyaspor","Manchester City"],"answer":"Antalyaspor","difficulty":"medium","points":20},
+  {"id":"futbol-3450","question":"Zlatan Ibrahimović futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Kaleci","Defans","Orta saha"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3452","question":"Gianluca Zambrotta hangi ülkenin A millî futbol takımında oynadı?","options":["İtalya","Kanada","Çekya","ABD"],"answer":"İtalya","difficulty":"hard","points":30},
+  {"id":"futbol-3453","question":"Michael Ballack futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Orta saha","Kaleci","Defans"],"answer":"Orta saha","difficulty":"easy","points":10},
+  {"id":"futbol-3454","question":"Harry Maguire, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Manchester United","Rangers","Werder Bremen","Lazio"],"answer":"Manchester United","difficulty":"medium","points":20},
+  {"id":"futbol-3456","question":"César Azpilicueta hangi ülkenin A millî futbol takımında oynadı?","options":["Macaristan","İspanya","Danimarka","Rusya"],"answer":"İspanya","difficulty":"medium","points":20},
+  {"id":"futbol-3458","question":"Ronaldo futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Kaleci","Orta saha","Forvet"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3459","question":"Ole Gunnar Solskjær, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Twente","Fiorentina","Manchester United","Portsmouth"],"answer":"Manchester United","difficulty":"medium","points":20},
+  {"id":"futbol-3460","question":"David Villa hangi ülkenin A millî futbol takımında oynadı?","options":["Almanya","İspanya","ABD","Rusya"],"answer":"İspanya","difficulty":"easy","points":10},
+  {"id":"futbol-3461","question":"Robbie Keane, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Wigan Athletic","Leeds United","Beşiktaş","Leicester City"],"answer":"Leeds United","difficulty":"medium","points":20},
+  {"id":"futbol-3465","question":"Fernando Torres hangi ülkenin A millî futbol takımında oynadı?","options":["İsveç","Almanya","Hollanda","İspanya"],"answer":"İspanya","difficulty":"easy","points":10},
+  {"id":"futbol-3468","question":"Carlo Ancelotti futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Defans","Forvet","Orta saha"],"answer":"Orta saha","difficulty":"easy","points":10},
+  {"id":"futbol-3469","question":"Kenny Dalglish, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Osasuna","Wigan Athletic","Málaga","Celtic"],"answer":"Celtic","difficulty":"hard","points":30},
+  {"id":"futbol-3471","question":"Jadon Sancho, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Fenerbahçe","Borussia Dortmund","Omiya Ardija","Beşiktaş"],"answer":"Borussia Dortmund","difficulty":"hard","points":30},
+  {"id":"futbol-3472","question":"Deco hangi ülkenin A millî futbol takımında oynadı?","options":["İspanya","Rusya","Portekiz","Danimarka"],"answer":"Portekiz","difficulty":"medium","points":20},
+  {"id":"futbol-3473","question":"Steven Gerrard, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["FC Porto","Omiya Ardija","Yokohama F. Marinos","Los Angeles Galaxy"],"answer":"Los Angeles Galaxy","difficulty":"medium","points":20},
+  {"id":"futbol-3474","question":"Rio Ferdinand futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Orta saha","Kaleci","Forvet"],"answer":"Defans","difficulty":"medium","points":20},
+  {"id":"futbol-3475","question":"Giorgio Chiellini hangi ülkenin A millî futbol takımında oynadı?","options":["ABD","Belçika","İtalya","Kolombiya"],"answer":"İtalya","difficulty":"medium","points":20},
+  {"id":"futbol-3476","question":"Santos FC hangi yıl kuruldu?","options":["1894","1923","1908","1912"],"answer":"1912","difficulty":"medium","points":20},
+  {"id":"futbol-3477","question":"Real Sociedad hangi ülkenin futbol kulübüdür?","options":["Finlandiya","Almanya","İsviçre","İspanya"],"answer":"İspanya","difficulty":"easy","points":10},
+  {"id":"futbol-3479","question":"Mats Hummels, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Kashima Antlers","Borussia Dortmund","Manchester City","Júbilo Iwata"],"answer":"Borussia Dortmund","difficulty":"medium","points":20},
+  {"id":"futbol-3481","question":"Jamie Carragher hangi ülkenin A millî futbol takımında oynadı?","options":["Nijerya","Hollanda","İngiltere","İspanya"],"answer":"İngiltere","difficulty":"medium","points":20},
+  {"id":"futbol-3482","question":"Fabio Cannavaro futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Kaleci","Orta saha","Forvet"],"answer":"Defans","difficulty":"easy","points":10},
+  {"id":"futbol-3485","question":"João Félix hangi ülkenin A millî futbol takımında oynadı?","options":["Portekiz","Fransa","Slovenya","Şili"],"answer":"Portekiz","difficulty":"hard","points":30},
+  {"id":"futbol-3487","question":"Nemanja Vidić, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Sunderland","Real Sociedad","FC Nürnberg","Crvena zvezda"],"answer":"Crvena zvezda","difficulty":"medium","points":20},
+  {"id":"futbol-3488","question":"Olympique Lyonnais hangi yıl kuruldu?","options":["1961","1954","1950","1932"],"answer":"1950","difficulty":"medium","points":20},
+  {"id":"futbol-3489","question":"Didier Deschamps futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Orta saha","Kaleci","Forvet","Defans"],"answer":"Orta saha","difficulty":"easy","points":10},
+  {"id":"futbol-3491","question":"David Beckham hangi ülkenin A millî futbol takımında oynadı?","options":["İtalya","Mısır","Arjantin","İngiltere"],"answer":"İngiltere","difficulty":"easy","points":10},
+  {"id":"futbol-3492","question":"Davor Šuker, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Málaga","Arsenal","Atlético Madrid","Burnley"],"answer":"Arsenal","difficulty":"medium","points":20},
+  {"id":"futbol-3493","question":"Robbie Keane hangi ülkenin A millî futbol takımında oynadı?","options":["Hollanda","İspanya","İsviçre","İrlanda"],"answer":"İrlanda","difficulty":"medium","points":20},
+  {"id":"futbol-3494","question":"Giovanni van Bronckhorst hangi ülkenin A millî futbol takımında oynadı?","options":["Avustralya","Avusturya","Hollanda","Arjantin"],"answer":"Hollanda","difficulty":"hard","points":30},
+  {"id":"futbol-3495","question":"James Milner, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Tottenham Hotspur","Cardiff City","Newcastle United","Omiya Ardija"],"answer":"Newcastle United","difficulty":"hard","points":30},
+  {"id":"futbol-3496","question":"Dennis Bergkamp hangi ülkenin A millî futbol takımında oynadı?","options":["Japonya","Nijerya","Hollanda","Kanada"],"answer":"Hollanda","difficulty":"medium","points":20},
+  {"id":"futbol-3497","question":"Futbolcu Diego Forlán hangi şehirde doğdu?","options":["Montevideo","Quibdó","Rio de Janeiro","Rotterdam"],"answer":"Montevideo","difficulty":"medium","points":20},
+  {"id":"futbol-3498","question":"SE Palmeiras hangi yıl kuruldu?","options":["1929","1914","1897","1911"],"answer":"1914","difficulty":"medium","points":20},
+  {"id":"futbol-3499","question":"Ricardo Carvalho, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Rangers","FC Porto","Sanfrecce Hiroshima","West Bromwich Albion"],"answer":"FC Porto","difficulty":"hard","points":30},
+  {"id":"futbol-3500","question":"Andrés Iniesta, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["FC Tokyo","Vissel Kobe","Trabzonspor","Fluminense"],"answer":"Vissel Kobe","difficulty":"medium","points":20},
+  {"id":"futbol-3501","question":"Patrick Vieira, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Manchester City","West Ham United","Santos","Fiorentina"],"answer":"Manchester City","difficulty":"medium","points":20},
+  {"id":"futbol-3503","question":"Franck Ribéry, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Cerro Porteño","Galatasaray","Southampton","Reading"],"answer":"Galatasaray","difficulty":"medium","points":20},
+  {"id":"futbol-3504","question":"John Terry futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Orta saha","Kaleci","Defans"],"answer":"Defans","difficulty":"easy","points":10},
+  {"id":"futbol-3505","question":"Carlo Ancelotti, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Borussia Dortmund","Milan","Burnley","Bournemouth"],"answer":"Milan","difficulty":"medium","points":20},
+  {"id":"futbol-3507","question":"Futbolcu Gerard Piqué hangi şehirde doğdu?","options":["Bilbao","Amsterdam","Barselona","Pamplona"],"answer":"Barselona","difficulty":"medium","points":20},
+  {"id":"futbol-3508","question":"Rui Costa hangi ülkenin A millî futbol takımında oynadı?","options":["Uruguay","Portekiz","Senegal","Çekya"],"answer":"Portekiz","difficulty":"hard","points":30},
+  {"id":"futbol-3509","question":"FK Lokomotiv Moskva hangi ülkenin futbol kulübüdür?","options":["Kolombiya","Nijerya","Rusya","Almanya"],"answer":"Rusya","difficulty":"medium","points":20},
+  {"id":"futbol-3512","question":"David Silva hangi ülkenin A millî futbol takımında oynadı?","options":["İspanya","Nijerya","Slovenya","Fas"],"answer":"İspanya","difficulty":"medium","points":20},
+  {"id":"futbol-3513","question":"Cesc Fàbregas, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Espanyol","Barcelona","Wigan Athletic","Botafogo"],"answer":"Barcelona","difficulty":"medium","points":20},
+  {"id":"futbol-3514","question":"David de Gea futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Orta saha","Kaleci","Forvet"],"answer":"Kaleci","difficulty":"easy","points":10},
+  {"id":"futbol-3515","question":"Gonzalo Higuaín, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Yokohama FC","Avispa Fukuoka","Napoli","Schalke 04"],"answer":"Napoli","difficulty":"medium","points":20},
+  {"id":"futbol-3517","question":"Bobby Charlton, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Manchester United","Bayer 04 Leverkusen","Feyenoord","Hellas Verona"],"answer":"Manchester United","difficulty":"medium","points":20},
+  {"id":"futbol-3519","question":"Futbolcu Dennis Bergkamp hangi şehirde doğdu?","options":["Rosario","Amsterdam","Zagreb","Saraybosna"],"answer":"Amsterdam","difficulty":"medium","points":20},
+  {"id":"futbol-3520","question":"Mats Hummels hangi ülkenin A millî futbol takımında oynadı?","options":["Almanya","Yunanistan","Romanya","Hırvatistan"],"answer":"Almanya","difficulty":"medium","points":20},
+  {"id":"futbol-3521","question":"Leonardo Bonucci futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Forvet","Defans","Orta saha"],"answer":"Defans","difficulty":"medium","points":20},
+  {"id":"futbol-3525","question":"Benedikt Höwedes, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["FC Nürnberg","Fiorentina","Shimizu S-Pulse","Schalke 04"],"answer":"Schalke 04","difficulty":"hard","points":30},
+  {"id":"futbol-3526","question":"Emmanuel Adebayor futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Forvet","Orta saha","Kaleci"],"answer":"Forvet","difficulty":"medium","points":20},
+  {"id":"futbol-3527","question":"Álvaro Arbeloa hangi ülkenin A millî futbol takımında oynadı?","options":["İsviçre","Almanya","İspanya","Uruguay"],"answer":"İspanya","difficulty":"medium","points":20},
+  {"id":"futbol-3529","question":"Lujniki Stadyumu hangi yıl açıldı?","options":["1965","1956","1974","1942"],"answer":"1956","difficulty":"medium","points":20},
+  {"id":"futbol-3531","question":"Bacary Sagna, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Everton","Birmingham City","Arsenal","Atalanta"],"answer":"Arsenal","difficulty":"medium","points":20},
+  {"id":"futbol-3532","question":"Mario Gómez hangi ülkenin A millî futbol takımında oynadı?","options":["Almanya","Ukrayna","Fas","ABD"],"answer":"Almanya","difficulty":"medium","points":20},
+  {"id":"futbol-3535","question":"Raheem Sterling hangi ülkenin A millî futbol takımında oynadı?","options":["İngiltere","Nijerya","Hollanda","Belçika"],"answer":"İngiltere","difficulty":"medium","points":20},
+  {"id":"futbol-3537","question":"Lujniki Stadyumu hangi ülkededir?","options":["İsviçre","Rusya","Portekiz","Romanya"],"answer":"Rusya","difficulty":"medium","points":20},
+  {"id":"futbol-3539","question":"Antonio Conte hangi ülkenin A millî futbol takımında oynadı?","options":["Avustralya","İrlanda","Portekiz","İtalya"],"answer":"İtalya","difficulty":"medium","points":20},
+  {"id":"futbol-3541","question":"Ruud van Nistelrooy futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Forvet","Defans","Orta saha"],"answer":"Forvet","difficulty":"medium","points":20},
+  {"id":"futbol-3542","question":"Futbolcu Ángel Di María hangi şehirde doğdu?","options":["Shizuoka","Rio de Janeiro","Rosario","Glasgow"],"answer":"Rosario","difficulty":"medium","points":20},
+  {"id":"futbol-3544","question":"John Obi Mikel, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Trabzonspor","Fluminense","Internacional","Santos"],"answer":"Trabzonspor","difficulty":"medium","points":20},
+  {"id":"futbol-3545","question":"Pavel Nedvěd hangi ülkenin A millî futbol takımında oynadı?","options":["Japonya","ABD","Çekya","İtalya"],"answer":"Çekya","difficulty":"medium","points":20},
+  {"id":"futbol-3547","question":"Futbolcu Romário hangi şehirde doğdu?","options":["Fukuoka","Rio de Janeiro","Montevideo","Torino"],"answer":"Rio de Janeiro","difficulty":"medium","points":20},
+  {"id":"futbol-3548","question":"Marc-André ter Stegen futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Orta saha","Defans","Kaleci","Forvet"],"answer":"Kaleci","difficulty":"medium","points":20},
+  {"id":"futbol-3549","question":"Romário futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Kaleci","Forvet","Orta saha"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3550","question":"Gareth Bale hangi ülkenin A millî futbol takımında oynadı?","options":["Kamerun","İtalya","Galler","Rusya"],"answer":"Galler","difficulty":"easy","points":10},
+  {"id":"futbol-3551","question":"Carles Puyol, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Cardiff City","Barcelona","Utrecht","Wigan Athletic"],"answer":"Barcelona","difficulty":"medium","points":20},
+  {"id":"futbol-3552","question":"Philipp Lahm, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Atalanta","Stuttgart","Athletic Bilbao","Cerro Porteño"],"answer":"Stuttgart","difficulty":"medium","points":20},
+  {"id":"futbol-3554","question":"David Beckham futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Orta saha","Forvet","Kaleci","Defans"],"answer":"Orta saha","difficulty":"easy","points":10},
+  {"id":"futbol-3555","question":"Ryan Giggs hangi ülkenin A millî futbol takımında oynadı?","options":["Fas","Galler","Uruguay","Sırbistan"],"answer":"Galler","difficulty":"easy","points":10},
+  {"id":"futbol-3559","question":"Luis Enrique, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Yokohama F. Marinos","Júbilo Iwata","Barcelona","Crystal Palace"],"answer":"Barcelona","difficulty":"medium","points":20},
+  {"id":"futbol-3561","question":"Andreas Brehme hangi ülkenin A millî futbol takımında oynadı?","options":["Belçika","Yunanistan","Ukrayna","Almanya"],"answer":"Almanya","difficulty":"hard","points":30},
+  {"id":"futbol-3562","question":"Fluminense FC hangi ülkenin futbol kulübüdür?","options":["Brezilya","Arjantin","Japonya","İrlanda"],"answer":"Brezilya","difficulty":"medium","points":20},
+  {"id":"futbol-3563","question":"Grêmio FBPA hangi ülkenin futbol kulübüdür?","options":["İsviçre","Japonya","Nijerya","Brezilya"],"answer":"Brezilya","difficulty":"hard","points":30},
+  {"id":"futbol-3564","question":"Futbolcu Lionel Messi hangi şehirde doğdu?","options":["Montevideo","Marsilya","Shizuoka","Rosario"],"answer":"Rosario","difficulty":"medium","points":20},
+  {"id":"futbol-3566","question":"Tim Cahill, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Kawasaki Frontale","Galatasaray","Atlético Madrid","Everton"],"answer":"Everton","difficulty":"medium","points":20},
+  {"id":"futbol-3568","question":"Fernando Llorente, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Southampton","Torino","Borussia Mönchengladbach","Athletic Bilbao"],"answer":"Athletic Bilbao","difficulty":"hard","points":30},
+  {"id":"futbol-3569","question":"Sporting CP hangi ülkenin futbol kulübüdür?","options":["Romanya","Portekiz","Sırbistan","Hırvatistan"],"answer":"Portekiz","difficulty":"easy","points":10},
+  {"id":"futbol-3571","question":"Toni Kroos hangi ülkenin A millî futbol takımında oynadı?","options":["Almanya","Kolombiya","ABD","Romanya"],"answer":"Almanya","difficulty":"easy","points":10},
+  {"id":"futbol-3575","question":"Fernando Llorente hangi ülkenin A millî futbol takımında oynadı?","options":["İspanya","Nijerya","Sırbistan","Polonya"],"answer":"İspanya","difficulty":"hard","points":30},
+  {"id":"futbol-3577","question":"Garrincha, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Botafogo","Sanfrecce Hiroshima","FC Tokyo","West Ham United"],"answer":"Botafogo","difficulty":"medium","points":20},
+  {"id":"futbol-3578","question":"Bastian Schweinsteiger futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Defans","Kaleci","Orta saha"],"answer":"Orta saha","difficulty":"medium","points":20},
+  {"id":"futbol-3579","question":"Frank Lampard hangi ülkenin A millî futbol takımında oynadı?","options":["Fas","Macaristan","İngiltere","Yunanistan"],"answer":"İngiltere","difficulty":"easy","points":10},
+  {"id":"futbol-3580","question":"Futbolcu N'Golo Kanté hangi şehirde doğdu?","options":["Paris","Dakar","Marsilya","Rio de Janeiro"],"answer":"Paris","difficulty":"medium","points":20},
+  {"id":"futbol-3581","question":"Rafael van der Vaart hangi ülkenin A millî futbol takımında oynadı?","options":["Sırbistan","Hollanda","Şili","Yunanistan"],"answer":"Hollanda","difficulty":"medium","points":20},
+  {"id":"futbol-3582","question":"Juan Román Riquelme, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Villarreal","Yokohama F. Marinos","Fulham","Borussia Dortmund"],"answer":"Villarreal","difficulty":"hard","points":30},
+  {"id":"futbol-3583","question":"Robin van Persie, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Monaco","Santos","Arsenal","Omiya Ardija"],"answer":"Arsenal","difficulty":"medium","points":20},
+  {"id":"futbol-3584","question":"Futbolcu Ruud Gullit hangi şehirde doğdu?","options":["Torino","Roma","Rio de Janeiro","Amsterdam"],"answer":"Amsterdam","difficulty":"medium","points":20},
+  {"id":"futbol-3585","question":"David Villa futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Orta saha","Forvet","Kaleci"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3587","question":"Sócrates, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Cerezo Osaka","Santos","Leeds United","Benfica"],"answer":"Santos","difficulty":"hard","points":30},
+  {"id":"futbol-3591","question":"Lille OSC hangi ülkenin futbol kulübüdür?","options":["Fransa","Sırbistan","Kamerun","İtalya"],"answer":"Fransa","difficulty":"medium","points":20},
+  {"id":"futbol-3592","question":"Deco futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Forvet","Orta saha","Defans"],"answer":"Orta saha","difficulty":"medium","points":20},
+  {"id":"futbol-3594","question":"Wayne Rooney hangi ülkenin A millî futbol takımında oynadı?","options":["Slovenya","İngiltere","Kamerun","Danimarka"],"answer":"İngiltere","difficulty":"easy","points":10},
+  {"id":"futbol-3599","question":"Gary Lineker hangi ülkenin A millî futbol takımında oynadı?","options":["Hollanda","Uruguay","İngiltere","Romanya"],"answer":"İngiltere","difficulty":"easy","points":10},
+  {"id":"futbol-3601","question":"Oliver Kahn futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Forvet","Orta saha","Defans"],"answer":"Kaleci","difficulty":"easy","points":10},
+  {"id":"futbol-3608","question":"Soccer City hangi ülkededir?","options":["Güney Afrika","Hollanda","Slovenya","Avustralya"],"answer":"Güney Afrika","difficulty":"hard","points":30},
+  {"id":"futbol-3613","question":"Kolo Touré, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Celtic","CSKA Moskova","Werder Bremen","FC Köln"],"answer":"Celtic","difficulty":"hard","points":30},
+  {"id":"futbol-3615","question":"Robinho, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Rangers","CSKA Moskova","FC Porto","Santos"],"answer":"Santos","difficulty":"medium","points":20},
+  {"id":"futbol-3616","question":"Yaya Touré, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Nice","Fluminense","Monaco","Stuttgart"],"answer":"Monaco","difficulty":"medium","points":20},
+  {"id":"futbol-3617","question":"Atlético Madrid hangi ülkenin futbol kulübüdür?","options":["Almanya","Portekiz","İspanya","Japonya"],"answer":"İspanya","difficulty":"easy","points":10},
+  {"id":"futbol-3619","question":"John Terry hangi ülkenin A millî futbol takımında oynadı?","options":["Uruguay","Fransa","Senegal","İngiltere"],"answer":"İngiltere","difficulty":"easy","points":10},
+  {"id":"futbol-3620","question":"Alan Shearer futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Defans","Orta saha","Kaleci"],"answer":"Forvet","difficulty":"medium","points":20},
+  {"id":"futbol-3623","question":"Robin van Persie hangi ülkenin A millî futbol takımında oynadı?","options":["Danimarka","Hırvatistan","Hollanda","Yunanistan"],"answer":"Hollanda","difficulty":"easy","points":10},
+  {"id":"futbol-3624","question":"SSC Napoli hangi ülkenin futbol kulübüdür?","options":["İsviçre","Ukrayna","İtalya","Fas"],"answer":"İtalya","difficulty":"easy","points":10},
+  {"id":"futbol-3625","question":"RC Celta de Vigo hangi ülkenin futbol kulübüdür?","options":["Hollanda","İspanya","Belçika","Yunanistan"],"answer":"İspanya","difficulty":"medium","points":20},
+  {"id":"futbol-3626","question":"Diego Simeone, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Sporting CP","Atlético Madrid","Saint-Étienne","Twente"],"answer":"Atlético Madrid","difficulty":"medium","points":20},
+  {"id":"futbol-3627","question":"Raphinha, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Trabzonspor","Newell's Old Boys","Club América","Barcelona"],"answer":"Barcelona","difficulty":"hard","points":30},
+  {"id":"futbol-3630","question":"Olympique Lyonnais hangi ülkenin futbol kulübüdür?","options":["Fransa","Almanya","İsveç","Polonya"],"answer":"Fransa","difficulty":"easy","points":10},
+  {"id":"futbol-3631","question":"Samuel Eto'o, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Southampton","Tottenham Hotspur","Mallorca","Omiya Ardija"],"answer":"Mallorca","difficulty":"medium","points":20},
+  {"id":"futbol-3632","question":"Gabriel Batistuta futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Orta saha","Defans","Forvet","Kaleci"],"answer":"Forvet","difficulty":"medium","points":20},
+  {"id":"futbol-3633","question":"Dimitar Berbatov, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Cerezo Osaka","Crvena zvezda","Fulham","Crystal Palace"],"answer":"Fulham","difficulty":"hard","points":30},
+  {"id":"futbol-3634","question":"Sergio Ramos futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Orta saha","Kaleci","Forvet"],"answer":"Defans","difficulty":"easy","points":10},
+  {"id":"futbol-3636","question":"Eusébio futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Forvet","Kaleci","Orta saha"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3637","question":"Luis Enrique hangi ülkenin A millî futbol takımında oynadı?","options":["Danimarka","Rusya","ABD","İspanya"],"answer":"İspanya","difficulty":"medium","points":20},
+  {"id":"futbol-3638","question":"Juan Mata, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Galatasaray","Burnley","Trabzonspor","Antalyaspor"],"answer":"Galatasaray","difficulty":"medium","points":20},
+  {"id":"futbol-3639","question":"Fabio Capello, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Milan","Leicester City","Newell's Old Boys","Cardiff City"],"answer":"Milan","difficulty":"hard","points":30},
+  {"id":"futbol-3640","question":"Kaká, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Barcelona","Urawa Red Diamonds","Fiorentina","Milan"],"answer":"Milan","difficulty":"medium","points":20},
+  {"id":"futbol-3641","question":"Bernabéu Stadyumu hangi ülkededir?","options":["Portekiz","Danimarka","Meksika","İspanya"],"answer":"İspanya","difficulty":"easy","points":10},
+  {"id":"futbol-3642","question":"Andrea Pirlo hangi ülkenin A millî futbol takımında oynadı?","options":["İsviçre","İtalya","Fransa","Polonya"],"answer":"İtalya","difficulty":"easy","points":10},
+  {"id":"futbol-3644","question":"David Silva, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Osasuna","Real Sociedad","Swansea City","Partizan"],"answer":"Real Sociedad","difficulty":"medium","points":20},
+  {"id":"futbol-3645","question":"Kevin-Prince Boateng, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Torino","Lazio","Santos","Portsmouth"],"answer":"Portsmouth","difficulty":"hard","points":30},
+  {"id":"futbol-3647","question":"Declan Rice, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["West Ham United","Club Nacional de Fútbol","Tokyo Verdy","Twente"],"answer":"West Ham United","difficulty":"medium","points":20},
+  {"id":"futbol-3649","question":"Karabağ FK iç saha maçlarını hangi stadyumda oynamasıyla bilinir?","options":["Stade Armand Cesari","MHPArena","Lotto Park","Azersun Arena"],"answer":"Azersun Arena","difficulty":"hard","points":30},
+  {"id":"futbol-3650","question":"Javier Hernández, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Vasco da Gama","Santos","Bayer 04 Leverkusen","CSKA Moskova"],"answer":"Bayer 04 Leverkusen","difficulty":"medium","points":20},
+  {"id":"futbol-3651","question":"Eric Cantona, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Burnley","Leeds United","Napoli","Benfica"],"answer":"Leeds United","difficulty":"medium","points":20},
+  {"id":"futbol-3652","question":"Diego Godín futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Orta saha","Forvet","Kaleci"],"answer":"Defans","difficulty":"medium","points":20},
+  {"id":"futbol-3654","question":"Futbolcu Wayne Rooney hangi şehirde doğdu?","options":["Liverpool","Sheffield","Birmingham","Glasgow"],"answer":"Liverpool","difficulty":"medium","points":20},
+  {"id":"futbol-3657","question":"Jesús Navas hangi ülkenin A millî futbol takımında oynadı?","options":["Hırvatistan","İspanya","Sırbistan","Uruguay"],"answer":"İspanya","difficulty":"medium","points":20},
+  {"id":"futbol-3659","question":"SV Werder Bremen hangi ülkenin futbol kulübüdür?","options":["Meksika","Şili","Hırvatistan","Almanya"],"answer":"Almanya","difficulty":"easy","points":10},
+  {"id":"futbol-3663","question":"Sergio Agüero futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Defans","Kaleci","Orta saha"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3664","question":"Andrea Pirlo, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["FC Tokyo","Manchester City","Leeds United","Milan"],"answer":"Milan","difficulty":"medium","points":20},
+  {"id":"futbol-3665","question":"Sami Khedira futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Forvet","Defans","Orta saha"],"answer":"Orta saha","difficulty":"medium","points":20},
+  {"id":"futbol-3666","question":"John Arne Riise hangi ülkenin A millî futbol takımında oynadı?","options":["Belçika","Çekya","Norveç","Kolombiya"],"answer":"Norveç","difficulty":"hard","points":30},
+  {"id":"futbol-3669","question":"Pelé, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Cruzeiro","Bournemouth","West Ham United","Santos"],"answer":"Santos","difficulty":"medium","points":20},
+  {"id":"futbol-3670","question":"Luís Figo, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Sporting CP","Levante","Crystal Palace","Monaco"],"answer":"Sporting CP","difficulty":"medium","points":20},
+  {"id":"futbol-3671","question":"Rio Ferdinand hangi ülkenin A millî futbol takımında oynadı?","options":["Danimarka","Fransa","İngiltere","Rusya"],"answer":"İngiltere","difficulty":"medium","points":20},
+  {"id":"futbol-3672","question":"RCD Mallorca hangi ülkenin futbol kulübüdür?","options":["İsveç","Japonya","İspanya","Avustralya"],"answer":"İspanya","difficulty":"medium","points":20},
+  {"id":"futbol-3674","question":"Pep Guardiola futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Orta saha","Kaleci","Forvet","Defans"],"answer":"Orta saha","difficulty":"easy","points":10},
+  {"id":"futbol-3675","question":"Rangers FC iç saha maçlarını hangi stadyumda oynamasıyla bilinir?","options":["Ibrox Stadyumu","ETO Park","Stora Valla","Gümrü Şehir Stadyumu"],"answer":"Ibrox Stadyumu","difficulty":"medium","points":20},
+  {"id":"futbol-3676","question":"Paul Scholes hangi ülkenin A millî futbol takımında oynadı?","options":["Belçika","Senegal","İsviçre","İngiltere"],"answer":"İngiltere","difficulty":"medium","points":20},
+  {"id":"futbol-3677","question":"Jakub Błaszczykowski, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Wolfsburg","Beşiktaş","Swansea City","Eintracht Frankfurt"],"answer":"Wolfsburg","difficulty":"medium","points":20},
+  {"id":"futbol-3679","question":"Didier Drogba futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Defans","Kaleci","Orta saha"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3680","question":"Miroslav Klose, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Atalanta","Lazio","Sydney FC","Ajax"],"answer":"Lazio","difficulty":"medium","points":20},
+  {"id":"futbol-3681","question":"Cardiff City FC hangi ülkenin futbol kulübüdür?","options":["Japonya","Portekiz","Birleşik Krallık","Hollanda"],"answer":"Birleşik Krallık","difficulty":"medium","points":20},
+  {"id":"futbol-3682","question":"Wesley Sneijder, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Osasuna","Ajax","Málaga","Stuttgart"],"answer":"Ajax","difficulty":"medium","points":20},
+  {"id":"futbol-3683","question":"Miroslav Klose futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Orta saha","Forvet","Defans"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3684","question":"Michael Ballack, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Feyenoord","Cardiff City","Bayer 04 Leverkusen","Wigan Athletic"],"answer":"Bayer 04 Leverkusen","difficulty":"medium","points":20},
+  {"id":"futbol-3687","question":"Gary Lineker, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Middlesbrough","Fiorentina","Leicester City","Vasco da Gama"],"answer":"Leicester City","difficulty":"medium","points":20},
+  {"id":"futbol-3688","question":"Rivaldo hangi ülkenin A millî futbol takımında oynadı?","options":["Belçika","Brezilya","Çekya","ABD"],"answer":"Brezilya","difficulty":"easy","points":10},
+  {"id":"futbol-3689","question":"Athletic Bilbao hangi ülkenin futbol kulübüdür?","options":["İsveç","Norveç","Uruguay","İspanya"],"answer":"İspanya","difficulty":"easy","points":10},
+  {"id":"futbol-3691","question":"Sporting CP iç saha maçlarını hangi stadyumda oynamasıyla bilinir?","options":["Crown Ground","Todoroki Atletizm Stadyumu","Home Park","José Alvalade Stadyumu"],"answer":"José Alvalade Stadyumu","difficulty":"medium","points":20},
+  {"id":"futbol-3692","question":"Sergio Busquets, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Real Sociedad","FC Nürnberg","Barcelona","Internacional"],"answer":"Barcelona","difficulty":"medium","points":20},
+  {"id":"futbol-3696","question":"Zinedine Zidane, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Real Sociedad","Beşiktaş","Atlético Madrid","Cannes"],"answer":"Cannes","difficulty":"medium","points":20},
+  {"id":"futbol-3699","question":"Wesley Sneijder hangi ülkenin A millî futbol takımında oynadı?","options":["İrlanda","Nijerya","Hollanda","Uruguay"],"answer":"Hollanda","difficulty":"medium","points":20},
+  {"id":"futbol-3700","question":"FK Şahtar hangi ülkenin futbol kulübüdür?","options":["Avustralya","Şili","Ukrayna","Rusya"],"answer":"Ukrayna","difficulty":"medium","points":20},
+  {"id":"futbol-3701","question":"Wayne Rooney, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Chelsea","Everton","Kawasaki Frontale","Burnley"],"answer":"Everton","difficulty":"medium","points":20},
+  {"id":"futbol-3703","question":"Marco Reus, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Eintracht Frankfurt","Antalyaspor","West Ham United","Los Angeles Galaxy"],"answer":"Los Angeles Galaxy","difficulty":"medium","points":20},
+  {"id":"futbol-3704","question":"Ashley Young, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Bayer 04 Leverkusen","Mallorca","Burnley","Watford"],"answer":"Watford","difficulty":"medium","points":20},
+  {"id":"futbol-3705","question":"Thomas Vermaelen, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Schalke 04","Stuttgart","Levante","Vissel Kobe"],"answer":"Vissel Kobe","difficulty":"medium","points":20},
+  {"id":"futbol-3707","question":"Franz Beckenbauer, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Trabzonspor","New York Cosmos","Fluminense","Galatasaray"],"answer":"New York Cosmos","difficulty":"medium","points":20},
+  {"id":"futbol-3708","question":"Per Mertesacker futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Forvet","Kaleci","Orta saha"],"answer":"Defans","difficulty":"medium","points":20},
+  {"id":"futbol-3709","question":"Marco Materazzi, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Sydney FC","Burnley","Everton","Stuttgart"],"answer":"Everton","difficulty":"hard","points":30},
+  {"id":"futbol-3718","question":"Claudio Marchisio, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Nottingham Forest","Omiya Ardija","Empoli","Cerezo Osaka"],"answer":"Empoli","difficulty":"hard","points":30},
+  {"id":"futbol-3723","question":"Juventus Stadyumu hangi yıl açıldı?","options":["2011","2018","1993","1989"],"answer":"2011","difficulty":"hard","points":30},
+  {"id":"futbol-3724","question":"Ronald Koeman futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Orta saha","Kaleci","Defans","Forvet"],"answer":"Defans","difficulty":"medium","points":20},
+  {"id":"futbol-3725","question":"Franco Baresi, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Borussia Dortmund","Milan","Manchester City","FC Nürnberg"],"answer":"Milan","difficulty":"hard","points":30},
+  {"id":"futbol-3727","question":"Ashley Cole hangi ülkenin A millî futbol takımında oynadı?","options":["Brezilya","İspanya","Japonya","İngiltere"],"answer":"İngiltere","difficulty":"medium","points":20},
+  {"id":"futbol-3728","question":"Fritz Walter hangi ülkenin A millî futbol takımında oynadı?","options":["Senegal","Yunanistan","Fransa","Almanya"],"answer":"Almanya","difficulty":"hard","points":30},
+  {"id":"futbol-3729","question":"Veltins-Arena hangi ülkededir?","options":["Çekya","Polonya","Almanya","Hırvatistan"],"answer":"Almanya","difficulty":"hard","points":30},
+  {"id":"futbol-3730","question":"1. FC Kaiserslautern hangi ülkenin futbol kulübüdür?","options":["Avustralya","Almanya","Hırvatistan","Danimarka"],"answer":"Almanya","difficulty":"medium","points":20},
+  {"id":"futbol-3731","question":"Park Ji-sung, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Napoli","Manchester United","Athletic Bilbao","Blackburn Rovers"],"answer":"Manchester United","difficulty":"medium","points":20},
+  {"id":"futbol-3732","question":"Ivan Rakitić, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Hajduk Split","Levante","Lazio","Cerezo Osaka"],"answer":"Hajduk Split","difficulty":"medium","points":20},
+  {"id":"futbol-3733","question":"Luis Aragonés hangi ülkenin A millî futbol takımında oynadı?","options":["Hollanda","Finlandiya","İsveç","İspanya"],"answer":"İspanya","difficulty":"hard","points":30},
+  {"id":"futbol-3736","question":"Mario Mandžukić hangi ülkenin A millî futbol takımında oynadı?","options":["Fas","Hırvatistan","Norveç","İsveç"],"answer":"Hırvatistan","difficulty":"medium","points":20},
+  {"id":"futbol-3737","question":"Michael Ballack hangi ülkenin A millî futbol takımında oynadı?","options":["Slovenya","Almanya","Kolombiya","Senegal"],"answer":"Almanya","difficulty":"easy","points":10},
+  {"id":"futbol-3738","question":"Celtic FC hangi yıl kuruldu?","options":["1903","1893","1883","1887"],"answer":"1887","difficulty":"medium","points":20},
+  {"id":"futbol-3739","question":"Feyenoord hangi ülkenin futbol kulübüdür?","options":["İtalya","Hollanda","Meksika","Uruguay"],"answer":"Hollanda","difficulty":"easy","points":10},
+  {"id":"futbol-3740","question":"Cristiano Ronaldo, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Osasuna","Botafogo","En-Nasr","Sunderland"],"answer":"En-Nasr","difficulty":"medium","points":20},
+  {"id":"futbol-3741","question":"Claudio Bravo, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Chelsea","Real Sociedad","Aston Villa","Crvena zvezda"],"answer":"Real Sociedad","difficulty":"hard","points":30},
+  {"id":"futbol-3743","question":"Bruno Alves, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Werder Bremen","FC Porto","Santos","Vissel Kobe"],"answer":"FC Porto","difficulty":"medium","points":20},
+  {"id":"futbol-3745","question":"SSC Napoli iç saha maçlarını hangi stadyumda oynamasıyla bilinir?","options":["Rheinpark Stadion","Todoroki Atletizm Stadyumu","Zvezda Stadı","Diego Armando Maradona Stadyumu"],"answer":"Diego Armando Maradona Stadyumu","difficulty":"medium","points":20},
+  {"id":"futbol-3746","question":"Blaise Matuidi, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Blackburn Rovers","Cerro Porteño","Getafe","Saint-Étienne"],"answer":"Saint-Étienne","difficulty":"hard","points":30},
+  {"id":"futbol-3747","question":"Hernán Crespo, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Portsmouth","Lazio","Bolton Wanderers","Ajax"],"answer":"Lazio","difficulty":"medium","points":20},
+  {"id":"futbol-3748","question":"AFC Ajax hangi yıl kuruldu?","options":["1891","1921","1914","1900"],"answer":"1900","difficulty":"medium","points":20},
+  {"id":"futbol-3749","question":"Sócrates hangi ülkenin A millî futbol takımında oynadı?","options":["Polonya","Fas","Avusturya","Brezilya"],"answer":"Brezilya","difficulty":"hard","points":30},
+  {"id":"futbol-3752","question":"Sergio Ramos hangi ülkenin A millî futbol takımında oynadı?","options":["Romanya","İspanya","Macaristan","İrlanda"],"answer":"İspanya","difficulty":"easy","points":10},
+  {"id":"futbol-3754","question":"Mario Gómez futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Kaleci","Defans","Orta saha"],"answer":"Forvet","difficulty":"medium","points":20},
+  {"id":"futbol-3756","question":"Virgil van Dijk futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Orta saha","Defans","Forvet"],"answer":"Defans","difficulty":"medium","points":20},
+  {"id":"futbol-3757","question":"Carles Puyol futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Orta saha","Kaleci","Defans"],"answer":"Defans","difficulty":"easy","points":10},
+  {"id":"futbol-3758","question":"Hidetoshi Nakata hangi ülkenin A millî futbol takımında oynadı?","options":["Macaristan","Japonya","Kanada","Norveç"],"answer":"Japonya","difficulty":"medium","points":20},
+  {"id":"futbol-3761","question":"Ricardo Quaresma, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Beşiktaş","Santos","Real Sociedad","Eintracht Frankfurt"],"answer":"Beşiktaş","difficulty":"medium","points":20},
+  {"id":"futbol-3762","question":"Henrih Mhitaryan, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Newcastle United","Borussia Dortmund","Werder Bremen","Reading"],"answer":"Borussia Dortmund","difficulty":"medium","points":20},
+  {"id":"futbol-3763","question":"Ibrahim Afellay, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Bolton Wanderers","Club América","Schalke 04","Burnley"],"answer":"Schalke 04","difficulty":"hard","points":30},
+  {"id":"futbol-3765","question":"Ronald Koeman, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Osasuna","Feyenoord","Fluminense","Trabzonspor"],"answer":"Feyenoord","difficulty":"medium","points":20},
+  {"id":"futbol-3766","question":"Roy Keane, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Empoli","Wigan Athletic","Espanyol","Celtic"],"answer":"Celtic","difficulty":"hard","points":30},
+  {"id":"futbol-3767","question":"Mauro Icardi, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Galatasaray","Villarreal","Borussia Mönchengladbach","Sunderland"],"answer":"Galatasaray","difficulty":"medium","points":20},
+  {"id":"futbol-3768","question":"Oleh Blohin, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Blackburn Rovers","Newell's Old Boys","Dinamo Kiev","Galatasaray"],"answer":"Dinamo Kiev","difficulty":"medium","points":20},
+  {"id":"futbol-3770","question":"Jari Litmanen hangi ülkenin A millî futbol takımında oynadı?","options":["Finlandiya","Romanya","Japonya","Senegal"],"answer":"Finlandiya","difficulty":"hard","points":30},
+  {"id":"futbol-3771","question":"Ryan Giggs, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Utrecht","Arsenal","Blackburn Rovers","Manchester United"],"answer":"Manchester United","difficulty":"medium","points":20},
+  {"id":"futbol-3772","question":"Jérôme Boateng futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Orta saha","Kaleci","Defans"],"answer":"Defans","difficulty":"easy","points":10},
+  {"id":"futbol-3773","question":"Marouane Fellaini, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Partizan","Utrecht","Everton","Werder Bremen"],"answer":"Everton","difficulty":"hard","points":30},
+  {"id":"futbol-3774","question":"AC Milan iç saha maçlarını hangi stadyumda oynamasıyla bilinir?","options":["New York Stadyumu","Seramik Stadyumu","San Siro","Hitachi Kashiwa Futbol Stadyumu"],"answer":"San Siro","difficulty":"medium","points":20},
+  {"id":"futbol-3775","question":"Johan Cruyff Arena hangi ülkededir?","options":["Brezilya","Fas","Hollanda","İrlanda"],"answer":"Hollanda","difficulty":"hard","points":30},
+  {"id":"futbol-3777","question":"Samuel Eto'o hangi ülkenin A millî futbol takımında oynadı?","options":["Kamerun","Senegal","Belçika","İtalya"],"answer":"Kamerun","difficulty":"easy","points":10},
+  {"id":"futbol-3778","question":"Eric Cantona futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Orta saha","Forvet","Defans"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3779","question":"N'Golo Kanté futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Kaleci","Orta saha","Defans"],"answer":"Orta saha","difficulty":"medium","points":20},
+  {"id":"futbol-3784","question":"Thiago Alcântara, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Barcelona","Aston Villa","Fulham","FC Tokyo"],"answer":"Barcelona","difficulty":"medium","points":20},
+  {"id":"futbol-3786","question":"Louis van Gaal futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Kaleci","Forvet","Orta saha"],"answer":"Orta saha","difficulty":"medium","points":20},
+  {"id":"futbol-3787","question":"Edin Džeko futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Orta saha","Forvet","Defans"],"answer":"Forvet","difficulty":"medium","points":20},
+  {"id":"futbol-3792","question":"Samuel Eto'o futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Orta saha","Forvet","Defans"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3794","question":"Kaká hangi ülkenin A millî futbol takımında oynadı?","options":["Fransa","Macaristan","Brezilya","Rusya"],"answer":"Brezilya","difficulty":"easy","points":10},
+  {"id":"futbol-3797","question":"Hertha BSC iç saha maçlarını hangi stadyumda oynamasıyla bilinir?","options":["Flamurtari Stadyumu","Berlin Olimpiyat Stadyumu","Gliwice Şehir Stadyumu","Misaki Park Stadyumu"],"answer":"Berlin Olimpiyat Stadyumu","difficulty":"medium","points":20},
+  {"id":"futbol-3799","question":"SC Internacional hangi ülkenin futbol kulübüdür?","options":["Brezilya","Yunanistan","Danimarka","Hollanda"],"answer":"Brezilya","difficulty":"hard","points":30},
+  {"id":"futbol-3800","question":"Aztek Stadyumu hangi ülkededir?","options":["Fransa","Norveç","Polonya","Meksika"],"answer":"Meksika","difficulty":"hard","points":30},
+  {"id":"futbol-3803","question":"Giorgio Chiellini, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Sanfrecce Hiroshima","Fiorentina","Middlesbrough","Independiente"],"answer":"Fiorentina","difficulty":"medium","points":20},
+  {"id":"futbol-3804","question":"Diogo Jota hangi ülkenin A millî futbol takımında oynadı?","options":["Kamerun","Portekiz","Senegal","İrlanda"],"answer":"Portekiz","difficulty":"medium","points":20},
+  {"id":"futbol-3806","question":"Carlos Tevez futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Forvet","Orta saha","Defans"],"answer":"Forvet","difficulty":"medium","points":20},
+  {"id":"futbol-3808","question":"Diego Costa, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Atlético Madrid","Avispa Fukuoka","Nice","Club Nacional de Fútbol"],"answer":"Atlético Madrid","difficulty":"medium","points":20},
+  {"id":"futbol-3809","question":"CA River Plate hangi ülkenin futbol kulübüdür?","options":["Arjantin","İspanya","Nijerya","Norveç"],"answer":"Arjantin","difficulty":"medium","points":20},
+  {"id":"futbol-3811","question":"Cole Palmer, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Fiorentina","Málaga","Chelsea","Bolton Wanderers"],"answer":"Chelsea","difficulty":"medium","points":20},
+  {"id":"futbol-3812","question":"Romário, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Urawa Red Diamonds","Villarreal","CSKA Moskova","Vasco da Gama"],"answer":"Vasco da Gama","difficulty":"medium","points":20},
+  {"id":"futbol-3813","question":"Thiago Alcântara hangi ülkenin A millî futbol takımında oynadı?","options":["Macaristan","Belçika","Portekiz","İspanya"],"answer":"İspanya","difficulty":"medium","points":20},
+  {"id":"futbol-3815","question":"Tottenham Hotspur FC hangi yıl kuruldu?","options":["1899","1882","1874","1890"],"answer":"1882","difficulty":"medium","points":20},
+  {"id":"futbol-3816","question":"Alfredo Di Stéfano futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Kaleci","Forvet","Orta saha"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3818","question":"BF Perspolis iç saha maçlarını hangi stadyumda oynamasıyla bilinir?","options":["Nemesio Díez Stadyumu","Azadi Stadyumu","Vångavallen","Lotto Park"],"answer":"Azadi Stadyumu","difficulty":"medium","points":20},
+  {"id":"futbol-3819","question":"Roy Keane hangi ülkenin A millî futbol takımında oynadı?","options":["Arjantin","Portekiz","İrlanda","Kolombiya"],"answer":"İrlanda","difficulty":"hard","points":30},
+  {"id":"futbol-3820","question":"Diego Maradona, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Melbourne Victory","Everton","Watford","Napoli"],"answer":"Napoli","difficulty":"medium","points":20},
+  {"id":"futbol-3822","question":"Borussia Dortmund hangi yıl kuruldu?","options":["1901","1909","1929","1893"],"answer":"1909","difficulty":"medium","points":20},
+  {"id":"futbol-3823","question":"Alex Ferguson, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Birmingham City","Kawasaki Frontale","Borussia Mönchengladbach","Rangers"],"answer":"Rangers","difficulty":"medium","points":20},
+  {"id":"futbol-3827","question":"Rui Patrício hangi ülkenin A millî futbol takımında oynadı?","options":["Norveç","Meksika","Portekiz","Uruguay"],"answer":"Portekiz","difficulty":"hard","points":30},
+  {"id":"futbol-3828","question":"Joe Hart, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Santos","Burnley","Reading","Club América"],"answer":"Burnley","difficulty":"medium","points":20},
+  {"id":"futbol-3829","question":"FC Schalke 04 iç saha maçlarını hangi stadyumda oynamasıyla bilinir?","options":["Arena Pantanal","Čukarički Stadyumu","Oakwell","Veltins-Arena"],"answer":"Veltins-Arena","difficulty":"medium","points":20},
+  {"id":"futbol-3830","question":"Roberto Mancini hangi ülkenin A millî futbol takımında oynadı?","options":["Belçika","Sırbistan","Fransa","İtalya"],"answer":"İtalya","difficulty":"medium","points":20},
+  {"id":"futbol-3831","question":"PSV hangi ülkenin futbol kulübüdür?","options":["Avusturya","Danimarka","Hollanda","Ukrayna"],"answer":"Hollanda","difficulty":"easy","points":10},
+  {"id":"futbol-3834","question":"Franco Baresi hangi ülkenin A millî futbol takımında oynadı?","options":["İtalya","Avusturya","Danimarka","Ukrayna"],"answer":"İtalya","difficulty":"hard","points":30},
+  {"id":"futbol-3835","question":"Roberto Carlos hangi ülkenin A millî futbol takımında oynadı?","options":["Finlandiya","Kolombiya","Brezilya","Japonya"],"answer":"Brezilya","difficulty":"easy","points":10},
+  {"id":"futbol-3837","question":"David Trezeguet futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Orta saha","Defans","Forvet"],"answer":"Forvet","difficulty":"medium","points":20},
+  {"id":"futbol-3839","question":"Dirk Kuyt hangi ülkenin A millî futbol takımında oynadı?","options":["Hırvatistan","Romanya","Fransa","Hollanda"],"answer":"Hollanda","difficulty":"medium","points":20},
+  {"id":"futbol-3841","question":"Cristiano Ronaldo futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Orta saha","Defans","Kaleci","Forvet"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3842","question":"Éric Abidal futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Orta saha","Kaleci","Defans"],"answer":"Defans","difficulty":"medium","points":20},
+  {"id":"futbol-3843","question":"Karim Benzema futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Orta saha","Kaleci","Defans","Forvet"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3844","question":"Arturo Vidal futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Forvet","Orta saha","Kaleci"],"answer":"Orta saha","difficulty":"medium","points":20},
+  {"id":"futbol-3849","question":"Mario Balotelli, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Villarreal","Nice","Newell's Old Boys","Athletic Bilbao"],"answer":"Nice","difficulty":"medium","points":20},
+  {"id":"futbol-3850","question":"Malmö FF hangi ülkenin futbol kulübüdür?","options":["Belçika","Kamerun","İsveç","Avusturya"],"answer":"İsveç","difficulty":"medium","points":20},
+  {"id":"futbol-3852","question":"Arjen Robben hangi ülkenin A millî futbol takımında oynadı?","options":["Hırvatistan","Kanada","Kolombiya","Hollanda"],"answer":"Hollanda","difficulty":"easy","points":10},
+  {"id":"futbol-3853","question":"Fabio Capello hangi ülkenin A millî futbol takımında oynadı?","options":["Yunanistan","İrlanda","İtalya","Hırvatistan"],"answer":"İtalya","difficulty":"hard","points":30},
+  {"id":"futbol-3855","question":"Luís Figo hangi ülkenin A millî futbol takımında oynadı?","options":["İspanya","Fas","Portekiz","Ukrayna"],"answer":"Portekiz","difficulty":"easy","points":10},
+  {"id":"futbol-3856","question":"Lilian Thuram futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Orta saha","Forvet","Defans","Kaleci"],"answer":"Defans","difficulty":"medium","points":20},
+  {"id":"futbol-3857","question":"Sporting CP hangi yıl kuruldu?","options":["1910","1921","1918","1906"],"answer":"1906","difficulty":"medium","points":20},
+  {"id":"futbol-3859","question":"Daniele De Rossi hangi ülkenin A millî futbol takımında oynadı?","options":["Hırvatistan","İtalya","Kolombiya","İsveç"],"answer":"İtalya","difficulty":"medium","points":20},
+  {"id":"futbol-3860","question":"Gary Cahill, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Santos","Burnley","Blackburn Rovers","Manchester City"],"answer":"Burnley","difficulty":"hard","points":30},
+  {"id":"futbol-3861","question":"Raphaël Varane, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Kashima Antlers","Nottingham Forest","Vissel Kobe","Manchester United"],"answer":"Manchester United","difficulty":"medium","points":20},
+  {"id":"futbol-3862","question":"Dimitar Berbatov hangi ülkenin A millî futbol takımında oynadı?","options":["Bulgaristan","Meksika","Arjantin","Nijerya"],"answer":"Bulgaristan","difficulty":"hard","points":30},
+  {"id":"futbol-3864","question":"SK Rapid hangi ülkenin futbol kulübüdür?","options":["Avusturya","Sırbistan","Arjantin","Kolombiya"],"answer":"Avusturya","difficulty":"hard","points":30},
+  {"id":"futbol-3865","question":"Salvatore Schillaci hangi ülkenin A millî futbol takımında oynadı?","options":["İtalya","Mısır","Fas","Hollanda"],"answer":"İtalya","difficulty":"medium","points":20},
+  {"id":"futbol-3867","question":"Florent Malouda, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Trabzonspor","Tottenham Hotspur","Corinthians Paulista","Mallorca"],"answer":"Trabzonspor","difficulty":"hard","points":30},
+  {"id":"futbol-3868","question":"Kevin Keegan hangi ülkenin A millî futbol takımında oynadı?","options":["İngiltere","ABD","Uruguay","Senegal"],"answer":"İngiltere","difficulty":"medium","points":20},
+  {"id":"futbol-3871","question":"Frank Lampard, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Fluminense","Benfica","Torino","West Ham United"],"answer":"West Ham United","difficulty":"medium","points":20},
+  {"id":"futbol-3873","question":"Raul Meireles, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Crystal Palace","Newell's Old Boys","FC Porto","Reading"],"answer":"FC Porto","difficulty":"hard","points":30},
+  {"id":"futbol-3876","question":"FK Crvena zvezda hangi ülkenin futbol kulübüdür?","options":["Hırvatistan","Kamerun","Finlandiya","Sırbistan"],"answer":"Sırbistan","difficulty":"medium","points":20},
+  {"id":"futbol-3877","question":"Aaron Ramsey, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Omiya Ardija","Cerro Porteño","Cardiff City","Feyenoord"],"answer":"Cardiff City","difficulty":"medium","points":20},
+  {"id":"futbol-3878","question":"George Weah, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Chelsea","Yokohama FC","Ajax","FC Köln"],"answer":"Chelsea","difficulty":"medium","points":20},
+  {"id":"futbol-3879","question":"Signal Iduna Park hangi ülkededir?","options":["Hırvatistan","İrlanda","Almanya","Macaristan"],"answer":"Almanya","difficulty":"hard","points":30},
+  {"id":"futbol-3881","question":"Bastian Schweinsteiger, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Atlético Madrid","Manchester United","Albirex Niigata","Atalanta"],"answer":"Manchester United","difficulty":"medium","points":20},
+  {"id":"futbol-3882","question":"Paolo Maldini futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Orta saha","Kaleci","Defans","Forvet"],"answer":"Defans","difficulty":"easy","points":10},
+  {"id":"futbol-3883","question":"Keisuke Honda hangi ülkenin A millî futbol takımında oynadı?","options":["İtalya","Kamerun","Hırvatistan","Japonya"],"answer":"Japonya","difficulty":"medium","points":20},
+  {"id":"futbol-3884","question":"Joe Hart hangi ülkenin A millî futbol takımında oynadı?","options":["İtalya","İngiltere","Çekya","Finlandiya"],"answer":"İngiltere","difficulty":"medium","points":20},
+  {"id":"futbol-3885","question":"Henrik Larsson hangi ülkenin A millî futbol takımında oynadı?","options":["Norveç","Japonya","İsveç","Hırvatistan"],"answer":"İsveç","difficulty":"hard","points":30},
+  {"id":"futbol-3886","question":"Paul Gascoigne, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Antalyaspor","Middlesbrough","Partizan","Getafe"],"answer":"Middlesbrough","difficulty":"hard","points":30},
+  {"id":"futbol-3887","question":"Frenkie de Jong, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Antalyaspor","Barcelona","Milan","Celtic"],"answer":"Barcelona","difficulty":"hard","points":30},
+  {"id":"futbol-3888","question":"CR Flamengo hangi yıl kuruldu?","options":["1891","1911","1895","1878"],"answer":"1895","difficulty":"medium","points":20},
+  {"id":"futbol-3891","question":"Nani, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Borussia Mönchengladbach","Yokohama FC","Fenerbahçe","Bayer 04 Leverkusen"],"answer":"Fenerbahçe","difficulty":"medium","points":20},
+  {"id":"futbol-3892","question":"Bruno Fernandes, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["CSKA Moskova","Manchester United","Southampton","Botafogo"],"answer":"Manchester United","difficulty":"medium","points":20},
+  {"id":"futbol-3893","question":"Thiago Silva futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Orta saha","Forvet","Defans","Kaleci"],"answer":"Defans","difficulty":"medium","points":20},
+  {"id":"futbol-3894","question":"Javier Mascherano, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["West Ham United","Middlesbrough","Sporting CP","Swansea City"],"answer":"West Ham United","difficulty":"medium","points":20},
+  {"id":"futbol-3898","question":"Bobby Robson hangi ülkenin A millî futbol takımında oynadı?","options":["Uruguay","İngiltere","Hırvatistan","Almanya"],"answer":"İngiltere","difficulty":"hard","points":30},
+  {"id":"futbol-3899","question":"Mark van Bommel, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Fenerbahçe","Utrecht","Trabzonspor","Milan"],"answer":"Milan","difficulty":"hard","points":30},
+  {"id":"futbol-3900","question":"Mário Zagallo hangi ülkenin A millî futbol takımında oynadı?","options":["ABD","Hırvatistan","Fas","Brezilya"],"answer":"Brezilya","difficulty":"hard","points":30},
+  {"id":"futbol-3902","question":"Mikel Arteta, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Beşiktaş","Atlético Madrid","Cardiff City","Everton"],"answer":"Everton","difficulty":"medium","points":20},
+  {"id":"futbol-3904","question":"Santi Cazorla hangi ülkenin A millî futbol takımında oynadı?","options":["Danimarka","İspanya","Avusturya","İrlanda"],"answer":"İspanya","difficulty":"medium","points":20},
+  {"id":"futbol-3906","question":"Steven Gerrard hangi ülkenin A millî futbol takımında oynadı?","options":["İtalya","İngiltere","Fransa","Finlandiya"],"answer":"İngiltere","difficulty":"easy","points":10},
+  {"id":"futbol-3907","question":"Ruud van Nistelrooy hangi ülkenin A millî futbol takımında oynadı?","options":["Macaristan","Belçika","Brezilya","Hollanda"],"answer":"Hollanda","difficulty":"medium","points":20},
+  {"id":"futbol-3910","question":"João Félix, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Antalyaspor","Benfica","Yokohama F. Marinos","Southampton"],"answer":"Benfica","difficulty":"hard","points":30},
+  {"id":"futbol-3911","question":"Laurent Blanc, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Saint-Étienne","Cruzeiro","Málaga","Wigan Athletic"],"answer":"Saint-Étienne","difficulty":"hard","points":30},
+  {"id":"futbol-3915","question":"Edinson Cavani futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Orta saha","Forvet","Kaleci"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3918","question":"Fernando Torres futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Defans","Forvet","Orta saha"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3920","question":"Dele Alli hangi ülkenin A millî futbol takımında oynadı?","options":["Kolombiya","Şili","İngiltere","Uruguay"],"answer":"İngiltere","difficulty":"medium","points":20},
+  {"id":"futbol-3922","question":"Yaya Touré hangi ülkenin A millî futbol takımında oynadı?","options":["Fas","Fransa","Almanya","Fildişi Sahili"],"answer":"Fildişi Sahili","difficulty":"medium","points":20},
+  {"id":"futbol-3925","question":"Kai Havertz, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Portsmouth","Arsenal","Júbilo Iwata","Wolfsburg"],"answer":"Arsenal","difficulty":"medium","points":20},
+  {"id":"futbol-3927","question":"Ricardo Carvalho hangi ülkenin A millî futbol takımında oynadı?","options":["Rusya","Portekiz","Avustralya","Kanada"],"answer":"Portekiz","difficulty":"hard","points":30},
+  {"id":"futbol-3928","question":"Fredrik Ljungberg hangi ülkenin A millî futbol takımında oynadı?","options":["Belçika","İsveç","Almanya","Mısır"],"answer":"İsveç","difficulty":"medium","points":20},
+  {"id":"futbol-3929","question":"Futbolcu Ferenc Puskás hangi şehirde doğdu?","options":["Batı Berlin","Budapeşte","Barselona","Münih"],"answer":"Budapeşte","difficulty":"medium","points":20},
+  {"id":"futbol-3930","question":"Jürgen Klinsmann hangi ülkenin A millî futbol takımında oynadı?","options":["Ukrayna","Portekiz","Brezilya","Almanya"],"answer":"Almanya","difficulty":"medium","points":20},
+  {"id":"futbol-3932","question":"Miroslav Klose hangi ülkenin A millî futbol takımında oynadı?","options":["Almanya","İrlanda","İtalya","İsveç"],"answer":"Almanya","difficulty":"easy","points":10},
+  {"id":"futbol-3933","question":"Gary Neville, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Athletic Bilbao","Torino","Tottenham Hotspur","Manchester United"],"answer":"Manchester United","difficulty":"medium","points":20},
+  {"id":"futbol-3934","question":"Futbolcu Alfredo Di Stéfano hangi şehirde doğdu?","options":["Frankfurt","Buenos Aires","Montevideo","Shizuoka"],"answer":"Buenos Aires","difficulty":"medium","points":20},
+  {"id":"futbol-3935","question":"Robinho hangi ülkenin A millî futbol takımında oynadı?","options":["Brezilya","Almanya","Norveç","Belçika"],"answer":"Brezilya","difficulty":"medium","points":20},
+  {"id":"futbol-3936","question":"Bill Shankly hangi ülkenin A millî futbol takımında oynadı?","options":["Almanya","Macaristan","Brezilya","İskoçya"],"answer":"İskoçya","difficulty":"medium","points":20},
+  {"id":"futbol-3937","question":"Hugo Lloris, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Independiente","Tottenham Hotspur","Barcelona","Sunderland"],"answer":"Tottenham Hotspur","difficulty":"medium","points":20},
+  {"id":"futbol-3938","question":"Erling Haaland, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Blackburn Rovers","Watford","Cerezo Osaka","Manchester City"],"answer":"Manchester City","difficulty":"medium","points":20},
+  {"id":"futbol-3940","question":"Diego Forlán futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Forvet","Kaleci","Orta saha"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3942","question":"George Weah futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Forvet","Orta saha","Kaleci"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3944","question":"Álvaro Morata futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Orta saha","Kaleci","Defans"],"answer":"Forvet","difficulty":"medium","points":20},
+  {"id":"futbol-3945","question":"Fabio Cannavaro, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Utrecht","Mallorca","Arsenal","Napoli"],"answer":"Napoli","difficulty":"medium","points":20},
+  {"id":"futbol-3947","question":"Mario Götze, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Eintracht Frankfurt","Leeds United","Omiya Ardija","Reading"],"answer":"Eintracht Frankfurt","difficulty":"medium","points":20},
+  {"id":"futbol-3948","question":"Toni Kroos futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Defans","Orta saha","Kaleci","Forvet"],"answer":"Orta saha","difficulty":"easy","points":10},
+  {"id":"futbol-3952","question":"Michael Essien, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Milan","Fenerbahçe","CSKA Moskova","Everton"],"answer":"Milan","difficulty":"medium","points":20},
+  {"id":"futbol-3953","question":"Luke Shaw, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Empoli","Mallorca","JEF United Ichihara Chiba","Manchester United"],"answer":"Manchester United","difficulty":"medium","points":20},
+  {"id":"futbol-3956","question":"Michael Carrick futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Kaleci","Orta saha","Defans"],"answer":"Orta saha","difficulty":"medium","points":20},
+  {"id":"futbol-3957","question":"Real Zaragoza hangi ülkenin futbol kulübüdür?","options":["Belçika","Hollanda","Fas","İspanya"],"answer":"İspanya","difficulty":"medium","points":20},
+  {"id":"futbol-3958","question":"Juventus Stadyumu hangi ülkededir?","options":["İtalya","Senegal","Avustralya","Mısır"],"answer":"İtalya","difficulty":"hard","points":30},
+  {"id":"futbol-3960","question":"Johan Cruyff Arena hangi yıl açıldı?","options":["1996","2001","2007","2004"],"answer":"1996","difficulty":"hard","points":30},
+  {"id":"futbol-3964","question":"Juventus FC hangi yıl kuruldu?","options":["1907","1879","1903","1897"],"answer":"1897","difficulty":"medium","points":20},
+  {"id":"futbol-3967","question":"Mario Balotelli hangi ülkenin A millî futbol takımında oynadı?","options":["Danimarka","İrlanda","Şili","İtalya"],"answer":"İtalya","difficulty":"easy","points":10},
+  {"id":"futbol-3968","question":"Henrik Larsson, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Napoli","Fenerbahçe","Feyenoord","Fiorentina"],"answer":"Feyenoord","difficulty":"hard","points":30},
+  {"id":"futbol-3971","question":"Bayer 04 Leverkusen hangi ülkenin futbol kulübüdür?","options":["Uruguay","İtalya","Rusya","Almanya"],"answer":"Almanya","difficulty":"easy","points":10},
+  {"id":"futbol-3972","question":"Vinícius Júnior futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Forvet","Orta saha","Defans"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3973","question":"Mario Balotelli futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Orta saha","Kaleci","Forvet","Defans"],"answer":"Forvet","difficulty":"easy","points":10},
+  {"id":"futbol-3974","question":"Patrick Kluivert, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Middlesbrough","FC Tokyo","Newcastle United","Newell's Old Boys"],"answer":"Newcastle United","difficulty":"hard","points":30},
+  {"id":"futbol-3976","question":"Fernando Muslera hangi ülkenin A millî futbol takımında oynadı?","options":["Kanada","Çekya","Uruguay","Ukrayna"],"answer":"Uruguay","difficulty":"hard","points":30},
+  {"id":"futbol-3977","question":"Leonardo Bonucci, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Benfica","Melbourne Victory","Partizan","Fenerbahçe"],"answer":"Fenerbahçe","difficulty":"medium","points":20},
+  {"id":"futbol-3980","question":"Dunga hangi ülkenin A millî futbol takımında oynadı?","options":["Ukrayna","Almanya","Belçika","Brezilya"],"answer":"Brezilya","difficulty":"medium","points":20},
+  {"id":"futbol-3982","question":"Athletic Bilbao hangi yıl kuruldu?","options":["1904","1901","1898","1886"],"answer":"1898","difficulty":"medium","points":20},
+  {"id":"futbol-3983","question":"Crystal Palace FC iç saha maçlarını hangi stadyumda oynamasıyla bilinir?","options":["Lenkeran Stadyumu","Partizan Stadyumu","Kocaeli Stadyumu","Selhurst Park"],"answer":"Selhurst Park","difficulty":"medium","points":20},
+  {"id":"futbol-3984","question":"Futbolcu Trent Alexander-Arnold hangi şehirde doğdu?","options":["Glasgow","Sheffield","Liverpool","Manchester"],"answer":"Liverpool","difficulty":"hard","points":30},
+  {"id":"futbol-3986","question":"Ciro Immobile, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Crystal Palace","Monaco","Celtic","Torino"],"answer":"Torino","difficulty":"hard","points":30},
+  {"id":"futbol-3989","question":"Gerard Piqué futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Forvet","Kaleci","Defans","Orta saha"],"answer":"Defans","difficulty":"easy","points":10},
+  {"id":"futbol-3990","question":"Paolo Rossi futbolculuğunda hangi mevkide oynamasıyla bilinir?","options":["Kaleci","Orta saha","Forvet","Defans"],"answer":"Forvet","difficulty":"medium","points":20},
+  {"id":"futbol-3997","question":"Toni Kroos, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Chelsea","Bayer 04 Leverkusen","Feyenoord","Sanfrecce Hiroshima"],"answer":"Bayer 04 Leverkusen","difficulty":"medium","points":20},
+  {"id":"futbol-3999","question":"Raúl González, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Sanfrecce Hiroshima","Schalke 04","Júbilo Iwata","Beşiktaş"],"answer":"Schalke 04","difficulty":"medium","points":20},
+  {"id":"futbol-4001","question":"Takumi Minamino, kariyerinde aşağıdaki kulüplerden hangisinde forma giydi?","options":["Aston Villa","Monaco","Antalyaspor","Wolfsburg"],"answer":"Monaco","difficulty":"medium","points":20},
+  {"id":"futbol-4002","question":"Futbolda serbest vuruşta baraj toptan en az kaç metre uzakta durmalıdır?","options":["5","7,5","9,15","11"],"answer":"9,15","difficulty":"hard","points":30},
+  {"id":"futbol-4003","question":"Bir futbol maçına takımlardan birinde en az kaç oyuncu varsa başlanabilir?","options":["5","11","9","7"],"answer":"7","difficulty":"hard","points":30},
+  {"id":"futbol-4004","question":"Futbolda taç atışından doğrudan gol atılırsa ne olur?","options":["Taç tekrarlanır","Penaltı verilir","Gol sayılır","Gol sayılmaz"],"answer":"Gol sayılmaz","difficulty":"hard","points":30},
+  {"id":"futbol-4005","question":"Ofsayt kuralı hangi atışta uygulanmaz?","options":["Kafa vuruşunda","Taç atışında","Serbest vuruşta","Uzun pasta"],"answer":"Taç atışında","difficulty":"hard","points":30},
+  {"id":"futbol-4006","question":"Yedek oyuncuları ısınırken ayırt etmek için giydirilen kolsuz giysiye ne denir?","options":["Kramponluk","Pazubent","Yelek","Tozluk"],"answer":"Yelek","difficulty":"medium","points":20},
+  {"id":"futbol-4007","question":"Takım kaptanı sahada nesinden tanınır?","options":["Şapkasından","Kemerinden","Eldiveninden","Pazubandından"],"answer":"Pazubandından","difficulty":"easy","points":10},
+  {"id":"futbol-4008","question":"Sarı ve kırmızı kartı düşünen İngiliz hakem Ken Aston'a ne ilham vermişti?","options":["Deniz fenerleri","Posta pulları","Trafik ışıkları","İskambil kâğıtları"],"answer":"Trafik ışıkları","difficulty":"medium","points":20},
+  {"id":"futbol-4009","question":"Jules Rimet Kupası'nı 1970'te kalıcı olarak kazanan ülke hangisidir?","options":["Brezilya","Uruguay","Almanya","İtalya"],"answer":"Brezilya","difficulty":"medium","points":20},
+  {"id":"futbol-4010","question":"Bir Dünya Kupası'nda 13 golle rekor kıran Fransız Just Fontaine bunu hangi yıl yaptı?","options":["1938","1958","1966","1982"],"answer":"1958","difficulty":"hard","points":30},
+  {"id":"futbol-4011","question":"Alman golcü Miroslav Klose birçok golünü nasıl kutlardı?","options":["Dans ederek","Diz çökerek","Takla atarak","Parmak emerek"],"answer":"Takla atarak","difficulty":"medium","points":20},
+  {"id":"futbol-4012","question":"'Panenka' penaltısı nasıl atılır?","options":["Yerden sert biçimde","Koşmadan duvara","Topukla köşeye","Ortaya hafifçe aşırtılarak"],"answer":"Ortaya hafifçe aşırtılarak","difficulty":"medium","points":20},
+  {"id":"futbol-4013","question":"Antonín Panenka meşhur penaltısını hangi turnuvanın finalinde attı?","options":["1980 Olimpiyatları","1982 Dünya Kupası","1974 Dünya Kupası","1976 Avrupa Şampiyonası"],"answer":"1976 Avrupa Şampiyonası","difficulty":"hard","points":30},
+  {"id":"futbol-4014","question":"2004 Avrupa Şampiyonası'nı sürpriz biçimde kazanan ülke hangisidir?","options":["Çekya","Portekiz","Yunanistan","Letonya"],"answer":"Yunanistan","difficulty":"easy","points":10},
+  {"id":"futbol-4015","question":"İzlandalı taraftarların 2016'da ünlenen tezahüratının özelliği neydi?","options":["Hep bir ağızdan ıslık","Atkı yakmak","Sırt dönmek","Ağır ağır hızlanan alkış"],"answer":"Ağır ağır hızlanan alkış","difficulty":"medium","points":20},
+  {"id":"futbol-4016","question":"Gol sevincinde 'robot dansı' yapan uzun boylu İngiliz forvet kimdir?","options":["Alan Shearer","Peter Crouch","Andy Carroll","Emile Heskey"],"answer":"Peter Crouch","difficulty":"hard","points":30},
+  {"id":"futbol-4017","question":"Ronaldo'nun sıçrayıp kollarını açarak bağırdığı sevinç sözü nedir?","options":["Olé","Vamos","Siuuu","Gol"],"answer":"Siuuu","difficulty":"easy","points":10},
+  {"id":"futbol-4018","question":"Futbola 'rabona' adıyla geçen hareket nedir?","options":["Ayağı öteki bacağın arkasından geçirip vurmak","Topu kafada sektirmek","Topa dizle vurmak","Kaleciye geri pas vermek"],"answer":"Ayağı öteki bacağın arkasından geçirip vurmak","difficulty":"hard","points":30},
+  {"id":"futbol-4019","question":"'Hat-trick' terimi futbola hangi spordan geçmiştir?","options":["Kriket","Tenis","Ragbi","Hokey"],"answer":"Kriket","difficulty":"hard","points":30},
+  {"id":"futbol-4020","question":"'Tiki-taka' oyununun temelinde ne vardır?","options":["Sert müdahaleler","Uzun toplar","Kenar ortaları","Kısa paslar"],"answer":"Kısa paslar","difficulty":"easy","points":10},
+  {"id":"futbol-4021","question":"Barcelona'nın altyapı okulu hangi adla bilinir?","options":["La Fábrica","La Masia","Camp Nou","La Liga"],"answer":"La Masia","difficulty":"medium","points":20},
+  {"id":"futbol-4022","question":"Boca Juniors'ın sahası 'La Bombonera' adını neye benzediği için almıştır?","options":["Bombaya","Gemiye","Çikolata kutusuna","Kaleye"],"answer":"Çikolata kutusuna","difficulty":"hard","points":30},
+  {"id":"futbol-4023","question":"Milan ile Inter'in paylaştığı stadın iki adı nedir?","options":["Olimpico ve Flaminio","San Paolo ve Maradona","Delle Alpi ve Juventus","San Siro ve Giuseppe Meazza"],"answer":"San Siro ve Giuseppe Meazza","difficulty":"hard","points":30},
+  {"id":"futbol-4024","question":"Milan kulübünü 1899'da hangi ülkenin yurttaşları kurdu?","options":["İngiltere","Fransa","İsviçre","Almanya"],"answer":"İngiltere","difficulty":"hard","points":30},
+  {"id":"futbol-4025","question":"Inter'in 'Internazionale' adı neyi anlatır?","options":["Avrupa kupalarını","Yabancı oyunculara açık olmayı","Birçok kentte kurulmayı","Dil okulunu"],"answer":"Yabancı oyunculara açık olmayı","difficulty":"hard","points":30},
+  {"id":"futbol-4026","question":"Juventus formasının siyah-beyaz çizgileri hangi İngiliz kulübünden gelir?","options":["Derby County","Notts County","Fulham","Newcastle United"],"answer":"Notts County","difficulty":"hard","points":30},
+  {"id":"futbol-4027","question":"Barcelona'yı 1899'da kuran Joan Gamper hangi ülkedendi?","options":["İspanya","İsviçre","İngiltere","Hollanda"],"answer":"İsviçre","difficulty":"hard","points":30},
+  {"id":"futbol-4028","question":"Real Madrid'in adındaki 'Real' ne demektir?","options":["Büyük","Gerçek","Birleşik","Kraliyet"],"answer":"Kraliyet","difficulty":"medium","points":20},
+  {"id":"futbol-4029","question":"Athletic Bilbao'nun kadro politikasının özelliği nedir?","options":["Bask kökenli oyuncular oynatması","Kaptanı taraftarın seçmesi","Hiç transfer satmaması","Yalnızca 23 yaş altı oynatması"],"answer":"Bask kökenli oyuncular oynatması","difficulty":"medium","points":20},
+  {"id":"futbol-4030","question":"Lev Yaşin'in lakabı giydiği siyah formadan hangi hayvanla anılırdı?","options":["Karga","Panter","Ahtapot","Örümcek"],"answer":"Örümcek","difficulty":"medium","points":20},
+  {"id":"futbol-4031","question":"Kaleci Petr Čech'in başındaki koruyucu başlığın nedeni neydi?","options":["Kafatası kırığı","Güneş ışığı","Uğur inancı","Reklam anlaşması"],"answer":"Kafatası kırığı","difficulty":"medium","points":20},
+  {"id":"futbol-4032","question":"Hollandalı Edgar Davids'in maçlarda gözlük takmasının nedeni neydi?","options":["Uzağı görememesi","Göz tansiyonu (glokom)","Sponsor anlaşması","Güneş alerjisi"],"answer":"Göz tansiyonu (glokom)","difficulty":"hard","points":30},
+  {"id":"futbol-4033","question":"Uçağa binmekten korktuğu için deplasmanları kaçıran Hollandalı yıldız kimdi?","options":["Arjen Robben","Ruud Gullit","Dennis Bergkamp","Marco van Basten"],"answer":"Dennis Bergkamp","difficulty":"medium","points":20},
+  {"id":"futbol-4034","question":"Futbol hakeminin maçtan önce yazı tura atmasının amacı nedir?","options":["Kaptanı belirlemek","Forma rengini seçmek","Kale veya başlama hakkını belirlemek","Topu seçmek"],"answer":"Kale veya başlama hakkını belirlemek","difficulty":"medium","points":20},
+  {"id":"futbol-4035","question":"Brezilya'nın 2014'te Almanya'ya 7-1 yenildiği maç hangi adla anılır?","options":["Superclásico","Jogo Bonito","Maracanazo","Mineirazo"],"answer":"Mineirazo","difficulty":"hard","points":30},
+  {"id":"futbol-4036","question":"Brezilya'nın sarı forması hangi yenilginin ardından tasarlandı?","options":["1938 Dünya Kupası","1974 Dünya Kupası","1966 Dünya Kupası","1950 Dünya Kupası"],"answer":"1950 Dünya Kupası","difficulty":"hard","points":30},
+  {"id":"futbol-4037","question":"Brezilya millî takımı sarı formadan önce en çok hangi renk giyiyordu?","options":["Kırmızı","Siyah","Yeşil","Beyaz"],"answer":"Beyaz","difficulty":"hard","points":30},
+  {"id":"futbol-4038","question":"İtalya millî takımının mavi forması hangi hanedanın renginden gelir?","options":["Medici","Borgia","Habsburg","Savoia"],"answer":"Savoia","difficulty":"hard","points":30},
+  {"id":"futbol-4039","question":"Hollanda millî takımının turuncu rengi neyi simgeler?","options":["Lale tarlalarını","Portakal ticaretini","Gün batımını","Kraliyet hanedanını"],"answer":"Kraliyet hanedanını","difficulty":"medium","points":20},
+  {"id":"futbol-4040","question":"La Liga'da hiç küme düşmeyen üç takımdan ikisi Real Madrid ve Barcelona'dır; üçüncüsü hangisidir?","options":["Athletic Bilbao","Valencia","Sevilla","Atlético Madrid"],"answer":"Athletic Bilbao","difficulty":"medium","points":20},
+  {"id":"futbol-4041","question":"Cristiano Ronaldo adını hangi ABD başkanından almıştır?","options":["Ronald Reagan","Richard Nixon","Jimmy Carter","Ronald Ford"],"answer":"Ronald Reagan","difficulty":"medium","points":20},
+  {"id":"futbol-4042","question":"Lionel Messi'nin Barcelona ile ilk anlaşması neyin üzerine yazılmıştır?","options":["Forma arkasına","Peçeteye","Otobüs biletine","Gazete kâğıdına"],"answer":"Peçeteye","difficulty":"medium","points":20},
+  {"id":"futbol-4043","question":"Pelé kariyerinin son yıllarında ABD'de hangi takımda oynamıştır?","options":["New York Cosmos","Inter Miami","DC United","LA Galaxy"],"answer":"New York Cosmos","difficulty":"medium","points":20},
+  {"id":"futbol-4044","question":"Garrincha'nın fiziksel olarak dikkat çeken özelliği neydi?","options":["Sağır olması","Bacaklarının eğri olması","Tek gözünün görmemesi","Parmaklarının eksik olması"],"answer":"Bacaklarının eğri olması","difficulty":"hard","points":30},
+  {"id":"futbol-4045","question":"Gerd Müller'in lakabı nedir?","options":["İmparator","Milletin Bombacısı","Kara Panter","Küçük Buda"],"answer":"Milletin Bombacısı","difficulty":"medium","points":20},
+  {"id":"futbol-4046","question":"\"Kara Panter\" lakaplı Eusébio hangi ülkede doğmuştur?","options":["Portekiz","Angola","Mozambik","Cabo Verde"],"answer":"Mozambik","difficulty":"hard","points":30},
+  {"id":"futbol-4047","question":"Futbolculuktan sonra ülkesinin devlet başkanı olan George Weah hangi ülkedendir?","options":["Sierra Leone","Nijerya","Liberya","Gana"],"answer":"Liberya","difficulty":"medium","points":20},
+  {"id":"futbol-4048","question":"Sócrates futbolculuğun yanında hangi mesleğin eğitimini almıştı?","options":["Doktorluk","Öğretmenlik","Mimarlık","Avukatlık"],"answer":"Doktorluk","difficulty":"hard","points":30},
+  {"id":"futbol-4049","question":"Dünya Kupası'nda gol atan en yaşlı futbolcu kimdir?","options":["Dino Zoff","Roger Milla","Pepe","Stanley Matthews"],"answer":"Roger Milla","difficulty":"medium","points":20},
+  {"id":"futbol-4050","question":"Zinedine Zidane'ın ailesi hangi ülkeden Fransa'ya göç etmiştir?","options":["Lübnan","Cezayir","Tunus","Fas"],"answer":"Cezayir","difficulty":"medium","points":20},
+  {"id":"futbol-4051","question":"Avrupa Şampiyonası kupası hangi yöneticinin adını taşır?","options":["Henri Delaunay","Gabriel Hanot","Artemio Franchi","Jules Rimet"],"answer":"Henri Delaunay","difficulty":"hard","points":30},
+  {"id":"futbol-4052","question":"Celtic'in 1967'de Avrupa şampiyonu olan kadrosu hangi adla anılır?","options":["Lizbon Aslanları","Yeşil Şeytanlar","Glasgow Kartalları","Busby Bebekleri"],"answer":"Lizbon Aslanları","difficulty":"hard","points":30},
+  {"id":"futbol-4053","question":"1958'deki Münih uçak kazası hangi kulübün takımını vurmuştur?","options":["Liverpool","Everton","Manchester United","Torino"],"answer":"Manchester United","difficulty":"medium","points":20},
+  {"id":"futbol-4054","question":"Nottingham Forest'ı üst üste iki kez Avrupa şampiyonu yapan teknik direktör kimdir?","options":["Bob Paisley","Matt Busby","Brian Clough","Bill Shankly"],"answer":"Brian Clough","difficulty":"medium","points":20},
+  {"id":"futbol-4055","question":"Everton ile Liverpool arasındaki derbi hangi adla bilinir?","options":["Roses derbisi","Merseyside derbisi","Tyne-Wear derbisi","Old Firm"],"answer":"Merseyside derbisi","difficulty":"medium","points":20},
+  {"id":"futbol-4056","question":"Roma ile Lazio arasındaki derbi hangi adla bilinir?","options":["Derby della Capitale","Derby d'Italia","Derby della Madonnina","Derby della Mole"],"answer":"Derby della Capitale","difficulty":"hard","points":30},
+  {"id":"futbol-4057","question":"Milano derbisinin \"Madonnina\" adı nereden gelir?","options":["Eski bir stattan","Kupa heykelciğinden","Bir mahalle adından","Katedralin tepesindeki Meryem heykelinden"],"answer":"Katedralin tepesindeki Meryem heykelinden","difficulty":"hard","points":30},
+  {"id":"futbol-4058","question":"Bayern Münih'in oynadığı Allianz Arena'nın dış cephesini ayırt eden özellik nedir?","options":["Renk değiştiren hava yastıkları","Ahşap kaplama","Taş kemerler","Cam piramitler"],"answer":"Renk değiştiren hava yastıkları","difficulty":"medium","points":20},
+  {"id":"futbol-4059","question":"Liverpool'un tribün marşı \"You'll Never Walk Alone\" aslen nereden gelir?","options":["Bir kilise ilahisinden","Bir savaş filminden","Bir müzikalden","Bir reklamdan"],"answer":"Bir müzikalden","difficulty":"medium","points":20},
+  {"id":"futbol-4060","question":"Arsenal'in armasındaki sembol nedir?","options":["Top (savaş topu)","Kılıç","Mızrak","Kalkan"],"answer":"Top (savaş topu)","difficulty":"easy","points":10},
+  {"id":"futbol-4061","question":"Arsenal kulübünü kuranlar ne işçisiydi?","options":["Demiryolu","Tersane","Maden","Silah fabrikası"],"answer":"Silah fabrikası","difficulty":"medium","points":20},
+  {"id":"futbol-4062","question":"Boca Juniors'un mavi sarı renkleri nereden gelir?","options":["Limana giren bir İsveç gemisinin bayrağından","Kentin armasından","Kurucunun ceketinden","Bir okul üniformasından"],"answer":"Limana giren bir İsveç gemisinin bayrağından","difficulty":"hard","points":30},
+  {"id":"futbol-4063","question":"Galatasaray'ın kurucusu Ali Sami Yen kulübü kurarken hangi okulun öğrencisiydi?","options":["Galatasaray Lisesi","Kabataş Lisesi","Robert Kolej","İstanbul Lisesi"],"answer":"Galatasaray Lisesi","difficulty":"easy","points":10},
+  {"id":"futbol-4064","question":"Ali Sami Yen'in babası Şemseddin Sami hangi alanda ünlüdür?","options":["Askerlik","Sözlük yazarlığı","Hekimlik","Mimarlık"],"answer":"Sözlük yazarlığı","difficulty":"medium","points":20},
+  {"id":"futbol-4065","question":"Fenerbahçe'nin armasındaki yaprak hangi ağaca aittir?","options":["Meşe (palamut)","Defne","Zeytin","Çınar"],"answer":"Meşe (palamut)","difficulty":"medium","points":20},
+  {"id":"futbol-4066","question":"Fenerbahçe'nin ilk renkleri sarı ile hangi renkti?","options":["Lacivert","Yeşil","Kırmızı","Beyaz"],"answer":"Beyaz","difficulty":"hard","points":30},
+  {"id":"futbol-4067","question":"Beşiktaş kulübü 1903'te ilk olarak hangi sporla faaliyete başlamıştır?","options":["Basketbol","Futbol","Jimnastik","Yelken"],"answer":"Jimnastik","difficulty":"medium","points":20},
+  {"id":"futbol-4068","question":"Beşiktaş'ın \"Kara Kartallar\" lakabı nasıl doğmuştur?","options":["Kuruluş tüzüğüyle","Bir maç sırasında tribünden seslenişle","Bir gazete yarışmasıyla","Padişah fermanıyla"],"answer":"Bir maç sırasında tribünden seslenişle","difficulty":"hard","points":30},
+  {"id":"futbol-4069","question":"Beşiktaş'ın stadı deniz kıyısındaki hangi sarayın karşısındadır?","options":["Dolmabahçe","Beylerbeyi","Yıldız","Çırağan"],"answer":"Dolmabahçe","difficulty":"easy","points":10},
+  {"id":"futbol-4070","question":"Trabzonspor 1976'da hangi özelliğiyle lig şampiyonu olarak bir ilke imza atmıştır?","options":["İstanbul dışından ilk şampiyon olarak","Yabancısız tek takım olarak","Hiç gol yemeden","Yenilgisiz olarak"],"answer":"İstanbul dışından ilk şampiyon olarak","difficulty":"easy","points":10},
+  {"id":"futbol-4071","question":"Süper Lig'i kazanan beşinci takım olan Bursaspor bunu hangi sezonda başarmıştır?","options":["2009-10","2012-13","2006-07","2003-04"],"answer":"2009-10","difficulty":"medium","points":20},
+  {"id":"futbol-4073","question":"Ankaragücü kulübünün kökeninde hangi sanayi kolunun işçileri vardır?","options":["Dokuma","Silah ve mühimmat","Şeker","Çimento"],"answer":"Silah ve mühimmat","difficulty":"hard","points":30},
+  {"id":"futbol-4074","question":"Göztepe'nin 1969'da Avrupa'da yarı final oynadığı kupa hangisidir?","options":["Şampiyon Kulüpler Kupası","Kupa Galipleri Kupası","Intertoto Kupası","Fuar Şehirleri Kupası"],"answer":"Fuar Şehirleri Kupası","difficulty":"hard","points":30},
+  {"id":"futbol-4075","question":"Altay, Göztepe ve Karşıyaka hangi şehrin kulüpleridir?","options":["Bursa","İstanbul","İzmir","Ankara"],"answer":"İzmir","difficulty":"easy","points":10},
+  {"id":"futbol-4076","question":"Lefter Küçükandonyadis hangi adada doğup büyümüştür?","options":["Büyükada","Bozcaada","Gökçeada","Heybeliada"],"answer":"Büyükada","difficulty":"medium","points":20},
+  {"id":"futbol-4077","question":"Turgay Şeren Berlin'deki 1951 Almanya maçındaki kurtarışlarıyla hangi lakabı almıştır?","options":["Berlin Aslanı","Berlin Kartalı","Berlin Duvarı","Berlin Panteri"],"answer":"Berlin Panteri","difficulty":"medium","points":20},
+  {"id":"futbol-4078","question":"Baba Hakkı lakabıyla tanınan Hakkı Yeten hangi kulübün efsanesidir?","options":["Vefa","Fenerbahçe","Beşiktaş","Galatasaray"],"answer":"Beşiktaş","difficulty":"medium","points":20},
+  {"id":"futbol-4079","question":"Rıza Çalımbay'ın Beşiktaş'taki lakabı nedir?","options":["Küçük Prens","Demir Leydi","Kara Şimşek","Atom Karınca"],"answer":"Atom Karınca","difficulty":"medium","points":20},
+  {"id":"futbol-4080","question":"Tanju Çolak 1988'de 39 golle hangi ödülü kazanmıştır?","options":["Altın Eldiven","Altın Çocuk","Altın Ayakkabı","Altın Top"],"answer":"Altın Ayakkabı","difficulty":"medium","points":20},
+  {"id":"futbol-4081","question":"2002 Dünya Kupası'nda Türkiye üçüncülük maçında hangi ülkeyi yenmiştir?","options":["Senegal","Japonya","Güney Kore","Almanya"],"answer":"Güney Kore","difficulty":"easy","points":10},
+  {"id":"futbol-4082","question":"EURO 2008'de Türkiye'nin Çek Cumhuriyeti'ni yendiği maçta iki gol atan futbolcu kimdir?","options":["Arda Turan","Semih Şentürk","Nihat Kahveci","Tuncay Şanlı"],"answer":"Nihat Kahveci","difficulty":"medium","points":20},
+  {"id":"futbol-4083","question":"Rüştü Reçber İspanya'da hangi kulübün formasını giymiştir?","options":["Barcelona","Sevilla","Real Madrid","Valencia"],"answer":"Barcelona","difficulty":"medium","points":20},
+  {"id":"futbol-4084","question":"Rüştü Reçber'in maçlarda yüzündeki ayırt edici ayrıntı neydi?","options":["Göz altındaki siyah boyalar","Kırmızı bandana","Altın küpe","Koruyucu maske"],"answer":"Göz altındaki siyah boyalar","difficulty":"medium","points":20},
+  {"id":"futbol-4085","question":"UEFA Şampiyonlar Ligi finalini yöneten ilk Türk hakem kimdir?","options":["Fırat Aydınus","Doğan Babacan","Ahmet Çakar","Cüneyt Çakır"],"answer":"Cüneyt Çakır","difficulty":"medium","points":20},
+  {"id":"futbol-4086","question":"Dünya Kupası'nda maç yöneten ilk Türk hakem kimdir?","options":["Cüneyt Çakır","Sulhi Garan","Doğan Babacan","Ahmet Çakar"],"answer":"Doğan Babacan","difficulty":"hard","points":30},
+  {"id":"futbol-4087","question":"1974 Dünya Kupası'nda tarihin ilk kırmızı kartını gören Şilili futbolcu kimdir?","options":["Carlos Caszely","Iván Zamorano","Elías Figueroa","Leonel Sánchez"],"answer":"Carlos Caszely","difficulty":"hard","points":30},
+  {"id":"futbol-4088","question":"Mustafa Denizli üç büyük İstanbul takımıyla da hangi başarıyı yaşayan ilk teknik adamdır?","options":["Yenilgisiz sezon","Avrupa kupası","Lig şampiyonluğu","Gol krallığı"],"answer":"Lig şampiyonluğu","difficulty":"medium","points":20},
+  {"id":"futbol-4089","question":"Fatih Terim İtalya'da Fiorentina'dan sonra hangi kulübü çalıştırmıştır?","options":["Inter","Roma","Milan","Juventus"],"answer":"Milan","difficulty":"medium","points":20},
+  {"id":"futbol-4090","question":"Arda Turan'ın İspanya'da La Liga şampiyonluğu yaşadığı ilk takım hangisidir?","options":["Valencia","Atlético Madrid","Barcelona","Sevilla"],"answer":"Atlético Madrid","difficulty":"medium","points":20},
 ];
 
 export default futbol1;

@@ -1,6 +1,7 @@
 import { useState, useEffect, useCallback, useRef } from "react";
 import { useNavigate, useLocation } from "react-router-dom";
 import { getQuestions } from "../data/questions/index.js";
+import { goruldu } from "../utils/gorulenler";
 import Ust from "../components/Ust";
 import { Logo } from "../components/Bilge";
 import { Ilerleme, Joker, SoruKutusu, Sik, SureCubugu, sureRengi } from "../components/Oyun";
@@ -116,6 +117,9 @@ export default function Game() {
     setQuestions(qs.map(q => ({ ...q, shuffledOptions: shuffle(q.options) })));
     setLoading(false);
   }, []);
+
+  /* ─ Ekrana gelen soruyu görüldü diye işaretle ─ */
+  useEffect(() => { goruldu(category?.id, questions[current]); }, [questions, current]);
 
   /* ─ Oyun bitince istatistik + achievement kaydet ─ */
   useEffect(() => {

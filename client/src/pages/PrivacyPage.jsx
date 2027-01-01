@@ -16,7 +16,7 @@ const SECTIONS = [
   },
   {
     title: "4. Verilerin Saklanması",
-    content: `Oyun istatistikleri, başarımlar, XP ve tercihler yalnızca cihazınızın yerel depolama alanında (localStorage) tutulur; sunuculara aktarılmaz.\n\nHaftalık sıralama verileri (kullanıcı adı ve skor) Google Firebase Firestore altyapısında saklanır. Firebase'in gizlilik politikasına firebase.google.com/support/privacy adresinden ulaşabilirsiniz.`,
+    content: `Oyun istatistikleri, başarımlar, XP ve tercihler yalnızca cihazınızın yerel depolama alanında (localStorage) tutulur; sunuculara aktarılmaz.\n\nAynı soruyla yeniden karşılaşmamanız için gördüğünüz soruların kodları da cihazınızda tutulur. Online oyun başlarken bu kodlar, odaya yeni sorular seçmek üzere oyun sunucusuna gönderilir ve saklanmaz.\n\nHaftalık sıralama verileri (kullanıcı adı ve skor) Google Firebase Firestore altyapısında saklanır. Firebase'in gizlilik politikasına firebase.google.com/support/privacy adresinden ulaşabilirsiniz.`,
   },
   {
     title: "5. Üçüncü Taraflarla Paylaşım",

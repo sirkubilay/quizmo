@@ -2,6 +2,8 @@ import { useState, useEffect, useRef } from "react";
 import { useNavigate, useLocation } from "react-router-dom";
 import { CATEGORIES } from "../data/categories";
 import { getQuestions } from "../data/questions/index.js";
+import { goruldu } from "../utils/gorulenler";
+import { odadaGorulenler } from "../utils/odaGorulenler";
 import socket from "../socket";
 import Ust from "../components/Ust";
 import { Ilerleme, Joker, SoruKutusu, Sik, SureCubugu, sureRengi } from "../components/Oyun";
@@ -398,7 +400,7 @@ export default function MultiplayerGame() {
   /* ─ Jokerler ─ */
   const [jokerCounts,   setJokerCounts]   = useState({ fifty: 0, doubleAnswer: 0, doublePoints: 0 });
   const [fiftyUsed,     setFiftyUsed]     = useState(false);
-  const [hiddenOpts,    setHiddenOpts]    = useState(new Set());
+  const [hiddenOpts,    setHiddenOpts]    = useState(new Set());  // gizlenen şıkların metni
   const [dblAnsUsed,    setDblAnsUsed]    = useState(false);
   const [dblAnsActive,  setDblAnsActive]  = useState(false);
   const [firstWrong,    setFirstWrong]    = useState(null);
@@ -459,6 +461,12 @@ export default function MultiplayerGame() {
     }
   }, [questionIndex]);
 
+  // Odadakilerin görmediği sorulardan seçip oyunu başlatır (yalnızca host)
+  const sorulariGonder = async () => {
+    const odadaki = await odadaGorulenler(categoryId);
+    socket.emit("start_game", { questions: getQuestions(categoryId, null, initQCount || 10, odadaki) });
+  };
+
   /* ─ Güvenlik yönlendirmesi + matchmaking auto-start ─ */
   useEffect(() => {
     if (!roomCode) { navigate("/"); return; }
@@ -466,8 +474,7 @@ export default function MultiplayerGame() {
     // Matchmaking modunda host soruları seçer ve oyunu başlatır
     // (Lobby yok, kullanıcı buton tıklamaz — otomatik)
     if (isMatchmaking && isHost) {
-      const questions = getQuestions(categoryId, null, initQCount || 10);
-      socket.emit("start_game", { questions });
+      sorulariGonder();
     }
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -493,6 +500,7 @@ export default function MultiplayerGame() {
       clearTimeout(watchdogRef.current); // soru geldi, watchdog'u iptal et
       clearInterval(timerRef.current);
       setQuestion(q);
+      goruldu(categoryId, q);
       setShuffledOpts(fisherYates(q.options));
       setQuestionIndex(index);
       setTotalQuestions(total);
@@ -567,6 +575,13 @@ export default function MultiplayerGame() {
       setPhase("finished");
     };
 
+    const onFiftyResult = ({ hide }) => {
+      if (!useJoker("fifty")) return;
+      setHiddenOpts(new Set(hide));
+      setFiftyUsed(true);
+      setJokerCounts(getJokers());
+    };
+
     const onPlayersUpdated = ({ players: list }) => {
       hostRef.current = !!list.find(p => p.id === socket.id)?.isHost;
     };
@@ -608,14 +623,14 @@ export default function MultiplayerGame() {
 
       // Host yeni soruları gönderir
       if (hostRef.current) {
-        const questions = getQuestions(categoryId, null, initQCount || 10);
-        socket.emit("start_game", { questions });
+        sorulariGonder();
       }
     };
 
     socket.on("question_start",       onQuestionStart);
     socket.on("player_answered",      onPlayerAnswered);
     socket.on("first_try_wrong", onFirstTryWrong);
+    socket.on("fifty_result",         onFiftyResult);
     socket.on("question_end",         onQuestionEnd);
     socket.on("game_over",            onGameOver);
     socket.on("player_left",          onPlayerLeft);
@@ -629,6 +644,7 @@ export default function MultiplayerGame() {
       socket.off("question_start",       onQuestionStart);
       socket.off("player_answered",      onPlayerAnswered);
       socket.off("first_try_wrong", onFirstTryWrong);
+      socket.off("fifty_result",         onFiftyResult);
       socket.off("question_end",         onQuestionEnd);
       socket.off("game_over",            onGameOver);
       socket.off("player_left",          onPlayerLeft);
@@ -663,18 +679,8 @@ export default function MultiplayerGame() {
   /* ─ Joker: Yarı Yarıya ─ */
   const useJokerFifty = () => {
     if (fiftyUsed || phase !== "question" || selectedAnswer) return;
-    if (!useJoker("fifty")) return;
-    const correctIdx = shuffledOpts.findIndex(o => o === question?.answer);
-    // question.answer yok (sunucu göndermedi) — tek sorun bu; server'dan gelmediği için
-    // client-side'da doğru cevabı bilmiyoruz. Yarı yarıyayı seçeneklerden rastgele 2'sini sakla
-    const wrongIdxs = shuffledOpts.map((_, i) => i).filter(i => i !== correctIdx);
-    // correctIdx bulunamazsa (== -1), rastgele 2'yi sakla
-    const toHide = correctIdx === -1
-      ? [...shuffledOpts.keys()].sort(() => Math.random() - 0.5).slice(0, 2)
-      : wrongIdxs.sort(() => Math.random() - 0.5).slice(0, 2);
-    setHiddenOpts(new Set(toHide));
-    setFiftyUsed(true);
-    setJokerCounts(getJokers());
+    // Doğru cevabı yalnızca sunucu biliyor; joker, cevabı gelince düşülür (onFiftyResult)
+    if (getJokers().fifty > 0) socket.emit("use_fifty");
   };
 
   /* ─ Joker: Çift Cevap ─ */
@@ -698,7 +704,7 @@ export default function MultiplayerGame() {
   /* ─ Cevap seç ─ */
   const handleAnswer = (opt, idx) => {
     if (phase !== "question" || timeLeft === 0) return;
-    if (hiddenOpts.has(idx) || idx === firstWrong) return;
+    if (hiddenOpts.has(opt) || idx === firstWrong) return;
 
     if (dblAnsActive && firstWrong === null) {
       // Çift cevap: ilk deneme. Sunucu yanlışsa "first_try_wrong" gönderir, doğruysa kaydeder
@@ -844,7 +850,7 @@ export default function MultiplayerGame() {
   const isAnswered = phase === "answered";
 
   const durum = (opt, idx) => {
-    if (hiddenOpts.has(idx)) return "gizli";
+    if (hiddenOpts.has(opt)) return "gizli";
     if (firstWrong === idx) return "yanlis";
     if (isAnswered) return opt === selectedAnswer ? "secili" : "soluk";
     return timeLeft === 0 ? "soluk" : "";

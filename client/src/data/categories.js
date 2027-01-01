@@ -12,7 +12,6 @@ export const CATEGORY_GROUPS = [
       { id: "ekonomi-finans",     name: "Ekonomi & Finans",    icon: "💰", color: "#ca8a04", description: "Para ve piyasalar" },
       { id: "din-inanc",          name: "Din & İnanç",         icon: "🕌", color: "#7c2d12", description: "Dünya dinleri ve inançlar" },
       { id: "felsefe",            name: "Felsefe",             icon: "🦉", color: "#5b21b6", description: "Düşünce ve bilgelik" },
-      { id: "universiteler",      name: "Üniversiteler",       icon: "🎓", color: "#4338ca", description: "Kampüsler ve akademi" },
     ],
   },
   {
