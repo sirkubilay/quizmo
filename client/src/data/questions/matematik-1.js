@@ -998,6 +998,7 @@ const matematik1 = [
   {"id":"matematik-1768","question":"Enigma şifresinin çözümünde çalışan ve hesaplanabilirlik kuramını kuran matematikçi kimdir?","options":["John Nash","Alan Turing","Öklid","David Hilbert"],"answer":"Alan Turing","difficulty":"medium","points":20},
   {"id":"matematik-1769","question":"6,47 sayısının onda birler basamağında hangi rakam vardır?","options":["4","6","7","0"],"answer":"4","difficulty":"easy","points":10},
   {"id":"matematik-3001","question":"Ardışık ilk 12 pozitif çift sayının toplamı kaçtır?","options":["168","132","156","144"],"answer":"156","difficulty":"hard","points":30},
+  {"id":"matematik-3002","question":"Euler'in incelediği ünlü Königsberg probleminde neyin üzerinden birer kez geçilmek istenir?","options":["Kulelerin","Köprülerin","Kapıların","Adaların"],"answer":"Köprülerin","difficulty":"medium","points":20},
 ];
 
 export default matematik1;

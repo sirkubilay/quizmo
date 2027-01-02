@@ -991,6 +991,14 @@ const uzayVeAstronomi1 = [
   {"id":"uzay-astronomi-1896","question":"Apollo 13 ekibi oksijen tankı patlayınca yaşamak için aracın hangi bölümünü kullandı?","options":["Hizmet modülünü","Ay modülünü","Uzay teleskobunu","Roketin üçüncü katını"],"answer":"Ay modülünü","difficulty":"hard","points":30},
   {"id":"uzay-astronomi-1898","question":"Sputnik 1'in uzaydan gönderdiği sinyal neye benziyordu?","options":["Rus marşına","Bip bip sesine","İnsan sesine","Köpek havlamasına"],"answer":"Bip bip sesine","difficulty":"hard","points":30},
   {"id":"uzay-astronomi-1900","question":"Apollo 10'un komuta modülüne hangi çizgi roman karakterinin adı verildi?","options":["Charlie Brown","Mickey Mouse","Tenten","Garfield"],"answer":"Charlie Brown","difficulty":"hard","points":30},
+  {"id":"uzay-astronomi-1901","question":"Uranüs'ü keşfeden William Herschel'in gökbilimden önceki mesleği neydi?","options":["Saatçilik","Hekimlik","Denizcilik","Müzisyenlik"],"answer":"Müzisyenlik","difficulty":"hard","points":30},
+  {"id":"uzay-astronomi-1902","question":"Merkür ve Venüs'ün ortak özelliği hangisidir?","options":["Halkalarının olması","Su içermeleri","Gaz devi olmaları","Uydularının olmaması"],"answer":"Uydularının olmaması","difficulty":"medium","points":20},
+  {"id":"uzay-astronomi-1903","question":"\"Fallen Astronaut\" (Düşen Astronot) adlı küçük heykel nerededir?","options":["Ay'da","Mars'ta","Venüs'te","Uluslararası Uzay İstasyonu'nda"],"answer":"Ay'da","difficulty":"hard","points":30},
+  {"id":"uzay-astronomi-1904","question":"Kuyruklu yıldıza yumuşak iniş yapan ilk aracın adı nedir?","options":["Giotto","Philae","Huygens","Viking 1"],"answer":"Philae","difficulty":"hard","points":30},
+  {"id":"uzay-astronomi-1905","question":"Edmond Halley, adını taşıyan kuyruklu yıldızın hesapladığı dönüşünü neden görememiştir?","options":["Kör olduğu için","Dönüşten önce öldüğü için","Hava kapalı olduğu için","Hesabı yanlış çıktığı için"],"answer":"Dönüşten önce öldüğü için","difficulty":"hard","points":30},
+  {"id":"uzay-astronomi-1906","question":"Plüton yüzeyindeki açık renkli ünlü şekil neye benzer?","options":["Yıldız","Haç","Göz","Kalp"],"answer":"Kalp","difficulty":"easy","points":10},
+  {"id":"uzay-astronomi-1908","question":"Satürn'ün cevize benzeyen, ortası sırtlı uydusu hangisidir?","options":["Mimas","Rhea","Iapetus","Titan"],"answer":"Iapetus","difficulty":"hard","points":30},
+  {"id":"uzay-astronomi-1909","question":"Uzaya giden ilk köpek Layka hangi uyduyla fırlatılmıştır?","options":["Explorer 1","Sputnik 2","Apollo 11","Vostok 1"],"answer":"Sputnik 2","difficulty":"medium","points":20},
 ];
 
 export default uzayVeAstronomi1;

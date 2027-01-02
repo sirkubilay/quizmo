@@ -996,6 +996,9 @@ const teknolojiBilgisayar1 = [
   {"id":"teknoloji-bilgisayar-1932","question":"Raspberry Pi adlı küçük bilgisayar hangi ülkede geliştirilmiştir?","options":["ABD","Japonya","Almanya","Birleşik Krallık"],"answer":"Birleşik Krallık","difficulty":"hard","points":30},
   {"id":"teknoloji-bilgisayar-1933","question":"Arduino adlı elektronik kart projesi hangi ülkede doğmuştur?","options":["İspanya","Fransa","İtalya","Hollanda"],"answer":"İtalya","difficulty":"hard","points":30},
   {"id":"teknoloji-bilgisayar-1935","question":"Java programlama dilinin ilk adı neydi?","options":["Oak","Pine","Maple","Coffee"],"answer":"Oak","difficulty":"hard","points":30},
+  {"id":"teknoloji-bilgisayar-1936","question":"QR kodu ilk olarak hangi sektörde parça takibi için geliştirilmiştir?","options":["Otomotiv","Turizm","Sağlık","Bankacılık"],"answer":"Otomotiv","difficulty":"hard","points":30},
+  {"id":"teknoloji-bilgisayar-1937","question":"Gönderilen ilk SMS'te ne yazıyordu?","options":["Beni ara","Merhaba Dünya","Mutlu Noeller","Test 1"],"answer":"Mutlu Noeller","difficulty":"hard","points":30},
+  {"id":"teknoloji-bilgisayar-1938","question":"İlk web kamerası neyi izlemek için kurulmuştur?","options":["Kahve makinesini","Köpeği","Banka kasasını","Otoparkı"],"answer":"Kahve makinesini","difficulty":"hard","points":30},
 ];
 
 export default teknolojiBilgisayar1;

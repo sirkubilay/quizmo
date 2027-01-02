@@ -983,6 +983,22 @@ const tipVeSaglik1 = [
   {"id":"tip-saglik-1834","question":"Yanıkların derecesi neye göre belirlenir?","options":["Yaşa","Kan grubuna","Derinliğe","Mevsime"],"answer":"Derinliğe","difficulty":"medium","points":20},
   {"id":"tip-saglik-1835","question":"Temel yaşam desteğinde göğüs basısı ve soluk oranı kaçtır?","options":["50:1","10:5","30:2","15:10"],"answer":"30:2","difficulty":"medium","points":20},
   {"id":"tip-saglik-1836","question":"Rinit neyin iltihabıdır?","options":["Mesane","Kas kirişi","Burun içi zarı","Ağız içi"],"answer":"Burun içi zarı","difficulty":"medium","points":20},
+  {"id":"tip-saglik-1837","question":"Çiçek aşısını geliştiren Edward Jenner fikrini hangi işi yapanlardan almıştır?","options":["Demircilerden","Süt sağan kızlardan","Madencilerden","Balıkçılardan"],"answer":"Süt sağan kızlardan","difficulty":"medium","points":20},
+  {"id":"tip-saglik-1838","question":"\"Güneşin patentini alabilir misiniz?\" sözü hangi bilim insanına aittir?","options":["Albert Sabin","Jonas Salk","Alexander Fleming","Marie Curie"],"answer":"Jonas Salk","difficulty":"hard","points":30},
+  {"id":"tip-saglik-1839","question":"Alexander Fleming penisilini nasıl bulmuştur?","options":["Bir bitkiden","Savaş esirinden","Küflenen deney kabında tesadüfen","Deniz suyundan"],"answer":"Küflenen deney kabında tesadüfen","difficulty":"easy","points":10},
+  {"id":"tip-saglik-1840","question":"Çekilen ilk röntgen filmlerinden birinde kimin eli görünür?","options":["Röntgen'in eşinin","Kraliçe Victoria'nın","Marie Curie'nin","Bir askerin"],"answer":"Röntgen'in eşinin","difficulty":"medium","points":20},
+  {"id":"tip-saglik-1841","question":"Röntgen bulduğu ışınlara neden \"X\" adını vermiştir?","options":["Bilinmediği için","On numara olduğu için","Çapraz olduğu için","Eşinin baş harfi olduğu için"],"answer":"Bilinmediği için","difficulty":"medium","points":20},
+  {"id":"tip-saglik-1842","question":"İnsülini bulan Frederick Banting patenti kaç dolara satmıştır?","options":["500","1 milyon","10 bin","1"],"answer":"1","difficulty":"hard","points":30},
+  {"id":"tip-saglik-1843","question":"İskorbüte karşı limon içirilen İngiliz denizcilerin lakabı ne olmuştur?","options":["Salty","Limey","Lemon","Jack"],"answer":"Limey","difficulty":"hard","points":30},
+  {"id":"tip-saglik-1844","question":"Stetoskobun mucidi Laennec ilk stetoskopu neyle yapmıştır?","options":["Cam boruyla","Deri kemerle","Kâğıt rulosuyla","Bambuyla"],"answer":"Kâğıt rulosuyla","difficulty":"hard","points":30},
+  {"id":"tip-saglik-1845","question":"Tansiyon ölçülürken \"büyük\" denen değer neyi gösterir?","options":["Kan şekerini","Kalbin dinlenirkenki basıncı","Kalbin kasılırkenki basıncı","Nabız sayısını"],"answer":"Kalbin kasılırkenki basıncı","difficulty":"medium","points":20},
+  {"id":"tip-saglik-1846","question":"Körler için kabartma alfabeyi geliştiren Louis Braille gözünü kaç yaşında yaralamıştır?","options":["45","3","30","15"],"answer":"3","difficulty":"hard","points":30},
+  {"id":"tip-saglik-1847","question":"\"Gülme gazı\"nın kimyasal adı nedir?","options":["Azot protoksit","Metan","Ozon","Karbondioksit"],"answer":"Azot protoksit","difficulty":"medium","points":20},
+  {"id":"tip-saglik-1848","question":"İlk tüp bebek Louise Brown hangi ülkede doğmuştur?","options":["Fransa","Avustralya","İngiltere","ABD"],"answer":"İngiltere","difficulty":"medium","points":20},
+  {"id":"tip-saglik-1849","question":"\"Tifolu Mary\" adlı aşçı neden ünlenmiştir?","options":["En uzun yaşadığı için","Hastane kurduğu için","İlk aşıyı olduğu için","Hasta olmadan hastalık bulaştırdığı için"],"answer":"Hasta olmadan hastalık bulaştırdığı için","difficulty":"medium","points":20},
+  {"id":"tip-saglik-1850","question":"Modern hemşireliğin kurucusu sayılan Nightingale'in lakabı nedir?","options":["Lambalı Kadın","Beyaz Melek","Gümüş Kalp","Demir Leydi"],"answer":"Lambalı Kadın","difficulty":"medium","points":20},
+  {"id":"tip-saglik-1851","question":"Kendi kalbine sonda sokarak deney yapan Alman doktor kimdir?","options":["Paul Ehrlich","Rudolf Virchow","Werner Forssmann","Robert Koch"],"answer":"Werner Forssmann","difficulty":"hard","points":30},
+  {"id":"tip-saglik-1852","question":"Antarktika'da kendi apandisit ameliyatını yapan Sovyet doktor kimdir?","options":["İvan Pavlov","Sergey Botkin","Leonid Rogozov","Nikolay Pirogov"],"answer":"Leonid Rogozov","difficulty":"hard","points":30},
 ];
 
 export default tipVeSaglik1;
