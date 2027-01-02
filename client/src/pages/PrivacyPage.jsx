@@ -8,11 +8,11 @@ const SECTIONS = [
   },
   {
     title: "2. Toplanan Veriler",
-    content: `Uygulama aşağıdaki verileri toplar ve işler:\n\n• Kullanıcı adı (isteğe bağlı, siz belirlersiniz)\n• Oyun skorları ve haftalık sıralama verisi (Firebase Firestore'da saklanır)\n• Oyun istatistikleri, başarımlar, XP verisi (yalnızca cihazınızda yerel olarak saklanır)\n• Avatar tercihi (yalnızca cihazınızda yerel olarak saklanır)\n\nUygulama; gerçek ad, e-posta adresi, telefon numarası veya konum bilgisi toplamaz.`,
+    content: `Uygulama aşağıdaki verileri toplar ve işler:\n\n• Kullanıcı adı (isteğe bağlı, siz belirlersiniz)\n• Oyun skorları, günlük ve haftalık sıralama verisi (Firebase Firestore'da saklanır)\n• Oyun istatistikleri, başarımlar, XP verisi (yalnızca cihazınızda yerel olarak saklanır)\n• Avatar tercihi (yalnızca cihazınızda yerel olarak saklanır)\n\nUygulama; gerçek ad, e-posta adresi, telefon numarası veya konum bilgisi toplamaz.`,
   },
   {
     title: "3. Verilerin Kullanım Amacı",
-    content: `Toplanan veriler şu amaçlarla kullanılır:\n\n• Haftalık sıralama tablosunun oluşturulması ve gösterilmesi\n• Oyun deneyiminin kişiselleştirilmesi (avatar, kullanıcı adı)\n• Kullanıcı başarımlarının ve ilerleme verilerinin saklanması\n• Uygulama performansının iyileştirilmesi`,
+    content: `Toplanan veriler şu amaçlarla kullanılır:\n\n• Günlük ve haftalık sıralama tablolarının oluşturulması ve gösterilmesi\n• Oyun deneyiminin kişiselleştirilmesi (avatar, kullanıcı adı)\n• Kullanıcı başarımlarının ve ilerleme verilerinin saklanması\n• Uygulama performansının iyileştirilmesi`,
   },
   {
     title: "4. Verilerin Saklanması",

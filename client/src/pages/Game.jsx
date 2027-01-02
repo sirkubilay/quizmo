@@ -5,7 +5,8 @@ import { goruldu } from "../utils/gorulenler";
 import Ust from "../components/Ust";
 import { Logo } from "../components/Bilge";
 import { Ilerleme, Joker, SoruKutusu, Sik, SureCubugu, sureRengi } from "../components/Oyun";
-import { saveLocalStats } from "../utils/stats";
+import { saveDailyScore, saveLocalStats } from "../utils/stats";
+import { getPlayerName } from "../utils/playerName";
 import { saveGameResult, checkAchievements, dispatchAchievements } from "../utils/achievements";
 import { addXP, calcGameXP } from "../utils/xp";
 import { updateDailyQuestProgress } from "../utils/dailyQuest";
@@ -125,6 +126,7 @@ export default function Game() {
   useEffect(() => {
     if (!finished || !category?.id) return;
     saveLocalStats(category.id, correctRef.current, wrongRef.current);
+    saveDailyScore(getPlayerName(), score);
     const result = {
       categoryId: category.id,
       correct: correctRef.current,

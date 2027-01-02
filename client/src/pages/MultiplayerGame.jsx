@@ -8,7 +8,7 @@ import socket from "../socket";
 import Ust from "../components/Ust";
 import { Ilerleme, Joker, SoruKutusu, Sik, SureCubugu, sureRengi } from "../components/Oyun";
 import PlayerName from "../components/PlayerName";
-import { saveLocalStats, saveWeeklyScore } from "../utils/stats";
+import { saveDailyScore, saveLocalStats, saveWeeklyScore } from "../utils/stats";
 import { getJokers, useJoker } from "../utils/jokers";
 import { saveGameResult, checkAchievements, dispatchAchievements } from "../utils/achievements";
 import { addXP, calcGameXP } from "../utils/xp";
@@ -550,6 +550,7 @@ export default function MultiplayerGame() {
       const myPlayer = finalP.find(p => p.id === socket.id);
       if (myPlayer) {
         saveWeeklyScore(myPlayer.name, myPlayer.score);
+        saveDailyScore(myPlayer.name, myPlayer.score);
         saveLocalStats(categoryId, correctRef.current, wrongRef.current);
         const myRank = sorted.findIndex(p => p.id === socket.id) + 1;
         const result = {

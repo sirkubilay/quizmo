@@ -1,3 +1,4 @@
+/* "background" kısayolu kullanma: stil değişince background-clip sıfırlanır, yazı renkli kutuya döner */
 export const NAME_STYLES = [
   {
     id: "normal",
@@ -10,10 +11,9 @@ export const NAME_STYLES = [
     name: "Ateşli",
     emoji: "🔥",
     style: {
-      background: "linear-gradient(90deg, #ff4500, #ff8c00, #ffd700)",
+      backgroundImage: "linear-gradient(90deg, #ff4500, #ff8c00, #ffd700)",
       WebkitBackgroundClip: "text",
       WebkitTextFillColor: "transparent",
-      filter: "drop-shadow(0 0 6px #ff6b0099)",
     },
   },
   {
@@ -22,7 +22,7 @@ export const NAME_STYLES = [
     emoji: "⚡",
     style: {
       color: "#00ff88",
-      textShadow: "0 0 8px #00ff88, 0 0 18px #00ff8855",
+      textShadow: "0 0 10px #00ff8855",
     },
   },
   {
@@ -30,7 +30,7 @@ export const NAME_STYLES = [
     name: "Gökkuşağı",
     emoji: "🌈",
     style: {
-      background: "linear-gradient(90deg, #ff0080, #ff8c00, #ffff00, #00cc44, #00bfff, #9b59b6)",
+      backgroundImage: "linear-gradient(90deg, #ff0080, #ff8c00, #ffff00, #00cc44, #00bfff, #9b59b6)",
       WebkitBackgroundClip: "text",
       WebkitTextFillColor: "transparent",
     },
@@ -40,10 +40,9 @@ export const NAME_STYLES = [
     name: "Altın",
     emoji: "👑",
     style: {
-      background: "linear-gradient(90deg, #ffd700, #ffa500, #ffd700)",
+      backgroundImage: "linear-gradient(90deg, #ffd700, #ffa500, #ffd700)",
       WebkitBackgroundClip: "text",
       WebkitTextFillColor: "transparent",
-      filter: "drop-shadow(0 0 6px #ffd70099)",
     },
   },
   {
@@ -51,10 +50,9 @@ export const NAME_STYLES = [
     name: "Buz",
     emoji: "❄️",
     style: {
-      background: "linear-gradient(90deg, #a0e6ff, #ffffff, #7dd3fc)",
+      backgroundImage: "linear-gradient(90deg, #a0e6ff, #ffffff, #7dd3fc)",
       WebkitBackgroundClip: "text",
       WebkitTextFillColor: "transparent",
-      filter: "drop-shadow(0 0 8px #7dd3fccc)",
     },
   },
   {
@@ -62,10 +60,9 @@ export const NAME_STYLES = [
     name: "Mor",
     emoji: "🔮",
     style: {
-      background: "linear-gradient(90deg, #c084fc, #a855f7, #ec4899)",
+      backgroundImage: "linear-gradient(90deg, #c084fc, #a855f7, #ec4899)",
       WebkitBackgroundClip: "text",
       WebkitTextFillColor: "transparent",
-      filter: "drop-shadow(0 0 6px #a855f799)",
     },
   },
   {
@@ -73,10 +70,9 @@ export const NAME_STYLES = [
     name: "Galaksi",
     emoji: "🌌",
     style: {
-      background: "linear-gradient(90deg, #6366f1, #a855f7, #06b6d4)",
+      backgroundImage: "linear-gradient(90deg, #6366f1, #a855f7, #06b6d4)",
       WebkitBackgroundClip: "text",
       WebkitTextFillColor: "transparent",
-      filter: "drop-shadow(0 0 8px #6366f199)",
     },
   },
   {
@@ -84,10 +80,9 @@ export const NAME_STYLES = [
     name: "Lav",
     emoji: "🌋",
     style: {
-      background: "linear-gradient(90deg, #ef4444, #f97316, #fbbf24)",
+      backgroundImage: "linear-gradient(90deg, #ef4444, #f97316, #fbbf24)",
       WebkitBackgroundClip: "text",
       WebkitTextFillColor: "transparent",
-      filter: "drop-shadow(0 0 8px #ef444499)",
     },
   },
   {
@@ -96,7 +91,7 @@ export const NAME_STYLES = [
     emoji: "💻",
     style: {
       color: "#00ff00",
-      textShadow: "0 0 6px #00ff00, 0 0 12px #00ff0055",
+      textShadow: "0 0 10px #00ff0055",
     },
   },
 ];

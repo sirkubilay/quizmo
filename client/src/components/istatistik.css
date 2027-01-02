@@ -1,0 +1,18 @@
+.ist-ozet { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.ist-ozet > div { display: grid; justify-items: center; gap: 2px; padding: 14px 4px; border-radius: 16px; background: rgb(255 255 255 / .08); }
+.ist-ozet b { font-size: 1.3rem; font-weight: 900; }
+.ist-ozet small, .ist-liste small { font-size: .78rem; font-weight: 600; color: #b4c6d4; }
+
+.ist-bolum > button { width: 100%; min-height: 44px; display: flex; align-items: center; justify-content: space-between; margin: -8px 0 8px; padding: 0; border: 0; background: none; color: inherit; font-family: inherit; cursor: pointer; }
+.ist-bolum h2 { margin: 0; font-size: 1.05rem; font-weight: 800; }
+.ist-bolum > button svg { width: 24px; color: #f4b63f; }
+
+.ist-liste { display: grid; gap: 14px; }
+.ist-kat { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; font-weight: 700; }
+.ist-cubuk { grid-column: 1 / -1; height: 8px; border-radius: 4px; background: rgb(255 255 255 / .1); overflow: hidden; }
+.ist-cubuk i { display: block; height: 100%; border-radius: 4px; }
+.ist-kat small { grid-column: 1 / -1; }
+.ist-oyun { display: flex; align-items: center; gap: 12px; }
+.ist-oyun > i { font-size: 1.4rem; font-style: normal; }
+.ist-oyun > div { flex: 1; min-width: 0; display: grid; }
+.ist-oyun > .ist-sonuc { flex: none; justify-items: end; }

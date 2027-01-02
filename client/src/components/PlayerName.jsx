@@ -9,7 +9,7 @@ export default function PlayerName({ name, styleId, style: extraStyle = {} }) {
   const ns = getNameStyleById(id);
 
   return (
-    <span style={{ display: "inline-block", ...ns.style, ...extraStyle }}>
+    <span key={id} style={{ display: "inline-block", ...ns.style, ...extraStyle }}>
       {name}
     </span>
   );

@@ -18,7 +18,7 @@ export default function AltMenu() {
       {MENU.map((m) => (
         <button
           key={m.path}
-          aria-current={pathname === m.path ? "page" : undefined}
+          aria-current={pathname === m.path || (m.path !== "/" && pathname.startsWith(m.path + "/")) ? "page" : undefined}
           onClick={() => pathname !== m.path && navigate(m.path, { replace: pathname !== "/" })}
         >
           <Ikon ad={m.ikon} />

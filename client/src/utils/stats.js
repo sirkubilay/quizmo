@@ -60,6 +60,49 @@ export async function saveWeeklyScore(playerName, score) {
   }
 }
 
+/* ─────────────────────────────────────
+   GÜNLÜK PUAN: haftalık puanlarla aynı koleksiyonda, week alanında "G-2027-01-02" etiketiyle
+───────────────────────────────────── */
+const bugun = () => "G-" + new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Istanbul" });
+
+/* Ad değişse de aynı satırda kalmak için cihaza özel rastgele kimlik */
+function siraKimligi() {
+  let id = localStorage.getItem("quizmo_sira_id");
+  if (!id) {
+    id = crypto.randomUUID();
+    localStorage.setItem("quizmo_sira_id", id);
+  }
+  return id;
+}
+
+export async function saveDailyScore(playerName, score) {
+  if (!playerName || !(score > 0)) return;
+  const week = bugun();
+  try {
+    await setDoc(doc(db, "weekly_scores", `${week}_${siraKimligi()}`), {
+      playerName,
+      week,
+      totalScore:  increment(score),
+      gamesPlayed: increment(1),
+      updatedAt:   serverTimestamp(),
+    }, { merge: true });
+  } catch (err) {
+    console.warn("Günlük skor kaydedilemedi:", err);
+  }
+}
+
+/* Bugünün ilk beşi ve oyuncunun kendi sırası (bugün puanı yoksa ben = null) */
+export async function getDailyTop() {
+  const week = bugun();
+  const snap = await getDocs(query(collection(db, "weekly_scores"), where("week", "==", week)));
+  const benim = `${week}_${siraKimligi()}`;
+  const hepsi = snap.docs
+    .map((d) => ({ id: d.id, ad: d.data().playerName, puan: d.data().totalScore, ben: d.id === benim }))
+    .sort((a, b) => b.puan - a.puan)
+    .map((o, i) => ({ ...o, sira: i + 1 }));
+  return { ilk: hepsi.slice(0, 5), ben: hepsi.find((o) => o.ben) ?? null };
+}
+
 /* Hafta numarasına göre tekrarlanabilir ama değişken bot skorları */
 const LEADERBOARD_BOTS = [
   { playerName: "murat41",     base: 13400, gamesBase: 22 },

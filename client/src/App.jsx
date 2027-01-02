@@ -8,6 +8,7 @@ import Lobby from "./pages/Lobby";
 import Leaderboard from "./pages/Leaderboard";
 import Game from "./pages/Game";
 import ProfilePage from "./pages/ProfilePage";
+import IstatistikDetay from "./pages/IstatistikDetay";
 import OnlinePage from "./pages/OnlinePage";
 import MultiplayerGame from "./pages/MultiplayerGame";
 import SplashScreen from "./components/SplashScreen";
@@ -70,6 +71,8 @@ export default function App() {
           <Route path="/leaderboard" element={<Leaderboard />}   />
           <Route path="/game"        element={<Game />}          />
           <Route path="/profile"           element={<ProfilePage />}     />
+          <Route path="/profile/kategoriler" element={<IstatistikDetay tur="kategoriler" />} />
+          <Route path="/profile/oyunlar"     element={<IstatistikDetay tur="oyunlar" />} />
           <Route path="/online"            element={<OnlinePage />}      />
           <Route path="/multiplayer-game"  element={<MultiplayerGame />} />
           <Route path="/privacy"           element={<PrivacyPage />}     />

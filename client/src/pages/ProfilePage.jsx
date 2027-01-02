@@ -1,12 +1,12 @@
-import { useState, useEffect, useRef, useCallback } from "react";
-import { useNavigate } from "react-router-dom";
+import { useState } from "react";
+import { useNavigate, useSearchParams } from "react-router-dom";
 import Secenekler from "../components/Secenekler";
 import AltMenu from "../components/AltMenu";
 import Ust from "../components/Ust";
-import { CATEGORIES } from "../data/categories";
-import { ACHIEVEMENTS, getUnlockedAchievements, getGameHistory } from "../utils/achievements";
+import { Istatistik } from "../components/Istatistik";
+import { ACHIEVEMENTS, getUnlockedAchievements } from "../utils/achievements";
 import { THEMES, applyTheme, getSavedThemeId } from "../utils/theme";
-import { NAME_STYLES, getSavedNameStyleId, saveNameStyleId, getNameStyleById } from "../utils/nameStyle";
+import { NAME_STYLES, getSavedNameStyleId, saveNameStyleId } from "../utils/nameStyle";
 import PlayerAvatar from "../components/PlayerAvatar";
 import PlayerName from "../components/PlayerName";
 import { getDailyQuest, getQuestDef } from "../utils/dailyQuest";
@@ -24,22 +24,6 @@ function getClientId() {
 
 const SERVER = import.meta.env.VITE_SERVER_URL || "http://localhost:3001";
 
-/* ══════════════════════════════
-   İSTATİSTİK GRAFIK SEKMESİ
-══════════════════════════════ */
-const PERIODS = [
-  { value: "daily",   label: "Günlük",    ms: 86400000 },
-  { value: "weekly",  label: "Haftalık",  ms: 7 * 86400000 },
-  { value: "monthly", label: "Aylık",     ms: 30 * 86400000 },
-  { value: "all",     label: "Tümü",      ms: Infinity },
-];
-
-const MODES = [
-  { value: "all",    label: "Tümü",        icon: "🎮" },
-  { value: "solo",   label: "Tek Oyuncu",  icon: "👤" },
-  { value: "online", label: "Online",      icon: "🌐" },
-];
-
 function GununGorevi() {
   const [durum] = useState(getDailyQuest);
   const gorev = durum && getQuestDef(durum.questId);
@@ -52,145 +36,6 @@ function GununGorevi() {
         <span>{durum.progress}/{gorev.goal}</span>
       </div>
     </section>
-  );
-}
-
-function StatsTab() {
-  const [period, setPeriod] = useState("all");
-  const [mode,   setMode]   = useState("all");
-  const allHistory = getGameHistory();
-
-  const now     = Date.now();
-  const periodMs = PERIODS.find((p) => p.value === period)?.ms ?? Infinity;
-  const byPeriod = periodMs === Infinity
-    ? allHistory
-    : allHistory.filter((g) => now - g.date <= periodMs);
-
-  const history = mode === "all"    ? byPeriod
-    : mode === "solo"               ? byPeriod.filter((g) => !g.isMultiplayer)
-    :                                 byPeriod.filter((g) =>  g.isMultiplayer);
-
-  // Kategori istatistiklerini history'den türet (periyoda göre doğru)
-  const catMap = {};
-  history.forEach((g) => {
-    if (!g.categoryId) return;
-    if (!catMap[g.categoryId]) catMap[g.categoryId] = { correct: 0, wrong: 0 };
-    catMap[g.categoryId].correct += g.correct || 0;
-    catMap[g.categoryId].wrong   += g.wrong   || 0;
-  });
-
-  const totalCorrect = Object.values(catMap).reduce((s, c) => s + c.correct, 0);
-  const totalWrong   = Object.values(catMap).reduce((s, c) => s + c.wrong,   0);
-  const totalGames   = history.length;
-  const accuracy     = totalCorrect + totalWrong > 0
-    ? Math.round((totalCorrect / (totalCorrect + totalWrong)) * 100)
-    : 0;
-
-  const catData = CATEGORIES
-    .map((cat) => ({
-      ...cat,
-      correct: catMap[cat.id]?.correct || 0,
-      wrong:   catMap[cat.id]?.wrong   || 0,
-    }))
-    .filter((c) => c.correct + c.wrong > 0)
-    .sort((a, b) => b.correct - a.correct)
-    .slice(0, 8);
-
-  const maxVal = catData.reduce((m, c) => Math.max(m, c.correct + c.wrong), 1);
-  const recent = [...history].reverse().slice(0, 10);
-
-  return (
-    <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
-
-      <Secenekler kay secenekler={PERIODS} deger={period} onSec={setPeriod} />
-      <Secenekler kay secenekler={MODES} deger={mode} onSec={setMode} />
-
-      {/* Özet kartlar */}
-      <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "12px" }}>
-        {[
-          { label: "Oyun",    value: totalGames,     color: "#5fd6d0", icon: "🎮" },
-          { label: "Doğru",   value: totalCorrect,   color: "#10b981", icon: "✅" },
-          { label: "Yanlış",  value: totalWrong,     color: "#ef4444", icon: "❌" },
-          { label: "Başarı",  value: `%${accuracy}`, color: "#f59e0b", icon: "🎯" },
-        ].map((s) => (
-          <div key={s.label} className="glass-card" style={{ padding: "18px 16px", textAlign: "center" }}>
-            <div style={{ fontSize: "1.6rem", marginBottom: "4px" }}>{s.icon}</div>
-            <div style={{ fontWeight: 900, fontSize: "1.55rem", color: s.color }}>{s.value}</div>
-            <div style={{ fontSize: "0.72rem", color: "#b4c6d4", fontWeight: 600, marginTop: "3px" }}>{s.label}</div>
-          </div>
-        ))}
-      </div>
-
-      {/* Kategori bar chart */}
-      {catData.length > 0 ? (
-        <div className="glass-card" style={{ padding: "22px" }}>
-          <div style={{ fontSize: "0.78rem", fontWeight: 700, color: "#b4c6d4", marginBottom: "18px" }}>
-            Kategori Performansı
-          </div>
-          <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-            {catData.map((cat) => {
-              const total    = cat.correct + cat.wrong;
-              const accPct   = Math.round((cat.correct / total) * 100);
-              const barW     = Math.round((total / maxVal) * 100);
-              const correctW = total > 0 ? Math.round((cat.correct / total) * barW) : 0;
-              return (
-                <div key={cat.id}>
-                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "6px" }}>
-                    <span style={{ fontSize: "0.85rem", fontWeight: 700 }}>{cat.icon} {cat.name}</span>
-                    <span style={{ fontSize: "0.75rem", color: "#b4c6d4" }}>
-                      {cat.correct}/{total} · %{accPct}
-                    </span>
-                  </div>
-                  <div style={{ height: "10px", background: "rgba(255,255,255,0.07)", borderRadius: "6px", overflow: "hidden", position: "relative" }}>
-                    <div style={{ position: "absolute", top: 0, left: 0, height: "100%", width: `${barW}%`, background: "rgba(239,68,68,0.35)", borderRadius: "6px" }} />
-                    <div style={{ position: "absolute", top: 0, left: 0, height: "100%", width: `${correctW}%`, background: cat.color || "#12918f", borderRadius: "6px", boxShadow: `0 0 6px ${cat.color || "#12918f"}88`, transition: "width 0.8s ease" }} />
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      ) : (
-        <div className="glass-card" style={{ padding: "40px", textAlign: "center" }}>
-          <div style={{ fontSize: "2.5rem", marginBottom: "12px" }}>🎮</div>
-          <div style={{ color: "#b4c6d4", fontSize: "0.9rem" }}>
-            {period === "all" && mode === "all" ? "Henüz oyun oynamadın." : "Bu filtrelerle oyun bulunamadı."}<br />
-            İstatistikler burada görünecek!
-          </div>
-        </div>
-      )}
-
-      {/* Son oyunlar */}
-      {recent.length > 0 && (
-        <div className="glass-card" style={{ padding: "22px" }}>
-          <div style={{ fontSize: "0.78rem", fontWeight: 700, color: "#b4c6d4", marginBottom: "14px" }}>
-            Son Oyunlar
-          </div>
-          <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
-            {recent.map((g, i) => {
-              const cat   = CATEGORIES.find((c) => c.id === g.categoryId);
-              const total = g.correct + g.wrong;
-              const pct   = total > 0 ? Math.round((g.correct / total) * 100) : 0;
-              const color = pct >= 80 ? "#10b981" : pct >= 50 ? "#f59e0b" : "#ef4444";
-              const date  = new Date(g.date).toLocaleDateString("tr-TR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
-              return (
-                <div key={i} style={{ display: "flex", alignItems: "center", gap: "12px", padding: "10px 12px", borderRadius: "12px", background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.07)" }}>
-                  <span style={{ fontSize: "1.3rem" }}>{cat?.icon || "🎮"}</span>
-                  <div style={{ flex: 1 }}>
-                    <div style={{ fontWeight: 700, fontSize: "0.88rem" }}>{cat?.name || g.categoryId}</div>
-                    <div style={{ fontSize: "0.72rem", color: "#b4c6d4" }}>{date} · {g.isMultiplayer ? "Online" : "Tek oyunculu"}</div>
-                  </div>
-                  <div style={{ textAlign: "right" }}>
-                    <div style={{ fontWeight: 800, fontSize: "0.92rem", color }}>{g.correct}/{total}</div>
-                    <div style={{ fontSize: "0.7rem", color: "#b4c6d4" }}>%{pct}</div>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      )}
-    </div>
   );
 }
 
@@ -534,60 +379,45 @@ function ThemesTab() {
 ══════════════════════════════ */
 export default function ProfilePage() {
   const navigate = useNavigate();
-  const [activeTab,       setActiveTab]      = useState("profil");
+  const [param, setParam] = useSearchParams();
+  const activeTab = param.get("sekme") || "profil";
+  const setActiveTab = (sekme) => setParam({ sekme }, { replace: true });
   const [showNameStyle,   setShowNameStyle]  = useState(false);
   const [nameStyleId,     setNameStyleId]    = useState(getSavedNameStyleId);
 
-  const [name,   setName  ] = useState(() => localStorage.getItem("quizmo_profile_name")   || "");
+  const [kayitli, setKayitli] = useState(() => localStorage.getItem("quizmo_profile_name") || "");
+  const [name, setName] = useState(kayitli);
   const [avatar, setAvatar] = useState(() => localStorage.getItem("quizmo_profile_avatar") || "😊");
 
   const [nameStatus, setNameStatus] = useState("idle");
 
-  const debounceRef = useRef(null);
+  const yeniAd   = name.trim();
+  const degisti  = yeniAd !== kayitli;
 
-  const checkName = useCallback((val) => {
-    const trimmed = val.trim();
-    if (!trimmed) { setNameStatus("idle"); return; }
-    if (trimmed.length < 2) { setNameStatus("short"); return; }
-
+  // Ad yalnızca "Kaydet"e basılınca kaydedilir
+  const adiKaydet = async () => {
+    if (yeniAd.length < 2) { setNameStatus("short"); return; }
     setNameStatus("checking");
-    clearTimeout(debounceRef.current);
-    debounceRef.current = setTimeout(async () => {
-      try {
-        const clientId = getClientId();
-        const res  = await fetch(
-          `${SERVER}/check-username?name=${encodeURIComponent(trimmed)}&clientId=${clientId}`,
-          { signal: AbortSignal.timeout(4000) }
-        );
-        const data = await res.json();
-        if (data.available) {
-          // Otomatik kaydet
-          await fetch(`${SERVER}/register-username`, {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ name: trimmed, clientId }),
-            signal: AbortSignal.timeout(4000),
-          }).catch(() => {});
-          localStorage.setItem("quizmo_profile_name", trimmed);
-          window.dispatchEvent(new Event("quizmo-profile-updated"));
-          setNameStatus("saved");
-          setTimeout(() => setNameStatus("idle"), 2000);
-        } else {
-          setNameStatus("taken");
-        }
-      } catch {
-        // Sunucu yoksa yine de yerel kaydet
-        localStorage.setItem("quizmo_profile_name", val.trim());
-        setNameStatus("saved");
-        setTimeout(() => setNameStatus("idle"), 2000);
-      }
-    }, 800);
-  }, []);
-
-  useEffect(() => {
-    checkName(name);
-    return () => clearTimeout(debounceRef.current);
-  }, [name, checkName]);
+    const clientId = getClientId();
+    try {
+      const res = await fetch(
+        `${SERVER}/check-username?name=${encodeURIComponent(yeniAd)}&clientId=${clientId}`,
+        { signal: AbortSignal.timeout(4000) }
+      );
+      if (!(await res.json()).available) { setNameStatus("taken"); return; }
+      await fetch(`${SERVER}/register-username`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name: yeniAd, clientId }),
+        signal: AbortSignal.timeout(4000),
+      });
+    } catch { /* Sunucuya ulaşılamazsa ad yine de bu cihaza kaydedilir */ }
+    localStorage.setItem("quizmo_profile_name", yeniAd);
+    window.dispatchEvent(new Event("quizmo-profile-updated"));
+    setKayitli(yeniAd);
+    setName(yeniAd);
+    setNameStatus("saved");
+  };
 
   const currentMeta = getAvatarMeta(avatar);
   const isPremium   = checkPremium(avatar);
@@ -692,7 +522,10 @@ export default function ProfilePage() {
               <input
                 type="text"
                 value={name}
-                onChange={(e) => setName(e.target.value)}
+                onChange={(e) => { setName(e.target.value); setNameStatus("idle"); }}
+                onKeyDown={(e) => e.key === "Enter" && degisti && nameStatus !== "checking" && adiKaydet()}
+                readOnly={nameStatus === "checking"}
+                aria-label="Kullanıcı adı"
                 placeholder="Kullanıcı adın..."
                 maxLength={20}
                 style={{
@@ -722,6 +555,12 @@ export default function ProfilePage() {
                   {name.length}/20
                 </span>
               </div>
+              {degisti && (
+                <div className="ikili" style={{ marginTop: "12px" }}>
+                  <button className="btn-secondary" disabled={nameStatus === "checking"} onClick={() => { setName(kayitli); setNameStatus("idle"); }}>Vazgeç</button>
+                  <button className="btn-primary" disabled={nameStatus === "checking"} onClick={adiKaydet}>Kaydet</button>
+                </div>
+              )}
             </div>
 
             {/* Ücretsiz Avatarlar */}
@@ -804,7 +643,7 @@ export default function ProfilePage() {
         )}
 
         {activeTab === "stats" && <GununGorevi />}
-        {activeTab === "stats" && <StatsTab />}
+        {activeTab === "stats" && <Istatistik />}
         {activeTab === "achievements" && <AchievementsTab />}
         {activeTab === "friends" && <FriendsTab />}
         {activeTab === "themes" && <ThemesTab />}
