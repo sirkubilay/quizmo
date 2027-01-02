@@ -287,7 +287,7 @@ const questions = [
   {id:289,question:"Dağ filminin yönetmeni kimdir?",options:["Levent Semerci","Alper Çağlar","Yılmaz Erdoğan","Çağan Irmak"],answer:"Alper Çağlar",difficulty:"hard",points:30},
 
   // ── ANİMASYON & ÇOCUK FİLMLERİ ──────────────────────────────────
-  {id:291,question:"Up filminde Carl Fredricksen evi nereye götürmek ister?",options:["Alaska","Cennet Şelalesi (Paradise Falls)","Amazon Ormanları","Karayipler"],answer:"Cennet Şelalesi (Paradise Falls)",difficulty:"medium",points:20},
+  {"id":291,"question":"Up filminde Carl Fredricksen evi nereye götürmek ister?","options":["Alaska","Cennet Şelalesi","Amazon Ormanları","Karayipler"],"answer":"Cennet Şelalesi","difficulty":"medium","points":20},
   {id:293,question:"Coco filminde Miguel'in tutkusu nedir?",options:["Resim","Dans","Müzik","Aktörlük"],answer:"Müzik",difficulty:"easy",points:10},
   {id:294,question:"Inside Out'ta Riley'nin duygularından 'Üzüntü'nün rengi nedir?",options:["Sarı","Yeşil","Mavi","Mor"],answer:"Mavi",difficulty:"easy",points:10},
   {id:295,question:"Ratatouille filminde Remy'nin hayali nedir?",options:["Ressam olmak","Şef olmak","Şarkıcı olmak","Dedektif olmak"],answer:"Şef olmak",difficulty:"easy",points:10},
@@ -753,7 +753,7 @@ const questions = [
   {id:743,question:"Pachinko dizisi hangi platformda yayımlanmaktadır?",options:["Netflix","HBO","Amazon","Apple TV+"],answer:"Apple TV+",difficulty:"medium",points:20},
   {id:744,question:"Foundation dizisi hangi yazarın eserinden uyarlanmıştır?",options:["Arthur C. Clarke","Isaac Asimov","Frank Herbert","Philip K. Dick"],answer:"Isaac Asimov",difficulty:"medium",points:20},
   {id:745,question:"The Morning Show'da Alex Levy'yi hangi oyuncu canlandırmaktadır?",options:["Reese Witherspoon","Jennifer Aniston","Sandra Bullock","Courteney Cox"],answer:"Jennifer Aniston",difficulty:"easy",points:10},
-  {id:746,question:"Monarch: Legacy of Monsters hangi evrende geçmektedir?",options:["Marvel","DC","Monsterverse (Godzilla)","Pacific Rim"],answer:"Monsterverse (Godzilla)",difficulty:"medium",points:20},
+  {"id":746,"question":"Monarch: Legacy of Monsters hangi evrende geçmektedir?","options":["Marvel","DC","Monsterverse","Pacific Rim"],"answer":"Monsterverse","difficulty":"medium","points":20},
   {id:747,question:"Lessons in Chemistry hangi platformda yayımlanmaktadır?",options:["Netflix","HBO","Amazon","Apple TV+"],answer:"Apple TV+",difficulty:"medium",points:20},
   {id:748,question:"The Diplomat'ın kaç sezonu yayımlanmıştır (2024 itibarıyla)?",options:["1","2","3","4"],answer:"2",difficulty:"medium",points:20},
   // ── EK SORULAR
@@ -769,7 +769,7 @@ const questions = [
   {"id":"dizi-filmler-1010","question":"Friends dizisinde Chandler Bing rolünü kim oynamıştır?","options":["Matt LeBlanc","David Schwimmer","Matthew Perry","Courteney Cox"],"answer":"Matthew Perry","difficulty":"medium","points":20},
   {"id":"dizi-filmler-1011","question":"Kurtlar Vadisi'nde Memati rolünü hangi oyuncu oynamıştır?","options":["Okan Yalabık","Gürkan Uygun","Ercan Yazgan","Kenan İmirzalıoğlu"],"answer":"Gürkan Uygun","difficulty":"medium","points":20},
   {"id":"dizi-filmler-1012","question":"Roma filminin yönetmeni kimdir?","options":["Alejandro G. Iñárritu","Alfonso Cuarón","Guillermo del Toro","Pedro Almodóvar"],"answer":"Alfonso Cuarón","difficulty":"hard","points":30},
-  {"id":"dizi-filmler-1013","question":"2012 yılında Cannes Film Festivali'nde Altın Palmiye'yi hangi film kazandı?","options":["Parasite","I, Daniel Blake","Shoplifters","Aşk (Amour)"],"answer":"Aşk (Amour)","difficulty":"hard","points":30},
+  {"id":"dizi-filmler-1013","question":"2012 yılında Cannes Film Festivali'nde Altın Palmiye'yi hangi film kazandı?","options":["Parasite","I, Daniel Blake","Shoplifters","Aşk"],"answer":"Aşk","difficulty":"hard","points":30},
   {"id":"dizi-filmler-1014","question":"Game of Thrones dizisinde Cersei Lannister rolünü kim oynamıştır?","options":["Lena Headey","Maisie Williams","Sophie Turner","Emilia Clarke"],"answer":"Lena Headey","difficulty":"medium","points":20},
   {"id":"dizi-filmler-1015","question":"Komiser Columbo'nun simgesi olan giysi hangisidir?","options":["Buruşuk pardösü","Kırmızı kravat","Deri ceket","Kovboy şapkası"],"answer":"Buruşuk pardösü","difficulty":"medium","points":20},
   {"id":"dizi-filmler-1016","question":"Leyla ile Mecnun'un senaristi kimdir?","options":["Gülse Birsel","Levent Kazak","Birol Güven","Burak Aksak"],"answer":"Burak Aksak","difficulty":"medium","points":20},
@@ -1033,7 +1033,7 @@ const questions = [
   {"id":"dizi-filmler-1277","question":"Rocky'nin antrenmanda çıktığı ünlü merdivenler hangi şehirdedir?","options":["Boston","Philadelphia","Chicago","New York"],"answer":"Philadelphia","difficulty":"medium","points":20},
   {"id":"dizi-filmler-1278","question":"Marvel filmlerinde Black Panther (T'Challa) hangi oyuncu tarafından canlandırılmıştır?","options":["Tom Hiddleston","Henry Cavill","Chadwick Boseman","Josh Brolin"],"answer":"Chadwick Boseman","difficulty":"medium","points":20},
   {"id":"dizi-filmler-1279","question":"Forrest Gump otobüs durağındaki bankta yanında ne taşır?","options":["Bir şapka","Bir kitap","Bir kutu çikolata","Bir demet gül"],"answer":"Bir kutu çikolata","difficulty":"easy","points":10},
-  {"id":"dizi-filmler-1280","question":"2019 yılında Cannes Film Festivali'nde Altın Palmiye'yi hangi film kazandı?","options":["Aşk (Amour)","Pulp Fiction","Shoplifters","Parasite"],"answer":"Parasite","difficulty":"hard","points":30},
+  {"id":"dizi-filmler-1280","question":"2019 yılında Cannes Film Festivali'nde Altın Palmiye'yi hangi film kazandı?","options":["Aşk","Pulp Fiction","Shoplifters","Parasite"],"answer":"Parasite","difficulty":"hard","points":30},
   {"id":"dizi-filmler-1281","question":"Game of Thrones'ta Daenerys'in en büyük ejderhası hangisidir?","options":["Viserion","Rhaegal","Balerion","Drogon"],"answer":"Drogon","difficulty":"medium","points":20},
   {"id":"dizi-filmler-1282","question":"13. Cuma serisinin hokey maskeli katili kimdir?","options":["Leatherface","Michael Myers","Jason Voorhees","Freddy Krueger"],"answer":"Jason Voorhees","difficulty":"medium","points":20},
   {"id":"dizi-filmler-1283","question":"Dallas dizisindeki petrol zengini ailenin soyadı nedir?","options":["Carrington","Corleone","Roy","Ewing"],"answer":"Ewing","difficulty":"medium","points":20},
