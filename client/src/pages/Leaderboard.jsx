@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
+import AltMenu from "../components/AltMenu";
 import Ust from "../components/Ust";
 import { getWeeklyScores } from "../utils/stats";
 import { getPlayerName } from "../utils/playerName";
@@ -28,6 +29,7 @@ export default function Leaderboard() {
           ))}
         </div>
       </main>
+      <AltMenu />
     </>
   );
 }

@@ -85,8 +85,6 @@ function getBotLeaderboard(week) {
   }));
 }
 
-export const getWeeklyTop3 = () => getWeeklyScores(3);
-
 export async function getWeeklyScores(adet) {
   const week = getWeekString();
   try {

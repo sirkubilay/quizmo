@@ -1,0 +1,6 @@
+#root:has(> .alt-menu) { display: flex; flex-direction: column; }
+#root:has(> .alt-menu) > .sayfa { width: 100%; }
+.alt-menu { position: sticky; bottom: 0; z-index: 20; margin-top: auto; display: flex; justify-content: center; padding: 6px 8px calc(6px + env(safe-area-inset-bottom, 0px)); background: color-mix(in srgb, var(--zemin) 92%, #fff); }
+nav.alt-menu button { flex: 1; max-width: 140px; min-height: 54px; display: grid; justify-items: center; align-content: center; gap: 3px; padding: 4px; border: 0; border-radius: 14px; background: none; color: #b4c6d4; font: 700 .78rem Nunito, sans-serif; cursor: pointer; }
+nav.alt-menu button[aria-current] { color: #f4b63f; }
+.alt-menu svg { width: 25px; height: 25px; }

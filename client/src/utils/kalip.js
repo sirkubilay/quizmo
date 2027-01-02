@@ -1,7 +1,8 @@
 /*
   Soru kalıbı: "… hangi ülkedendir?", "… hangi yıl kuruldu?" gibi yalnızca adı
   değişen sorular aynı kalıptadır. Bir oyunda aynı kalıp sık çıkmasın diye kullanılır.
-  "kimdir, nedir, hangisidir" gibi genel bitişler kalıp sayılmaz (null).
+  "kimdir, nedir, hangisidir" gibi genel bitişlerde son iki sözcük de aynıysa kalıp sayılır
+  ("adlı eserin yazarı kimdir").
 */
 const GENEL = /^(kimdir|kimdi|kim|nedir|neydi|ne|hangisidir|hangisiydi|hangisi|hangi(si)? (doğrudur|yanlıştır|değildir)|ne (ad|isim) (verilir|verilirdi)|ne denir|ne anlama gelir|ne demektir)$/;
 
@@ -9,8 +10,14 @@ export function kalip(q) {
   const s = (q.question || "").toLocaleLowerCase("tr").replace(/[^\p{L}\p{N}\s]/gu, " ").replace(/\s+/g, " ").trim();
   if (/ (doğdu|doğmuştur|dünyaya geldi|dünyaya gelmiştir)$/.test(s)) return "doğum";
   const m = s.match(/.*(?:^|\s)((?:hangi|kaç|kim|ne|nere)\S*(?:\s.*)?)$/);
-  if (!m || GENEL.test(m[1])) return null;
+  if (!m) return null;
   const son = m[1];
+  if (/başkenti (hangisidir|neresidir)$/.test(s)) return "başkent";
+  // Genel bitişte ve "… kaçtır" sorularında kalıbı önceki iki sözcük belirler
+  if (GENEL.test(son) || son === "kaçtır") {
+    const once = s.slice(0, s.length - son.length).trim().split(" ").slice(-2).join(" ");
+    return once.includes(" ") ? once + " " + son : null;
+  }
   if (/^(hangi|kaç) (yıl|sene|tarih)/.test(son) || /^ne zaman/.test(son)) return "yıl";
   if (/^hangi ülke/.test(son)) return "ülke";
   return son.split(" ").slice(0, 4).join(" ");

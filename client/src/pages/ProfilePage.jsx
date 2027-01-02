@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 import { useNavigate } from "react-router-dom";
 import Secenekler from "../components/Secenekler";
+import AltMenu from "../components/AltMenu";
 import Ust from "../components/Ust";
 import { CATEGORIES } from "../data/categories";
 import { ACHIEVEMENTS, getUnlockedAchievements, getGameHistory } from "../utils/achievements";
@@ -8,6 +9,7 @@ import { THEMES, applyTheme, getSavedThemeId } from "../utils/theme";
 import { NAME_STYLES, getSavedNameStyleId, saveNameStyleId, getNameStyleById } from "../utils/nameStyle";
 import PlayerAvatar from "../components/PlayerAvatar";
 import PlayerName from "../components/PlayerName";
+import { getDailyQuest, getQuestDef } from "../utils/dailyQuest";
 import { FREE_AVATARS, PREMIUM_AVATARS, getAvatarMeta, isPremium as checkPremium } from "../data/avatars";
 
 
@@ -37,6 +39,21 @@ const MODES = [
   { value: "solo",   label: "Tek Oyuncu",  icon: "👤" },
   { value: "online", label: "Online",      icon: "🌐" },
 ];
+
+function GununGorevi() {
+  const [durum] = useState(getDailyQuest);
+  const gorev = durum && getQuestDef(durum.questId);
+  if (!gorev) return null;
+  return (
+    <section className="kutu">
+      <small className="soluk">{durum.completed ? "Günün görevi tamamlandı" : "Günün görevi"}</small>
+      <div style={{ display: "flex", justifyContent: "space-between", gap: 12, fontWeight: 700 }}>
+        <span>{gorev.text}</span>
+        <span>{durum.progress}/{gorev.goal}</span>
+      </div>
+    </section>
+  );
+}
 
 function StatsTab() {
   const [period, setPeriod] = useState("all");
@@ -597,6 +614,7 @@ export default function ProfilePage() {
   ];
 
   return (
+    <>
     <div style={{ minHeight: "100vh", position: "relative", overflow: "hidden" }}>
       {showNameStyle && (
         <NameStyleModal
@@ -785,11 +803,14 @@ export default function ProfilePage() {
           </>
         )}
 
+        {activeTab === "stats" && <GununGorevi />}
         {activeTab === "stats" && <StatsTab />}
         {activeTab === "achievements" && <AchievementsTab />}
         {activeTab === "friends" && <FriendsTab />}
         {activeTab === "themes" && <ThemesTab />}
       </div>
     </div>
+      <AltMenu />
+    </>
   );
 }

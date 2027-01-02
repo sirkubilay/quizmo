@@ -5,7 +5,7 @@ const QUEST_POOL = [
   { id: "q-20-correct",  text: "Bugün 20 soru doğru cevapla",       icon: "🎯", goal: 20,  type: "correct",     xp: 120 },
   { id: "q-2-games",     text: "Bugün 2 oyun tamamla",              icon: "🎮", goal: 2,   type: "games",       xp: 60  },
   { id: "q-3-games",     text: "Bugün 3 oyun tamamla",              icon: "🕹️", goal: 3,   type: "games",       xp: 90  },
-  { id: "q-1-mp",        text: "Bir multiplayer oyun oyna",         icon: "👥", goal: 1,   type: "multiplayer", xp: 100 },
+  { id: "q-1-mp",        text: "Bir online oyun oyna",         icon: "👥", goal: 1,   type: "multiplayer", xp: 100 },
   { id: "q-80pct",       text: "%80 başarıyla bir oyun bitir",      icon: "🏅", goal: 1,   type: "highscore",   xp: 100 },
   { id: "q-joker",       text: "Bir oyunda joker kullan",           icon: "🃏", goal: 1,   type: "joker",       xp: 50  },
   { id: "q-15-correct",  text: "Bugün 15 soru doğru cevapla",       icon: "🌟", goal: 15,  type: "correct",     xp: 100 },

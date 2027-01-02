@@ -1,25 +1,29 @@
 import { useState, useEffect, useRef } from "react";
 import { useNavigate } from "react-router-dom";
-import { getLocalStats, getWeeklyTop3 } from "../utils/stats";
+import { getGameHistory } from "../utils/achievements";
 import { CATEGORIES } from "../data/categories";
 import { THEMES, applyTheme, getSavedThemeId, COLORBLIND_MODES, applyColorblindMode, getSavedColorblindMode } from "../utils/theme";
 import * as xpModule from "../utils/xp";
-import * as dailyQuestModule from "../utils/dailyQuest";
 import PlayerAvatar from "../components/PlayerAvatar";
 import PlayerName from "../components/PlayerName";
-import { BilgeYazi, Ikon, Logo, Orgu, Resim } from "../components/Bilge";
+import AltMenu from "../components/AltMenu";
+import { KategoriSeridi } from "../components/KategoriSec";
+import { BilgeYazi, Ikon, Logo, Orgu } from "../components/Bilge";
 import "./home.css";
 
-const OYNA = [
-  { id: "solo",   title: "Tek oyuncu",  path: "/solo" },
-  { id: "online", title: "Online oyna", path: "/online" },
+const KISA_YOLLAR = [
+  { ikon: "canli", title: "Online oyna", path: "/online" },
+  { ikon: "oda",   title: "Oda oluştur", path: "/create-room" },
+  { ikon: "katil", title: "Odaya katıl", path: "/join-room" },
 ];
-const KISAYOLLAR = [
-  { ikon: "oda",    title: "Oda oluştur",    path: "/create-room" },
-  { ikon: "katil",  title: "Odaya katıl",    path: "/join-room" },
-  { ikon: "profil", title: "Profil",         path: "/profile" },
-  { ikon: "canli",  title: "Canlı etkinlik", not: "Yakında", path: null },
-];
+
+/* Son oynanan üç kategori, ardından her gün değişen seçki */
+function seckiOlustur() {
+  const son = [...new Set(getGameHistory().map((o) => o.categoryId).reverse())].slice(0, 3);
+  const gun = Math.floor(Date.now() / 86400000);
+  const sira = CATEGORIES.map((_, i) => CATEGORIES[(gun * 8 + i * 11) % CATEGORIES.length].id);
+  return [...new Set([...son, ...sira])].map((id) => CATEGORIES.find((c) => c.id === id)).filter(Boolean).slice(0, 10);
+}
 
 /*
   Footer logo — sadece dağ çizgileri, daireye yok.
@@ -257,64 +261,14 @@ function Cubuk({ yuzde, renk }) {
   return <div className="cubuk"><i style={{ width: `${Math.min(yuzde, 100)}%`, background: renk }} /></div>;
 }
 
-function basariRengi(pct) {
-  return pct >= 70 ? "#14b8b4" : pct >= 40 ? "#f2b84b" : "#ff8a75";
-}
-
-function Istatistikler({ stats, onPlay }) {
-  const entries = Object.entries(stats)
-    .filter(([, v]) => v.correct + v.wrong > 0)
-    .sort(([, a], [, b]) => (b.correct + b.wrong) - (a.correct + a.wrong));
-  const dogru = entries.reduce((s, [, v]) => s + v.correct, 0);
-  const yanlis = entries.reduce((s, [, v]) => s + v.wrong, 0);
-  const toplam = dogru + yanlis;
-
-  if (toplam === 0) {
-    return (
-      <section className="panel">
-        <h2>İstatistiklerin</h2>
-        <p className="soluk">Henüz oyun oynamadın.</p>
-        <button className="metin-dugme" onClick={onPlay}>İlk oyununu oyna</button>
-      </section>
-    );
-  }
-
-  const oran = Math.round((dogru / toplam) * 100);
-  return (
-    <section className="panel">
-      <h2>İstatistiklerin</h2>
-      <div className="ozet">
-        <strong style={{ color: basariRengi(oran) }}>%{oran}</strong>
-        <span>{toplam} sorudan {dogru} doğru, {yanlis} yanlış</span>
-      </div>
-      <Cubuk yuzde={oran} renk={basariRengi(oran)} />
-      <ul className="kategoriler">
-        {entries.map(([id, s]) => {
-          const cat = CATEGORIES.find((c) => c.id === id);
-          const pct = Math.round((s.correct / (s.correct + s.wrong)) * 100);
-          return (
-            <li key={id}>
-              <div><span>{cat?.icon ?? "❓"} {cat?.name ?? id}</span><b>{s.correct}/{s.correct + s.wrong}</b></div>
-              <Cubuk yuzde={pct} renk={basariRengi(pct)} />
-            </li>
-          );
-        })}
-      </ul>
-    </section>
-  );
-}
-
 export default function HomePage() {
   const navigate = useNavigate();
-  const [top3,         setTop3]         = useState(null); // null: yükleniyor
-  const [localStats]                    = useState(getLocalStats);
   const [showSettings, setShowSettings] = useState(false);
   const [showDelete,   setShowDelete]   = useState(false);
   const [xpData,       setXpData]       = useState({ level: 1, current: 0, max: 500 });
-  const [dailyQuest]                    = useState(() => dailyQuestModule.getDailyQuest());
   const [playerName,   setPlayerName]   = useState("");
   const [playerAvatar, setPlayerAvatar] = useState("🦉");
-  const questDef = dailyQuest ? dailyQuestModule.getQuestDef(dailyQuest.questId) : null;
+  const [secki]                         = useState(seckiOlustur);
 
   useEffect(() => {
     const refreshProfile = () => {
@@ -325,7 +279,6 @@ export default function HomePage() {
       setXpData({ level: xpModule.getLevel(total), current, max });
     };
     refreshProfile();
-    getWeeklyTop3().then((l) => setTop3(l || [])).catch(() => setTop3([]));
 
     // Aynı sekmedeki profil değişikliği ve sekmeye geri dönüş
     window.addEventListener("quizmo-profile-updated", refreshProfile);
@@ -341,89 +294,52 @@ export default function HomePage() {
       {showDelete   && <DeleteAccountModal onClose={() => setShowDelete(false)} />}
       {showSettings && <SettingsPanel onClose={() => setShowSettings(false)} onDeleteRequest={() => setShowDelete(true)} />}
 
-      <header className="kahraman">
-        <Orgu id="orgu" className="orgu" />
-        <div className="ust">
-          <h1 className="marka">
-            <Logo className="logo" />
-            <BilgeYazi className="yazi" />
-          </h1>
-          <button className="oyuncu" onClick={() => navigate("/profile")} aria-label="Profili aç">
-            <PlayerAvatar emoji={playerAvatar} size={40} shimmer={false} />
-            <span className="oyuncu-bilgi">
-              <span className="oyuncu-ad">
-                <PlayerName name={playerName || "Misafir"} style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", maxWidth: "120px" }} />
-                <small>Seviye {xpData.level}</small>
-              </span>
-              <Cubuk yuzde={(xpData.current / xpData.max) * 100} renk="var(--govde)" />
-            </span>
-          </button>
-          <button className="ayar" onClick={() => setShowSettings((v) => !v)} aria-label="Ayarlar" title="Ayarlar" aria-expanded={showSettings}>
-            <GearIcon />
-          </button>
-        </div>
+      <Orgu id="orgu" className="zemin-orgu" />
+
+      <header className="ust">
+        <button className="oyuncu" onClick={() => navigate("/profile")} aria-label="Profili aç">
+          <PlayerAvatar emoji={playerAvatar} size={40} shimmer={false} />
+          <span className="oyuncu-bilgi">
+            <PlayerName name={playerName || "Misafir"} style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", maxWidth: "150px" }} />
+            <small>Seviye {xpData.level}</small>
+            <Cubuk yuzde={(xpData.current / xpData.max) * 100} renk="var(--govde)" />
+          </span>
+        </button>
+        <button className="ayar" onClick={() => setShowSettings((v) => !v)} aria-label="Ayarlar" title="Ayarlar" aria-expanded={showSettings}>
+          <GearIcon />
+        </button>
       </header>
-      <div className="serit" aria-hidden="true" />
 
-      <main className="icerik">
-        <nav aria-label="Oyun menüsü">
-          <div className="oyna">
-            {OYNA.map((m) => (
-              <button key={m.id} className={`kart ${m.id}`} onClick={() => navigate(m.path)}>
-                <Resim ad={m.id} className="resim" />
-                <b>{m.title}</b>
-                <span className="git"><Ikon ad="ok" /></span>
-              </button>
-            ))}
-          </div>
-          <div className="kisayollar">
-            {KISAYOLLAR.map((m) => (
-              <button key={m.title} onClick={() => navigate(m.path)} disabled={!m.path}>
-                <span className={`rozet ${m.ikon}`}><Ikon ad={m.ikon} /></span>
-                <b>{m.title}{m.not && <small>{m.not}</small>}</b>
-              </button>
-            ))}
-          </div>
-        </nav>
+      <main className="orta">
+        <h1 className="marka">
+          <Logo className="logo" />
+          <BilgeYazi className="yazi" />
+        </h1>
+        <button className="oyna-dugme" onClick={() => navigate("/solo")}>Oyna</button>
 
-        {questDef && (
-          <section className="gorev">
-            <div>
-              <h2>{dailyQuest.completed ? "Günün görevi tamamlandı" : "Günün görevi"}</h2>
-              <p>{questDef.text}</p>
-              <Cubuk yuzde={(dailyQuest.progress / questDef.goal) * 100} renk="#f4b63f" />
-              <small>{dailyQuest.progress}/{questDef.goal} · Ödül {questDef.xp} XP</small>
-            </div>
-          </section>
-        )}
-
-        <div className="paneller">
-          <Istatistikler stats={localStats} onPlay={() => navigate("/solo")} />
-          <section className="panel">
-            <h2>Bu haftanın bilgeleri</h2>
-            {top3 === null && <p className="soluk">Yükleniyor…</p>}
-            {top3?.length === 0 && <p className="soluk">Bu hafta henüz skor yok.</p>}
-            {top3?.length > 0 && (
-              <ol className="siralama">
-                {top3.map((e, i) => (
-                  <li key={i}>
-                    <i className={`sira s${i + 1}`}>{i + 1}</i>
-                    <span>{e.playerName}<small>{e.gamesPlayed} oyun</small></span>
-                    <b>{e.totalScore}</b>
-                  </li>
-                ))}
-              </ol>
-            )}
-            <button className="metin-dugme" onClick={() => navigate("/leaderboard")}>Tüm sıralamayı gör</button>
-          </section>
+        <div className="kisa-yollar">
+          {KISA_YOLLAR.map((k) => (
+            <button key={k.path} onClick={() => navigate(k.path)}>
+              <Ikon ad={k.ikon} />
+              <b>{k.title}</b>
+            </button>
+          ))}
         </div>
+
+        <section className="secki">
+          <header>
+            <h2>Kategoriler</h2>
+            <button onClick={() => navigate("/solo")}>Tümü</button>
+          </header>
+          <KategoriSeridi kategoriler={secki} onSec={(c) => navigate("/solo", { state: { kategoriId: c.id } })} />
+        </section>
       </main>
 
       <footer className="alt">
         <span className="altay"><AltayLogo /> Altay Gaming</span>
-        <button onClick={() => navigate("/privacy")}>Gizlilik sözleşmesi</button>
-        <span>© 2026 BİLGE. Tüm hakları saklıdır.</span>
+        <button onClick={() => navigate("/privacy")}>Gizlilik</button>
       </footer>
+      <AltMenu />
     </div>
   );
 }

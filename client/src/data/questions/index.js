@@ -16,6 +16,11 @@ import cumhuriyetTarihi1 from "./cumhuriyet-tarihi-1.js";
 import dunyaTarihi1 from "./dunya-tarihi-1.js";
 import turkMutfagi1 from "./turk-mutfagi-1.js";
 import muzeler1 from "./muzeler-1.js";
+import turkceDilBilgisi1 from "./turkce-dil-bilgisi-1.js";
+import dortIslem1 from "./dort-islem-1.js";
+import islamiyet1 from "./islamiyet-1.js";
+import islamTarihi1 from "./islam-tarihi-1.js";
+import baskentler1 from "./baskentler-1.js";
 import dunyaMutfagi1 from "./dunya-mutfagi-1.js";
 import turkEdebiyati1 from "./turk-edebiyati-1.js";
 import hayvanlarAlemi1 from "./hayvanlar-alemi-1.js";
@@ -74,6 +79,21 @@ const questionBank = {
   ],
   "dunya-tarihi": [
     ...dunyaTarihi1,
+  ],
+  "turkce-dil-bilgisi": [
+    ...turkceDilBilgisi1,
+  ],
+  "dort-islem": [
+    ...dortIslem1,
+  ],
+  "islamiyet": [
+    ...islamiyet1,
+  ],
+  "islam-tarihi": [
+    ...islamTarihi1,
+  ],
+  "baskentler": [
+    ...baskentler1,
   ],
   "muzeler": [
     ...muzeler1,

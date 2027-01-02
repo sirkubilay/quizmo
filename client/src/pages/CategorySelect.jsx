@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useNavigate, useLocation } from "react-router-dom";
-import { QUESTION_COUNTS } from "../data/categories";
+import { CATEGORIES, QUESTION_COUNTS } from "../data/categories";
+import AltMenu from "../components/AltMenu";
 import Ust from "../components/Ust";
 import KategoriSec from "../components/KategoriSec";
 import Secenekler from "../components/Secenekler";
@@ -13,8 +14,8 @@ export default function CategorySelect() {
   const location = useLocation();
   const mode = location.state?.mode || "solo";
 
-  const [kategori, setKategori]               = useState(null);
-  const [ayarlarda, setAyarlarda]             = useState(false);
+  const [kategori, setKategori]               = useState(() => CATEGORIES.find((c) => c.id === location.state?.kategoriId) ?? null);
+  const [ayarlarda, setAyarlarda]             = useState(!!kategori);
   const [questionCount, setQuestionCount]     = useState(10);
   const [timePerQuestion, setTimePerQuestion] = useState(20);
 
@@ -37,6 +38,7 @@ export default function CategorySelect() {
         <main className="sayfa">
           <KategoriSec seciliId={kategori?.id} onSec={sec} />
         </main>
+        {mode === "solo" && <AltMenu />}
       </>
     );
   }
